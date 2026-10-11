@@ -1,0 +1,33 @@
+name: УИРС · 5 семестр (черновой план)
+description: Черновые ориентиры; сроки и оценки времени можно менять в интерфейсе.
+milestones:
+- id: M-LITERATURE
+  title: Систематизировать не менее 10 научных источников
+  description: 'Для каждого источника: метод, особенности, достоинства, ограничения, применимость к УИРС.'
+  due: '2026-12-15'
+  estimate_minutes: 900
+  status: todo
+- id: M-ARCH
+  title: Зафиксировать архитектуру системы локализации
+  description: Выход системы, топологический граф и способы оценки результата описаны в docs/architecture/.
+  due: '2026-12-01'
+  estimate_minutes: 240
+  status: todo
+- id: M-DATA
+  title: Подготовить экспериментальный набор изображений
+  description: Есть протокол съёмки, manifest, разбиение reference/query, идентификаторы мест.
+  due: '2026-11-02'
+  estimate_minutes: 420
+  status: todo
+- id: M-ORB
+  title: Проверить baseline на ORB
+  description: Получены retrieval, визуализации совпадений, метрики и описание ошибок.
+  due: '2026-11-08'
+  estimate_minutes: 420
+  status: todo
+- id: M-VPR
+  title: Проверить предобученный VPR / DINOv2
+  description: Есть повторяемый эксперимент и сопоставление с ORB на одних данных.
+  due: '2026-11-22'
+  estimate_minutes: 450
+  status: todo

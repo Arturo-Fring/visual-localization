@@ -1,0 +1,444 @@
+schema_version: 1
+project: УИРС — визуальная локализация робота в известном помещении
+period:
+  start: '2026-10-11'
+  end: '2026-11-10'
+constraints:
+  work_minutes_per_day: 45–105
+  equipment: смартфон и ноутбук; youBot пока не нужен
+  scope: топологическое распознавание места; не оценка (x,y,theta)
+days:
+  '2026-10-11':
+    title: Старт и фиксация проекта
+    goal: Организовать исходное состояние проекта
+    category: setup
+    estimate_minutes: 75
+    tasks:
+    - id: D01-T01
+      title: Проверить структуру репозитория и окружение
+      done_when: Сохранены выводы python/torch/CUDA и дерево основных папок
+      status: todo
+    - id: D01-T02
+      title: Зафиксировать цель, границы и критерии первого месяца
+      done_when: В UIRS_MASTER.md записаны задача, ограничения и измеримые результаты
+      status: todo
+  '2026-10-12':
+    title: Каркас исследовательского журнала
+    goal: Определить хранение данных
+    category: journal
+    estimate_minutes: 60
+    tasks:
+    - id: D02-T01
+      title: Создать plan/ и docs/daily/
+      done_when: Папки существуют
+      status: todo
+    - id: D02-T02
+      title: Зафиксировать формат YAML и ежедневных заметок
+      done_when: Есть пример записи одного дня
+      status: todo
+  '2026-10-13':
+    title: Протокол Dataset v0
+    goal: Подготовить воспроизводимую съёмку
+    category: dataset
+    estimate_minutes: 90
+    tasks:
+    - id: D03-T01
+      title: Выбрать 3–5 визуально различных мест дома
+      done_when: Есть список мест с ID
+      status: todo
+    - id: D03-T02
+      title: Описать ракурсы, условия и train/query split
+      done_when: Создан docs/dataset/protocol_v0.md
+      status: todo
+  '2026-10-14':
+    title: Съёмка Dataset v0
+    goal: Получить исходные изображения
+    category: dataset
+    estimate_minutes: 90
+    tasks:
+    - id: D04-T01
+      title: Снять ориентировочно 15–25 кадров на место
+      done_when: Файлы разложены по местам
+      status: todo
+    - id: D04-T02
+      title: Записать условия и ограничения съёмки
+      done_when: Есть manifest.csv с place_id, split, filename, notes
+      status: todo
+  '2026-10-15':
+    title: Первый ORB
+    goal: Проверить matching на двух изображениях
+    category: orb
+    estimate_minutes: 90
+    tasks:
+    - id: D05-T01
+      title: Найти ORB keypoints и дескрипторы
+      done_when: Скрипт запускается на двух кадрах
+      status: todo
+    - id: D05-T02
+      title: Сопоставить дескрипторы и сохранить визуализацию
+      done_when: Есть изображение matches и краткая запись наблюдений
+      status: todo
+  '2026-10-16':
+    title: ORB как распознавание места
+    goal: Перейти от двух кадров к базе
+    category: orb
+    estimate_minutes: 90
+    tasks:
+    - id: D06-T01
+      title: Для query выбрать наиболее похожий кадр из базы
+      done_when: Выводится top-1 и score
+      status: todo
+    - id: D06-T02
+      title: Сохранить случаи успеха и ошибки
+      done_when: Есть не менее 3 примеров с объяснением
+      status: todo
+  '2026-10-17':
+    title: Итоги недели 1
+    goal: Отделить сделанное от гипотез
+    category: review
+    estimate_minutes: 45
+    tasks:
+    - id: D07-T01
+      title: Сформулировать результаты и ограничения v0
+      done_when: Создан docs/weekly/2026-W42.md
+      status: todo
+    - id: D07-T02
+      title: Определить изменения в Dataset v1
+      done_when: Записаны 2–3 решения с причинами
+      status: todo
+  '2026-10-18':
+    title: Метрики и протокол оценки
+    goal: Выбрать корректные измерители
+    category: evaluation
+    estimate_minutes: 90
+    tasks:
+    - id: D08-T01
+      title: Определить top-1 accuracy и Recall@K
+      done_when: Метрики описаны с единицей анализа query
+      status: todo
+    - id: D08-T02
+      title: Зафиксировать отсутствие утечки между reference/query
+      done_when: Документирован split и правила его формирования
+      status: todo
+  '2026-10-19':
+    title: Структура Dataset v1
+    goal: Подготовить более строгий набор
+    category: dataset
+    estimate_minutes: 75
+    tasks:
+    - id: D09-T01
+      title: Определить 5–8 мест и вариации съёмки
+      done_when: Есть список мест/узлов
+      status: todo
+    - id: D09-T02
+      title: Подготовить метаданные и протокол повторов
+      done_when: Обновлён protocol_v1.md
+      status: todo
+  '2026-10-20':
+    title: Съёмка Dataset v1 — reference
+    goal: Создать эталонную базу
+    category: dataset
+    estimate_minutes: 90
+    tasks:
+    - id: D10-T01
+      title: Снять reference-кадры для каждого места
+      done_when: Есть хотя бы 5 кадров на место
+      status: todo
+    - id: D10-T02
+      title: Проверить читаемость и соответствие метаданных
+      done_when: Нет битых кадров и дубликатов путей
+      status: todo
+  '2026-10-21':
+    title: Съёмка Dataset v1 — query
+    goal: Получить отдельную проверочную выборку
+    category: dataset
+    estimate_minutes: 90
+    tasks:
+    - id: D11-T01
+      title: Снять query при изменённых ракурсах/освещении
+      done_when: Есть хотя бы 5 query на место
+      status: todo
+    - id: D11-T02
+      title: Разнести reference/query без дублирования кадров
+      done_when: В manifest нет пересекающихся файлов
+      status: todo
+  '2026-10-22':
+    title: ORB baseline на Dataset v1
+    goal: Посчитать воспроизводимые метрики
+    category: orb
+    estimate_minutes: 105
+    tasks:
+    - id: D12-T01
+      title: Прогнать retrieval по всем query
+      done_when: Получен results_orb.csv
+      status: todo
+    - id: D12-T02
+      title: Посчитать top-1 accuracy, Recall@3
+      done_when: Сохранён metrics_orb.json
+      status: todo
+  '2026-10-23':
+    title: Анализ ошибок ORB
+    goal: Понять, почему ошибается baseline
+    category: analysis
+    estimate_minutes: 75
+    tasks:
+    - id: D13-T01
+      title: Сохранить 5 удачных и 5 неудачных случаев или все имеющиеся
+      done_when: Есть изображения и список кейсов
+      status: todo
+    - id: D13-T02
+      title: Описать закономерности по ракурсу/свету
+      done_when: Есть одна таблица ошибок
+      status: todo
+  '2026-10-24':
+    title: Итоги недели 2
+    goal: Зафиксировать baseline
+    category: review
+    estimate_minutes: 45
+    tasks:
+    - id: D14-T01
+      title: Написать недельный отчёт
+      done_when: Создан docs/weekly/2026-W43.md
+      status: todo
+    - id: D14-T02
+      title: Решить, нужен ли SIFT как дополнительный baseline
+      done_when: Есть документированное решение, без обязательной реализации
+      status: todo
+  '2026-10-25':
+    title: 'Чтение: VPR и retrieval'
+    goal: Связать метод с задачей локализации
+    category: literature
+    estimate_minutes: 75
+    tasks:
+    - id: D15-T01
+      title: Прочитать выбранные разделы tutorial/survey
+      done_when: Конспект 1–2 страниц
+      status: todo
+    - id: D15-T02
+      title: Записать, что такое embedding и similarity
+      done_when: Сформулировано отличие VPR от ORB matching
+      status: todo
+  '2026-10-26':
+    title: Пайплайн признаков DINOv2
+    goal: Проверить извлечение embedding
+    category: vpr
+    estimate_minutes: 105
+    tasks:
+    - id: D16-T01
+      title: Загрузить предобученную модель
+      done_when: Один кадр преобразуется в вектор признаков
+      status: todo
+    - id: D16-T02
+      title: Записать модель, размерность и способ preprocessing
+      done_when: В журнале есть версия модели и размер embedding
+      status: todo
+  '2026-10-27':
+    title: DINOv2 retrieval
+    goal: Сделать поиск по визуальному сходству
+    category: vpr
+    estimate_minutes: 105
+    tasks:
+    - id: D17-T01
+      title: Посчитать embedding для reference/query
+      done_when: Векторы извлечены для всего набора
+      status: todo
+    - id: D17-T02
+      title: Ранжировать cosine similarity
+      done_when: Для каждой query получен top-k
+      status: todo
+  '2026-10-28':
+    title: Оценка DINOv2
+    goal: Сравнить с baseline на тех же данных
+    category: evaluation
+    estimate_minutes: 90
+    tasks:
+    - id: D18-T01
+      title: Посчитать top-1 и Recall@3
+      done_when: Есть metrics_dinov2.json
+      status: todo
+    - id: D18-T02
+      title: Сохранить примеры ошибок
+      done_when: Есть перечень ошибок и удачных запросов
+      status: todo
+  '2026-10-29':
+    title: Сравнение ORB и DINOv2
+    goal: Сделать первичный исследовательский вывод
+    category: analysis
+    estimate_minutes: 105
+    tasks:
+    - id: D19-T01
+      title: Составить таблицу метрик на одинаковом split
+      done_when: Есть comparison.csv
+      status: todo
+    - id: D19-T02
+      title: Измерить примерное время обработки
+      done_when: Есть методика и результаты измерений на ноутбуке
+      status: todo
+  '2026-10-30':
+    title: Анализ устойчивости
+    goal: Проверить изменение условий
+    category: analysis
+    estimate_minutes: 90
+    tasks:
+    - id: D20-T01
+      title: Сгруппировать ошибки по ракурсу/освещению
+      done_when: Есть таблица или график по категориям
+      status: todo
+    - id: D20-T02
+      title: Указать, где данных недостаточно для вывода
+      done_when: Есть ограничения эксперимента
+      status: todo
+  '2026-10-31':
+    title: Итоги недели 3
+    goal: Сформулировать предварительный результат
+    category: review
+    estimate_minutes: 45
+    tasks:
+    - id: D21-T01
+      title: Записать недельные итоги
+      done_when: Создан docs/weekly/2026-W44.md
+      status: todo
+    - id: D21-T02
+      title: Утвердить один следующий эксперимент
+      done_when: Есть гипотеза и измеряемая величина
+      status: todo
+  '2026-11-01':
+    title: 'Литература: ORB/SIFT и matching'
+    goal: Подкрепить методы источниками
+    category: literature
+    estimate_minutes: 90
+    tasks:
+    - id: D22-T01
+      title: Проработать первоисточник ORB и описание matching
+      done_when: Есть 2 карточки источников с выводами
+      status: todo
+    - id: D22-T02
+      title: Проверить ограничения keypoint matching
+      done_when: Есть ссылки на конкретные разделы/страницы
+      status: todo
+  '2026-11-02':
+    title: 'Литература: NetVLAD/VPR'
+    goal: Разобрать историческую основу learned retrieval
+    category: literature
+    estimate_minutes: 90
+    tasks:
+    - id: D23-T01
+      title: Законспектировать принцип NetVLAD
+      done_when: 'Есть схема словами: признаки → агрегация → дескриптор'
+      status: todo
+    - id: D23-T02
+      title: Сопоставить подходы с текущим DINOv2 baseline
+      done_when: Есть небольшой сравнительный абзац
+      status: todo
+  '2026-11-03':
+    title: Число reference-кадров
+    goal: Оценить влияние размера базы
+    category: experiment
+    estimate_minutes: 100
+    tasks:
+    - id: D24-T01
+      title: Сравнить минимум два размера reference на одинаковых query
+      done_when: Есть результаты по размерам базы
+      status: todo
+    - id: D24-T02
+      title: Зафиксировать правило подвыборки с seed
+      done_when: Эксперимент воспроизводим
+      status: todo
+  '2026-11-04':
+    title: Порог сходства / отказ от ответа
+    goal: Проверить неизвестное место
+    category: experiment
+    estimate_minutes: 100
+    tasks:
+    - id: D25-T01
+      title: Добавить небольшие query вне известных мест
+      done_when: Есть отдельная категория unknown
+      status: todo
+    - id: D25-T02
+      title: Посмотреть распределение similarity и ложные совпадения
+      done_when: Есть график или таблица, без притворной калибровки порога
+      status: todo
+  '2026-11-05':
+    title: Визуализация результатов
+    goal: Подготовить понятные картинки для отчёта
+    category: report
+    estimate_minutes: 90
+    tasks:
+    - id: D26-T01
+      title: Сделать график сравнения двух методов
+      done_when: Есть PNG/SVG с подписями осей
+      status: todo
+    - id: D26-T02
+      title: Сделать 1–2 качественных примера retrieval
+      done_when: Есть иллюстрации query и top-3 reference
+      status: todo
+  '2026-11-06':
+    title: Ревизия литературы
+    goal: Проверить полноту обзора
+    category: literature
+    estimate_minutes: 75
+    tasks:
+    - id: D27-T01
+      title: Собрать библиографию минимум из 8 проверенных источников
+      done_when: 'Есть таблица: источник, метод, вклад, применимость'
+      status: todo
+    - id: D27-T02
+      title: Отметить, каких источников не хватает до цели 10–15
+      done_when: Есть список чтения на ноябрь
+      status: todo
+  '2026-11-07':
+    title: Итоги недели 4
+    goal: Собрать доказательства прогресса
+    category: review
+    estimate_minutes: 45
+    tasks:
+    - id: D28-T01
+      title: Написать weekly отчёт
+      done_when: Создан docs/weekly/2026-W45.md
+      status: todo
+    - id: D28-T02
+      title: Проверить структуру данных и возможность повторного запуска
+      done_when: Есть список команд воспроизведения
+      status: todo
+  '2026-11-08':
+    title: Архитектура будущей интеграции
+    goal: Разграничить текущий прототип и ROS
+    category: architecture
+    estimate_minutes: 90
+    tasks:
+    - id: D29-T01
+      title: Набросать camera → preprocessing → retrieval → place_id
+      done_when: Есть docs/architecture/pipeline.md
+      status: todo
+    - id: D29-T02
+      title: Описать интерфейс результата и условия отказа
+      done_when: Есть пример JSON результата без ROS-зависимостей
+      status: todo
+  '2026-11-09':
+    title: Мини-отчёт за месяц
+    goal: Собрать результаты для руководителя
+    category: report
+    estimate_minutes: 100
+    tasks:
+    - id: D30-T01
+      title: 'Написать 2–3 страницы: задача, данные, методы, метрики, выводы'
+      done_when: Есть docs/monthly/2026-10-11_to_2026-11-10.md
+      status: todo
+    - id: D30-T02
+      title: Проверить ссылки на картинки, скрипты и результаты
+      done_when: Все упомянутые артефакты доступны
+      status: todo
+  '2026-11-10':
+    title: План следующего месяца
+    goal: Сформировать следующий цикл по результатам
+    category: planning
+    estimate_minutes: 60
+    tasks:
+    - id: D31-T01
+      title: Отметить завершённые, перенесённые и исключённые задачи
+      done_when: Есть список со статусами и причинами
+      status: todo
+    - id: D31-T02
+      title: Сформировать план 11 ноября — 10 декабря
+      done_when: Есть черновик YAML следующего месяца
+      status: todo

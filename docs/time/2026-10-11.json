@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "sessions": [
+    {
+      "id": "a1832961250645dfafd7e98adabc6b3a",
+      "started_at": "2026-10-11T03:24:17+07:00",
+      "last_saved_at": "2026-10-11T03:25:40+07:00",
+      "task_id": null,
+      "seconds": 83.57
+    },
+    {
+      "id": "0d64bb3910274a7f8c0b7d3b918acb8c",
+      "started_at": "2026-10-11T03:26:33+07:00",
+      "last_saved_at": "2026-10-11T03:26:35+07:00",
+      "task_id": null,
+      "seconds": 2.61
+    },
+    {
+      "id": "567e131138404faa8c7ef52fb53debde",
+      "started_at": "2026-10-11T03:27:08+07:00",
+      "last_saved_at": "2026-10-11T03:27:46+07:00",
+      "task_id": null,
+      "seconds": 38.59
+    }
+  ]
+}

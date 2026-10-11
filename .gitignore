@@ -1,0 +1,48 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+
+# Downloaded models
+models/
+*.pth
+*.pt
+*.safetensors
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+
+# Python caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+
+# Models
+models/
+*.pth
+*.pt
+*.safetensors
+
+# Temporary files
+*.bak
+*.tmp
+*.swp
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
