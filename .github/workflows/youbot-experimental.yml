@@ -1,4 +1,4 @@
-name: Experimental — Spawn youBot in Gazebo
+name: Experimental — Spawn Askenavn youBot in Gazebo
 
 on:
   workflow_dispatch:
@@ -8,11 +8,11 @@ permissions:
 
 jobs:
   spawn-youbot:
-    name: Spawn a legacy youBot URDF (experimental)
+    name: Spawn Askenavn youBot URDF (experimental)
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - name: Start ROS Noetic and spawn youBot in headless Gazebo
+      - name: Expand the robot description and spawn in Gazebo
         shell: bash
         run: |
           docker run --rm --shm-size=1g \
@@ -23,23 +23,29 @@ jobs:
               export DEBIAN_FRONTEND=noninteractive
               source /opt/ros/noetic/setup.bash
 
-              echo "=== Prepare legacy robot description ==="
+              echo "=== Install simulation-only dependencies ==="
               apt-get update -qq
-              apt-get install -y -qq git ros-noetic-xacro
-              git clone --depth 1 --branch hydro-devel \
-                https://github.com/micpalmia/youbot_ros_tools.git /tmp/youbot_ros_tools
-              export ROS_PACKAGE_PATH="/tmp/youbot_ros_tools:${ROS_PACKAGE_PATH}"
+              apt-get install -y -qq git ros-noetic-xacro \
+                ros-noetic-gazebo-ros-control liburdfdom-tools
 
-              echo "=== Expand robot Xacro to URDF ==="
+              echo "=== Clone the exact Noetic branch of the robot description ==="
+              git clone --depth 1 --branch noetic-devel \
+                https://github.com/Askenavn/youbot.git /tmp/askenavn-youbot
+
+              # Do not initialize the EtherCAT hardware-driver submodule.
+              export ROS_PACKAGE_PATH="/tmp/askenavn-youbot:${ROS_PACKAGE_PATH}"
+              rospack find youbot_description
+
+              echo "=== Generate and validate URDF ==="
               rosrun xacro xacro --inorder \
-                /tmp/youbot_ros_tools/youbot_description/robots/youbot.urdf.xacro \
+                /tmp/askenavn-youbot/youbot_description/robots/youbot.urdf.xacro \
                 -o /tmp/youbot.urdf
               test -s /tmp/youbot.urdf
-              echo "URDF generated"
+              check_urdf /tmp/youbot.urdf
 
-              echo "=== Start headless Gazebo ==="
+              echo "=== Launch headless Gazebo ==="
               roslaunch gazebo_ros empty_world.launch gui:=false paused:=true \
-                > /tmp/gazebo.log 2>&1 &
+                >/tmp/gazebo.log 2>&1 &
               launch_pid=$!
               trap "kill $launch_pid 2>/dev/null || true" EXIT
 
@@ -58,18 +64,18 @@ jobs:
               done
               if [ "$ready" != 1 ]; then
                 cat /tmp/gazebo.log
-                echo "Gazebo spawn service unavailable"
+                echo "Gazebo spawn service did not appear"
                 exit 1
               fi
 
-              echo "=== Spawn youBot ==="
+              echo "=== Spawn model (no hardware driver) ==="
               timeout 60 rosrun gazebo_ros spawn_model \
-                -urdf -file /tmp/youbot.urdf -model youbot_ci -z 0.15
+                -urdf -file /tmp/youbot.urdf -model youbot_ci -z 0.2
 
-              echo "=== Verify spawned model ==="
+              echo "=== Check Gazebo model state ==="
               timeout 20 rosservice call /gazebo/get_model_state \
                 "{model_name: youbot_ci, relative_entity_name: world}" \
                 | tee /tmp/model-state.txt
               grep -Eq "success: True|success: true" /tmp/model-state.txt
-              echo "PASS: youBot model spawned in Gazebo"
+              echo "PASS: Askenavn youBot model spawned"
             '
