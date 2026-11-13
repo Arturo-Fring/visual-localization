@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "description": "Synthetic teaching example; NOT a validated Gazebo or KUKA youBot map.",
+  "nodes": [
+    {"id": "entry", "type": "entrance"},
+    {"id": "hall_w", "type": "corridor_area"},
+    {"id": "junction", "type": "junction"},
+    {"id": "hall_e", "type": "corridor_area"},
+    {"id": "room_a", "type": "room", "appearance": "similar to room_b"},
+    {"id": "room_b", "type": "room", "appearance": "similar to room_a"}
+  ],
+  "edges": [
+    {"source": "entry", "target": "hall_w", "cost": 1.0, "bidirectional": true, "evidence": "synthetic example"},
+    {"source": "hall_w", "target": "junction", "cost": 2.0, "bidirectional": true, "evidence": "synthetic example"},
+    {"source": "junction", "target": "hall_e", "cost": 2.0, "bidirectional": true, "evidence": "synthetic example"},
+    {"source": "junction", "target": "room_a", "cost": 1.0, "bidirectional": true, "evidence": "synthetic example"},
+    {"source": "hall_e", "target": "room_b", "cost": 1.0, "bidirectional": true, "evidence": "synthetic example"}
+  ]
+}

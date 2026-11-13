@@ -1,0 +1,11 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: references.csv>index,image_path,node_id,camera_yaw_deg,run_id,timestamp
+0,images/entry_front.png,entry,0,reference_01,0.0
+1,images/hall_w_forward.png,hall_w,0,reference_01,1.0
+2,images/junction_left.png,junction,90,reference_01,2.0
+3,images/junction_forward.png,junction,0,reference_01,2.3
+4,images/hall_e_forward.png,hall_e,0,reference_01,3.0
+5,images/room_a_front.png,room_a,0,reference_01,4.0
+6,images/room_a_back.png,room_a,180,reference_01,4.5
+7,images/room_b_front.png,room_b,0,reference_01,5.0
+8,images/room_b_back.png,room_b,180,reference_01,5.5
