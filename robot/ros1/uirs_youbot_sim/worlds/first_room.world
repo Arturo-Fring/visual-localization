@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="default">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+    <gravity>0 0 -9.81</gravity>
+
+    <!-- Simplified visual landmarks for the first camera test. -->
+    <model name="cabinet">
+      <static>true</static><pose>2.6 0.0 0.8 0 0 0</pose>
+      <link name="body">
+        <collision name="collision"><geometry><box><size>0.7 0.8 1.6</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.7 0.8 1.6</size></box></geometry>
+          <material><ambient>0.62 0.36 0.16 1</ambient><diffuse>0.62 0.36 0.16 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="blue_table">
+      <static>true</static><pose>2.2 -1.7 0.38 0 0 0</pose>
+      <link name="body">
+        <collision name="collision"><geometry><box><size>0.9 0.7 0.76</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.9 0.7 0.76</size></box></geometry>
+          <material><ambient>0.10 0.30 0.70 1</ambient><diffuse>0.10 0.30 0.70 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="back_wall">
+      <static>true</static><pose>4.1 0 1.5 0 0 0</pose>
+      <link name="wall">
+        <collision name="collision"><geometry><box><size>0.1 6.0 3.0</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.1 6.0 3.0</size></box></geometry>
+          <material><ambient>0.75 0.76 0.71 1</ambient><diffuse>0.75 0.76 0.71 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
