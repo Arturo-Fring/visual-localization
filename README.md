@@ -121,3 +121,9 @@ python -m unittest discover -s tests -v
 
 [Инструкция: установка, исправление Python-окружения, повторный запуск и диагностика](docs/GAZEBO_FIRST_RUN.md). Изменения симуляции пока вынесены в [PR #2](https://github.com/Arturo-Fring/visual-localization/pull/2).
 
+
+## Sim-to-Real: Mecanum youBot (экспериментальный режим)
+
+Вариант `first_room_mecanum.launch` использует **оригинальный контроллер [Askenavn/mecanum_drive_controller](https://github.com/Askenavn/mecanum_drive_controller)**, четыре вращающихся колеса и независимую одометрию из энкодеров. Старый режим `first_room.launch` сохранён для сравнения. Физика роликов Mecanum пока приблизительная и требует испытаний в Gazebo.
+
+[Архитектура, установка, тесты X/Y/yaw и ограничения](docs/MECANUM_SIM2REAL.md).
