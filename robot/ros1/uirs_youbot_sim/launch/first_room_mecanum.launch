@@ -9,6 +9,9 @@
   <arg name="camera_roll" default="0.0"/>
   <arg name="camera_pitch" default="-0.10"/>
   <arg name="camera_yaw" default="0.0"/>
+  <!-- Physics A/B comparison: dynamic corrects rotating collision fdir1.
+       static preserves original behavior (poor Y in measured experiments). -->
+  <arg name="friction_mode" default="dynamic"/>
 
   <include file="$(find gazebo_ros)/launch/empty_world.launch">
     <arg name="world_name" value="$(find uirs_youbot_sim)/worlds/first_room.world"/>
@@ -19,7 +22,7 @@
 
   <!-- Expand upstream youBot plus our RGB camera, then transform only base. -->
   <param name="robot_description"
-         command="$(find uirs_youbot_sim)/scripts/build_mecanum_model.py $(find uirs_youbot_sim)/urdf/youbot_with_camera.urdf.xacro --camera-x $(arg camera_x) --camera-y $(arg camera_y) --camera-z $(arg camera_z) --camera-roll $(arg camera_roll) --camera-pitch $(arg camera_pitch) --camera-yaw $(arg camera_yaw)"/>
+         command="$(find uirs_youbot_sim)/scripts/build_mecanum_model.py $(find uirs_youbot_sim)/urdf/youbot_with_camera.urdf.xacro --camera-x $(arg camera_x) --camera-y $(arg camera_y) --camera-z $(arg camera_z) --camera-roll $(arg camera_roll) --camera-pitch $(arg camera_pitch) --camera-yaw $(arg camera_yaw) --friction-mode $(arg friction_mode)"/>
 
   <node pkg="gazebo_ros" type="spawn_model" name="spawn_uirs_mecanum_youbot"
         output="screen" args="-urdf -param robot_description -model youbot -x 0 -y 0 -z 0.15"/>

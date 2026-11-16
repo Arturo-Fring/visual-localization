@@ -31,8 +31,10 @@ def require(root, query):
     return item
 
 
-def adapt_mecanum_model(urdf):
+def adapt_mecanum_model(urdf, friction_mode="static"):
     """Return a wheel-driven youBot URDF; never use for a physical robot."""
+    if friction_mode not in ("static", "dynamic"):
+        raise ValueError("friction_mode must be static or dynamic")
     root = ET.fromstring(urdf)
     if root.tag != "robot":
         raise ValueError("Expected URDF <robot> root")
@@ -68,6 +70,17 @@ def adapt_mecanum_model(urdf):
         ET.SubElement(tag, "mu2").text = "0.05"
         ET.SubElement(tag, "fdir1").text = ROLLER_DIRECTIONS[corner]
 
+    if friction_mode == "dynamic":
+        # Gazebo ODE plugin updates fdir1 against the chassis orientation.
+        gazebo = ET.SubElement(root, "gazebo")
+        plugin = ET.SubElement(gazebo, "plugin", {
+            "name": "uirs_mecanum_friction",
+            "filename": "libuirs_mecanum_friction_plugin.so",
+        })
+        ET.SubElement(plugin, "baseLink").text = "base_link"
+        ET.SubElement(plugin, "muPrimary").text = "1.0"
+        ET.SubElement(plugin, "muSecondary").text = "0.05"
+
     # Avoid attempting to initialize velocity motors for now-fixed caster axes.
     for trans in list(root.findall("transmission")):
         driven = trans.find("joint")
@@ -89,6 +102,8 @@ def main(argv=None):
     parser.add_argument("source", help="our xacro, including upstream youBot and camera")
     for field in ("x", "y", "z", "roll", "pitch", "yaw"):
         parser.add_argument("--camera-" + field, default=None)
+    parser.add_argument("--friction-mode", choices=("static", "dynamic"),
+                        default="dynamic", help="dynamic compensates fdir1 for wheel spin")
     options = parser.parse_args(argv)
 
     args = ["xacro", options.source]
@@ -99,7 +114,7 @@ def main(argv=None):
     try:
         expanded = subprocess.run(args, check=True, text=True,
                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-        sys.stdout.write(adapt_mecanum_model(expanded.stdout))
+        sys.stdout.write(adapt_mecanum_model(expanded.stdout, options.friction_mode))
     except (OSError, subprocess.CalledProcessError, ValueError, ET.ParseError) as exc:
         print("Unable to build UIRS Mecanum robot description: " + str(exc),
               file=sys.stderr)

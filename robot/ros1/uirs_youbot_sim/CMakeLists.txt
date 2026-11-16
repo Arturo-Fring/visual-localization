@@ -1,7 +1,15 @@
 cmake_minimum_required(VERSION 3.0.2)
 project(uirs_youbot_sim)
 find_package(catkin REQUIRED)
-catkin_package()
+find_package(gazebo REQUIRED)
+catkin_package(LIBRARIES uirs_mecanum_friction_plugin)
+include_directories(${catkin_INCLUDE_DIRS} ${GAZEBO_INCLUDE_DIRS})
+link_directories(${GAZEBO_LIBRARY_DIRS})
+add_library(uirs_mecanum_friction_plugin SHARED src/mecanum_friction_plugin.cpp)
+target_link_libraries(uirs_mecanum_friction_plugin ${GAZEBO_LIBRARIES})
+install(TARGETS uirs_mecanum_friction_plugin
+  LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
+)
 install(DIRECTORY launch urdf worlds config
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
 )

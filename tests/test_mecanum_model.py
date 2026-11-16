@@ -80,6 +80,21 @@ class MecanumModelTests(unittest.TestCase):
         for actual, target in zip(yaw, (2.437895, 2.437895, 2.437895, 2.437895)):
             self.assertAlmostEqual(actual, target, places=5)
 
+    def test_dynamic_friction_adds_only_single_plugin(self):
+        root = ET.fromstring(adapter.adapt_mecanum_model(
+            fixture_robot(), friction_mode="dynamic"))
+        plugin = root.find(
+            "./gazebo/plugin[@filename='libuirs_mecanum_friction_plugin.so']")
+        self.assertIsNotNone(plugin)
+        self.assertEqual(plugin.findtext("baseLink"), "base_link")
+        self.assertEqual(plugin.findtext("muPrimary"), "1.0")
+        self.assertEqual(plugin.findtext("muSecondary"), "0.05")
+        self.assertEqual(len(root.findall(
+            "./gazebo/plugin[@filename='libuirs_mecanum_friction_plugin.so']")), 1)
+        launch = ET.parse(ROOT / "launch" / "first_room_mecanum.launch").getroot()
+        self.assertIsNotNone(launch.find(
+            "./arg[@name='friction_mode'][@default='dynamic']"))
+
     def test_fail_loudly_on_incompatible_upstream_model(self):
         with self.assertRaisesRegex(ValueError, "missing"):
             adapter.adapt_mecanum_model("<robot name='youbot'/>")
