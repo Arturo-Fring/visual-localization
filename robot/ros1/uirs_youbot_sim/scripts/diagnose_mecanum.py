@@ -93,7 +93,7 @@ def main():
     def on_joint(msg):
         latest[0] = msg
     sub = rospy.Subscriber("/joint_states", JointState, on_joint, queue_size=10)
-    rospy.wait_for_message("/joint_states", JointState, timeout=8)
+    joint_before = rospy.wait_for_message("/joint_states", JointState, timeout=8)
     odom_before = rospy.wait_for_message("/odom", Odometry, timeout=8)
     gt_before = gt()
 
@@ -125,6 +125,30 @@ def main():
 
     gt_after = gt()
     odom_after = rospy.wait_for_message("/odom", Odometry, timeout=5)
+    joint_after = rospy.wait_for_message("/joint_states", JointState, timeout=5)
+
+    # Askenavn's odometry is computed from wheel-joint POSITIONS, not measured
+    # wheel velocities. A position-wrap/reset can therefore corrupt odometry
+    # even when the velocity-controller tracks commands accurately.
+    start_pos = dict(zip(joint_before.name, joint_before.position))
+    end_pos = dict(zip(joint_after.name, joint_after.position))
+    if not all(j in start_pos and j in end_pos for j in JOINTS):
+        raise RuntimeError("Missing wheel joint positions in /joint_states")
+    joint_position_delta = [
+        float(end_pos[j] - start_pos[j]) for j in JOINTS
+    ]
+    logical_delta = (-joint_position_delta[0], joint_position_delta[1],
+                     -joint_position_delta[2], joint_position_delta[3])
+    k = (sep_x + sep_y) / 2.0
+    body_from_joint_positions = [
+        radius / 4.0 * sum(logical_delta),
+        radius / 4.0 * (
+            -logical_delta[0] + logical_delta[1] +
+            logical_delta[2] - logical_delta[3]),
+        radius / (4.0 * k) * (
+            -logical_delta[0] + logical_delta[1] -
+            logical_delta[2] + logical_delta[3]),
+    ]
     if not samples:
         raise RuntimeError("No /joint_states samples for wheel joints while commanding")
 
@@ -157,10 +181,16 @@ def main():
         "measured_joint_mean_rad_s": dict(zip(JOINTS, [round(n, 4) for n in averages])),
         "joint_signs": dict(zip(JOINTS, status)),
         "wheel_samples": len(samples),
+        "wheel_joint_position_delta_rad": dict(zip(
+            JOINTS, [round(value, 4) for value in joint_position_delta]
+        )),
+        "kinematic_from_joint_positions_delta_x_y_yaw": body_from_joint_positions,
         "odom_local_delta_x_y_yaw": local_delta(odom_before, odom_after),
         "gazebo_gt_local_delta_x_y_yaw": local_delta(first, second),
         "notes": [
             "joint velocities are taken in latter 45% of command",
+            "joint position deltas approximate the full command+stop interval",
+            "large mismatches between wheel-position kinematics and /odom suggest odometry integration errors",
             "odom comes from Askenavn wheel integration, not Gazebo GT",
             "GT deltas are transformed to initial robot frame",
             "joint sign agreement does NOT prove friction/contact correctness"
