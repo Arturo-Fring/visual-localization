@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "map_name": "synthetic_topology_demo",
+  "map_version": "1",
+  "materials": [
+    {
+      "id": "room_a_rgb_001",
+      "kind": "rgb_image",
+      "file": "images/room_a_001.png",
+      "place_ids": [
+        "room_a"
+      ],
+      "recording_id": "gazebo_demo",
+      "metadata": {
+        "camera_id": "front_camera",
+        "frame_id": "camera_optical_frame",
+        "sample_id": "000001"
+      }
+    },
+    {
+      "id": "room_a_salad",
+      "kind": "global_descriptor",
+      "file": "derived/room_a_salad.npz",
+      "place_ids": [
+        "room_a"
+      ],
+      "source_material_ids": [
+        "room_a_rgb_001"
+      ],
+      "generated_by": "salad:example-weights-sha",
+      "metadata": {
+        "preprocessing": "example-only"
+      }
+    },
+    {
+      "id": "room_a_objects",
+      "kind": "semantic_objects",
+      "file": "derived/room_a_objects.json",
+      "place_ids": [
+        "room_a"
+      ],
+      "source_material_ids": [
+        "room_a_rgb_001"
+      ],
+      "generated_by": "object_detector:example"
+    },
+    {
+      "id": "room_a_geometry",
+      "kind": "point_cloud",
+      "file": "derived/room_a_cloud.ply",
+      "place_ids": [
+        "room_a"
+      ],
+      "source_material_ids": [
+        "room_a_rgb_001"
+      ],
+      "generated_by": "mapanything:example"
+    },
+    {
+      "id": "corridor_and_junction",
+      "kind": "image_sequence",
+      "file": "sequences/corridor_001.json",
+      "place_ids": [
+        "hall_w",
+        "junction"
+      ],
+      "recording_id": "gazebo_demo",
+      "metadata": {
+        "ordering": "timestamp"
+      }
+    },
+    {
+      "id": "room_b_rgb_001",
+      "kind": "rgb_image",
+      "file": "images/room_b_001.png",
+      "place_ids": [
+        "room_b"
+      ],
+      "recording_id": "gazebo_demo"
+    }
+  ]
+}
