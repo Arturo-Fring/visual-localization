@@ -1,0 +1,19 @@
+# Gazebo wheel-encoder interface for the UNMODIFIED Askenavn controller.
+# Physical robot: Askenavn/youbot/youbot_control/config/control_base.yaml
+#   channels caster_joint_* from EtherCAT hardware.
+# Simulation: actual rolling joints wheel_joint_* with left axes inverted.
+# Avoid loading both mecanum_base and the old steered base_controller.
+mecanum_base:
+  type: mecanum_drive_controller/MecanumDriveController
+
+  front_left_wheel_joint: wheel_joint_fl
+  front_right_wheel_joint: wheel_joint_fr
+  back_left_wheel_joint: wheel_joint_bl
+  back_right_wheel_joint: wheel_joint_br
+
+  # URDF wheel centers: x=+/-0.228 m, y=+/-0.158 m, radius=0.0475.
+  # The Askenavn real-robot config uses 0.30, 0.47, 0.0475;
+  # the wheel_separation_x + wheel_separation_y sum is almost identical.
+  wheel_separation_x: 0.456
+  wheel_separation_y: 0.316
+  wheel_radius: 0.0475

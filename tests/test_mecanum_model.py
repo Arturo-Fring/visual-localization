@@ -1,0 +1,89 @@
+"""Research Mecanum adapter contract, no ROS/Gazebo required."""
+from pathlib import Path
+import importlib.util
+import unittest
+import xml.etree.ElementTree as ET
+
+
+ROOT = Path(__file__).resolve().parents[1] / "robot" / "ros1" / "uirs_youbot_sim"
+SCRIPT = ROOT / "scripts" / "build_mecanum_model.py"
+spec = importlib.util.spec_from_file_location("build_mecanum_model", SCRIPT)
+adapter = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(adapter)
+
+
+def fixture_robot():
+    chunks = ["<robot name='youbot'>"]
+    for corner in ("fl", "fr", "bl", "br"):
+        chunks.extend((
+            "<joint name='caster_joint_%s' type='continuous'>" % corner,
+            "<parent link='base_link'/><child link='caster_link_%s'/>" % corner,
+            "<axis xyz='0 0 1'/><limit effort='30' velocity='10'/>",
+            "<dynamics damping='1'/><safety_controller k_velocity='10'/>",
+            "</joint>",
+            "<joint name='wheel_joint_%s' type='continuous'><axis xyz='0 1 0'/></joint>" % corner,
+            "<link name='wheel_link_%s'><collision><geometry><cylinder radius='0.0475' length='0.0475'/></geometry></collision></link>" % corner,
+            "<transmission name='caster_%s'><joint name='caster_joint_%s'/></transmission>" % (corner, corner),
+            "<transmission name='wheel_%s'><joint name='wheel_joint_%s'/></transmission>" % (corner, corner),
+        ))
+    chunks.append("<gazebo><plugin filename='libgazebo_ros_camera.so'/></gazebo>")
+    chunks.append("</robot>")
+    return "".join(chunks)
+
+
+class MecanumModelTests(unittest.TestCase):
+    def test_drive_wheels_fixed_steering_and_roller_surrogate(self):
+        output = adapter.adapt_mecanum_model(fixture_robot())
+        root = ET.fromstring(output)
+        self.assertEqual(len(root.findall("transmission")), 4)
+        self.assertIsNotNone(root.find(".//plugin[@filename='libgazebo_ros_camera.so']"))
+        for corner in ("fl", "fr", "bl", "br"):
+            caster = root.find("./joint[@name='caster_joint_%s']" % corner)
+            self.assertEqual(caster.get("type"), "fixed")
+            self.assertIsNone(caster.find("./axis"))
+            self.assertIsNone(caster.find("./limit"))
+            self.assertEqual(
+                root.find("./joint[@name='wheel_joint_%s']/axis" % corner).get("xyz"),
+                "0 -1 0" if corner in ("fl", "bl") else "0 1 0"
+            )
+            self.assertIsNotNone(root.find(
+                "./link[@name='wheel_link_%s']/collision/geometry/sphere" % corner
+            ))
+            self.assertEqual(
+                root.find("./gazebo[@reference='wheel_link_%s']/fdir1" % corner).text,
+                adapter.ROLLER_DIRECTIONS[corner]
+            )
+            self.assertFalse(any(
+                t.find("joint") is not None and
+                t.find("joint").get("name") == "caster_joint_" + corner
+                for t in root.findall("transmission")
+            ))
+
+    def test_fail_loudly_on_incompatible_upstream_model(self):
+        with self.assertRaisesRegex(ValueError, "missing"):
+            adapter.adapt_mecanum_model("<robot name='youbot'/>")
+
+    def test_mecanum_launch_uses_one_base_controller(self):
+        root = ET.parse(ROOT / "launch" / "first_room_mecanum.launch").getroot()
+        self.assertIsNotNone(root.find(".//param[@name='robot_description']"))
+        self.assertTrue(any(n.get("args") == "mecanum_base"
+                            for n in root.findall("node")))
+        self.assertFalse(any(n.get("args") == "base_controller"
+                             for n in root.findall("node")))
+        bridges = [n.get("args") for n in root.findall("node")
+                   if n.get("pkg") == "topic_tools"]
+        self.assertIn("/cmd_vel /mecanum_base/cmd_vel", bridges)
+        self.assertIn("/mecanum_base/odom /odom", bridges)
+
+    def test_config_maps_four_drive_wheels_not_steering(self):
+        data = (ROOT / "config" / "mecanum_controller.yaml").read_text()
+        for corner, label in (
+            ("fl", "front_left"), ("fr", "front_right"),
+            ("bl", "back_left"), ("br", "back_right")
+        ):
+            self.assertIn(label + "_wheel_joint: wheel_joint_" + corner, data)
+        self.assertNotIn("caster_joint_fl\n", data)
+
+
+if __name__ == "__main__":
+    unittest.main()
