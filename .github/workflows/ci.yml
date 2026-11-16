@@ -114,20 +114,20 @@ jobs:
       - name: Expand upstream youBot with Gazebo Mecanum adapter
         shell: bash
         run: |
-          docker run --rm --shm-size=1g \\
-            -v "${{ github.workspace }}:/repo:ro" \\
+          docker run --rm --shm-size=1g \
+            -v "${{ github.workspace }}:/repo:ro" \
             osrf/ros:noetic-desktop-full bash -c '
               set -eo pipefail
               export DEBIAN_FRONTEND=noninteractive
               source /opt/ros/noetic/setup.bash
               apt-get update -qq
               apt-get install -y -qq git ros-noetic-xacro liburdfdom-tools
-              git clone --depth 1 --branch kinetic-devel \\
+              git clone --depth 1 --branch kinetic-devel \
                 https://github.com/a2s-institute/youbot_description.git /tmp/youbot_description
               export ROS_PACKAGE_PATH="/tmp:${ROS_PACKAGE_PATH}"
               rospack find youbot_description
-              /usr/bin/python3 /repo/robot/ros1/uirs_youbot_sim/scripts/build_mecanum_model.py \\
-                /repo/robot/ros1/uirs_youbot_sim/urdf/youbot_with_camera.urdf.xacro \\
+              /usr/bin/python3 /repo/robot/ros1/uirs_youbot_sim/scripts/build_mecanum_model.py \
+                /repo/robot/ros1/uirs_youbot_sim/urdf/youbot_with_camera.urdf.xacro \
                 >/tmp/youbot-mecanum.urdf
               check_urdf /tmp/youbot-mecanum.urdf
               echo "PASS: Mecanum youBot URDF and camera expanded"
