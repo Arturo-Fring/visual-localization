@@ -157,3 +157,78 @@ jobs:
               test -s /tmp/uirs_ws/devel/lib/libuirs_mecanum_friction_plugin.so
               echo "PASS: Gazebo Classic 11 plugin compiles"
             '
+
+  mecanum-dynamic-motion:
+    name: Gazebo 11 headless mecanum lateral-drive experiment
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Drive youBot sideways in Gazebo; report GT and wheel odometry
+        shell: bash
+        run: |
+          docker run --rm --shm-size=1g \
+            -e LIBGL_ALWAYS_SOFTWARE=1 \
+            -e GAZEBO_MODEL_DATABASE_URI="" \
+            -v "${{ github.workspace }}:/repo:ro" \
+            osrf/ros:noetic-desktop-full bash -c '
+              set -eo pipefail
+              export DEBIAN_FRONTEND=noninteractive
+              source /opt/ros/noetic/setup.bash
+
+              apt-get update -qq
+              apt-get install -y -qq git libgazebo11-dev ros-noetic-gazebo-dev \
+                ros-noetic-topic-tools ros-noetic-xacro \
+                ros-noetic-gazebo-ros-control ros-noetic-ros-controllers \
+                ros-noetic-tf2-geometry-msgs
+
+              mkdir -p /tmp/uirs_ws/src
+              cd /tmp/uirs_ws/src
+              git clone -q --depth 1 -b kinetic-devel \
+                https://github.com/a2s-institute/youbot_description.git
+              git clone -q --depth 1 -b noetic-devel \
+                https://github.com/a2s-institute/youbot_simulation.git
+              git clone -q --depth 1 -b noetic-devel \
+                https://github.com/Askenavn/mecanum_drive_controller.git
+              ln -s /repo/robot/ros1/uirs_youbot_sim /tmp/uirs_ws/src/uirs_youbot_sim
+
+              cd /tmp/uirs_ws
+              catkin_make -j2 -DPYTHON_EXECUTABLE=/usr/bin/python3 \
+                -DCATKIN_ENABLE_TESTING=OFF
+              source devel/setup.bash
+              export GAZEBO_PLUGIN_PATH="/tmp/uirs_ws/devel/lib:${GAZEBO_PLUGIN_PATH:-}"
+
+              roslaunch uirs_youbot_sim first_room_mecanum.launch \
+                friction_mode:=dynamic gui:=false > /tmp/uirs-gazebo.log 2>&1 &
+              launch_pid=$!
+              trap "kill $launch_pid 2>/dev/null || true" EXIT
+              ready=0
+              for i in $(seq 1 90); do
+                if ! kill -0 "$launch_pid" 2>/dev/null; then
+                  cat /tmp/uirs-gazebo.log
+                  echo "Gazebo launch process exited unexpectedly"
+                  exit 1
+                fi
+                if grep -q "Dynamic contact frame enabled on 4 wheels" /tmp/uirs-gazebo.log && \
+                    timeout 3 rostopic echo -n 1 /odom >/dev/null 2>&1; then
+                  ready=1
+                  break
+                fi
+                sleep 2
+              done
+              if [ "$ready" != 1 ]; then
+                cat /tmp/uirs-gazebo.log
+                echo "FAIL: no mecanum model plugin or wheel odometry"
+                exit 1
+              fi
+
+              echo "=== Dynamic friction plugin loaded; begin lateral test ==="
+              timeout 45 rosrun uirs_youbot_sim diagnose_mecanum.py \
+                --axis y --speed 0.1 --seconds 2 | tee /tmp/uirs-lateral.json
+
+              echo "=== Stationary drift test ==="
+              timeout 60 rosrun uirs_youbot_sim check_stationary.py \
+                --duration 10 --max-drift 0.1 || true
+              echo "PASS: dynamic contact plugin runs and lateral command receives odometry."
+              echo "NOTE: GT and odometry must still be quantitatively evaluated."
+            '

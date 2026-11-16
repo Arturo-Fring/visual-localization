@@ -58,7 +58,7 @@ class UirsMecanumFrictionPlugin : public ModelPlugin {
               << entry.first << "\n";
         return;
       }
-      const auto collision = link->GetCollision(0);
+      const auto collision = link->GetCollision(static_cast<unsigned int>(0));
       if (!collision || !collision->GetSurface()) {
         gzerr << "[uirs_mecanum_friction] Missing collision surface: "
               << entry.first << "\n";
