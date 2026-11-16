@@ -92,3 +92,15 @@ jobs:
               timeout 15 rosservice call /gazebo/get_world_properties "{}"
               echo "PASS: ROS Noetic and headless Gazebo started"
             '
+
+  python-unit-tests:
+    name: Python stdlib unit tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run map and place-memory tests
+        run: python -m unittest discover -s tests -v

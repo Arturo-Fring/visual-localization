@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "recording_id": "gazebo_demo",
+  "source": "gazebo",
+  "time_domain": "ros_simulation_time",
+  "camera_setup": {
+    "camera_id": "front_camera",
+    "parent_frame": "base_link",
+    "camera_frame": "camera_optical_frame",
+    "mount_xyz_m": [
+      0.25,
+      0,
+      0.45
+    ],
+    "mount_rpy_rad": [
+      0,
+      -0.15,
+      0
+    ]
+  },
+  "streams": [
+    {
+      "name": "front_camera",
+      "kind": "rgb_image",
+      "file": "streams/camera.csv",
+      "frame_id": "camera_optical_frame"
+    },
+    {
+      "name": "wheel_odometry",
+      "kind": "odometry",
+      "file": "streams/odom.csv",
+      "frame_id": "odom"
+    },
+    {
+      "name": "camera_info",
+      "kind": "camera_info",
+      "file": "streams/camera_info.json",
+      "frame_id": "camera_optical_frame"
+    }
+  ],
+  "evaluation_only": [
+    {
+      "name": "true_pose",
+      "kind": "ground_truth_pose",
+      "file": "evaluation/poses.csv",
+      "frame_id": "world"
+    }
+  ]
+}

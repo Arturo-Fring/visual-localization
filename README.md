@@ -98,3 +98,19 @@ python scripts/topology_cli.py \
 Ожидаемый путь: `room_a -> junction -> hall_e -> room_b`, стоимость `4`. Изображения в демонстрационном CSV отсутствуют намеренно: режим проверки метаданных не требует наличия файлов, флаг `--check-images` проверяет их существование. Состав CSV соответствует `docs/MAP_METHOD.md`.
 
 Первичная ревизия EXP001–EXP020: [`docs/RESEARCH_AUDIT_2026-11-13.md`](docs/RESEARCH_AUDIT_2026-11-13.md). Результаты VPR на COLD/OpenLORIS этим коммитом **не перепроверялись**.
+
+## Исследование представлений мест (v1)
+
+- [Концепция архитектуры](docs/ARCHITECTURE_VISION.md) — независимые методы, сценарии, сцена/карта/измерения.
+- [Варианты представления мест](docs/PLACE_REPRESENTATIONS.md) — RGB, дескрипторы, последовательности, семантика, геометрия, гибриды.
+- Первый кодовый срез **только проверяет метаданные**, не вычисляет локализацию:
+
+```bash
+python scripts/inspect_place_memory.py \
+  --map examples/topology_demo/map.json \
+  --materials examples/place_memory_demo/materials.json \
+  --recording examples/place_memory_demo/recording.json
+python -m unittest discover -s tests -v
+```
+
+В `examples/place_memory_demo/` файлы материалов и потоков **намеренно не существуют**: это демонстрация схем метаданных, а не датасет. С `--check-files` такой пример ожидаемо завершится ошибкой. Настоящие изображения, одометрия и ground truth будут записаны отдельно после настройки Gazebo.
