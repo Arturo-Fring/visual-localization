@@ -31,6 +31,21 @@ class GazeboFilesTests(unittest.TestCase):
         self.assertIsNotNone(watchdog)
         self.assertEqual(watchdog.get("value"), "0.5")
 
+    def test_steering_pid_parameters_are_overridable(self):
+        root = ET.parse(ROOT / "launch" / "first_room.launch").getroot()
+        args = {arg.get("name"): arg.get("default") for arg in root.findall("arg")}
+        self.assertEqual(args["steering_p"], "100.0")
+        self.assertEqual(args["steering_i"], "0.0")
+        self.assertEqual(args["steering_d"], "1.0")
+        for wheel in ("fl", "fr", "bl", "br"):
+            for name in ("p", "i", "d"):
+                item = root.find(
+                    "./param[@name='/base_controller/pid_gains/caster_joint_%s/%s']"
+                    % (wheel, name)
+                )
+                self.assertIsNotNone(item)
+                self.assertEqual(item.get("value"), "$(arg steering_%s)" % name)
+
     def test_first_world_contains_landmarks(self):
         root = ET.parse(ROOT / "worlds" / "first_room.world").getroot()
         models = {model.get("name") for model in root.findall("./world/model")}

@@ -329,3 +329,65 @@ rosservice call /controller_manager/switch_controller \
 Отдельная строка `bash: $'\\r': command not found` означает случайный ввод CR (`Ctrl+M`), не связан с ROS и состоянием приводов.
 
 **Не применять подобные эксперименты с выключением и включением контроллера к реальному роботу без отдельного протокола безопасности.**
+
+
+## 10. Исправление дрейфа: проверяем влияние steering PD, не меняя upstream
+
+**Диагностическая реализация в этой ветке, состояние: ещё НЕ проверено на локальном Gazebo**.
+
+Изучены источники:
+- `a2s-institute/youbot_simulation`: при нулевой скорости `SteeredWheelBaseController::ctrlWheels` поддерживает угол поворотных сочленений (`caster_joint_*`) и задаёт нулевую скорость вращающимся `wheel_joint_*`.
+- `/base_controller/pid_gains/caster_joint_*` — внутренний PID исходного контроллера, значения по умолчанию `p=100, i=0, d=1`.
+- Сообщения `No p gain specified /gazebo_ros_control/pid_gains/*` относятся к **другому пространству параметров**; пока не вводим значения туда наугад.
+- Проверка файла `Askenavn/youbot/youbot_description/urdf/youbot_base/base.urdf.xacro` показала, что он совпадает с `a2s-institute/youbot_description`: подмена пакета описания не исправляет модели сочленений.
+- `Askenavn/mecanum_drive_controller` предназначен для четырёх приводов; в физической реализации TPU они именуются `caster_joint_*`, а в текущем Gazebo это поворотные оси колёс. **Нельзя непосредственно заменить контроллер** и ожидать физически правильной модели Mecanum.
+
+### Как выполнить контролируемый тест
+
+1. Получить обновления текущей ветки на хосте `git pull --ff-only` (сначала `git status --short`, не удалять локальные данные).
+2. Остановить прежний `roslaunch` (Ctrl+C). **Нельзя изменить коэффициенты для уже запущенного контроллера просто через rosparam:** он инициализирует PD при запуске.
+3. В новом терминале ROS-контейнера с чистым Python 3.8 и workspace запустить **диагностический прямолинейный вариант**:
+
+```bash
+unset VIRTUAL_ENV PYTHONHOME PYTHONPATH
+export PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+source /opt/ros/noetic/setup.bash
+source ~/youbot_sim_ws/devel/setup.bash
+
+roslaunch uirs_youbot_sim first_room.launch steering_p:=0 steering_d:=0
+```
+
+Параметры `steering_p`, `steering_i`, `steering_d` теперь записываются в **четыре** PD-регулятора `caster_joint_*` до запуска контроллера. При нулевых коэффициентах `PIDJoint` выдаёт нулевую скорость их поворота (для исходного `VelocityJointInterface`), что должно исключить *активное* колебание поворотных приводов. Это **проверяемая гипотеза**, а не гарантированное исправление физики.
+
+4. После появления youBot в Gazebo в другом ROS-терминале (с указанным выше clean Python и `source`):
+
+```bash
+rosservice call /controller_manager/list_controllers "{}"
+rosparam get /base_controller/pid_gains/caster_joint_fl
+rostopic info /cmd_vel     # Publishers: None
+rosrun uirs_youbot_sim check_stationary.py --duration 15 --max-drift 0.005
+```
+
+Скрипт не отправляет команд, дважды запрашивает истинную позу `/gazebo/get_model_state` за **15 секунд симуляционного времени** и выдаёт JSON с дрейфом по XY, поворотом и `passed`. `max-drift` по умолчанию **5 мм**, `max-yaw` **0.02 рад**. Эти пороги — тестовые инженерные критерии, не точность системы локализации.
+
+5. Если при нулевых коэффициентах `passed=true`, только после этого проверить **прямолинейное** движение:
+
+```bash
+rosrun uirs_youbot_sim move_forward.py --seconds 2 --speed 0.2
+rosrun uirs_youbot_sim check_stationary.py --duration 15 --max-drift 0.005
+```
+
+**Ограничение:** при `steering_p=0 steering_d=0` колёса не перенаправляются для бокового движения или разворота. Это **временный forward-only диагностический режим, не полноценная Mecanum-симуляция и не окончательное решение для УИРС**. Если результат неустойчив, вернуться к анализу /joint_states, передачи команд скоростей и Gazebo физики.
+
+Можно повторить тот же тест для оригинальных коэффициентов (**контрольная группа**, на другом запуске Gazebo):
+
+```bash
+roslaunch uirs_youbot_sim first_room.launch steering_p:=100 steering_d:=1
+```
+
+Сами `--max-drift` и `--duration` можно варьировать, но выбирать пороги необходимо **до** экспериментальных запусков.
+
+### Почему не подменяем сразу на модель Askenavn Mecanum?
+
+Оригинальный мобильный youBot действительно имеет Mecanum-ролики и может перемещаться вбок без вращения поворотных платформ. Наш URDF из a2s содержит четыре `caster_joint_*`, которые физически поворачивают колёсные блоки, и не моделирует ролики Mecanum. При этом `Askenavn` использует их имена как моторные каналы *реального* робота. Имена похожи, но **физические интерфейсы неэквивалентны**. В будущем можно разработать отдельный режим корректной Mecanum-кинематики и одометрии в Gazebo, но это отдельная ветка работ. Одометрия, непосредственно основанная на абсолютной истине симуляции, **не годится как независимый источник одометрии для оценки fusion**.
+

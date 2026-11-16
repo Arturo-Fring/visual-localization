@@ -8,6 +8,11 @@
   <arg name="camera_roll" default="0.0"/>
   <arg name="camera_pitch" default="-0.10"/>
   <arg name="camera_yaw" default="0.0"/>
+  <!-- Steering PID for simulated caster joints (NOT Gazebo drive PID). -->
+  <!-- Diagnostic forward-only mode: steering_p:=0 steering_d:=0. -->
+  <arg name="steering_p" default="100.0"/>
+  <arg name="steering_i" default="0.0"/>
+  <arg name="steering_d" default="1.0"/>
 
   <include file="$(find gazebo_ros)/launch/empty_world.launch">
     <arg name="world_name" value="$(find uirs_youbot_sim)/worlds/first_room.world"/>
@@ -26,6 +31,19 @@
   <include file="$(find youbot_gazebo_control)/launch/joint_state_controller.launch"/>
   <rosparam command="load" file="$(find youbot_gazebo_control)/config/base_controller.yaml"/>
   <param name="/base_controller/cmd_vel_timeout" type="double" value="0.5"/>
+  <!-- Override upstream steering gains BEFORE the controller is loaded. -->
+  <param name="/base_controller/pid_gains/caster_joint_fl/p" type="double" value="$(arg steering_p)"/>
+  <param name="/base_controller/pid_gains/caster_joint_fl/i" type="double" value="$(arg steering_i)"/>
+  <param name="/base_controller/pid_gains/caster_joint_fl/d" type="double" value="$(arg steering_d)"/>
+  <param name="/base_controller/pid_gains/caster_joint_fr/p" type="double" value="$(arg steering_p)"/>
+  <param name="/base_controller/pid_gains/caster_joint_fr/i" type="double" value="$(arg steering_i)"/>
+  <param name="/base_controller/pid_gains/caster_joint_fr/d" type="double" value="$(arg steering_d)"/>
+  <param name="/base_controller/pid_gains/caster_joint_bl/p" type="double" value="$(arg steering_p)"/>
+  <param name="/base_controller/pid_gains/caster_joint_bl/i" type="double" value="$(arg steering_i)"/>
+  <param name="/base_controller/pid_gains/caster_joint_bl/d" type="double" value="$(arg steering_d)"/>
+  <param name="/base_controller/pid_gains/caster_joint_br/p" type="double" value="$(arg steering_p)"/>
+  <param name="/base_controller/pid_gains/caster_joint_br/i" type="double" value="$(arg steering_i)"/>
+  <param name="/base_controller/pid_gains/caster_joint_br/d" type="double" value="$(arg steering_d)"/>
   <node pkg="controller_manager" type="spawner" name="uirs_base_controller_spawner"
         args="base_controller" output="screen"/>
 

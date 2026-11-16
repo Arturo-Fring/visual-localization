@@ -5,6 +5,6 @@ catkin_package()
 install(DIRECTORY launch urdf worlds
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
 )
-catkin_install_python(PROGRAMS scripts/move_forward.py
+catkin_install_python(PROGRAMS scripts/move_forward.py scripts/check_stationary.py
   DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
