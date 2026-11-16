@@ -53,7 +53,7 @@ class UirsMecanumFrictionPlugin : public ModelPlugin {
 
     for (const auto &entry : spec) {
       const auto link = model_->GetLink(entry.first);
-      if (!link || link->GetCollisionCount() == 0) {
+      if (!link || link->GetCollisions().empty()) {
         gzerr << "[uirs_mecanum_friction] Missing wheel/collision: "
               << entry.first << "\n";
         return;
