@@ -1,172 +1,259 @@
-# First Gazebo youBot + RGB camera (ROS Noetic)
+# KUKA youBot в Gazebo — установка, запуск и текущее состояние
 
-**Status:** new integration recipe; source XML is checked in GitHub CI, **not yet verified on the owner's GPU / real robot**. This file does not install or start anything remotely. Run on the owner's Ubuntu machine.
+**Обновлено:** 17 ноября 2026 года.  
+**Статус:** модель youBot **реально создана в Gazebo** на ноутбуке; плагин камеры загружен; все четыре контроллера работают. Публикация кадров, правильность перемещения, запись bag и внешний вид GUI ещё **не подтверждены**.  
+**Код:** `robot/ros1/uirs_youbot_sim/` в ветке `feat/gazebo-youbot-camera-mvp`, [PR #2](https://github.com/Arturo-Fring/visual-localization/pull/2).
 
-This implementation belongs to `robot/ros1/uirs_youbot_sim/`, **not** the `uirs/methods` library. It reuses the unmodified third-party youBot robot geometry and base controllers, adds an adjustable RGB camera, and a simple room with colored landmarks.
+Документ описывает *именно выполненные шаги* и короткий порядок следующих проверок. Не путать запуск базового Gazebo в CI с локальным запуском робота: **локальный запуск модели и контроллеров уже подтверждён отдельно**.
 
-## 1. Existing environment
+## 1. Что мы подготовили
 
-On Ubuntu host (not in Distrobox): first inspect `git status --short`. This ROS package is currently in the **feature branch / PR #2**, not in `main`:
+| Где | Что находится |
+|---|---|
+| Основная Ubuntu 26.04 | Рабочий репозиторий `~/workbench/visual-localization` и Python 3.12 для исследования нейросетей |
+| Distrobox `ros1-nvidia` | Ubuntu 20.04, Python 3.8.10, ROS Noetic, Gazebo Classic 11.15.1 |
+| `~/youbot_sim_ws/src/youbot_description` | Оригинальное описание робота, [a2s-institute/youbot_description](https://github.com/a2s-institute/youbot_description), ветка `kinetic-devel` |
+| `~/youbot_sim_ws/src/youbot_simulation` | Контроллеры, запуск Gazebo, [a2s-institute/youbot_simulation](https://github.com/a2s-institute/youbot_simulation), ветка `noetic-devel` |
+| `~/youbot_sim_ws/src/uirs_youbot_sim` | **Символическая ссылка** на наш пакет `visual-localization/robot/ros1/uirs_youbot_sim` |
 
-```bash
-cd ~/workbench/visual-localization
-git status --short
-git fetch origin
-git switch --track origin/feat/gazebo-youbot-camera-mvp
-# If this local branch already exists: git switch feat/gazebo-youbot-camera-mvp
+Символьная ссылка нужна, чтобы `catkin_make` собирал наш пакет, а исходники находились в основном Git-репозитории. `build/` и `devel/` остаются в отдельном Catkin workspace.
+
+Наш пакет содержит:
+- `launch/first_room.launch` — старт Gazebo, youBot, камеры и контроллеров.
+- `worlds/first_room.world` — **тестовая** сцена: пол, задняя стена, шкаф и синий стол. Это ещё не исследовательская многокомнатная карта.
+- `urdf/youbot_with_camera.urdf.xacro` — upstream youBot + наша RGB-камера на `base_link`.
+- `scripts/move_forward.py` — короткая команда движения, только для симуляции, со стопом.
+- `tests/test_gazebo_description.py` — статические проверки XML/конфигурации без реального Gazebo.
+
+## 2. Важное: где мы сейчас — хост или контейнер?
+
+Команда `distrobox enter ros1-nvidia` доступна **на основной Ubuntu**, а не внутри контейнера. Сообщение:
+
+```text
+bash: distrobox: command not found
 ```
 
-Do not discard uncommitted work; if the checkout would overwrite it, stop and preserve your changes first.
+при попытке выполнить её внутри `ros1-nvidia` — **не поломка контейнера**. Ты уже внутри. Не запускай `distrobox enter` повторно.
 
-Enter the existing ROS Noetic container:
+В новом терминале **хоста**:
 
 ```bash
 distrobox enter ros1-nvidia
-source /opt/ros/noetic/setup.bash
-gazebo --version  # already installed: 11.15.1
 ```
 
-**Close any previous standalone Gazebo** before launching via ROS, because it can already occupy the Gazebo master port.
-
-## 2. Fetch third-party packages and link our ROS package
-
-The renamed upstream repositories are `a2s-institute/youbot_description` (branch `kinetic-devel`) and `a2s-institute/youbot_simulation` (branch `noetic-devel`). The latter has a `steered_wheel_base_controller` subscribed to absolute `/cmd_vel`, and publishes absolute `/odom`. They are **not** our robot hardware EtherCAT driver.
+Если терминал уже открывает shell внутри контейнера, этот шаг **пропускаем**. Можно проверить окружение:
 
 ```bash
-mkdir -p ~/youbot_sim_ws/src
-cd ~/youbot_sim_ws/src
-
-# Only run these clone commands if those paths do not already exist.
-git clone -b kinetic-devel https://github.com/a2s-institute/youbot_description.git
-git clone -b noetic-devel https://github.com/a2s-institute/youbot_simulation.git
-
-ln -s ~/workbench/visual-localization/robot/ros1/uirs_youbot_sim uirs_youbot_sim
+cat /etc/os-release | grep PRETTY_NAME   # Ubuntu 20.04 внутри ROS-контейнера
+/usr/bin/python3 --version               # Python 3.8.10 внутри контейнера
 ```
 
-If `youbot_description`, `youbot_simulation`, or `uirs_youbot_sim` already exist, inspect them rather than overwrite/clone again. Do not put another `youbot_description` with the same package name in this workspace.
+### Исправление конфликта Python 3.12 и 3.8
+
+При первом `catkin_make` CMake выбрал `~/workbench/visual-localization/.venv/bin/python3` (Python 3.12). Из-за этого не нашёл `em`. После явного выбора системного Python сборка завершилась успешно.
+
+При первом `roslaunch` дочерние ROS-скрипты также унаследовали Python 3.12 из `PATH` и завершились с `ModuleNotFoundError: No module named 'rospkg'`. Мы исправили это **внутри контейнера**, не устанавливая `rospkg` в исследовательскую `.venv`:
+
+```bash
+unset VIRTUAL_ENV PYTHONHOME PYTHONPATH
+export PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+source /opt/ros/noetic/setup.bash
+source ~/youbot_sim_ws/devel/setup.bash
+
+which python3
+python3 --version
+python3 -c "import rospkg; import rospy; print('ROS Python OK')"
+```
+
+Подтверждённые результаты: `/usr/bin/python3`, `Python 3.8.10`, `ROS Python OK`.
+
+**Важно:** применять очистку `PATH` только в shell ROS-контейнера, не в активном терминале Python-проекта. После `source` появляются ROS-команды. В каждом новом ROS-терминале повторять эти четыре строки (от `unset` до `source devel`), если среда вновь наследует `.venv`.
+
+## 3. Однократная установка (уже выполнена)
+
+В `ros1-nvidia`:
 
 ```bash
 sudo apt update
-sudo apt install -y \
-  python3-catkin-tools \
+sudo apt install -y git python3-catkin-tools \
   ros-noetic-gazebo-ros-pkgs ros-noetic-gazebo-ros-control \
   ros-noetic-ros-control ros-noetic-ros-controllers \
   ros-noetic-robot-state-publisher ros-noetic-xacro \
   ros-noetic-angles ros-noetic-control-toolbox \
   ros-noetic-kdl-parser ros-noetic-realtime-tools \
   ros-noetic-roslint ros-noetic-controller-interface
+```
 
+Источники были клонированы так (**не повторять, если директории уже есть**):
+
+```bash
+mkdir -p ~/youbot_sim_ws/src
+cd ~/youbot_sim_ws/src
+git clone -b kinetic-devel https://github.com/a2s-institute/youbot_description.git
+git clone -b noetic-devel https://github.com/a2s-institute/youbot_simulation.git
+ln -s ~/workbench/visual-localization/robot/ros1/uirs_youbot_sim uirs_youbot_sim
+```
+
+Успешная сборка:
+
+```bash
 cd ~/youbot_sim_ws
-catkin_make -DCATKIN_ENABLE_TESTING=OFF
+catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCATKIN_ENABLE_TESTING=OFF
 source devel/setup.bash
 rospack find youbot_description
 rospack find youbot_gazebo_control
 rospack find uirs_youbot_sim
 ```
 
-If `catkin_make` fails, fix the actual build error before proceeding. Do not guess that a controller is running merely because the model can spawn.
+**Фактически подтверждено:** CMake обработал 6 пакетов, собрал `libsteered_wheel_base_controller.so`, все три `rospack find` вернули корректные пути. Команду `catkin_make` не требуется выполнять при каждом запуске, только после изменений в сборке/исходниках соответствующих ROS-пакетов.
 
-## 3. Launch Gazebo and the robot
+## 4. Повторный запуск — три терминала
 
-**Terminal 1 (Distrobox, with sourced ROS and workspace)**:
+Перед стартом закрой предыдущий `roslaunch` через Ctrl+C и отдельные экземпляры Gazebo, если они работают. Не запускай второй `gazebo` рядом с сервером от ROS.
+
+### Терминал 1: сервер Gazebo и робот
+
+Внутри `ros1-nvidia`:
 
 ```bash
+unset VIRTUAL_ENV PYTHONHOME PYTHONPATH
+export PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+source /opt/ros/noetic/setup.bash
+source ~/youbot_sim_ws/devel/setup.bash
+
 roslaunch uirs_youbot_sim first_room.launch
 ```
 
-This launch file starts `gzserver`, loads a small room, expands our `youbot_with_camera.urdf.xacro` (which includes the upstream youBot), spawns the robot, starts controllers, and sets a 0.5 s command watchdog (the upstream default yaml disables it).
+**Успешно наблюдалось в логе владельца:**
+- `SpawnModel: Successfully spawned entity` — робот создан.
+- `Camera Plugin: ... (ns = /uirs)` — плагин камеры загружен.
+- `Started controllers: joint_state_controller`, `arm_1/arm_controller`, `base_controller`, `arm_1/gripper_controller`.
 
-**Terminal 2 (Distrobox, NVIDIA PRIME enabled)**:
+`spawn_uirs_youbot` завершается с сообщением `process has finished cleanly` — это нормально: задача создания модели выполнена. `roslaunch` продолжает работать.
+
+### Терминал 2: графическое окно Gazebo
+
+В **другом shell внутри контейнера** (если ты уже в контейнере, не вызывай `distrobox enter`):
 
 ```bash
 __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia gzclient
 ```
 
-The user's `gazebo-nvidia` alias launches a **new** `gazebo`, not the client of our running ROS simulation. Use `gzclient` as shown, or start the ROS launch with `gui:=true` and PRIME environment variables.
+Именно `gzclient`, не `gazebo-nvidia`: сервер уже запущен в терминале 1.
 
-## 4. Verify ROS before moving
+Предупреждение вида `atk-bridge: get_device_events_reply: unknown signature` обычно относится к доступности GUI и не является доказательством аварии. **Открытие окна нужно проверить визуально**; в переписке оно ещё не подтверждено. Если `gzclient` остаётся без нового приглашения shell, это обычно значит, что процесс всё ещё запущен — посмотри на экран/панель задач. Если ничего не видно, проверяй `pgrep -af gzclient`, логи и ошибки графики; не запускай много клиентов подряд.
 
-**Terminal 3 (inside Distrobox, source the workspace)**:
+В первом логе сервера были также `amdgpu`/`libGL` ошибки; они не воспрепятствовали созданию модели и запуску контроллеров, но при проблемах с изображением нужно отдельно проверять графический стек.
+
+### Терминал 3: ROS-диагностика
+
+Внутри `ros1-nvidia` снова подготовь Python 3.8 и ROS:
 
 ```bash
+unset VIRTUAL_ENV PYTHONHOME PYTHONPATH
+export PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 source /opt/ros/noetic/setup.bash
 source ~/youbot_sim_ws/devel/setup.bash
+
 rosservice call /controller_manager/list_controllers "{}"
-rostopic info /cmd_vel
-rostopic echo -n 1 /odom
-rostopic list | grep -E 'uirs/front_camera|cmd_vel|odom'
+rostopic list | grep -E 'cmd_vel|odom|uirs/front_camera'
+```
+
+**Подтверждённо работали все четыре контроллера:** `joint_state_controller`, `arm_1/arm_controller`, `base_controller` и `arm_1/gripper_controller`. Для `base_controller` тип: `steered_wheel_base_controller/SteeredWheelBaseController`.
+
+## 5. Дальнейшие проверки: камера, движение, запись
+
+Следующие действия **ещё не подтверждены пользователем**.
+
+### Камера
+
+```bash
+rostopic list | grep uirs/front_camera
 rostopic hz /uirs/front_camera/image_raw
 rostopic echo -n 1 /uirs/front_camera/camera_info
 ```
 
-Expect a running `base_controller`, a subscriber on `/cmd_vel`, `/odom` messages and approximately 10 Hz camera images. Exact performance depends on simulation speed. If those don't appear, stop and inspect ROS/Gazebo logs.
+Ожидаемые топики: `/uirs/front_camera/image_raw` и `/uirs/front_camera/camera_info`. Цель для виртуального RGB-сенсора: 640×480, 10 Гц (реальная частота зависит от скорости симуляции). Остановить `rostopic hz` через Ctrl+C.
 
-To see what the camera sees:
+При необходимости:
 
 ```bash
 sudo apt install -y ros-noetic-image-view
 rosrun image_view image_view image:=/uirs/front_camera/image_raw
 ```
 
-## 5. Safe two-second test
+### Одометрия и движение
 
-**Only after the simulation controller is confirmed:**
+```bash
+rostopic info /cmd_vel
+rostopic echo -n 1 /odom
+rosservice call /gazebo/get_model_state "{model_name: youbot, relative_entity_name: world}"
+```
+
+Когда `/cmd_vel` имеет подписчика, `/odom` публикуется, и ты уверен, что подключён именно к Gazebo:
 
 ```bash
 rosrun uirs_youbot_sim move_forward.py --seconds 2 --speed 0.2
 ```
 
-The script refuses to run without the Gazebo model-state service, waits for a `/cmd_vel` subscriber, publishes a forward command at 20 Hz, and always attempts to publish repeated zero-velocity commands. The controller has an additional 0.5 s timeout. Do not use this script to drive a real robot.
+Скрипт требует сервис Gazebo, посылает команду скорости 20 Гц, затем многократно посылает нулевую скорость; в контроллере установлен `cmd_vel_timeout=0.5`. **Это только симуляционный тест, не команда физическому youBot.** Сравнить `/odom` и `/gazebo/get_model_state` до/после; не утверждать перемещение `0.4 м` без измерений.
 
-Before / after, inspect Gazebo ground truth:
-```bash
-rosservice call /gazebo/get_model_state "{model_name: youbot, relative_entity_name: world}"
-```
-Distance may be less than 0.4 m due to acceleration, physical interaction, or simulation timing; never report 0.4 m as a measured result.
+### Запись двух независимых потоков
 
-## 6. Change camera position or angle
-
-The camera is mounted on `base_link`. Default position `xyz=(0.24,0,0.30)` meters and pitch `-0.10` radians (illustrative; **not physical youBot camera calibration**). Example:
-
-```bash
-roslaunch uirs_youbot_sim first_room.launch camera_x:=0.20 camera_z:=0.42 camera_pitch:=-0.25
-```
-
-One experiment corresponds to a fixed mount. Dynamic panning later requires a joint and joint-state/TF handling. The Gazebo camera currently publishes 640x480 RGB at 10 Hz through `libgazebo_ros_camera.so`.
-
-## 7. Recording plan (after verifying topics)
-
-Use separate recordings for inputs and evaluation truth, to avoid leaking Gazebo's true pose into the localization algorithm:
+После подтверждения камеры:
 
 ```bash
 mkdir -p ~/workbench/uirs-recordings/first_room_001
 cd ~/workbench/uirs-recordings/first_room_001
 
-# Terminal for inputs:
+# Терминал записи входов алгоритма:
 rosbag record -O observations.bag \
   /uirs/front_camera/image_raw /uirs/front_camera/camera_info /odom /tf /tf_static
 
-# Another terminal for evaluation only:
+# ДРУГОЙ терминал, только контрольная истина:
 rosbag record -O ground_truth.bag /gazebo/model_states
 ```
 
-Start both records, drive, stop each with Ctrl+C. `rosbag` handles independent timestamped streams. Later, store camera mount, world version, map version and reference/test split in a manifest. The Gazebo `/gazebo/model_states` stream is **for evaluation only**.
+Используй `Ctrl+C` для закрытия обеих записей. Исходные `.bag` — потенциально большие файлы, не добавлять их в Git. `/gazebo/model_states` используется для оценки **и не передаётся** алгоритму локализации.
 
-## What is still missing?
+## 6. Настройка камеры
 
-- This is **a first camera/robot integration**, not a measured end-to-end youBot run.
-- Not yet a multi-room known map; geometry of the first room is only a visual test scene.
-- No actual data recording, dataset exporter, or VPR model attached yet.
-- Simulated Gazebo base is not guaranteed to reproduce real mecanum-wheel motion exactly.
-- Preserve current EXP001–EXP020 and `uirs/topology.py`; later a recording adapter will feed workflows.
+В нашем xacro задана стационарная RGB-камера: относительно `base_link` смещение `(0.24, 0.0, 0.30)` м, наклон `pitch=-0.10` рад. Отдельно присутствует `uirs_camera_optical_frame`. Эти параметры **не являются калибровкой реального робота**.
 
-## Expected local run checklist
+Пример другого положения камеры — после остановки предыдущей симуляции:
 
-1. `catkin_make` successful.
-2. Gazebo shows youBot and the cabinet/table.
-3. `base_controller` running; `/odom` available.
-4. RGB camera image and camera_info topics available.
-5. Forward command for 1–2 seconds, then stop.
-6. First two independent rosbag streams recorded.
+```bash
+roslaunch uirs_youbot_sim first_room.launch \
+  camera_x:=0.20 camera_z:=0.42 camera_pitch:=-0.25
+```
 
-See `docs/ARCHITECTURE_VISION.md` and `docs/PLACE_REPRESENTATIONS.md` for how the camera and its observations connect to the research methods.
+Для движущейся камеры понадобится реальный шарнир/привод и динамический TF, а не просто изменение параметра между запусками. Сохраняй конфигурацию камеры вместе с каждой записью.
+
+## 7. Известные сообщения, требующие внимания
+
+| Сообщение | Статус |
+|---|---|
+| `ModuleNotFoundError: rospkg` | **Исправлено:** ROS-узлы запускать из Python 3.8, очистить унаследованную `.venv` из `PATH` |
+| `Unable to find either 'empy' or module 'em'` | **Исправлено:** `catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3`; системный `python3-empy` уже был установлен |
+| `distrobox: command not found` | Уже внутри контейнера; повторный вход не требуется |
+| `atk-bridge ... unknown signature` | Предупреждение GUI, не подтверждает сбой `gzclient` |
+| `material 'DarkGrey'/'Black' undefined` | Предупреждение исходного URDF, не помешало spawn |
+| `No p gain specified ... /gazebo_ros_control/pid_gains/*` | **Пока не исправлено**. Плагин продолжил работу, контроллеры `running`; если движение нестабильно/неправильно, изучить параметры PID и контроллер до экспериментов |
+| `amdgpu ... / libGL error` | Было в логе `gzserver`, но плагин Gazebo и контроллеры продолжили работу; проверять при проблемах с рендерингом |
+
+## 8. Что считать готовым
+
+- [x] ROS Noetic / Gazebo запускаются в `ros1-nvidia`.
+- [x] Catkin workspace собирается с Python 3.8.
+- [x] Появляется модель `youbot` (подтверждено сообщением `Successfully spawned entity`).
+- [x] Плагин RGB-камеры загружен (но поток ещё не проверен).
+- [x] Все четыре контроллера `running`.
+- [ ] В Gazebo GUI виден робот и элементы сцены.
+- [ ] `/uirs/front_camera/image_raw` выдаёт RGB-кадры, `camera_info` доступен.
+- [ ] Есть `/odom`; движение и остановка реально проверены.
+- [ ] Записаны отдельные `observations.bag` и `ground_truth.bag`.
+- [ ] Подготовлен полноценный многокомнатный мир и размечена карта мест.
+
+После проверки камеры/движения можно обновить этот чек-лист, убрать оставшиеся аппаратные/физические проблемы и слить PR #2 в `main`.
+
+Дальнейшая архитектура: [ARCHITECTURE_VISION.md](ARCHITECTURE_VISION.md), [PLACE_REPRESENTATIONS.md](PLACE_REPRESENTATIONS.md). Исследовательские методы остаются отдельно от ROS-пакета.
