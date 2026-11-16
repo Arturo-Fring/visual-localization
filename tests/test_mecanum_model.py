@@ -2,6 +2,7 @@
 from pathlib import Path
 import ast
 import importlib.util
+import math
 import unittest
 import xml.etree.ElementTree as ET
 
@@ -59,6 +60,35 @@ class MecanumModelTests(unittest.TestCase):
                 t.find("joint").get("name") == "caster_joint_" + corner
                 for t in root.findall("transmission")
             ))
+
+
+    def test_explicit_passive_roller_model(self):
+        root = ET.fromstring(adapter.adapt_mecanum_model(
+            fixture_robot(), friction_mode="rollers"))
+        self.assertEqual(len(root.findall("transmission")), 4)
+        self.assertIsNone(root.find(
+            "./gazebo/plugin[@filename='libuirs_mecanum_friction_plugin.so']"))
+        rollers = [j for j in root.findall("./joint")
+                   if "_roller_" in j.get("name", "")]
+        self.assertEqual(len(rollers), 4 * adapter.ROLLER_COUNT)
+        for corner in ("fl", "fr", "bl", "br"):
+            self.assertIsNotNone(root.find(
+                "./link[@name='wheel_link_%s']/collision/geometry/cylinder" % corner))
+            self.assertIsNone(root.find(
+                "./link[@name='wheel_link_%s']/collision/geometry/sphere" % corner))
+            base = root.find(
+                "./joint[@name='wheel_%s_roller_00_joint']" % corner)
+            self.assertIsNotNone(base)
+            self.assertEqual(base.get("type"), "continuous")
+            self.assertEqual(base.find("./parent").get("link"), "wheel_link_" + corner)
+            axis = [float(v) for v in base.find("./axis").get("xyz").split()]
+            self.assertAlmostEqual(sum(v * v for v in axis), 1.0, places=7)
+            expected_sign = adapter.ROLLER_HANDEDNESS[corner]
+            self.assertAlmostEqual(axis[1], expected_sign / math.sqrt(2), places=7)
+            roller = root.find("./link[@name='wheel_%s_roller_00']" % corner)
+            self.assertIsNotNone(roller.find("./collision/geometry/cylinder"))
+        self.assertIsNotNone(root.find(
+            ".//plugin[@filename='libgazebo_ros_camera.so']"))
 
     def test_askenavn_joint_signs_for_x_y_yaw(self):
         # Extract just the pure sign/matrix function without importing ROS.

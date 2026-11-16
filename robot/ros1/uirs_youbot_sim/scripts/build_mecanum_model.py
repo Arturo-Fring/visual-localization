@@ -5,9 +5,11 @@ This is a *simulation adapter*; does not modify the a2s or Askenavn sources.
 It deliberately keeps the four-wheel motor interface used by the Askenavn
 MecanumDriveController, but maps physical drive motors to wheel_joint_*.
 
-Do not confuse this approximate contact model with individual free rollers.
+There are three contact models: static and dynamic friction surrogates, and
+individually hinged passive roller cylinders (experimental Gazebo ODE).
 """
 import argparse
+import math
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -24,6 +26,115 @@ ROLLER_DIRECTIONS = {
 }
 
 
+
+# The roller mesh geometry is constructed in SI units rather than copied from
+# other repositories. 12 passive rollers per wheel, each with its own joint.
+ROLLER_COUNT = 12
+ROLLER_RADIUS = 0.0095
+WHEEL_RADIUS = 0.0475
+ROLLER_CENTER_RADIUS = WHEEL_RADIUS - ROLLER_RADIUS
+ROLLER_LENGTH = 0.026
+ROLLER_MASS = 0.012
+ROLLER_HANDEDNESS = {"fl": -1, "fr": 1, "bl": 1, "br": -1}
+
+
+def _fmt(value):
+    return "%.9g" % value
+
+
+def add_passive_rollers(root, corner, wheel, collision_geometry):
+    """Build passive 45-degree mecanum rollers around one driven wheel.
+
+    Their axes remain tangent to the rotating wheel while each roller can spin
+    about its own axis; motor actuation stays on wheel_joint_<corner>.
+    """
+    for element in list(collision_geometry):
+        collision_geometry.remove(element)
+    # Smaller core: do NOT let the hub touch the ground instead of rollers.
+    ET.SubElement(collision_geometry, "cylinder",
+                  {"radius": "0.026", "length": "0.026"})
+    collision = require(wheel, "./collision")
+    origin = collision.find("origin")
+    if origin is None:
+        origin = ET.SubElement(collision, "origin")
+    origin.set("xyz", "0 0 0")
+    origin.set("rpy", _fmt(math.pi / 2) + " 0 0")
+
+    # Show hub and individually visible physical rollers, not a solid sphere.
+    visual = wheel.find("./visual")
+    if visual is not None:
+        shape = visual.find("./geometry")
+        if shape is not None:
+            for child in list(shape):
+                shape.remove(child)
+            ET.SubElement(shape, "cylinder",
+                          {"radius": "0.026", "length": "0.026"})
+            vorigin = visual.find("./origin")
+            if vorigin is None:
+                vorigin = ET.SubElement(visual, "origin")
+            vorigin.set("xyz", "0 0 0")
+            vorigin.set("rpy", _fmt(math.pi / 2) + " 0 0")
+
+    # Each small cylinder's longitudinal axis lies at 45° to the rolling
+    # tangent and to the wheel axle. The sign alternates in an X pattern.
+    sign = ROLLER_HANDEDNESS[corner]
+    for n in range(ROLLER_COUNT):
+        angle = 2.0 * math.pi * n / ROLLER_COUNT
+        cx = ROLLER_CENTER_RADIUS * math.sin(angle)
+        cz = -ROLLER_CENTER_RADIUS * math.cos(angle)
+        axle = (
+            math.cos(angle) / math.sqrt(2),
+            sign / math.sqrt(2),
+            math.sin(angle) / math.sqrt(2),
+        )
+        # Align the cylinder's local Z axis with the passive joint axis.
+        pitch = math.acos(max(-1, min(1, axle[2])))
+        yaw = math.atan2(axle[1], axle[0])
+        name = "wheel_%s_roller_%02d" % (corner, n)
+        link = ET.SubElement(root, "link", {"name": name})
+        inertial = ET.SubElement(link, "inertial")
+        ET.SubElement(inertial, "mass", {"value": _fmt(ROLLER_MASS)})
+        ET.SubElement(inertial, "inertia", {
+            "ixx": "1.2e-6", "ixy": "0", "ixz": "0",
+            "iyy": "1.2e-6", "iyz": "0", "izz": "0.6e-6",
+        })
+        for kind in ("visual", "collision"):
+            element = ET.SubElement(link, kind)
+            ET.SubElement(element, "origin", {
+                "xyz": "0 0 0",
+                "rpy": "0 %s %s" % (_fmt(pitch), _fmt(yaw)),
+            })
+            ET.SubElement(ET.SubElement(element, "geometry"), "cylinder", {
+                "radius": _fmt(ROLLER_RADIUS),
+                "length": _fmt(ROLLER_LENGTH),
+            })
+        joint = ET.SubElement(root, "joint", {
+            "name": name + "_joint", "type": "continuous",
+        })
+        ET.SubElement(joint, "parent", {
+            "link": "wheel_link_" + corner
+        })
+        ET.SubElement(joint, "child", {"link": name})
+        ET.SubElement(joint, "origin", {
+            "xyz": " ".join(_fmt(v) for v in (cx, 0, cz)),
+            "rpy": "0 0 0",
+        })
+        ET.SubElement(joint, "axis", {
+            "xyz": " ".join(_fmt(v) for v in axle)
+        })
+        ET.SubElement(joint, "limit", {
+            "effort": "0", "velocity": "100",
+        })
+        ET.SubElement(joint, "dynamics", {"damping": "0.00001", "friction": "0"})
+        gazebo = ET.SubElement(root, "gazebo", {"reference": name})
+        ET.SubElement(gazebo, "mu1").text = "1.0"
+        ET.SubElement(gazebo, "mu2").text = "1.0"
+        ET.SubElement(gazebo, "kp").text = "100000"
+        ET.SubElement(gazebo, "kd").text = "10"
+        ET.SubElement(gazebo, "maxVel").text = "0.1"
+        ET.SubElement(gazebo, "minDepth").text = "0.001"
+
+
 def require(root, query):
     item = root.find(query)
     if item is None:
@@ -33,8 +144,8 @@ def require(root, query):
 
 def adapt_mecanum_model(urdf, friction_mode="static"):
     """Return a wheel-driven youBot URDF; never use for a physical robot."""
-    if friction_mode not in ("static", "dynamic"):
-        raise ValueError("friction_mode must be static or dynamic")
+    if friction_mode not in ("static", "dynamic", "rollers"):
+        raise ValueError("friction_mode must be static, dynamic or rollers")
     root = ET.fromstring(urdf)
     if root.tag != "robot":
         raise ValueError("Expected URDF <robot> root")
@@ -56,19 +167,19 @@ def adapt_mecanum_model(urdf, friction_mode="static"):
         # positive commands to right joints. Reverse left joint axes to match.
         axis.set("xyz", "0 -1 0" if corner in LEFT_WHEELS else "0 1 0")
 
-        # One contact point per wheel approximates rollers without inventing
-        # mechanical transmissions. The explicit 45deg friction is an
-        # experimental *surrogate*, not a verified roller contact model.
         wheel = require(root, "./link[@name='wheel_link_%s']" % corner)
         geometry = require(wheel, "./collision/geometry")
-        for element in list(geometry):
-            geometry.remove(element)
-        ET.SubElement(geometry, "sphere", {"radius": "0.0475"})
-
-        tag = ET.SubElement(root, "gazebo", {"reference": "wheel_link_" + corner})
-        ET.SubElement(tag, "mu1").text = "1.0"
-        ET.SubElement(tag, "mu2").text = "0.05"
-        ET.SubElement(tag, "fdir1").text = ROLLER_DIRECTIONS[corner]
+        if friction_mode == "rollers":
+            add_passive_rollers(root, corner, wheel, geometry)
+        else:
+            # Legacy one-contact surrogate retained for controlled A/B tests.
+            for element in list(geometry):
+                geometry.remove(element)
+            ET.SubElement(geometry, "sphere", {"radius": "0.0475"})
+            tag = ET.SubElement(root, "gazebo", {"reference": "wheel_link_" + corner})
+            ET.SubElement(tag, "mu1").text = "1.0"
+            ET.SubElement(tag, "mu2").text = "0.05"
+            ET.SubElement(tag, "fdir1").text = ROLLER_DIRECTIONS[corner]
 
     if friction_mode == "dynamic":
         # Gazebo ODE plugin updates fdir1 against the chassis orientation.
@@ -102,8 +213,8 @@ def main(argv=None):
     parser.add_argument("source", help="our xacro, including upstream youBot and camera")
     for field in ("x", "y", "z", "roll", "pitch", "yaw"):
         parser.add_argument("--camera-" + field, default=None)
-    parser.add_argument("--friction-mode", choices=("static", "dynamic"),
-                        default="dynamic", help="dynamic compensates fdir1 for wheel spin")
+    parser.add_argument("--friction-mode", choices=("static", "dynamic", "rollers"),
+                        default="dynamic", help="rollers adds physical passive roller joints (experimental)")
     options = parser.parse_args(argv)
 
     args = ["xacro", options.source]

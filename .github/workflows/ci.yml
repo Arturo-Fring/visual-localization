@@ -130,6 +130,10 @@ jobs:
                 /repo/robot/ros1/uirs_youbot_sim/urdf/youbot_with_camera.urdf.xacro \
                 >/tmp/youbot-mecanum.urdf
               check_urdf /tmp/youbot-mecanum.urdf
+              /usr/bin/python3 /repo/robot/ros1/uirs_youbot_sim/scripts/build_mecanum_model.py \
+                /repo/robot/ros1/uirs_youbot_sim/urdf/youbot_with_camera.urdf.xacro \
+                --friction-mode rollers >/tmp/youbot-rollers.urdf
+              check_urdf /tmp/youbot-rollers.urdf
               echo "PASS: Mecanum youBot URDF and camera expanded"
             '
 
