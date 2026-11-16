@@ -1,5 +1,6 @@
 """Research Mecanum adapter contract, no ROS/Gazebo required."""
 from pathlib import Path
+import ast
 import importlib.util
 import unittest
 import xml.etree.ElementTree as ET
@@ -58,6 +59,26 @@ class MecanumModelTests(unittest.TestCase):
                 t.find("joint").get("name") == "caster_joint_" + corner
                 for t in root.findall("transmission")
             ))
+
+    def test_askenavn_joint_signs_for_x_y_yaw(self):
+        # Extract just the pure sign/matrix function without importing ROS.
+        script = ROOT / "scripts" / "diagnose_mecanum.py"
+        tree = ast.parse(script.read_text())
+        fn = next(item for item in tree.body
+                  if isinstance(item, ast.FunctionDef) and
+                  item.name == "expected_joint_speeds")
+        scope = {}
+        exec(compile(ast.Module(body=[fn], type_ignores=[]), str(script), "exec"), scope)
+        f = scope["expected_joint_speeds"]
+        x = f(0.2, 0, 0, 0.0475, 0.456, 0.316)
+        y = f(0, 0.1, 0, 0.0475, 0.456, 0.316)
+        yaw = f(0, 0, 0.3, 0.0475, 0.456, 0.316)
+        for actual, target in zip(x, (-4.210526, 4.210526, -4.210526, 4.210526)):
+            self.assertAlmostEqual(actual, target, places=5)
+        for actual, target in zip(y, (2.105263, 2.105263, -2.105263, -2.105263)):
+            self.assertAlmostEqual(actual, target, places=5)
+        for actual, target in zip(yaw, (2.437895, 2.437895, 2.437895, 2.437895)):
+            self.assertAlmostEqual(actual, target, places=5)
 
     def test_fail_loudly_on_incompatible_upstream_model(self):
         with self.assertRaisesRegex(ValueError, "missing"):

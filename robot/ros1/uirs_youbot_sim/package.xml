@@ -16,6 +16,9 @@
   <exec_depend>xacro</exec_depend>
   <exec_depend>rospy</exec_depend>
   <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>controller_manager_msgs</exec_depend>
   <exec_depend>youbot_description</exec_depend>
   <exec_depend>youbot_gazebo_control</exec_depend>
 </package>
