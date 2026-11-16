@@ -6,7 +6,17 @@ This implementation belongs to `robot/ros1/uirs_youbot_sim/`, **not** the `uirs/
 
 ## 1. Existing environment
 
-On Ubuntu host (not in Distrobox): `cd ~/workbench/visual-localization && git pull --ff-only origin main` (after checking `git status --short`).
+On Ubuntu host (not in Distrobox): first inspect `git status --short`. This ROS package is currently in the **feature branch / PR #2**, not in `main`:
+
+```bash
+cd ~/workbench/visual-localization
+git status --short
+git fetch origin
+git switch --track origin/feat/gazebo-youbot-camera-mvp
+# If this local branch already exists: git switch feat/gazebo-youbot-camera-mvp
+```
+
+Do not discard uncommitted work; if the checkout would overwrite it, stop and preserve your changes first.
 
 Enter the existing ROS Noetic container:
 
