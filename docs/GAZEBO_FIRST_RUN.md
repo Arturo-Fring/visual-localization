@@ -295,3 +295,37 @@ rosservice call /controller_manager/switch_controller \\
 ```
 
 Если откат исчезнет — изучать контроллер/PID и управляющие величины. Если останется — изучать физику модели, коллизии, контакты, трение, гравитацию и начальное состояние. Не угадывать настройки, пока A/B тест не выполнен. По текущим данным нельзя делать вывод, что одометрия точна или робот физически стабилен. Не собирать экспериментальные reference/test проходы до устранения дефекта.
+
+
+### A/B тест выполнен: без базового контроллера почти неподвижен
+
+**Подтверждено пользователем:** `switch_controller` с `stop_controllers: ['base_controller']` вернул `ok: True`, `list_controllers` показал `base_controller: stopped`. Измерения положения из Gazebo:
+
+| Время Gazebo, с | X, м |
+|---:|---:|
+| 973.251 | -7.535075968 |
+| 986.801 | -7.534761028 |
+
+За **13.550 с** разница `+0.00031494 м` (**0.315 мм**) по сравнению с непроизвольным движением около **-0.369 м за 43.852 с** при активном контроллере. Вывод: влияние **активного контроллера базы / его взаимодействия с Gazebo** подтверждено. Это **ещё не доказывает**, что ошибочна сама логика `steered_wheel_base_controller`: виноваты могут быть взаимодействие velocity-интерфейса `gazebo_ros_control` с физикой, PID и конфигурация сочленений.
+
+В исходнике upstream `youbot_gazebo_control/src/steered_wheel_base_controller.cpp` при отсутствии команд свыше `cmd_vel_timeout` желаемая линейная/угловая скорость обнуляется; `ctrlWheels` продолжает удерживать углы поворотных сочленений и задаёт нулевую скорость колёс. Поэтому при наблюдаемом дрейфе следует **сначала сравнить состояние при включении и выключении контроллера без дополнительных команд**, затем записать `/joint_states` и подтвердить отсутствие посторонних издателей `/cmd_vel`, прежде чем менять PID.
+
+**Следующий безопасный тест:**
+
+```bash
+rostopic info /cmd_vel
+rosservice call /gazebo/get_model_state "{model_name: youbot, relative_entity_name: world}"
+rosservice call /controller_manager/switch_controller \
+  "{start_controllers: ['base_controller'], stop_controllers: [], strictness: 2}"
+rosservice call /controller_manager/list_controllers "{}"
+# 15–20 секунд ничего не публиковать в /cmd_vel; дважды посмотреть положение
+rosservice call /gazebo/get_model_state "{model_name: youbot, relative_entity_name: world}"
+rostopic echo -n 1 /joint_states
+# Остановить базовый контроллер после теста:
+rosservice call /controller_manager/switch_controller \
+  "{start_controllers: [], stop_controllers: ['base_controller'], strictness: 2}"
+```
+
+Отдельная строка `bash: $'\\r': command not found` означает случайный ввод CR (`Ctrl+M`), не связан с ROS и состоянием приводов.
+
+**Не применять подобные эксперименты с выключением и включением контроллера к реальному роботу без отдельного протокола безопасности.**
