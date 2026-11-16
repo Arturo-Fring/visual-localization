@@ -132,3 +132,28 @@ jobs:
               check_urdf /tmp/youbot-mecanum.urdf
               echo "PASS: Mecanum youBot URDF and camera expanded"
             '
+
+  mecanum-plugin-build:
+    name: ROS Noetic compile Mecanum Gazebo friction plugin
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile plugin against Gazebo 11 headers
+        shell: bash
+        run: |
+          docker run --rm --shm-size=1g \
+            -v "${{ github.workspace }}:/repo:ro" \
+            osrf/ros:noetic-desktop-full bash -c '
+              set -eo pipefail
+              export DEBIAN_FRONTEND=noninteractive
+              source /opt/ros/noetic/setup.bash
+              apt-get update -qq
+              apt-get install -y -qq libgazebo11-dev ros-noetic-gazebo-dev
+              mkdir -p /tmp/uirs_ws/src
+              ln -s /repo/robot/ros1/uirs_youbot_sim /tmp/uirs_ws/src/uirs_youbot_sim
+              cd /tmp/uirs_ws
+              catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCATKIN_ENABLE_TESTING=OFF
+              test -s /tmp/uirs_ws/devel/lib/libuirs_mecanum_friction_plugin.so
+              echo "PASS: Gazebo Classic 11 plugin compiles"
+            '
