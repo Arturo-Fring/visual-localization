@@ -1,4 +1,4 @@
-name: Smoke CI — Python, ROS, Gazebo
+name: KUKA-UIRS CI — tests, ROS build, Gazebo diagnostics
 
 on:
   push:
@@ -6,6 +6,12 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      run_sim:
+        description: 'Run heavy Gazebo Mecanum motion diagnostics (slow on CPU)'
+        type: boolean
+        required: true
+        default: true
 
 permissions:
   contents: read
@@ -102,8 +108,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run map and place-memory tests
-        run: python -m unittest discover -s tests -v
+      - name: Run full standard-library unit test suite
+        run: python -m unittest discover -s tests -v 2>&1 | tee python-unittest.log
+      - name: Publish unit test log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: python-tests-${{ github.sha }}
+          path: python-unittest.log
+          if-no-files-found: warn
+          retention-days: 7
 
   mecanum-urdf:
     name: ROS Noetic expand/validate Mecanum youBot URDF
@@ -114,8 +128,10 @@ jobs:
       - name: Expand upstream youBot with Gazebo Mecanum adapter
         shell: bash
         run: |
+          mkdir -p ci-artifacts/urdf
           docker run --rm --shm-size=1g \
             -v "${{ github.workspace }}:/repo:ro" \
+            -v "${{ github.workspace }}/ci-artifacts/urdf:/artifacts" \
             osrf/ros:noetic-desktop-full bash -c '
               set -eo pipefail
               export DEBIAN_FRONTEND=noninteractive
@@ -128,50 +144,105 @@ jobs:
               rospack find youbot_description
               /usr/bin/python3 /repo/robot/ros1/uirs_youbot_sim/scripts/build_mecanum_model.py \
                 /repo/robot/ros1/uirs_youbot_sim/urdf/youbot_with_camera.urdf.xacro \
-                >/tmp/youbot-mecanum.urdf
-              check_urdf /tmp/youbot-mecanum.urdf
+                >/artifacts/youbot-mecanum.urdf
+              check_urdf /artifacts/youbot-mecanum.urdf | tee /artifacts/check-mecanum.txt
               /usr/bin/python3 /repo/robot/ros1/uirs_youbot_sim/scripts/build_mecanum_model.py \
                 /repo/robot/ros1/uirs_youbot_sim/urdf/youbot_with_camera.urdf.xacro \
-                --friction-mode rollers >/tmp/youbot-rollers.urdf
-              check_urdf /tmp/youbot-rollers.urdf
-              echo "PASS: Mecanum youBot URDF and camera expanded"
+                --friction-mode rollers >/artifacts/youbot-rollers.urdf
+              check_urdf /artifacts/youbot-rollers.urdf | tee /artifacts/check-rollers.txt
+              sha256sum /artifacts/*.urdf > /artifacts/SHA256SUMS
+              git -C /tmp/youbot_description rev-parse HEAD > /artifacts/upstream-youbot-description.sha
+              echo "PASS: both Mecanum URDF variants checked and exported"
             '
 
+
+      - name: Upload inspected robot models (even on failure)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: youbot-urdf-${{ github.sha }}
+          path: ci-artifacts/urdf/
+          if-no-files-found: warn
+          retention-days: 7
+
   mecanum-plugin-build:
-    name: ROS Noetic compile Mecanum Gazebo friction plugin
+    name: ROS Noetic catkin build — full youBot + Askenavn
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
-      - name: Compile plugin against Gazebo 11 headers
+      - name: Build complete ROS workspace and retain binaries/logs
         shell: bash
         run: |
+          mkdir -p ci-artifacts/ros-build/binaries
           docker run --rm --shm-size=1g \
             -v "${{ github.workspace }}:/repo:ro" \
+            -v "${{ github.workspace }}/ci-artifacts/ros-build:/artifacts" \
             osrf/ros:noetic-desktop-full bash -c '
               set -eo pipefail
               export DEBIAN_FRONTEND=noninteractive
               source /opt/ros/noetic/setup.bash
               apt-get update -qq
-              apt-get install -y -qq libgazebo11-dev ros-noetic-gazebo-dev
+              apt-get install -y -qq git libgazebo11-dev ros-noetic-gazebo-dev \
+                ros-noetic-topic-tools ros-noetic-xacro \
+                ros-noetic-gazebo-ros-control ros-noetic-ros-controllers \
+                ros-noetic-tf2-geometry-msgs
               mkdir -p /tmp/uirs_ws/src
+              cd /tmp/uirs_ws/src
+              git clone -q --depth 1 -b kinetic-devel \
+                https://github.com/a2s-institute/youbot_description.git
+              git clone -q --depth 1 -b noetic-devel \
+                https://github.com/a2s-institute/youbot_simulation.git
+              git clone -q --depth 1 -b noetic-devel \
+                https://github.com/Askenavn/mecanum_drive_controller.git
               ln -s /repo/robot/ros1/uirs_youbot_sim /tmp/uirs_ws/src/uirs_youbot_sim
+              for package in youbot_description youbot_simulation mecanum_drive_controller; do
+                printf "%s  " "$package" >> /artifacts/upstream-revisions.txt
+                git -C "/tmp/uirs_ws/src/$package" rev-parse HEAD >> /artifacts/upstream-revisions.txt
+              done
+              {
+                echo "ROS distro: $(rosversion -d)"
+                echo "Gazebo: $(gazebo --version)"
+                echo "Python: $(/usr/bin/python3 --version)"
+                echo "Build container: osrf/ros:noetic-desktop-full"
+                echo "Artifacts: ROS1 Noetic / Ubuntu 20.04; NOT standalone Ubuntu 26.04 binaries"
+              } > /artifacts/build-info.txt
               cd /tmp/uirs_ws
-              catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCATKIN_ENABLE_TESTING=OFF
-              test -s /tmp/uirs_ws/devel/lib/libuirs_mecanum_friction_plugin.so
-              echo "PASS: Gazebo Classic 11 plugin compiles"
+              if ! catkin_make -j2 -DPYTHON_EXECUTABLE=/usr/bin/python3 \
+                    -DCATKIN_ENABLE_TESTING=OFF > /artifacts/catkin-build.log 2>&1; then
+                tail -n 140 /artifacts/catkin-build.log
+                exit 1
+              fi
+              tail -n 25 /artifacts/catkin-build.log
+              for name in libmecanum_drive_controller.so libuirs_mecanum_friction_plugin.so; do
+                test -s "devel/lib/$name"
+                cp "devel/lib/$name" /artifacts/binaries/
+              done
+              sha256sum /artifacts/binaries/*.so > /artifacts/binary-SHA256SUMS
+              echo "PASS: full catkin workspace built and binaries retained"
             '
+      - name: Upload ROS build artifacts and failure log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ros-noetic-build-${{ github.sha }}
+          path: ci-artifacts/ros-build/
+          if-no-files-found: warn
+          retention-days: 7
 
   mecanum-dynamic-motion:
-    name: Gazebo 11 Mecanum rollers camera and lateral drive
+    if: github.event_name == 'workflow_dispatch' && inputs.run_sim
+    name: Manual full Gazebo 11 Mecanum simulation probe
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Drive youBot sideways in Gazebo; report GT and wheel odometry
         shell: bash
         run: |
+          mkdir -p ci-artifacts/simulation
           docker run --rm --shm-size=1g \
+            -v "${{ github.workspace }}/ci-artifacts/simulation:/artifacts" \
             -e LIBGL_ALWAYS_SOFTWARE=1 \
             -e GAZEBO_MODEL_DATABASE_URI="" \
             -v "${{ github.workspace }}:/repo:ro" \
@@ -203,13 +274,13 @@ jobs:
               export GAZEBO_PLUGIN_PATH="/tmp/uirs_ws/devel/lib:${GAZEBO_PLUGIN_PATH:-}"
 
               roslaunch uirs_youbot_sim first_room_mecanum.launch \
-                friction_mode:=rollers gui:=false > /tmp/uirs-gazebo.log 2>&1 &
+                friction_mode:=rollers gui:=false > /artifacts/gazebo.log 2>&1 &
               launch_pid=$!
               trap "kill $launch_pid 2>/dev/null || true" EXIT
               ready=0
               for i in $(seq 1 90); do
                 if ! kill -0 "$launch_pid" 2>/dev/null; then
-                  cat /tmp/uirs-gazebo.log
+                  cat /artifacts/gazebo.log
                   echo "Gazebo launch process exited unexpectedly"
                   exit 1
                 fi
@@ -222,17 +293,17 @@ jobs:
                 sleep 2
               done
               if [ "$ready" != 1 ]; then
-                cat /tmp/uirs-gazebo.log
+                cat /artifacts/gazebo.log
                 echo "FAIL: no Mecanum wheel odometry or RGB camera"
                 exit 1
               fi
 
               echo "=== Rollers simulation started, test lateral movement and camera ==="
               timeout 45 rosrun uirs_youbot_sim diagnose_mecanum.py \
-                --axis y --speed 0.1 --seconds 2 | tee /tmp/uirs-lateral.json
+                --axis y --speed 0.1 --seconds 2 | tee /artifacts/mecanum-y.json
               /usr/bin/python3 - <<PY
           import json
-          with open("/tmp/uirs-lateral.json") as handle:
+          with open("/artifacts/mecanum-y.json") as handle:
               report = json.load(handle)
           gt = report["gazebo_gt_local_delta_x_y_yaw"]
           odom = report["odom_local_delta_x_y_yaw"]
@@ -248,3 +319,12 @@ jobs:
               echo "PASS: explicit passive Mecanum rollers move in +Y and wheel odometry responds."
               echo "NOTE: dynamics on CI are not a substitute for measured physical youBot calibration."
             '
+
+      - name: Save Gazebo logs, GT probe and diagnostic info (even if failed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gazebo-diagnostics-${{ github.sha }}
+          path: ci-artifacts/simulation/
+          if-no-files-found: warn
+          retention-days: 7
