@@ -59,7 +59,9 @@ jobs:
       - name: Start an empty Gazebo world using ROS Noetic
         shell: bash
         run: |
+          mkdir -p ci-artifacts/gazebo-empty
           docker run --rm --shm-size=1g \
+            -v "${{ github.workspace }}/ci-artifacts/gazebo-empty:/artifacts" \
             -e LIBGL_ALWAYS_SOFTWARE=1 \
             -e GAZEBO_MODEL_DATABASE_URI="" \
             osrf/ros:noetic-desktop-full bash -c '
@@ -70,7 +72,7 @@ jobs:
               command -v roslaunch
 
               roslaunch gazebo_ros empty_world.launch gui:=false paused:=true \
-                >/tmp/gazebo-ci.log 2>&1 &
+                >/artifacts/gazebo-empty.log 2>&1 &
               launch_pid=$!
               trap "kill $launch_pid 2>/dev/null || true" EXIT
 
@@ -78,7 +80,7 @@ jobs:
               for i in $(seq 1 90); do
                 if ! kill -0 "$launch_pid" 2>/dev/null; then
                   echo "roslaunch exited unexpectedly"
-                  cat /tmp/gazebo-ci.log
+                  cat /artifacts/gazebo-empty.log
                   exit 1
                 fi
                 if timeout 3 rosservice info /gazebo/get_world_properties \
@@ -91,13 +93,21 @@ jobs:
 
               if [ "$ready" != 1 ]; then
                 echo "Gazebo ROS service did not become available"
-                cat /tmp/gazebo-ci.log
+                cat /artifacts/gazebo-empty.log
                 exit 1
               fi
 
               timeout 15 rosservice call /gazebo/get_world_properties "{}"
               echo "PASS: ROS Noetic and headless Gazebo started"
             '
+      - name: Upload Gazebo startup log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gazebo-empty-${{ github.sha }}
+          path: ci-artifacts/gazebo-empty/
+          if-no-files-found: warn
+          retention-days: 7
 
   python-unit-tests:
     name: Python stdlib unit tests
@@ -292,9 +302,13 @@ jobs:
                 fi
                 sleep 2
               done
+              timeout 6 rostopic list > /artifacts/ros-topics.txt 2>&1 || true
+              timeout 6 rosnode list > /artifacts/ros-nodes.txt 2>&1 || true
+              timeout 6 rosservice call /controller_manager/list_controllers "{}" \
+                > /artifacts/controllers.txt 2>&1 || true
               if [ "$ready" != 1 ]; then
                 cat /artifacts/gazebo.log
-                echo "FAIL: no Mecanum wheel odometry or RGB camera"
+                echo "FAIL: no Mecanum wheel odometry or RGB camera in CPU-only CI"
                 exit 1
               fi
 
@@ -315,7 +329,7 @@ jobs:
 
               echo "=== Stationary drift test ==="
               timeout 60 rosrun uirs_youbot_sim check_stationary.py \
-                --duration 10 --max-drift 0.1 || true
+                --duration 10 --max-drift 0.1 | tee /artifacts/stationary.json
               echo "PASS: explicit passive Mecanum rollers move in +Y and wheel odometry responds."
               echo "NOTE: dynamics on CI are not a substitute for measured physical youBot calibration."
             '
