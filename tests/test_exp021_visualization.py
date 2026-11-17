@@ -46,6 +46,12 @@ class GazeboMapReviewTests(unittest.TestCase):
         self.assertEqual(len(report["nodes"]),3)
         self.assertEqual(len(report["edges"]),3)
         self.assertTrue(all(x["anchor_clearance_ok"] for x in report["nodes"].values()))
+        self.assertIn("cabinet",report["nodes"]["cabinet_approach"][
+            "zone_may_overlap_inflated_collisions"])
+        self.assertIn("blue_table",report["nodes"]["table_approach"][
+            "zone_may_overlap_inflated_collisions"])
+        self.assertEqual(report["nodes"]["start_area"][
+            "zone_may_overlap_inflated_collisions"],[])
         self.assertTrue(all(x["straight_segment_clear"] for x in report["edges"]))
         self.assertTrue(all(not edge["traversal_verified"] for edge in report["edges"]))
 
