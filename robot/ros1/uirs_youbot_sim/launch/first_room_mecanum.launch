@@ -9,9 +9,8 @@
   <arg name="camera_roll" default="0.0"/>
   <arg name="camera_pitch" default="-0.10"/>
   <arg name="camera_yaw" default="0.0"/>
-  <!-- Physics A/B comparison: dynamic corrects rotating collision fdir1.
-       static preserves original behavior (poor Y in measured experiments). -->
-  <arg name="friction_mode" default="dynamic"/>
+  <!-- Default is physical passive rollers (verified X/Y/yaw); static and dynamic are comparison modes. -->
+  <arg name="friction_mode" default="rollers"/>
 
   <include file="$(find gazebo_ros)/launch/empty_world.launch">
     <arg name="world_name" value="$(find uirs_youbot_sim)/worlds/first_room.world"/>

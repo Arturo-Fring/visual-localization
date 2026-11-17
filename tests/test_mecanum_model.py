@@ -123,7 +123,7 @@ class MecanumModelTests(unittest.TestCase):
             "./gazebo/plugin[@filename='libuirs_mecanum_friction_plugin.so']")), 1)
         launch = ET.parse(ROOT / "launch" / "first_room_mecanum.launch").getroot()
         self.assertIsNotNone(launch.find(
-            "./arg[@name='friction_mode'][@default='dynamic']"))
+            "./arg[@name='friction_mode'][@default='rollers']"))
 
     def test_fail_loudly_on_incompatible_upstream_model(self):
         with self.assertRaisesRegex(ValueError, "missing"):

@@ -214,7 +214,7 @@ fdir1_wheel = R_world_wheel^-1 * d_world
 Затем полностью **перезапустить Gazebo** (для первого теста):
 
 ```bash
-# Проверка динамического направления трения (новый режим по умолчанию)
+# Проверка динамического направления трения (альтернативный режим для сравнения)
 export GAZEBO_PLUGIN_PATH="$HOME/youbot_sim_ws/devel/lib:${GAZEBO_PLUGIN_PATH:-}"
 roslaunch uirs_youbot_sim first_room_mecanum.launch friction_mode:=dynamic
 # В отдельном ROS-терминале:
