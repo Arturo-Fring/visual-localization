@@ -67,6 +67,16 @@ def within_box(x, y, bounds, clearance):
     return a-clearance <= x <= b+clearance and c-clearance <= y <= d+clearance
 
 
+
+def zone_overlaps_box(center, radius, bounds, clearance=0):
+    """Warn when *any part* of a place's circular zone may be obstructed."""
+    a,b,c,d=bounds
+    dx=max(a-clearance-center[0],0,center[0]-(b+clearance))
+    dy=max(c-clearance-center[1],0,center[1]-(d+clearance))
+    return math.hypot(dx,dy)<=radius
+
+
+
 def crosses_box(p, q, bounds, clearance=0):
     """Liang-Barsky clipping for axis-aligned collision rectangle."""
     a,b,c,d = bounds
@@ -103,9 +113,12 @@ def inspect_map(graph, obstacles, clearance):
             raise ValueError("Invalid or missing geometric place definition: "+name)
         blocked=[o["name"] for o in obstacles if within_box(
             anchor[0],anchor[1],o["bounds_xy_m"],clearance)]
+        zone_overlap=[o["name"] for o in obstacles if zone_overlaps_box(
+            anchor,radius,o["bounds_xy_m"],clearance)]
         nodes[name]={"center_xy_m":anchor,"radius_m":radius,
                      "anchor_clearance_ok":not blocked,
-                     "nearby_inflated_collisions":blocked}
+                     "nearby_inflated_collisions":blocked,
+                     "zone_may_overlap_inflated_collisions":zone_overlap}
     edges=[]
     for edge in graph.edges:
         a,b=edge["source"],edge["target"]
@@ -182,7 +195,10 @@ def main():
     if not args.no_plot:
         draw_map(graph,report,args.output/"world_map.png",trajectory)
     print(json.dumps({
-        "nodes":{n:v["anchor_clearance_ok"] for n,v in report["nodes"].items()},
+        "nodes":{n:{"anchor_clearance_ok":v["anchor_clearance_ok"],
+                    "zone_may_overlap_collisions":v[
+                        "zone_may_overlap_inflated_collisions"]}
+                 for n,v in report["nodes"].items()},
         "straight_edges_clear":sum(e["straight_segment_clear"] for e in report["edges"]),
         "edges_total":len(report["edges"]),
         "reference_coverage":({n:p["labeled_camera_frames"]
