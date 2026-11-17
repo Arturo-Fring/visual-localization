@@ -13,6 +13,6 @@ install(TARGETS uirs_mecanum_friction_plugin
 install(DIRECTORY launch urdf worlds config
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
 )
-catkin_install_python(PROGRAMS scripts/move_forward.py scripts/check_stationary.py scripts/build_mecanum_model.py scripts/probe_mecanum.py scripts/diagnose_mecanum.py
+catkin_install_python(PROGRAMS scripts/move_forward.py scripts/check_stationary.py scripts/build_mecanum_model.py scripts/probe_mecanum.py scripts/diagnose_mecanum.py scripts/check_camera_motion.py scripts/publish_ground_truth.py scripts/record_session.py scripts/export_session.py
   DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
