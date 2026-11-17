@@ -137,3 +137,8 @@ python -m unittest discover -s tests -v
 ## CI ROS Noetic / Gazebo 11
 
 GitHub Actions проверяет Python, URDF и полноценную catkin-сборку Askenavn youBot. Диагностические файлы URDF, бинарники, логи сборки и опциональные логи headless Gazebo доступны в **Actions → Artifacts**. [Инструкция по CI, артефактам и ручному симуляционному тесту](docs/CI_ROS.md). Полная CPU-only симуляция вынесена в ручной job из-за высокой ресурсоёмкости.
+
+
+### EXP-021 — map review and evaluation figures
+
+To verify the provisional Gazebo landmark map, run `scripts/exp021_review_map.py`. After independent `ref_002` and `test_001` recordings are exported, `scripts/exp021_run_report.py` generates VPR predictions, graph/odometry posteriors, GT-vs-odometry trajectory, true/predicted place timelines, and `REPORT.md`. GT remains evaluation-only and is not used for localization. See [experimental guide](docs/GAZEBO_VPR_FIRST_EXPERIMENT.md#6-проверка-карты-и-графическое-отображение-exp-021).
