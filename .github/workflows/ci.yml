@@ -163,7 +163,7 @@ jobs:
             '
 
   mecanum-dynamic-motion:
-    name: Gazebo 11 headless mecanum lateral-drive experiment
+    name: Gazebo 11 Mecanum rollers camera and lateral drive
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -203,7 +203,7 @@ jobs:
               export GAZEBO_PLUGIN_PATH="/tmp/uirs_ws/devel/lib:${GAZEBO_PLUGIN_PATH:-}"
 
               roslaunch uirs_youbot_sim first_room_mecanum.launch \
-                friction_mode:=dynamic gui:=false > /tmp/uirs-gazebo.log 2>&1 &
+                friction_mode:=rollers gui:=false > /tmp/uirs-gazebo.log 2>&1 &
               launch_pid=$!
               trap "kill $launch_pid 2>/dev/null || true" EXIT
               ready=0
@@ -213,8 +213,9 @@ jobs:
                   echo "Gazebo launch process exited unexpectedly"
                   exit 1
                 fi
-                if grep -q "Dynamic contact frame enabled on 4 wheels" /tmp/uirs-gazebo.log && \
-                    timeout 3 rostopic echo -n 1 /odom >/dev/null 2>&1; then
+                if timeout 3 rostopic echo -n 1 /odom >/dev/null 2>&1 && \
+                    timeout 3 rostopic echo -n 1 /uirs/front_camera/image_raw \
+                    >/dev/null 2>&1; then
                   ready=1
                   break
                 fi
@@ -222,17 +223,30 @@ jobs:
               done
               if [ "$ready" != 1 ]; then
                 cat /tmp/uirs-gazebo.log
-                echo "FAIL: no mecanum model plugin or wheel odometry"
+                echo "FAIL: no Mecanum wheel odometry or RGB camera"
                 exit 1
               fi
 
-              echo "=== Dynamic friction plugin loaded; begin lateral test ==="
+              echo "=== Rollers simulation started, test lateral movement and camera ==="
               timeout 45 rosrun uirs_youbot_sim diagnose_mecanum.py \
                 --axis y --speed 0.1 --seconds 2 | tee /tmp/uirs-lateral.json
+              /usr/bin/python3 - <<'PY'
+import json
+with open("/tmp/uirs-lateral.json") as handle:
+    report=json.load(handle)
+gt=report["gazebo_gt_local_delta_x_y_yaw"]
+odom=report["odom_local_delta_x_y_yaw"]
+print("Lateral GT Y:",gt[1],"odom Y:",odom[1])
+# The measured signal must have a positive lateral component in the wheel
+# drive direction. The exact displacement depends on sim real-time factor.
+assert gt[1]>0.005, "Mecanum rollers failed to move sideways in +Y"
+assert odom[1]>0.005, "Wheel encoders did not report lateral movement"
+assert abs(gt[2])<0.2, "Unexpected excessive yaw during +Y movement"
+PY
 
               echo "=== Stationary drift test ==="
               timeout 60 rosrun uirs_youbot_sim check_stationary.py \
                 --duration 10 --max-drift 0.1 || true
-              echo "PASS: dynamic contact plugin runs and lateral command receives odometry."
-              echo "NOTE: GT and odometry must still be quantitatively evaluated."
+              echo "PASS: explicit passive Mecanum rollers move in +Y and wheel odometry responds."
+              echo "NOTE: dynamics on CI are not a substitute for measured physical youBot calibration."
             '
