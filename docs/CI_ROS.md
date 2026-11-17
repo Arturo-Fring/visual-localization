@@ -4,7 +4,7 @@
 
 Workflow: `.github/workflows/ci.yml`, [Actions → KUKA-UIRS CI](https://github.com/Arturo-Fring/visual-localization/actions).
 
-**На каждый PR в main и каждый push в main**, а также при ручном запуске:
+**На каждый PR в main и каждый push в main**, а также при ручном запуске: быстрые Python-проверки выполняются всегда. Тяжёлые ROS-проверки выполняются при изменениях в `robot/ros1/`, ROS-специфичных тестах или самом workflow; для `push main` и ручного запуска — без фильтра. Проверка `changes` делает это автоматически. Изменение только README или документации не запускает повторную каткин-сборку.
 
 | Job | Проверяет | Что скачать в Artifacts |
 |---|---|---|
