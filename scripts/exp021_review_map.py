@@ -154,7 +154,15 @@ def draw_map(graph, report, output, trajectory=None):
         x,y=node["anchor_xy_m"]
         ax.add_patch(Circle((x,y),node["radius_m"],fill=False,linestyle=":"))
         ax.plot(x,y,"o")
-        ax.annotate(name,(x,y),xytext=(5,5),textcoords="offset points",fontsize=9)
+        # Keep long place labels away from furniture and each other.
+        if name in ("cabinet_approach", "table_approach"):
+            ax.annotate(name.replace("_", " "), (x,y), xytext=(-8,11),
+                        textcoords="offset points", ha="right", va="bottom",
+                        fontsize=9)
+        else:
+            ax.annotate(name.replace("_", " "), (x,y), xytext=(7,9),
+                        textcoords="offset points", ha="left", va="bottom",
+                        fontsize=9)
     if trajectory:
         ax.plot([p[0] for p in trajectory],[p[1] for p in trajectory],
                 lw=1.5,label="Reference GT — map authoring only")

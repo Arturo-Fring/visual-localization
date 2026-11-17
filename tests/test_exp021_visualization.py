@@ -46,12 +46,14 @@ class GazeboMapReviewTests(unittest.TestCase):
         self.assertEqual(len(report["nodes"]),3)
         self.assertEqual(len(report["edges"]),3)
         self.assertTrue(all(x["anchor_clearance_ok"] for x in report["nodes"].values()))
-        self.assertIn("cabinet",report["nodes"]["cabinet_approach"][
-            "zone_may_overlap_inflated_collisions"])
-        self.assertIn("blue_table",report["nodes"]["table_approach"][
-            "zone_may_overlap_inflated_collisions"])
-        self.assertEqual(report["nodes"]["start_area"][
-            "zone_may_overlap_inflated_collisions"],[])
+        for name,node in report["nodes"].items():
+            self.assertEqual(node["zone_may_overlap_inflated_collisions"],[],
+                             "Unsafe labeled zone: "+name)
+        # This tests the *whole* labeled area, not just free node centers.
+        # Test will catch an inadvertent radius increase or zone move.
+        self.assertEqual(self.graph.nodes["cabinet_approach"]["radius_m"],.45)
+        self.assertEqual(self.graph.nodes["table_approach"]["radius_m"],.4)
+        self.assertEqual(self.graph.nodes["table_approach"]["anchor_xy_m"],[.9,-1.3])
         self.assertTrue(all(x["straight_segment_clear"] for x in report["edges"]))
         self.assertTrue(all(not edge["traversal_verified"] for edge in report["edges"]))
 

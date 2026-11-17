@@ -1,14 +1,57 @@
 {
   "schema_version": 1,
-  "description": "PROVISIONAL zones for first_room.world. Verify traversability and anchors before measuring research accuracy. Not a validated physical map.",
+  "description": "Pre-test geometry revision 2026-11-17: three recognizable visual places in first_room.world; obstacle-clearance-tested with 0.32 m illustrative buffer. Graph traversal still UNVERIFIED.",
   "nodes": [
-    {"id":"start_area", "type":"area", "anchor_xy_m":[0.0,0.0], "radius_m":0.6},
-    {"id":"cabinet_approach", "type":"area", "anchor_xy_m":[1.4,0.0], "radius_m":0.6},
-    {"id":"table_approach", "type":"area", "anchor_xy_m":[1.3,-1.1], "radius_m":0.6}
+    {
+      "id": "start_area",
+      "type": "area",
+      "anchor_xy_m": [
+        0,
+        0
+      ],
+      "radius_m": 0.6
+    },
+    {
+      "id": "cabinet_approach",
+      "type": "area",
+      "anchor_xy_m": [
+        1.4,
+        0
+      ],
+      "radius_m": 0.45
+    },
+    {
+      "id": "table_approach",
+      "type": "area",
+      "anchor_xy_m": [
+        0.9,
+        -1.3
+      ],
+      "radius_m": 0.4
+    }
   ],
   "edges": [
-    {"source":"start_area","target":"cabinet_approach","cost":1.4,"bidirectional":true,"evidence":"provisional Gazebo free-floor candidate; verify"},
-    {"source":"start_area","target":"table_approach","cost":1.8,"bidirectional":true,"evidence":"provisional Gazebo free-floor candidate; verify"},
-    {"source":"cabinet_approach","target":"table_approach","cost":1.1,"bidirectional":true,"evidence":"provisional Gazebo free-floor candidate; verify"}
-  ]
+    {
+      "source": "start_area",
+      "target": "cabinet_approach",
+      "cost": 1.4,
+      "bidirectional": true,
+      "evidence": "provisional straight-line clearance in first_room.world; not traversal-verified"
+    },
+    {
+      "source": "start_area",
+      "target": "table_approach",
+      "cost": 1.58,
+      "bidirectional": true,
+      "evidence": "provisional straight-line clearance in first_room.world; not traversal-verified"
+    },
+    {
+      "source": "cabinet_approach",
+      "target": "table_approach",
+      "cost": 1.39,
+      "bidirectional": true,
+      "evidence": "provisional straight-line clearance in first_room.world; not traversal-verified"
+    }
+  ],
+  "map_revision": "pretest-2026-11-17"
 }
