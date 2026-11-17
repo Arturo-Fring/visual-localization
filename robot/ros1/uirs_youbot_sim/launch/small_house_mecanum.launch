@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- AWS RoboMaker Small House ROS1: optional separately installed dependency.
+       No modification to the original first_room world, robot or controller.
+       GAZEBO_MODEL_PATH must contain the upstream /models path in BOTH gzserver
+       and gzclient terminals; source tools/small_house_env.sh first. -->
+  <arg name="gui" default="false"/>
+  <arg name="friction_mode" default="rollers"/>
+  <!-- Upstream demo's commented TurtleBot test ball is at (-3.665503,-0.4874).
+       Treat as a FIRST TRY ONLY, not a validated youBot footprint/spawn. -->
+  <arg name="spawn_x" default="-3.665503"/>
+  <arg name="spawn_y" default="-0.4874"/>
+  <arg name="spawn_z" default="0.15"/>
+  <arg name="spawn_yaw" default="0"/>
+
+  <include file="$(find uirs_youbot_sim)/launch/first_room_mecanum.launch">
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="friction_mode" value="$(arg friction_mode)"/>
+    <arg name="world_name" value="$(find aws_robomaker_small_house_world)/worlds/small_house.world"/>
+    <arg name="spawn_x" value="$(arg spawn_x)"/>
+    <arg name="spawn_y" value="$(arg spawn_y)"/>
+    <arg name="spawn_z" value="$(arg spawn_z)"/>
+    <arg name="spawn_yaw" value="$(arg spawn_yaw)"/>
+  </include>
+</launch>

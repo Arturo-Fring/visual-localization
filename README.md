@@ -142,3 +142,7 @@ GitHub Actions проверяет Python, URDF и полноценную catkin-
 ### EXP-021 — map review and evaluation figures
 
 To verify the provisional Gazebo landmark map, run `scripts/exp021_review_map.py`. After independent `ref_002` and `test_001` recordings are exported, `scripts/exp021_run_report.py` generates VPR predictions, graph/odometry posteriors, GT-vs-odometry trajectory, true/predicted place timelines, and `REPORT.md`. GT remains evaluation-only and is not used for localization. See [experimental guide](docs/GAZEBO_VPR_FIRST_EXPERIMENT.md#6-проверка-карты-и-графическое-отображение-exp-021).
+
+## Новая среда: AWS RoboMaker Small House × youBot
+
+Отдельная сцена для исследования VPR в помещениях с мебелью и текстурами: [пошаговая установка и запуск](docs/AWS_SMALL_HOUSE.md). Внешние модели скачиваются в ROS1 workspace по зафиксированной ревизии, остаются вне репозитория. `first_room.world` и старый EXP-021 сохранены; новый дом пока требует локальной проверки положения робота, GPU-отрисовки и проезжаемости.
