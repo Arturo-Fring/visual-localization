@@ -106,14 +106,39 @@ def evaluate_later(predictions, test_dir, graph, output):
     gt=read_csv(test_dir/"evaluation/ground_truth.csv")
     gt.sort(key=lambda r:float(r["stamp"]))
     rows=[]
+    status_counts={"labeled":0, "no_time_matched_GT":0,
+                   "outside_known_areas":0, "ambiguous_area":0}
     for row in predictions:
         actual=closest_gt(gt,float(row["stamp"]))
-        label=label_pose(float(actual["x"]),float(actual["y"]),graph) if actual else None
-        rows.append({**row,"ground_truth_node_id":label or "unlabeled"})
+        label=None
+        if actual is None:
+            status="no_time_matched_GT"
+        else:
+            x,y=float(actual["x"]),float(actual["y"])
+            label=label_pose(x,y,graph)
+            if label:
+                status="labeled"
+            else:
+                within=sum(
+                    math.hypot(x-node["anchor_xy_m"][0],
+                               y-node["anchor_xy_m"][1]) <= node["radius_m"]
+                    for node in graph.nodes.values()
+                )
+                status="ambiguous_area" if within else "outside_known_areas"
+        status_counts[status]+=1
+        rows.append({**row, "ground_truth_node_id":label or "unlabeled",
+                     "evaluation_status":status})
     evaluable=[row for row in rows if row["ground_truth_node_id"]!="unlabeled"]
     metrics={"total_query_frames":len(rows),"evaluated_frames":len(evaluable),
              "unlabeled_or_boundary":len(rows)-len(evaluable),
+             "evaluation_status_counts":status_counts,
              "gt_use":"evaluation_only; never used in matching, transitions, priors"}
+    if not evaluable:
+        metrics["warning"]=(
+            "No evaluable query frames: check time synchronization and "
+            "zone coverage using exp021_prepare_references.py --inspect. "
+            "Accuracy is undefined, not zero."
+        )
     for key in ("image_only","graph_only","odometry_fused"):
         metrics[key+"_top1_accuracy"]=(
             sum(row[key]==row["ground_truth_node_id"] for row in evaluable)/len(evaluable)
