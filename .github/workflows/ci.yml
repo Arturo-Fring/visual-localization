@@ -44,7 +44,7 @@ jobs:
           git diff --name-only "$BASE_SHA" HEAD > changed-files.txt
           echo "Changed files:"
           cat changed-files.txt
-          if grep -Eq '^(robot/ros1/|tests/test_(gazebo|mecanum)|\\.github/workflows/ci\\.yml$)' changed-files.txt; then
+          if grep -Eq '^(robot/ros1/|tests/test_(gazebo|mecanum)|[.]github/workflows/ci[.]yml$)' changed-files.txt; then
             echo "ros=true" >> "$GITHUB_OUTPUT"
           else
             echo "ros=false" >> "$GITHUB_OUTPUT"
