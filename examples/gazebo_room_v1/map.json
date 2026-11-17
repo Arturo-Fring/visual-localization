@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "description": "PROVISIONAL zones for first_room.world. Verify traversability and anchors before measuring research accuracy. Not a validated physical map.",
+  "nodes": [
+    {"id":"start_area", "type":"area", "anchor_xy_m":[0.0,0.0], "radius_m":0.6},
+    {"id":"cabinet_approach", "type":"area", "anchor_xy_m":[1.4,0.0], "radius_m":0.6},
+    {"id":"table_approach", "type":"area", "anchor_xy_m":[1.3,-1.1], "radius_m":0.6}
+  ],
+  "edges": [
+    {"source":"start_area","target":"cabinet_approach","cost":1.4,"bidirectional":true,"evidence":"provisional Gazebo free-floor candidate; verify"},
+    {"source":"start_area","target":"table_approach","cost":1.8,"bidirectional":true,"evidence":"provisional Gazebo free-floor candidate; verify"},
+    {"source":"cabinet_approach","target":"table_approach","cost":1.1,"bidirectional":true,"evidence":"provisional Gazebo free-floor candidate; verify"}
+  ]
+}
