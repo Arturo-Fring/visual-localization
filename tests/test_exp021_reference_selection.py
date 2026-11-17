@@ -48,6 +48,12 @@ class ReferenceSelectionTests(unittest.TestCase):
                  ["stamp","image_path","frame_id"],frames)
             save(session/"evaluation/ground_truth.csv",
                  ["stamp","x","y","yaw","frame_id"],truth)
+            coverage=prepare.inspect_coverage(
+                session, TopologicalMap.from_file(graph))
+            self.assertEqual(coverage["camera_frames"],3)
+            self.assertEqual(coverage["camera_frames_aligned_with_GT"],3)
+            self.assertEqual(coverage["places"]["cabinet_approach"]["labeled_camera_frames"],1)
+            self.assertEqual(coverage["places"]["table_approach"]["labeled_camera_frames"],1)
             output=session/"references.csv"
             selected=prepare.make_references(session,graph,output,
                                              max_per_node=1,min_interval=.5)
