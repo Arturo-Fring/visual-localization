@@ -102,7 +102,7 @@ class OrbBaseline:
 
 def evaluate_later(predictions, test_dir, graph, output):
     """Only evaluation can access test GT; never called by the visual filter."""
-    from scripts.exp021_prepare_references import closest_gt, label_pose
+    from exp021_prepare_references import closest_gt, label_pose
     gt=read_csv(test_dir/"evaluation/ground_truth.csv")
     gt.sort(key=lambda r:float(r["stamp"]))
     rows=[]
