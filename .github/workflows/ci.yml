@@ -21,6 +21,36 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  changes:
+    name: Determine whether ROS changed
+    runs-on: ubuntu-24.04
+    outputs:
+      ros: ${{ steps.diff.outputs.ros }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Detect ROS or simulation-related changes
+        id: diff
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT_NAME" != "pull_request" ]; then
+            echo "ros=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git diff --name-only "$BASE_SHA" HEAD > changed-files.txt
+          echo "Changed files:"
+          cat changed-files.txt
+          if grep -Eq '^(robot/ros1/|tests/test_(gazebo|mecanum)|\\.github/workflows/ci\\.yml$)' changed-files.txt; then
+            echo "ros=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ros=false" >> "$GITHUB_OUTPUT"
+            echo "Only non-ROS code changed; skip expensive ROS jobs."
+          fi
+
   python-syntax:
     name: Python syntax (all tracked .py files)
     runs-on: ubuntu-24.04
@@ -52,6 +82,8 @@ jobs:
           PY
 
   ros-gazebo:
+    needs: changes
+    if: needs.changes.outputs.ros == 'true'
     name: ROS Noetic + Gazebo headless startup
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -130,6 +162,8 @@ jobs:
           retention-days: 7
 
   mecanum-urdf:
+    needs: changes
+    if: needs.changes.outputs.ros == 'true'
     name: ROS Noetic expand/validate Mecanum youBot URDF
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -176,6 +210,8 @@ jobs:
           retention-days: 7
 
   mecanum-plugin-build:
+    needs: changes
+    if: needs.changes.outputs.ros == 'true'
     name: ROS Noetic catkin build — full youBot + Askenavn
     runs-on: ubuntu-24.04
     timeout-minutes: 18
