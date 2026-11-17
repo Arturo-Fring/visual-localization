@@ -95,3 +95,25 @@ python3 ~/workbench/visual-localization/robot/ros1/uirs_youbot_sim/tools/check_s
 - The existing CI only checks launch XML and setup script contracts; a **full GPU simulation run of AWS Small House is not yet verified on CI**.
 - ROS Noetic / Gazebo Classic 11 are end-of-life; we retain them here because they match the already tested youBot and Askenavn controller. Future migration is independent.
 - The vendor's original scene has 89 static model placements, including some fine decorative furniture; collision/visual accuracy and safe routes require testing. Do not equate successful spawn with traversal verification.
+
+## EXP-022 — обследовательская запись AWS Small House
+
+Для новой сцены **не использовать карту EXP-021**. После записи `house_survey_001` и экспорта из ROS-контейнера можно построить панораму обзора без создания необоснованных узлов:
+
+```bash
+cd ~/workbench/visual-localization
+.venv/bin/python scripts/exp022_survey_house.py \
+  --session data/recordings/house_survey_001 \
+  --output results/exp022_small_house/house_survey_001
+xdg-open results/exp022_small_house/house_survey_001/house_overview.png
+xdg-open results/exp022_small_house/house_survey_001/trajectory_zoom.png
+xdg-open results/exp022_small_house/house_survey_001/camera_contact_sheet.png
+```
+
+`house_overview.png`: траектория обследования на фоне **точек начала координат моделей SDF, а не точной карты препятствий**.
+`trajectory_zoom.png`: увеличенная реальная траектория.
+`camera_contact_sheet.png`: 16 кадров камеры с координатами и временем, номера совпадают с отметками на графиках.
+`sampled_frames.csv`: сопоставленные кадры для последующей ручной разметки.
+`survey_summary.json`: диапазоны X/Y, длина пути GT, число кадров и синхронизация.
+
+Обследовательский GT применяется **только** для изготовления известной карты, никогда для работы локализатора. Новый дом не имеет подтверждённой топологической карты, поэтому инструмент намеренно **не придумывает 4–6 зон и рёбер**. Области/переходы выбираются после просмотра графиков и кадра камеры с учётом реальной геометрии и проезжаемости. При недостаточном покрытии сделать следующий `house_survey_002`, а не подгонять карту под тестовые данные. Для DINOv2/ORB сравнения впоследствии записываются независимые `house_ref_*` и `house_test_*`.
