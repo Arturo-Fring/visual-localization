@@ -177,6 +177,7 @@ def main():
     single_filter=CausalPlaceFilter(graph,mode="image",temperature=tau)
     outputs=[]
     detailed=[]
+    posteriors=[]  # inference-only time series; never contains Ground Truth
     started=time.perf_counter()
     prev=None
     for index,frame in enumerate(frames):
@@ -194,6 +195,14 @@ def main():
         p0=single_filter.update(scores,distance_m=distance)
         p1=graph_filter.update(scores,distance_m=distance)
         p2=odom_filter.update(scores,distance_m=distance)
+        for method,posterior in (("image_only",p0),("graph_only",p1),
+                                 ("odometry_fused",p2)):
+            for node in sorted(posterior):
+                posteriors.append({
+                    "stamp":frame["stamp"], "frame":frame["image_path"],
+                    "method":method, "node_id":node,
+                    "posterior":round(posterior[node],10),
+                })
         best=lambda posterior:max(sorted(posterior),key=lambda node:posterior[node])
         outputs.append({
             "frame":frame["image_path"],"stamp":frame["stamp"],
@@ -210,12 +219,14 @@ def main():
     out.mkdir(parents=True,exist_ok=True)
     write_csv(out/"predictions.csv",outputs)
     write_csv(out/"place_scores.csv",detailed)
+    write_csv(out/"posteriors.csv",posteriors)
     config={"experiment":"EXP-021", "reference_session":str(ref),
             "query_session":str(qry),"map_file":str(args.map.resolve()),
             "model":args.model,"temperature":tau,
             "motion_scale":args.motion_scale,"frame_count":len(outputs),
             "runtime_s":round(time.perf_counter()-started,3),
             "initial_belief":"uniform","GT_visible_during_inference":False,
+            "posteriors_file":"posteriors.csv",
             "note":"Scores and posteriors are not calibrated probabilities of location."}
     (out/"config.json").write_text(json.dumps(config,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(config,indent=2))
