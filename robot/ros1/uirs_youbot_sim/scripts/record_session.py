@@ -13,11 +13,12 @@ import signal
 import subprocess
 import sys
 import time
+import xml.etree.ElementTree as ET
 
 import rospy
 from geometry_msgs.msg import PoseStamped
 from nav_msgs.msg import Odometry
-from sensor_msgs.msg import Image
+from sensor_msgs.msg import CameraInfo, Image
 
 
 SENSOR_TOPICS = (
@@ -59,7 +60,16 @@ def main():
         raise RuntimeError("Expected /use_sim_time=true; do not record the hardware robot")
     rospy.wait_for_service("/gazebo/get_model_state", timeout=10)
     rospy.wait_for_message("/uirs/front_camera/image_raw", Image, timeout=15)
+    camera_info = rospy.wait_for_message(
+        "/uirs/front_camera/camera_info", CameraInfo, timeout=15)
     rospy.wait_for_message("/odom", Odometry, timeout=10)
+
+    robot_xml = ET.fromstring(rospy.get_param("/robot_description"))
+    camera_mount = robot_xml.find("./joint[@name='uirs_camera_mount']/origin")
+    if camera_mount is None:
+        raise RuntimeError("Missing camera mount in robot_description")
+    camera_xyz = [float(v) for v in camera_mount.get("xyz").split()]
+    camera_rpy = [float(v) for v in camera_mount.get("rpy").split()]
 
     session = args.output_root.expanduser().resolve() / args.run_id
     session.mkdir(parents=True, exist_ok=False)
@@ -115,11 +125,15 @@ def main():
         "source": "gazebo", "time_domain": "ros_simulation_time",
         "camera_setup": {
             "camera_id": "uirs_front_camera",
-            "camera_frame": "uirs_camera_optical_frame",
+            "camera_frame": camera_info.header.frame_id,
             "camera_mount_relative_to": "base_link",
-            "camera_mount_xyz_m": [0.24, 0.0, 0.30],
-            "camera_mount_rpy_rad": [0.0, -0.1, 0.0],
-            "note": "Default launch mount; if overridden, update this metadata.",
+            "camera_mount_xyz_m": camera_xyz,
+            "camera_mount_rpy_rad": camera_rpy,
+            "width": camera_info.width,
+            "height": camera_info.height,
+            "camera_matrix_K": list(camera_info.K),
+            "distortion_model": camera_info.distortion_model,
+            "distortion_D": list(camera_info.D),
         },
         "streams": [
             {"name": "sensors", "kind": "rosbag_observations",
