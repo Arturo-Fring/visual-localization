@@ -114,3 +114,39 @@ python -m unittest discover -s tests -v
 ```
 
 В `examples/place_memory_demo/` файлы материалов и потоков **намеренно не существуют**: это демонстрация схем метаданных, а не датасет. С `--check-files` такой пример ожидаемо завершится ошибкой. Настоящие изображения, одометрия и ground truth будут записаны отдельно после настройки Gazebo.
+
+## Симуляция KUKA youBot — первый локальный запуск
+
+В ветке `feat/gazebo-youbot-camera-mvp` добавлен ROS1-пакет с тестовым миром и RGB-камерой. **Локально подтверждены создание модели Gazebo и четыре работающих контроллера**; публикация кадров, движение и запись bag пока ожидают проверки.
+
+[Инструкция: установка, исправление Python-окружения, повторный запуск и диагностика](docs/GAZEBO_FIRST_RUN.md). Изменения симуляции пока вынесены в [PR #2](https://github.com/Arturo-Fring/visual-localization/pull/2).
+
+
+## Sim-to-Real: Mecanum youBot (экспериментальный режим)
+
+Вариант `first_room_mecanum.launch` использует **оригинальный контроллер [Askenavn/mecanum_drive_controller](https://github.com/Askenavn/mecanum_drive_controller)**, четыре вращающихся колеса и независимую одометрию из энкодеров. Старый режим `first_room.launch` сохранён для сравнения. Физика роликов Mecanum пока приблизительная и требует испытаний в Gazebo.
+
+[Архитектура, установка, тесты X/Y/yaw и ограничения](docs/MECANUM_SIM2REAL.md).
+
+## EXP-021 · Камера, запись Gazebo, VPR + одометрия
+
+Для Mecanum youBot с пассивными роликами подготовлен сквозной эксперимент: проверка RGB в движении, отдельные ROS bag для датчиков и GT, экспорт в PNG/CSV, офлайн-сравнение покадрового VPR с графовой и одометрически обусловленной топологической фильтрацией. **Результаты качества ещё не измерены** — сначала нужно собрать независимые `ref_001` и `test_001`.
+
+[Пошаговая инструкция EXP-021](docs/GAZEBO_VPR_FIRST_EXPERIMENT.md).
+
+## CI ROS Noetic / Gazebo 11
+
+GitHub Actions проверяет Python, URDF и полноценную catkin-сборку Askenavn youBot. Диагностические файлы URDF, бинарники, логи сборки и опциональные логи headless Gazebo доступны в **Actions → Artifacts**. [Инструкция по CI, артефактам и ручному симуляционному тесту](docs/CI_ROS.md). Полная CPU-only симуляция вынесена в ручной job из-за высокой ресурсоёмкости.
+
+
+### EXP-021 — map review and evaluation figures
+
+To verify the provisional Gazebo landmark map, run `scripts/exp021_review_map.py`. After independent `ref_002` and `test_001` recordings are exported, `scripts/exp021_run_report.py` generates VPR predictions, graph/odometry posteriors, GT-vs-odometry trajectory, true/predicted place timelines, and `REPORT.md`. GT remains evaluation-only and is not used for localization. See [experimental guide](docs/GAZEBO_VPR_FIRST_EXPERIMENT.md#6-проверка-карты-и-графическое-отображение-exp-021).
+
+## Новая среда: AWS RoboMaker Small House × youBot
+
+Отдельная сцена для исследования VPR в помещениях с мебелью и текстурами: [пошаговая установка и запуск](docs/AWS_SMALL_HOUSE.md). Внешние модели скачиваются в ROS1 workspace по зафиксированной ревизии, остаются вне репозитория. `first_room.world` и старый EXP-021 сохранены; новый дом пока требует локальной проверки положения робота, GPU-отрисовки и проезжаемости.
+
+### EXP-022 — обследование AWS Small House
+
+Для сохранённой `house_survey_001` предусмотрены визуализация траектории с SDF-ориентирами и контактный лист кадров камеры. [Команды и ограничения](docs/AWS_SMALL_HOUSE.md#exp-022--обследовательская-запись-aws-small-house).
