@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "id": "house-pose-maps",
+      "argv": [
+        "{lab}/envs/cpu-geometry/bin/python",
+        "{repo}/scripts/lab_build_pose_maps.py",
+        "--capture",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540/capture",
+        "--estimates",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-pose-comparison/attempt-1795952616753895352/artifacts/estimates-no-GT.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_build_pose_maps.py",
+        "{repo}/uirs/research/pose_map.py",
+        "{repo}/uirs/research/rgbd.py",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540/capture/observations.json",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540/capture/evaluation",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-pose-comparison/attempt-1795952616753895352/artifacts/estimates-no-GT.json"
+      ],
+      "timeout_s": 60,
+      "reserve_bytes": 100000000
+    }
+  ]
+}

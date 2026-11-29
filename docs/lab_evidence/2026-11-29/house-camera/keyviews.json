@@ -1,0 +1,198 @@
+{
+  "results": [
+    {
+      "matching_method": "sift",
+      "nodes": 20,
+      "edges": 12,
+      "budget": 8,
+      "greedy_selected": [
+        "anchor02_yaw000",
+        "anchor02_yaw180",
+        "anchor03_yaw270",
+        "anchor03_yaw090",
+        "anchor04_yaw000",
+        "anchor04_yaw180",
+        "anchor01_yaw090",
+        "anchor01_yaw270"
+      ],
+      "greedy_covered": 17,
+      "temporal_selected": [
+        "anchor01_yaw000",
+        "anchor01_yaw270",
+        "anchor02_yaw090",
+        "anchor03_yaw000",
+        "anchor03_yaw270",
+        "anchor04_yaw180",
+        "anchor05_yaw000",
+        "anchor05_yaw270"
+      ],
+      "temporal_covered": 14,
+      "adjacency": {
+        "anchor01_yaw000": [
+          "anchor02_yaw000"
+        ],
+        "anchor01_yaw090": [],
+        "anchor01_yaw180": [
+          "anchor02_yaw180"
+        ],
+        "anchor01_yaw270": [],
+        "anchor02_yaw000": [
+          "anchor01_yaw000",
+          "anchor03_yaw000"
+        ],
+        "anchor02_yaw090": [],
+        "anchor02_yaw180": [
+          "anchor01_yaw180",
+          "anchor03_yaw180"
+        ],
+        "anchor02_yaw270": [
+          "anchor03_yaw270"
+        ],
+        "anchor03_yaw000": [
+          "anchor02_yaw000",
+          "anchor04_yaw000"
+        ],
+        "anchor03_yaw090": [
+          "anchor04_yaw090"
+        ],
+        "anchor03_yaw180": [
+          "anchor02_yaw180",
+          "anchor04_yaw180"
+        ],
+        "anchor03_yaw270": [
+          "anchor02_yaw270",
+          "anchor04_yaw270"
+        ],
+        "anchor04_yaw000": [
+          "anchor03_yaw000",
+          "anchor05_yaw000"
+        ],
+        "anchor04_yaw090": [
+          "anchor03_yaw090"
+        ],
+        "anchor04_yaw180": [
+          "anchor03_yaw180",
+          "anchor05_yaw180"
+        ],
+        "anchor04_yaw270": [
+          "anchor03_yaw270",
+          "anchor05_yaw270"
+        ],
+        "anchor05_yaw000": [
+          "anchor04_yaw000"
+        ],
+        "anchor05_yaw090": [],
+        "anchor05_yaw180": [
+          "anchor04_yaw180"
+        ],
+        "anchor05_yaw270": [
+          "anchor04_yaw270"
+        ]
+      }
+    },
+    {
+      "matching_method": "superpoint-lightglue",
+      "nodes": 20,
+      "edges": 15,
+      "budget": 8,
+      "greedy_selected": [
+        "anchor02_yaw000",
+        "anchor02_yaw180",
+        "anchor02_yaw270",
+        "anchor03_yaw090",
+        "anchor04_yaw000",
+        "anchor04_yaw180",
+        "anchor04_yaw270",
+        "anchor01_yaw090"
+      ],
+      "greedy_covered": 19,
+      "temporal_selected": [
+        "anchor01_yaw000",
+        "anchor01_yaw270",
+        "anchor02_yaw090",
+        "anchor03_yaw000",
+        "anchor03_yaw270",
+        "anchor04_yaw180",
+        "anchor05_yaw000",
+        "anchor05_yaw270"
+      ],
+      "temporal_covered": 15,
+      "adjacency": {
+        "anchor01_yaw000": [
+          "anchor02_yaw000"
+        ],
+        "anchor01_yaw090": [],
+        "anchor01_yaw180": [
+          "anchor02_yaw180"
+        ],
+        "anchor01_yaw270": [
+          "anchor02_yaw270"
+        ],
+        "anchor02_yaw000": [
+          "anchor01_yaw000",
+          "anchor03_yaw000"
+        ],
+        "anchor02_yaw090": [
+          "anchor03_yaw090"
+        ],
+        "anchor02_yaw180": [
+          "anchor01_yaw180",
+          "anchor03_yaw180"
+        ],
+        "anchor02_yaw270": [
+          "anchor01_yaw270",
+          "anchor03_yaw270"
+        ],
+        "anchor03_yaw000": [
+          "anchor02_yaw000",
+          "anchor04_yaw000"
+        ],
+        "anchor03_yaw090": [
+          "anchor02_yaw090",
+          "anchor04_yaw090"
+        ],
+        "anchor03_yaw180": [
+          "anchor02_yaw180",
+          "anchor04_yaw180"
+        ],
+        "anchor03_yaw270": [
+          "anchor02_yaw270",
+          "anchor04_yaw270"
+        ],
+        "anchor04_yaw000": [
+          "anchor03_yaw000",
+          "anchor05_yaw000"
+        ],
+        "anchor04_yaw090": [
+          "anchor03_yaw090",
+          "anchor05_yaw090"
+        ],
+        "anchor04_yaw180": [
+          "anchor03_yaw180",
+          "anchor05_yaw180"
+        ],
+        "anchor04_yaw270": [
+          "anchor03_yaw270",
+          "anchor05_yaw270"
+        ],
+        "anchor05_yaw000": [
+          "anchor04_yaw000"
+        ],
+        "anchor05_yaw090": [
+          "anchor04_yaw090"
+        ],
+        "anchor05_yaw180": [
+          "anchor04_yaw180"
+        ],
+        "anchor05_yaw270": [
+          "anchor04_yaw270"
+        ]
+      }
+    }
+  ],
+  "GT_used": false,
+  "observations_sha256": "9a553ac50e7656e61fffcf9e8b7f2bfdb672838b0f1c77388efb0e702c1fad33",
+  "estimates_sha256": "f2c1d81011a8b5ad00da93b122f306b9674535eccc02c3b5e5b954e3d1180792",
+  "edge_rule": "RGB relative pose estimated with at least12 inliers; only predetermined pair candidates",
+  "interpretation": "View/covisibility graph proxy; NOT physical navigation graph, NOT held-out localization accuracy"
+}

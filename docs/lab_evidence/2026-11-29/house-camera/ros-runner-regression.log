@@ -1,0 +1,27 @@
+test_cleanup_stops_only_children_with_this_run_marker (test_lab_simulation.SimulationGuardTests.test_cleanup_stops_only_children_with_this_run_marker) ... Fatal Python error: init_import_site: Failed to import the site module
+Python runtime state: initialized
+Traceback (most recent call last):
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1179, in exec_module
+  File "<frozen site>", line 741, in <module>
+  File "<frozen site>", line 734, in main
+  File "<frozen site>", line 673, in execsitecustomize
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 924, in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 821, in module_from_spec
+  File "<frozen importlib._bootstrap>", line 49, in _new_module
+KeyboardInterrupt
+ok
+test_default_route_has_conservative_collision_clearance (test_lab_simulation.SimulationGuardTests.test_default_route_has_conservative_collision_clearance) ... ok
+test_duplicate_host_output_never_invokes_podman_or_cleanup (test_lab_simulation.SimulationGuardTests.test_duplicate_host_output_never_invokes_podman_or_cleanup) ... ok
+test_port_preflight_accepts_time_wait_but_rejects_live_listener (test_lab_simulation.SimulationGuardTests.test_port_preflight_accepts_time_wait_but_rejects_live_listener) ... ok
+test_simulator_guard_rejects_real_or_wrong_master (test_lab_simulation.SimulationGuardTests.test_simulator_guard_rejects_real_or_wrong_master) ... ok
+test_unverified_scene_pose_or_excess_speed_is_rejected (test_lab_simulation.SimulationGuardTests.test_unverified_scene_pose_or_excess_speed_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.543s
+
+OK

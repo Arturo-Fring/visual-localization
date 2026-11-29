@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+kornia>=0.6.11,<1
+numpy>=2,<3
+opencv-python-headless>=4.10,<6
+matplotlib>=3.9,<4
+pip>=25,<27

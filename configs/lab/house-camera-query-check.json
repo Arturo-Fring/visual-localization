@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": "house-camera-query",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--execute",
+        "--output",
+        "{attempt}/capture",
+        "--config",
+        "{repo}/configs/scenarios/house-camera-query.json"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/configs/scenarios/house-camera.json",
+        "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world",
+        "{repo}/configs/scenarios/house-camera-query.json"
+      ],
+      "timeout_s": 360,
+      "reserve_bytes": 2000000000
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+test_metric_pose_recovered_without_world_pose_input (test_rgbd_geometry.PairEstimationTests.test_metric_pose_recovered_without_world_pose_input) ... ok
+test_camera_coordinate_edges_produce_positive_world_motion (test_rgbd_geometry.PoseMapTests.test_camera_coordinate_edges_produce_positive_world_motion) ... ok
+test_backprojection_rejects_invalid_samples_and_preserves_projection (test_rgbd_geometry.RGBDGeometryTests.test_backprojection_rejects_invalid_samples_and_preserves_projection) ... ok
+test_relative_direction_and_errors (test_rgbd_geometry.RGBDGeometryTests.test_relative_direction_and_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.083s
+
+OK

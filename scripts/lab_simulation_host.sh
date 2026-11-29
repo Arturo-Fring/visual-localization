@@ -2,10 +2,12 @@
 # Invoke through lab_queue.py to share the serial laboratory lock/profiler.
 set -euo pipefail
 LAB_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+LAB_RUNNER=lab_simulation.py
+if [[ "${1:-}" == --house-camera ]]; then LAB_RUNNER=lab_house_camera.py; shift; fi
 LAB_EXECUTE=false
 for arg in "$@"; do [[ "$arg" != --execute ]] || LAB_EXECUTE=true; done
 if [[ "$LAB_EXECUTE" == false ]]; then
-  exec python3 "$LAB_REPO/scripts/lab_simulation.py" "$@"
+  exec python3 "$LAB_REPO/scripts/$LAB_RUNNER" "$@"
 fi
 : "${DISPLAY:?A working Xwayland display is required for the Gazebo camera}"
 : "${XAUTHORITY:?Pass the existing user Xauthority; do not change xhost permissions}"
@@ -32,6 +34,7 @@ trap cleanup_lab EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
 podman exec --user arthur-u --env USER=arthur-u --env LOGNAME=arthur-u \
+  --env UIRS_LAB_RUNNER="$LAB_RUNNER" \
   --env DISPLAY="$DISPLAY" --env XAUTHORITY="$XAUTHORITY" \
   --env __NV_PRIME_RENDER_OFFLOAD=1 --env __GLX_VENDOR_LIBRARY_NAME=nvidia \
   ros1-nvidia timeout --signal=INT --kill-after=30 660 \

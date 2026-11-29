@@ -1,0 +1,85 @@
+{
+  "selection": "all adjacent anchors with equal yaw; fixed before matching, failures retained",
+  "pairs": [
+    {
+      "id": "a01-a02-yaw000",
+      "first": "anchor01_yaw000",
+      "second": "anchor02_yaw000"
+    },
+    {
+      "id": "a01-a02-yaw090",
+      "first": "anchor01_yaw090",
+      "second": "anchor02_yaw090"
+    },
+    {
+      "id": "a01-a02-yaw180",
+      "first": "anchor01_yaw180",
+      "second": "anchor02_yaw180"
+    },
+    {
+      "id": "a01-a02-yaw270",
+      "first": "anchor01_yaw270",
+      "second": "anchor02_yaw270"
+    },
+    {
+      "id": "a02-a03-yaw000",
+      "first": "anchor02_yaw000",
+      "second": "anchor03_yaw000"
+    },
+    {
+      "id": "a02-a03-yaw090",
+      "first": "anchor02_yaw090",
+      "second": "anchor03_yaw090"
+    },
+    {
+      "id": "a02-a03-yaw180",
+      "first": "anchor02_yaw180",
+      "second": "anchor03_yaw180"
+    },
+    {
+      "id": "a02-a03-yaw270",
+      "first": "anchor02_yaw270",
+      "second": "anchor03_yaw270"
+    },
+    {
+      "id": "a03-a04-yaw000",
+      "first": "anchor03_yaw000",
+      "second": "anchor04_yaw000"
+    },
+    {
+      "id": "a03-a04-yaw090",
+      "first": "anchor03_yaw090",
+      "second": "anchor04_yaw090"
+    },
+    {
+      "id": "a03-a04-yaw180",
+      "first": "anchor03_yaw180",
+      "second": "anchor04_yaw180"
+    },
+    {
+      "id": "a03-a04-yaw270",
+      "first": "anchor03_yaw270",
+      "second": "anchor04_yaw270"
+    },
+    {
+      "id": "a04-a05-yaw000",
+      "first": "anchor04_yaw000",
+      "second": "anchor05_yaw000"
+    },
+    {
+      "id": "a04-a05-yaw090",
+      "first": "anchor04_yaw090",
+      "second": "anchor05_yaw090"
+    },
+    {
+      "id": "a04-a05-yaw180",
+      "first": "anchor04_yaw180",
+      "second": "anchor05_yaw180"
+    },
+    {
+      "id": "a04-a05-yaw270",
+      "first": "anchor04_yaw270",
+      "second": "anchor05_yaw270"
+    }
+  ]
+}

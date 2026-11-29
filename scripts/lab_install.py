@@ -18,12 +18,12 @@ def main() -> None:
     parser.add_argument('--root', type=Path, default=ROOT/'.lab')
     parser.add_argument('--python', default=str(Path.home()/'workbench/visual-localization/.venv/bin/python'))
     parser.add_argument('--execute', action='store_true', help='Default is dry-run')
-    parser.add_argument('--group',choices=['cpu-geometry','test-tools'],default='cpu-geometry')
+    parser.add_argument('--group',choices=['cpu-geometry','test-tools','local-matching'],default='cpu-geometry')
     args = parser.parse_args()
     root = args.root.resolve()
     root.mkdir(parents=True, exist_ok=True)
     external = storage_roots()
-    reservation = (6 if args.group == 'cpu-geometry' else 1)*GB
+    reservation = (1 if args.group == 'test-tools' else 6)*GB
     capacity = disk_preflight(root, reservation, external)
     environment = root/'envs'/args.group
     wheels = root/'downloads'/args.group
@@ -39,6 +39,8 @@ def main() -> None:
                        '--no-cache-dir', '-r', str(lock)]),
         ('dependency_check', [str(environment/'bin/python'), '-m', 'pip', 'check']),
     ]
+    if args.group == 'local-matching':
+        jobs[1][1].extend(['--extra-index-url','https://download.pytorch.org/whl/cpu'])
     print(json.dumps({'capacity':capacity, 'jobs': jobs, 'execute':args.execute}, indent=2))
     if not args.execute:
         return

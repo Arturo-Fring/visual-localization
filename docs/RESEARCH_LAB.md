@@ -1,5 +1,9 @@
 # Воспроизводимая лаборатория УИРС
 
+Следующий реализованный этап: [AWS Small House, независимая RGB-D камера,
+LightGlue и сравнение геометрии/Keyviews](HOUSE_CAMERA_LAB.md). Ниже сохранено
+описание базовой инфраструктуры и first_room smoke.
+
 Состояние на 2026-11-29. [Фактический аудит](LAB_AUDIT_2026-11-29.md),
 [машиночитаемый манифест](../configs/lab/tools-manifest.json),
 [открытые кандидаты A–P](TECHNOLOGY_CANDIDATES.md).

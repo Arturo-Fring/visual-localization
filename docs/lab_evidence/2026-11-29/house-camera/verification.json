@@ -1,0 +1,29 @@
+{
+  "scope": "current camera,geometry,maps,keyviews and shared ROS runner only",
+  "tests": {
+    "house_camera": 4,
+    "rgbd_pose_map": 4,
+    "keyviews": 2,
+    "ros_runner": 6
+  },
+  "status": "passed",
+  "ROS_python38_compile": "passed",
+  "local_matching_pip_check": "passed",
+  "git_diff_check": "passed",
+  "source_sha256": {
+    "scripts/lab_house_camera.py": "443b726a32561dfbd72c04df8899887bfb736b8216795cc00735661255e7cb33",
+    "scripts/lab_match_views.py": "802c50421898e04746cfc4532496b13df361cf98efe7be75347228fa7cda22c5",
+    "scripts/lab_evaluate_pairs.py": "fc80ea04009f8aec81157193a4865737fb09771f6582f40af2cc19fbd276dd32",
+    "scripts/lab_select_keyviews.py": "7616d2bfeb80dcbb884e307a33bf2b18dbef4246f60a71126cd70ce3515671e1",
+    "scripts/lab_build_pose_maps.py": "5924813fbb8425b6c68b4d72b8c9da2748253fcc4a8769e7ad8c868fd2f91e44",
+    "scripts/lab_fetch_lightglue.py": "c778f00fb72c9872f2544df570396e7332bdb35f11e477f2544eb07948103ac2",
+    "uirs/research/rgbd.py": "0e9bb4a5bb6b30b2c5664aec3dc5830672b68033bf5475cb0050a776184a42be",
+    "uirs/research/keyviews.py": "ff8fb2af99ec3c2631625b1bcf2d0d0f7b55554d4f82e5ee53b90da4c67816da",
+    "uirs/research/pose_map.py": "d423b77523c8e0c8e6cc8a5c0bd3b07a42468662b77266317f7ba21d472d253b",
+    "configs/scenarios/house-camera.json": "1cc1c11edc8dade6a8ab1c22d43afaf000ace5fcb5fbe9e0e49218665fcbb404",
+    "configs/scenarios/house-camera-query.json": "f28b79e22da4e41576a21a3f6b9f6596e85da844066d1a533bfa6a726fe41e43",
+    "configs/scenarios/house-pairs.json": "bb93f81e7d9f9daa51d494bc823a0a7f5c6e12846c73047b66b5d1031842e67a"
+  },
+  "independent_review": "prior infrastructure review completed; additional agent review unavailable due quota, no further retries",
+  "historical_and_journal_tests": "not rerun after user reprioritization"
+}

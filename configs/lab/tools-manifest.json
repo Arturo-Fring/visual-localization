@@ -169,6 +169,25 @@
       "version": "see SHA256 registry and source inventory",
       "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
       "notes": "Small weights Apache-2.0 per official README; larger variants have different licenses"
+    },
+    {
+      "id": "lightglue-superpoint",
+      "version": "5a650c444718caffc2669dc0094cde908f42dd73",
+      "status": "matching_and_pose_pilot_passed",
+      "environment": ".lab/envs/local-matching",
+      "source": "https://github.com/cvg/LightGlue.git",
+      "code_license": "Apache-2.0 except SuperPoint",
+      "weights_license": "LightGlue Apache-2.0; SuperPoint noncommercial internal research license",
+      "weights_registry": "docs/lab_evidence/2026-11-29/house-camera/lightglue-assets.json",
+      "note": "CPU-only isolated torch2.14.1+cpu; no changes to old CUDA environments"
+    },
+    {
+      "id": "independent-house-rgbd-camera",
+      "status": "40_views_collected",
+      "source": "scripts/lab_house_camera.py",
+      "environment": "existing ros1-nvidia",
+      "version": "current project source manifest",
+      "note": "20 reference candidates +20 controlled offset queries; not a physical traversal or validated house-wide coverage"
     }
   ],
   "waves": [
@@ -189,7 +208,7 @@
     },
     {
       "id": "local-matching",
-      "status": "planned",
+      "status": "lightglue_superpoint_installed_and_pilot_passed",
       "disk_reservation_bytes": 15000000000,
       "candidates": [
         "SIFT/ORB control",

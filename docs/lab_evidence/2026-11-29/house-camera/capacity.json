@@ -1,0 +1,19 @@
+{
+  "used_bytes": 25999065088,
+  "charged_budget_bytes": 101376221184,
+  "system_used_bytes": 75377156096,
+  "target_free_bytes": 857487245312,
+  "system_free_bytes": 857487245312,
+  "reserved_additional_bytes": 0,
+  "budget_bytes": 400000000000,
+  "reserve_bytes": 30000000000,
+  "accounted_roots": [
+    "/home/arthur-u/uirs/research-lab/.lab",
+    "/home/arthur-u/workbench",
+    "/home/arthur-u/youbot_sim_ws",
+    "/home/arthur-u/.cache/torch",
+    "/home/arthur-u/.cache/huggingface",
+    "/home/arthur-u/.cache/uv",
+    "/home/arthur-u/.local/share/uv/python"
+  ]
+}

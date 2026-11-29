@@ -1,0 +1,8 @@
+{
+  "reference_capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540/capture",
+  "query_capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-query/attempt-1795952813103912791/capture",
+  "reference_views": 20,
+  "query_views": 20,
+  "exact_RGB_duplicates_between_sets": 0,
+  "interpretation": "separate controlled simulated acquisition with nearby poses; not independent real-world test or complete house coverage"
+}

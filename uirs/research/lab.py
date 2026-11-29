@@ -139,6 +139,27 @@ def resource_sample(pgid: int) -> dict:
     return sample
 
 
+def rss_for_environment(key: str, value: str) -> dict:
+    """Sum readable process RSS with an exact initial-environment run marker.
+
+    Useful inside containers where descendants form multiple process groups.
+    Shared pages may be counted more than once; this is a sampled RSS sum.
+    """
+    marker=(key+'='+value).encode()
+    residents=0
+    processes=0
+    for path in Path('/proc').iterdir():
+        if not path.name.isdigit(): continue
+        try:
+            if marker not in (path/'environ').read_bytes().split(b'\0'): continue
+            for line in (path/'status').read_text().splitlines():
+                if line.startswith('VmRSS:'):
+                    residents+=int(line.split()[1])*1024
+                    processes+=1
+        except OSError: pass
+    return {'wall_monotonic_s':time.monotonic(),'marked_processes':processes,'rss_sum_bytes':residents}
+
+
 def run_job(argv: list[str], output: Path, timeout: float,
             env: dict[str, str] | None = None, cwd: Path | None = None,
             capacity_root: Path | None = None, external_roots: list[Path] | None = None) -> dict:

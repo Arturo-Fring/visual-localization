@@ -146,3 +146,20 @@ YYYY-MM-DD — <этап>
 - Команды, реестр, ограничения и доказательства: `docs/RESEARCH_LAB.md`,
   `docs/LAB_AUDIT_2026-11-29.md`, `configs/lab/tools-manifest.json`, `docs/lab_evidence/2026-11-29/`.
   Точное итоговое число тестов и hashes сохранены в `verification.json`. A–P остаются открытыми.
+
+### 2026-11-29 — переход к AWS Small House, RGB-D и сравнению методов
+
+По уточнению пользователя прекращено расширение исторического аудита/journal.
+Базовый этап сохранён локальным коммитом23b061a. Реализована независимая управляемая
+RGB-D камера в AWS Small House:20reference-кандидатов+20отдельных offset-query видов,
+RGB/depth/K и evaluation poses раздельно, resume завершённых видов по SHA256.
+
+Скачаны официальный pinned LightGlue и SuperPoint checkpoints52.7MB; создан новый
+CPU torch env без изменения CUDA-сред. На16парах сравнены SIFT и SuperPoint+LightGlue,
+RGB essential pose и RGB-D PnP. Созданы независимые компоненты обратной проекции,
+pose-map forest и greedy Keyview coverage; выполнены реальные пилоты и focused tests.
+
+Результаты/команды/математика/ограничения: `docs/HOUSE_CAMERA_LAB.md`,
+`docs/lab_evidence/2026-11-29/house-camera/`. Пилот не означает покрытия всего дома,
+навигационной проходимости или готовой многоместной локализации. Следующий опыт:
+query→reference selection/graph localization, без утечки GT и подбора на final test.

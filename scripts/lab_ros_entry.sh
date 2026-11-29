@@ -18,4 +18,6 @@ for ((i=0; i<${#LAB_ARGS[@]}; i++)); do
     export ROS_LOG_DIR="${LAB_ARGS[i+1]}/ros-logs"
   fi
 done
-exec /usr/bin/python3 "$LAB_REPO/scripts/lab_simulation.py" "$@"
+LAB_RUNNER="${UIRS_LAB_RUNNER:-lab_simulation.py}"
+case "$LAB_RUNNER" in lab_simulation.py|lab_house_camera.py) ;; *) echo 'Unknown laboratory runner' >&2; exit 2;; esac
+exec /usr/bin/python3 "$LAB_REPO/scripts/$LAB_RUNNER" "$@"

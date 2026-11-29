@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "id": "house-keyviews",
+      "argv": [
+        "python3",
+        "{repo}/scripts/lab_select_keyviews.py",
+        "--observations",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540/capture/observations.json",
+        "--estimates",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-pose-comparison/attempt-1795952616753895352/artifacts/estimates-no-GT.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_select_keyviews.py",
+        "{repo}/uirs/research/keyviews.py",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540/capture/observations.json",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-pose-comparison/attempt-1795952616753895352/artifacts/estimates-no-GT.json"
+      ],
+      "timeout_s": 60,
+      "reserve_bytes": 100000000
+    }
+  ]
+}

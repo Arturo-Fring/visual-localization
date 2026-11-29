@@ -1,0 +1,9 @@
+test_config_rejects_duplicate_ids_nonfinite_and_unbounded_camera (test_house_camera.CameraGeometryTests.test_config_rejects_duplicate_ids_nonfinite_and_unbounded_camera) ... ok
+test_optical_z_is_link_forward_and_world_translation_is_preserved (test_house_camera.CameraGeometryTests.test_optical_z_is_link_forward_and_world_translation_is_preserved) ... ok
+test_resume_keeps_only_unsaved_views_and_checks_existing_files (test_house_camera.CameraGeometryTests.test_resume_keeps_only_unsaved_views_and_checks_existing_files) ... ok
+test_synchronizer_rejects_stale_or_mismatched_timestamps (test_house_camera.CameraGeometryTests.test_synchronizer_rejects_stale_or_mismatched_timestamps) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.103s
+
+OK

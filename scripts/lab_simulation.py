@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT/'scripts'))
 from exp021_review_map import crosses_box, parse_world_obstacles
-from uirs.research.lab import disk_preflight, hash_file, stop_group, write_json
+from uirs.research.lab import disk_preflight, hash_file, stop_group, write_json, rss_for_environment
 
 WORLD = ROOT/'robot/ros1/uirs_youbot_sim/worlds/first_room.world'
 ROS_SCRIPTS = ROOT/'robot/ros1/uirs_youbot_sim/scripts'
@@ -162,20 +162,7 @@ def execute(config: dict, output: Path, run_id: str) -> None:
             raise RuntimeError('System disk reserve reached')
         if time.monotonic() >= next_sample:
             # Unlike host podman RSS, this includes all marked ROS process groups.
-            marker = ('ROS_LOG_DIR='+str(output/'ros-logs')).encode()
-            residents = 0
-            processes = 0
-            for path in Path('/proc').iterdir():
-                if not path.name.isdigit(): continue
-                try:
-                    if marker not in (path/'environ').read_bytes().split(b'\0'): continue
-                    for line in (path/'status').read_text().splitlines():
-                        if line.startswith('VmRSS:'):
-                            residents += int(line.split()[1])*1024
-                            processes += 1
-                except OSError: pass
-            resource_samples.append({'wall_monotonic_s':time.monotonic(),
-                                     'marked_processes':processes,'rss_sum_bytes':residents})
+            resource_samples.append(rss_for_environment('ROS_LOG_DIR',str(output/'ros-logs')))
             write_json(output/'container-resources.json',resource_samples)
             next_sample = time.monotonic()+1
 

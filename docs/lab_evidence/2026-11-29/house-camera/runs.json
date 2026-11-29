@@ -1,0 +1,54 @@
+{
+  "house-camera-survey": {
+    "status": "passed",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-survey/attempt-1795952268903361540",
+    "elapsed_wall_s": 42.200588091999634,
+    "peak_sampled_group_rss_bytes": 47976448,
+    "peak_sampled_device_vram_mib": 1100,
+    "gpu_sampling_available": true,
+    "views": 20,
+    "container_rss_sum_bytes": null
+  },
+  "house-camera-query": {
+    "status": "passed",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-query/attempt-1795952813103912791",
+    "elapsed_wall_s": 39.49441617600041,
+    "peak_sampled_group_rss_bytes": 47345664,
+    "peak_sampled_device_vram_mib": 1100,
+    "gpu_sampling_available": true,
+    "views": 20,
+    "container_rss_sum_bytes": 949702656
+  },
+  "house-local-matching": {
+    "status": "passed",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-local-matching/attempt-1795952544562000868",
+    "elapsed_wall_s": 12.9716594420006,
+    "peak_sampled_group_rss_bytes": 599859200,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false
+  },
+  "house-pose-comparison": {
+    "status": "passed",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-pose-comparison/attempt-1795952616753895352",
+    "elapsed_wall_s": 3.7487055289993805,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false
+  },
+  "house-keyviews": {
+    "status": "passed",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-keyviews/attempt-1795952700648610521",
+    "elapsed_wall_s": 3.749201589000222,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false
+  },
+  "house-pose-maps": {
+    "status": "passed",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-pose-maps/attempt-1795952941284146064",
+    "elapsed_wall_s": 4.141451662000691,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false
+  }
+}

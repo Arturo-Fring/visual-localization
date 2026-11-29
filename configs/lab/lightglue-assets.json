@@ -1,0 +1,27 @@
+{
+  "source": {
+    "url": "https://github.com/cvg/LightGlue.git",
+    "commit": "5a650c444718caffc2669dc0094cde908f42dd73",
+    "directory": "LightGlue",
+    "license": "Apache-2.0 except individual feature extractors; SuperPoint has a separate restrictive license"
+  },
+  "weights": [
+    {
+      "id": "lightglue-superpoint",
+      "url": "https://github.com/cvg/LightGlue/releases/download/v0.1_arxiv/superpoint_lightglue.pth",
+      "bytes": 47500279,
+      "torch_cache_name": "superpoint_lightglue_v0-1_arxiv.pth",
+      "license": "Apache-2.0",
+      "publisher_sha256": null
+    },
+    {
+      "id": "superpoint",
+      "url": "https://github.com/cvg/LightGlue/releases/download/v0.1_arxiv/superpoint_v1.pth",
+      "bytes": 5206086,
+      "torch_cache_name": "superpoint_v1.pth",
+      "license": "SuperPointPretrainedNetwork restrictive license; see official LICENSE",
+      "license_url": "https://github.com/magicleap/SuperPointPretrainedNetwork/blob/master/LICENSE",
+      "publisher_sha256": null
+    }
+  ]
+}
