@@ -1,0 +1,283 @@
+{
+  "experiment": "Automatic first_room acquisition functional check",
+  "session": "/home/arthur-u/uirs/research-lab/.lab/queue/first-room-capture/attempt-1795930349767873976/capture/recordings/first_room_smoke",
+  "camera_frames": 26,
+  "camera_frames_aligned_with_GT": 25,
+  "camera_frames_without_GT": 1,
+  "GT_samples": 128,
+  "survey_duration_sim_s": 12.7,
+  "path_length_GT_m": 0.273,
+  "start_xy_m": [
+    -0.001,
+    0.0
+  ],
+  "end_xy_m": [
+    -0.006,
+    -0.001
+  ],
+  "GT_x_range_m": [
+    -0.006,
+    0.127
+  ],
+  "GT_y_range_m": [
+    -0.002,
+    0.0
+  ],
+  "median_camera_GT_offset_s": 0.049,
+  "note": "GT for acquisition evaluation only; not localization accuracy or room coverage.",
+  "frames_nonconstant": 26,
+  "frame_pixels": [
+    {
+      "file": "derived/images/frame_000000.png",
+      "sha256": "d4f6721f79f47f21b1baf40e5ddf1b9f47546960bcb3d08e0d0c43efd418b75e",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 38.756805529606424,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000001.png",
+      "sha256": "93d2dd8083cedd633506303583621044a3689924b76fc2fc515ac7610c275643",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 38.75865843336478,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000002.png",
+      "sha256": "1925df209069e6aa78bc4786de299f36c8de89cfdf5ebd40d9299ece13d277f2",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 38.755347267694546,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000003.png",
+      "sha256": "c26ad64f933eab8ea4bb16c45386f7723295d96b137a80143db63dc8ce631017",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 38.170043228276015,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000004.png",
+      "sha256": "60f3bc7dc5a75b64af7d18e8649ad604b16784bbece3c4c5f66b6cccce84a4f5",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 37.427906588591746,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000005.png",
+      "sha256": "21d152c907e7e11b1c7b75bed62317f121c3214e47995abd7f16b3c26fa5031f",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 36.717203328431125,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000006.png",
+      "sha256": "28ae47e8b9cf2dc91fc978fe0b35ee321ed4fd510bff3f2df64b492bed85474a",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 36.25656089590813,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000007.png",
+      "sha256": "29496425ce219feab878bd425f130075a32e10f39b69c54aaf0d149d72820f08",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 36.27326194032562,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000008.png",
+      "sha256": "9942185e05801a0176c9da7eae11e10bdd2db50f57e800b7ad54ceabd49ae0f4",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 36.28808230762642,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000009.png",
+      "sha256": "237ab28badb4fccef67211e2892454eef5c22710d1444455b84b75ecb93e4ee6",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 37.07783440390902,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000010.png",
+      "sha256": "2dca01901cd20ec03e2983069a786d3e02a7d097065db53be16895f17122f619",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 37.92125850420542,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000011.png",
+      "sha256": "1bec1cf8dbd71b19a10bea640b8d9bdb9980ea851f85228a60495201ffec3484",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 38.54179525696741,
+      "min": 10,
+      "max": 155
+    },
+    {
+      "file": "derived/images/frame_000012.png",
+      "sha256": "3dae635f19eb9de6b440a4f819f7fa114f4555d6709301e274a9bbecd4812835",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 38.656653242672306,
+      "min": 10,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000013.png",
+      "sha256": "1aafc319b24fa5f3f789fbf817ccd30153078e89555ec24ff1bc1c946af510a1",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 43.71693674735853,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000014.png",
+      "sha256": "13a5d56018f82dc0261528a83b2aac14cc20b75a49c128fe8c8513e53352cac1",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.044166294647226,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000015.png",
+      "sha256": "3c370f1b4fba89c15ff2ebf059064a3a9db672898d59cbe243d7751bdd084538",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.02052479550914,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000016.png",
+      "sha256": "cc139041076e2c60a543498bbfc73d9723b8c418da626430add403434ac2d1fe",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.0105422067345,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000017.png",
+      "sha256": "b21a7d0bc68a536b0860f3ac14685fd0f69726f9d7eebc5e51249ee7a1152746",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.046371234835654,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000018.png",
+      "sha256": "36ea6beacff5c17766d5a7517fc18391a5c0acc3e8be5c872d49e35a03d56c04",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.0436667351033,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000019.png",
+      "sha256": "9b1f8d4f4a337477c4affcde222487495b74822807269d5325bfb089c56ade0e",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.043561431143715,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000020.png",
+      "sha256": "e06349d0092f943dea686a81f25e8a79f9e03a2cc369e822534f27ca19a56abf",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.04246709402625,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000021.png",
+      "sha256": "aeba5e32eba7ef5eb87b90f1618d329ce770c2f9c45f6f29a2091a819c1903c1",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.04048549264901,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000022.png",
+      "sha256": "ae0c3edc5cd9a2a24348be7e6ee1873a03fcf67b024010f003da1e505ee52335",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.04014404732954,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000023.png",
+      "sha256": "83b4650474bf9df268388540d70943757237aec65efd5c1b08daaae072159c52",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.03902529982933,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000024.png",
+      "sha256": "49ca7513069e032456f659234ae8a2765c307376888c8cd225f2751cd7aed14c",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.03898063278608,
+      "min": 16,
+      "max": 178
+    },
+    {
+      "file": "derived/images/frame_000025.png",
+      "sha256": "461f9a348595fed526b611a1f8458df91974522d162925bff9ef8fa9414f5eef",
+      "width": 640,
+      "height": 480,
+      "std_pixel": 48.03758431289117,
+      "min": 16,
+      "max": 178
+    }
+  ],
+  "sensor_topics": {
+    "/clock": 13268,
+    "/cmd_vel": 156,
+    "/joint_states": 1326,
+    "/odom": 13265,
+    "/tf": 13925,
+    "/tf_static": 1,
+    "/uirs/front_camera/camera_info": 133,
+    "/uirs/front_camera/image_raw": 134
+  },
+  "capture_status": {
+    "status": "passed",
+    "run_id": "first_room_smoke",
+    "session": "/home/arthur-u/uirs/research-lab/.lab/queue/first-room-capture/attempt-1795930349767873976/capture/recordings/first_room_smoke",
+    "motion_samples": 116,
+    "peak_sampled_container_rss_sum_bytes": 1245179904
+  },
+  "camera_info_sha256": "516b0ee21f458d117e2c8a5b3b56091ad763ff303b491c6c9d4c8e0f5789b847"
+}

@@ -1,0 +1,54 @@
+{
+  "jobs": [
+    {
+      "id": "test-exp017-synthetic",
+      "argv": [
+        "/home/arthur-u/workbench/visual-localization/.venv/bin/python",
+        "{repo}/scripts/test_exp017_synthetic.py"
+      ],
+      "inputs": [
+        "{repo}/scripts/test_exp017_synthetic.py"
+      ],
+      "timeout_s": 120,
+      "reserve_bytes": 500000000,
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "MPLCONFIGDIR": "{lab}/cache/matplotlib"
+      }
+    },
+    {
+      "id": "test-exp019-exp020",
+      "argv": [
+        "/home/arthur-u/workbench/visual-localization/.venv/bin/python",
+        "{repo}/scripts/test_exp019_exp020.py"
+      ],
+      "inputs": [
+        "{repo}/scripts/test_exp019_exp020.py"
+      ],
+      "timeout_s": 120,
+      "reserve_bytes": 500000000,
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "MPLCONFIGDIR": "{lab}/cache/matplotlib"
+      }
+    },
+    {
+      "id": "test-orb",
+      "argv": [
+        "/home/arthur-u/workbench/visual-localization/.venv/bin/python",
+        "-c",
+        "import os,runpy,sys; os.chdir(sys.argv[2]); runpy.run_path(sys.argv[1],run_name=\"__main__\")",
+        "{repo}/scripts/test_orb.py",
+        "{attempt}"
+      ],
+      "inputs": [
+        "{repo}/scripts/test_orb.py"
+      ],
+      "timeout_s": 60,
+      "reserve_bytes": 100000000,
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  ]
+}

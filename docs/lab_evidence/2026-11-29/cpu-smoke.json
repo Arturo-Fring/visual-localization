@@ -1,0 +1,42 @@
+{
+  "input_kind": "synthetic unit-scale geometry; NOT Gazebo accuracy",
+  "seed": 42,
+  "versions": {
+    "numpy": "2.5.5",
+    "pycolmap": "3.13.0",
+    "open3d": "0.19.0",
+    "evo": "1.38.2",
+    "networkx": "3.7",
+    "faiss-cpu": "1.16.0"
+  },
+  "networkx": {
+    "status": "smoke_passed",
+    "path": [
+      "a",
+      "b",
+      "c"
+    ],
+    "cost": 3
+  },
+  "faiss-cpu": {
+    "status": "smoke_passed",
+    "exact_self_retrieval": 32
+  },
+  "open3d": {
+    "status": "smoke_passed",
+    "roundtrip_points": 100
+  },
+  "evo": {
+    "status": "smoke_passed",
+    "known_translation_rmse_m": 0.09999999999999998,
+    "alignment": "none"
+  },
+  "pycolmap": {
+    "status": "smoke_passed",
+    "pose_inliers": 100,
+    "synthetic_reconstruction_cameras": 3,
+    "synthetic_reconstruction_points": 30,
+    "has_cuda": false
+  },
+  "elapsed_wall_s": 0.006542274000821635
+}

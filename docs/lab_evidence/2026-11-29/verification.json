@@ -1,0 +1,35 @@
+{
+  "unittest": {
+    "tests": 73,
+    "passed": 73,
+    "skipped": 0,
+    "log": ".lab/logs/full-suite-final-host.log"
+  },
+  "standalone_checks": [
+    "EXP017 synthetic passed",
+    "EXP019/020 passed",
+    "ORB passed"
+  ],
+  "journal_tests": "not run; user explicitly deprioritized on 2026-11-29",
+  "container_timeout": "10s timeout; 13.05s cleanup total; no marked container processes remain",
+  "capacity": {
+    "used_bytes": 24249999360,
+    "charged_budget_bytes": 97845477376,
+    "system_used_bytes": 73595478016,
+    "target_free_bytes": 859268923392,
+    "system_free_bytes": 859268923392,
+    "reserved_additional_bytes": 0,
+    "budget_bytes": 400000000000,
+    "reserve_bytes": 30000000000,
+    "accounted_roots": [
+      ".lab",
+      "/home/arthur-u/workbench",
+      "/home/arthur-u/youbot_sim_ws",
+      "/home/arthur-u/.cache/torch",
+      "/home/arthur-u/.cache/huggingface",
+      "/home/arthur-u/.cache/uv",
+      "/home/arthur-u/.local/share/uv/python"
+    ]
+  },
+  "review": "independent review completed, important findings fixed; optional final followup unavailable due agent quota"
+}

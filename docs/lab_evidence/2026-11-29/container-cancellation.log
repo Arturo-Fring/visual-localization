@@ -1,0 +1,61 @@
+{
+  "argv": [
+    "bash",
+    "/home/arthur-u/uirs/research-lab/scripts/lab_simulation_host.sh",
+    "--execute",
+    "--output",
+    "/home/arthur-u/uirs/research-lab/.lab/cancellation-1795930584816621293/capture",
+    "--run-id",
+    "cancel_check"
+  ],
+  "status": "timeout",
+  "returncode": 130,
+  "started_unix_s": 1795930584.816943,
+  "cwd": "/home/arthur-u/uirs/research-lab",
+  "environment_overrides": {},
+  "capacity_latest": {
+    "used_bytes": 24210546688,
+    "charged_budget_bytes": 97678188544,
+    "system_used_bytes": 73467641856,
+    "target_free_bytes": 859396759552,
+    "system_free_bytes": 859396759552,
+    "reserved_additional_bytes": 0,
+    "budget_bytes": 400000000000,
+    "reserve_bytes": 30000000000,
+    "accounted_roots": [
+      "/home/arthur-u/uirs/research-lab/.lab",
+      "/home/arthur-u/workbench",
+      "/home/arthur-u/youbot_sim_ws",
+      "/home/arthur-u/.cache/torch",
+      "/home/arthur-u/.cache/huggingface",
+      "/home/arthur-u/.cache/uv",
+      "/home/arthur-u/.local/share/uv/python"
+    ]
+  },
+  "capacity_after": {
+    "used_bytes": 24222203904,
+    "charged_budget_bytes": 97701502976,
+    "system_used_bytes": 73479299072,
+    "target_free_bytes": 859385102336,
+    "system_free_bytes": 859385102336,
+    "reserved_additional_bytes": 0,
+    "budget_bytes": 400000000000,
+    "reserve_bytes": 30000000000,
+    "accounted_roots": [
+      "/home/arthur-u/uirs/research-lab/.lab",
+      "/home/arthur-u/workbench",
+      "/home/arthur-u/youbot_sim_ws",
+      "/home/arthur-u/.cache/torch",
+      "/home/arthur-u/.cache/huggingface",
+      "/home/arthur-u/.cache/uv",
+      "/home/arthur-u/.local/share/uv/python"
+    ]
+  },
+  "elapsed_wall_s": 13.052804759000082,
+  "finished_unix_s": 1795930597.8699412,
+  "peak_sampled_group_rss_bytes": 48742400,
+  "peak_sampled_device_vram_mib": 141,
+  "gpu_sampling_available": true
+}
+remaining_marked_container_processes=[]
+

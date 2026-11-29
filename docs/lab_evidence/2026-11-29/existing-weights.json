@@ -1,0 +1,113 @@
+[
+  {
+    "sha256": "0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb",
+    "bytes": 2754661648,
+    "central_path": "/home/arthur-u/workbench/model-lab/weights/mast3r/model.safetensors",
+    "alias": ".lab/weights/0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb.safetensors",
+    "existing_paths": [
+      "/home/arthur-u/workbench/model-lab/weights/mast3r/model.safetensors"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+    "bytes": 346378731,
+    "central_path": "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth",
+    "alias": ".lab/weights/0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73.pth",
+    "existing_paths": [
+      "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "6b3f1720954293e83da6966c5cfcfc6713200d7fefadcca76fc51aeb80b3cada",
+    "bytes": 352040378,
+    "central_path": "/home/arthur-u/.cache/torch/hub/checkpoints/dino_salad.ckpt",
+    "alias": ".lab/weights/6b3f1720954293e83da6966c5cfcfc6713200d7fefadcca76fc51aeb80b3cada.ckpt",
+    "existing_paths": [
+      "/home/arthur-u/.cache/torch/hub/checkpoints/dino_salad.ckpt"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378",
+    "bytes": 99218434,
+    "central_path": "/home/arthur-u/workbench/model-lab/weights/depth-anything-v2/depth_anything_v2_vits.pth",
+    "alias": ".lab/weights/715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378.pth",
+    "existing_paths": [
+      "/home/arthur-u/workbench/model-lab/weights/depth-anything-v2/depth_anything_v2_vits.pth"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "b47ea1efb51041604e9c135508764175bbaa98dece47b47da664517317d0aff3",
+    "bytes": 45836738,
+    "central_path": "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_eigenplaces.pth",
+    "alias": ".lab/weights/b47ea1efb51041604e9c135508764175bbaa98dece47b47da664517317d0aff3.pth",
+    "existing_paths": [
+      "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_eigenplaces.pth"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "bytes": 88283115,
+    "central_path": "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth",
+    "alias": ".lab/weights/b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9.pth",
+    "existing_paths": [
+      "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8",
+    "bytes": 914577436,
+    "central_path": "/home/arthur-u/.cache/huggingface/hub/models--gberton--MegaLoc/blobs/d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8",
+    "alias": ".lab/weights/d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8",
+    "existing_paths": [
+      "/home/arthur-u/.cache/huggingface/hub/models--gberton--MegaLoc/blobs/d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8",
+      "/home/arthur-u/.cache/huggingface/hub/models--gberton--MegaLoc/snapshots/a0f34722c4297ff787e022433799250180860af7/model.safetensors"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "db09310a175e325fe25e7a460b41886ab9357b19c41d370a9ed3ed81bc9abf9f",
+    "bytes": 45832971,
+    "central_path": "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth",
+    "alias": ".lab/weights/db09310a175e325fe25e7a460b41886ab9357b19c41d370a9ed3ed81bc9abf9f.pth",
+    "existing_paths": [
+      "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "f1a03040243daeff1af8d42e099bf77350bbecc1034423d9f176c8cf2e97e525",
+    "bytes": 2253444224,
+    "central_path": "/home/arthur-u/workbench/model-lab/weights/mapanything-v1/model.safetensors",
+    "alias": ".lab/weights/f1a03040243daeff1af8d42e099bf77350bbecc1034423d9f176c8cf2e97e525.safetensors",
+    "existing_paths": [
+      "/home/arthur-u/workbench/model-lab/weights/mapanything-v1/model.safetensors"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  },
+  {
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "bytes": 46830571,
+    "central_path": "/home/arthur-u/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+    "alias": ".lab/weights/f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec.pth",
+    "existing_paths": [
+      "/home/arthur-u/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth"
+    ],
+    "status": "existing",
+    "integrity": "local SHA256 recorded; upstream hash not independently verified"
+  }
+]

@@ -1,0 +1,585 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "-C",
+        "/home/arthur-u/workbench/visual-localization",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stdout": "## feat/gazebo-youbot-camera-mvp...origin/feat/gazebo-youbot-camera-mvp\n M docs/daily/2026-10-11.md\n M docs/time/2026-10-11.json\n M plan/2026-10-11_to_2026-11-10.yaml\n?? .cache/\n?? EXP015_AnyLoc_COLD_and_PROJECT_STATE/\n?? EXP019_EXP020_Topological_20261102/\n?? KUKA_UIRS_EXP013_OpenLORIS_start/\n?? KUKA_UIRS_EXP013_VPR/\n?? apps/uirs-journal/main.py.bak\n?? data/\n?? docs/PROJECT_STATE_after_EXP014_2026-11-01.md\n?? docs/daily/2026-08-07.md\n?? docs/daily/2026-08-08.md\n?? docs/daily/2026-08-09.md\n?? docs/daily/2026-08-14.md\n?? docs/daily/2026-08-15.md\n?? docs/daily/2026-08-17.md\n?? docs/daily/2026-10-10.md\n?? docs/daily/2026-10-12.md\n?? docs/daily/2026-10-13.md\n?? docs/daily/2026-10-14.md\n?? docs/daily/2026-11-07.md\n?? docs/daily/2026-11-08.md\n?? docs/daily/2026-11-21.md\n?? docs/dataset/\n?? docs/rewards.json\n?? docs/time/2026-10-12.json\n?? docs/time/2026-10-13.json\n?? docs/time/2026-10-14.json\n?? results/\n?? third_party/\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-C",
+        "/home/arthur-u/workbench/visual-localization",
+        "rev-parse",
+        "HEAD"
+      ],
+      "returncode": 0,
+      "stdout": "87acde0296693ac151a93d934f012f3e4f1b7c19\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "df",
+        "-B1",
+        "-T"
+      ],
+      "returncode": 0,
+      "stdout": "Filesystem     Type        1B-blocks        Used    Available Use% Mounted on\ntmpfs          tmpfs      3077877760     3440640   3074437120   1% /run\n/dev/nvme0n1p2 ext4     982837645312 73308663808 859555737600   8% /\ntmpfs          tmpfs      7694684160    46526464   7648157696   1% /dev/shm\nefivarfs       efivarfs       131072       52772        73180  42% /sys/firmware/efi/efivars\nnone           tmpfs         1048576           0      1048576   0% /run/credentials/systemd-journald.service\nnone           tmpfs         1048576           0      1048576   0% /run/credentials/systemd-resolved.service\ntmpfs          tmpfs      7694688256    32026624   7662661632   1% /tmp\n/dev/nvme0n1p1 vfat       1071628288     6627328   1065000960   1% /boot/efi\ntmpfs          tmpfs      1538936832      208896   1538727936   1% /run/user/1000\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "free",
+        "-b"
+      ],
+      "returncode": 0,
+      "stdout": "               total        used        free      shared  buff/cache   available\nMem:     15389372416  8845447168   499683328   299048960  5778771968  6543925248\nSwap:     4294963200      659456  4294303744\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi"
+      ],
+      "returncode": 0,
+      "stdout": "Sun Nov 29 12:32:33 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 595.99.02              Driver Version: 595.99.02      CUDA Version: 13.2     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 5050 ...    Off |   00000000:01:00.0 Off |                  N/A |\n| N/A   46C    P0             12W /  105W |      26MiB /   8151MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            6148      G   /usr/bin/gnome-shell                      1MiB |\n|    0   N/A  N/A           26836      G   gzserver                                  4MiB |\n+-----------------------------------------------------------------------------------------+\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "uv",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "uv 0.12.15 (x86_64-unknown-linux-gnu)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "distrobox",
+        "list"
+      ],
+      "returncode": 0,
+      "stdout": "ID           | NAME                 | STATUS             | IMAGE                         \n03b0bbb0a7e2 | ros1-nvidia          | Up 7 minutes       | localhost/ros1:2026-09-17     \n",
+      "stderr": ""
+    }
+  ],
+  "recordings": [
+    {
+      "id": "house_survey_001",
+      "path": "/home/arthur-u/workbench/visual-localization/data/recordings/house_survey_001",
+      "frame_count": 133,
+      "existing_images": 133,
+      "unique_image_hashes": 133,
+      "frames_csv_sha256": "1a26da71ab1252e581e62e6773ff049d106ace807a54bb35365aec268dfa2b40",
+      "missing_images": [],
+      "survey": {
+        "experiment": "EXP-022 survey (map-authoring only)",
+        "session": "house_survey_001",
+        "camera_frames": 133,
+        "camera_frames_aligned_with_GT": 132,
+        "camera_frames_without_GT": 1,
+        "GT_samples": 808,
+        "survey_duration_sim_s": 80.7,
+        "path_length_GT_m": 9.05,
+        "start_xy_m": [
+          -3.873,
+          0.154
+        ],
+        "end_xy_m": [
+          3.411,
+          -1.317
+        ],
+        "GT_x_range_m": [
+          -3.873,
+          3.518
+        ],
+        "GT_y_range_m": [
+          -1.317,
+          0.865
+        ],
+        "median_camera_GT_offset_s": 0.028,
+        "note": "GT is used ONLY for exploratory map authoring. No room nodes are automatically inferred, and this recording is not an independent test."
+      },
+      "bag_sizes": {
+        "sensors.bag": 485715318,
+        "ground_truth.bag": 116723
+      }
+    },
+    {
+      "id": "ref_001",
+      "path": "/home/arthur-u/workbench/visual-localization/data/recordings/ref_001",
+      "frame_count": 120,
+      "existing_images": 120,
+      "unique_image_hashes": 120,
+      "frames_csv_sha256": "b2c1a2d4253bc7069ec0fec794994b27f5d29b1757129e97365d3f22e70ec7f1",
+      "missing_images": [],
+      "coverage": {
+        "reference_session": "ref_001",
+        "camera_frames": 120,
+        "camera_frames_aligned_with_GT": 118,
+        "raw_GT_samples": 616,
+        "raw_GT_x_range_m": [
+          0.1471,
+          0.4429
+        ],
+        "raw_GT_y_range_m": [
+          -0.0001,
+          0.1856
+        ],
+        "unlabeled_or_boundary_frames": 0,
+        "places": {
+          "start_area": {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "radius_m": 0.6,
+            "labeled_camera_frames": 118,
+            "closest_frame_distance_m": 0.149,
+            "closest_frame_xy_m": [
+              0.149,
+              -0.0
+            ],
+            "closest_frame_sim_time_s": 76.488,
+            "closest_frame_path": "derived/images/frame_000072.png",
+            "ever_reached_zone_in_raw_GT": true,
+            "closest_raw_GT_distance_m": 0.149
+          },
+          "cabinet_approach": {
+            "center_xy_m": [
+              1.4,
+              0
+            ],
+            "radius_m": 0.45,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 0.9757,
+            "closest_frame_xy_m": [
+              0.4418,
+              0.1839
+            ],
+            "closest_frame_sim_time_s": 93.788,
+            "closest_frame_path": "derived/images/frame_000105.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 0.9746
+          },
+          "table_approach": {
+            "center_xy_m": [
+              0.9,
+              -1.3
+            ],
+            "radius_m": 0.4,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 1.4988,
+            "closest_frame_xy_m": [
+              0.1539,
+              -0.0001
+            ],
+            "closest_frame_sim_time_s": 39.587,
+            "closest_frame_path": "derived/images/frame_000001.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 1.4988
+          }
+        },
+        "note": "Reference/diagnostic GT only. Do not use query GT to modify the map."
+      },
+      "bag_sizes": {
+        "sensors.bag": 631933217,
+        "ground_truth.bag": 90801
+      }
+    },
+    {
+      "id": "ref_002",
+      "path": "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002",
+      "frame_count": 175,
+      "existing_images": 175,
+      "unique_image_hashes": 175,
+      "frames_csv_sha256": "3c7804db5b4f83a50bd5c2c3116a64d713f1919422e034bc9c2953d16ed460f5",
+      "missing_images": [],
+      "coverage": {
+        "reference_session": "ref_002",
+        "camera_frames": 175,
+        "camera_frames_aligned_with_GT": 174,
+        "raw_GT_samples": 913,
+        "raw_GT_x_range_m": [
+          -0.4906,
+          1.7035
+        ],
+        "raw_GT_y_range_m": [
+          -1.5061,
+          0.2567
+        ],
+        "unlabeled_or_boundary_frames": 61,
+        "places": {
+          "start_area": {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "radius_m": 0.6,
+            "labeled_camera_frames": 88,
+            "closest_frame_distance_m": 0.0152,
+            "closest_frame_xy_m": [
+              0.0068,
+              0.0136
+            ],
+            "closest_frame_sim_time_s": 547.828,
+            "closest_frame_path": "derived/images/frame_000110.png",
+            "ever_reached_zone_in_raw_GT": true,
+            "closest_raw_GT_distance_m": 0.007
+          },
+          "cabinet_approach": {
+            "center_xy_m": [
+              1.4,
+              0
+            ],
+            "radius_m": 0.45,
+            "labeled_camera_frames": 19,
+            "closest_frame_distance_m": 0.0355,
+            "closest_frame_xy_m": [
+              1.3731,
+              0.0231
+            ],
+            "closest_frame_sim_time_s": 508.528,
+            "closest_frame_path": "derived/images/frame_000036.png",
+            "ever_reached_zone_in_raw_GT": true,
+            "closest_raw_GT_distance_m": 0.0113
+          },
+          "table_approach": {
+            "center_xy_m": [
+              0.9,
+              -1.3
+            ],
+            "radius_m": 0.4,
+            "labeled_camera_frames": 6,
+            "closest_frame_distance_m": 0.2196,
+            "closest_frame_xy_m": [
+              0.7901,
+              -1.1099
+            ],
+            "closest_frame_sim_time_s": 526.029,
+            "closest_frame_path": "derived/images/frame_000069.png",
+            "ever_reached_zone_in_raw_GT": true,
+            "closest_raw_GT_distance_m": 0.2155
+          }
+        },
+        "note": "Reference/diagnostic GT only. Do not use query GT to modify the map."
+      },
+      "bag_sizes": {
+        "sensors.bag": 934695968,
+        "ground_truth.bag": 130896
+      }
+    },
+    {
+      "id": "test_001",
+      "path": "/home/arthur-u/workbench/visual-localization/data/recordings/test_001",
+      "frame_count": 62,
+      "existing_images": 62,
+      "unique_image_hashes": 55,
+      "frames_csv_sha256": "6597971194dc4f3f274a471d2ae19aece911d1b3b893b9d7576d25ab350cb5be",
+      "missing_images": [],
+      "coverage": {
+        "reference_session": "test_001",
+        "camera_frames": 62,
+        "camera_frames_aligned_with_GT": 62,
+        "raw_GT_samples": 314,
+        "raw_GT_x_range_m": [
+          0.8692,
+          1.9391
+        ],
+        "raw_GT_y_range_m": [
+          -3.3996,
+          -2.145
+        ],
+        "unlabeled_or_boundary_frames": 62,
+        "places": {
+          "start_area": {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "radius_m": 0.6,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 2.534,
+            "closest_frame_xy_m": [
+              1.3492,
+              -2.145
+            ],
+            "closest_frame_sim_time_s": 974.929,
+            "closest_frame_path": "derived/images/frame_000061.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 2.534
+          },
+          "cabinet_approach": {
+            "center_xy_m": [
+              1.4,
+              0
+            ],
+            "radius_m": 0.45,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 2.1456,
+            "closest_frame_xy_m": [
+              1.3492,
+              -2.145
+            ],
+            "closest_frame_sim_time_s": 974.929,
+            "closest_frame_path": "derived/images/frame_000061.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 2.1456
+          },
+          "table_approach": {
+            "center_xy_m": [
+              0.9,
+              -1.3
+            ],
+            "radius_m": 0.4,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 0.9569,
+            "closest_frame_xy_m": [
+              1.3492,
+              -2.145
+            ],
+            "closest_frame_sim_time_s": 974.929,
+            "closest_frame_path": "derived/images/frame_000061.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 0.9569
+          }
+        },
+        "note": "Reference/diagnostic GT only. Do not use query GT to modify the map."
+      },
+      "bag_sizes": {
+        "sensors.bag": 324702204,
+        "ground_truth.bag": 50031
+      }
+    },
+    {
+      "id": "test_002",
+      "path": "/home/arthur-u/workbench/visual-localization/data/recordings/test_002",
+      "frame_count": 118,
+      "existing_images": 118,
+      "unique_image_hashes": 118,
+      "frames_csv_sha256": "6aed8228b662b3e4ce68d27ece322199cca65cae72e083ed9a6c8babd916040b",
+      "missing_images": [],
+      "coverage": {
+        "reference_session": "test_002",
+        "camera_frames": 118,
+        "camera_frames_aligned_with_GT": 110,
+        "raw_GT_samples": 565,
+        "raw_GT_x_range_m": [
+          -0.1932,
+          1.2222
+        ],
+        "raw_GT_y_range_m": [
+          -0.6657,
+          0.006
+        ],
+        "unlabeled_or_boundary_frames": 55,
+        "places": {
+          "start_area": {
+            "center_xy_m": [
+              0,
+              0
+            ],
+            "radius_m": 0.6,
+            "labeled_camera_frames": 55,
+            "closest_frame_distance_m": 0.0071,
+            "closest_frame_xy_m": [
+              0.0071,
+              -0.0003
+            ],
+            "closest_frame_sim_time_s": 61.653,
+            "closest_frame_path": "derived/images/frame_000016.png",
+            "ever_reached_zone_in_raw_GT": true,
+            "closest_raw_GT_distance_m": 0.0071
+          },
+          "cabinet_approach": {
+            "center_xy_m": [
+              1.4,
+              0
+            ],
+            "radius_m": 0.45,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 0.6007,
+            "closest_frame_xy_m": [
+              0.9119,
+              -0.35
+            ],
+            "closest_frame_sim_time_s": 69.753,
+            "closest_frame_path": "derived/images/frame_000031.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 0.6006
+          },
+          "table_approach": {
+            "center_xy_m": [
+              0.9,
+              -1.3
+            ],
+            "radius_m": 0.4,
+            "labeled_camera_frames": 0,
+            "closest_frame_distance_m": 0.686,
+            "closest_frame_xy_m": [
+              1.0084,
+              -0.6226
+            ],
+            "closest_frame_sim_time_s": 107.954,
+            "closest_frame_path": "derived/images/frame_000104.png",
+            "ever_reached_zone_in_raw_GT": false,
+            "closest_raw_GT_distance_m": 0.6845
+          }
+        },
+        "note": "Reference/diagnostic GT only. Do not use query GT to modify the map."
+      },
+      "bag_sizes": {
+        "sensors.bag": 629808157,
+        "ground_truth.bag": 83916
+      }
+    }
+  ],
+  "weights": [
+    {
+      "path": "/home/arthur-u/workbench/model-lab/weights/mast3r/model.safetensors",
+      "bytes": 2754661648,
+      "sha256": "0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb"
+    },
+    {
+      "path": "/home/arthur-u/workbench/model-lab/weights/depth-anything-v2/depth_anything_v2_vits.pth",
+      "bytes": 99218434,
+      "sha256": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378"
+    },
+    {
+      "path": "/home/arthur-u/workbench/model-lab/weights/mapanything-v1/model.safetensors",
+      "bytes": 2253444224,
+      "sha256": "f1a03040243daeff1af8d42e099bf77350bbecc1034423d9f176c8cf2e97e525"
+    },
+    {
+      "path": "/home/arthur-u/.cache/torch/hub/checkpoints/dino_salad.ckpt",
+      "bytes": 352040378,
+      "sha256": "6b3f1720954293e83da6966c5cfcfc6713200d7fefadcca76fc51aeb80b3cada"
+    },
+    {
+      "path": "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vitb14_pretrain.pth",
+      "bytes": 346378731,
+      "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73"
+    },
+    {
+      "path": "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_eigenplaces.pth",
+      "bytes": 45836738,
+      "sha256": "b47ea1efb51041604e9c135508764175bbaa98dece47b47da664517317d0aff3"
+    },
+    {
+      "path": "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth",
+      "bytes": 88283115,
+      "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+    },
+    {
+      "path": "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth",
+      "bytes": 45832971,
+      "sha256": "db09310a175e325fe25e7a460b41886ab9357b19c41d370a9ed3ed81bc9abf9f"
+    },
+    {
+      "path": "/home/arthur-u/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+      "bytes": 46830571,
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+    },
+    {
+      "path": "/home/arthur-u/.cache/huggingface/hub/models--gberton--MegaLoc/blobs/d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8",
+      "bytes": 914577436,
+      "sha256": "d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8"
+    },
+    {
+      "path": "/home/arthur-u/.cache/huggingface/hub/models--gberton--MegaLoc/snapshots/a0f34722c4297ff787e022433799250180860af7/model.safetensors",
+      "bytes": 914577436,
+      "sha256": "d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8"
+    }
+  ],
+  "environments": [
+    {
+      "path": "/home/arthur-u/workbench/visual-localization/.venv",
+      "python": {
+        "argv": [
+          "/home/arthur-u/workbench/visual-localization/.venv/bin/python",
+          "-V"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.12.14\n",
+        "stderr": ""
+      },
+      "shared_pth": []
+    },
+    {
+      "path": "/home/arthur-u/workbench/model-lab/map-anything/.venv",
+      "python": {
+        "argv": [
+          "/home/arthur-u/workbench/model-lab/map-anything/.venv/bin/python",
+          "-V"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.12.14\n",
+        "stderr": ""
+      },
+      "shared_pth": [
+        {
+          "path": "/home/arthur-u/workbench/model-lab/map-anything/.venv/lib/python3.12/site-packages/uirs-shared.pth",
+          "content": "/home/arthur-u/workbench/visual-localization/.venv/lib/python3.12/site-packages\n"
+        }
+      ]
+    },
+    {
+      "path": "/home/arthur-u/workbench/model-lab/mast3r/.venv",
+      "python": {
+        "argv": [
+          "/home/arthur-u/workbench/model-lab/mast3r/.venv/bin/python",
+          "-V"
+        ],
+        "returncode": 0,
+        "stdout": "Python 3.12.14\n",
+        "stderr": ""
+      },
+      "shared_pth": [
+        {
+          "path": "/home/arthur-u/workbench/model-lab/mast3r/.venv/lib/python3.12/site-packages/uirs-shared.pth",
+          "content": "/home/arthur-u/workbench/visual-localization/.venv/lib/python3.12/site-packages\n"
+        }
+      ]
+    }
+  ],
+  "historical_metrics": {
+    "results/exp021_gazebo/orb_001/evaluation/metrics.json": {
+      "total_query_frames": 62,
+      "evaluated_frames": 0,
+      "unlabeled_or_boundary": 62,
+      "gt_use": "evaluation_only; never used in matching, transitions, priors",
+      "image_only_top1_accuracy": null,
+      "graph_only_top1_accuracy": null,
+      "odometry_fused_top1_accuracy": null
+    },
+    "results/exp021_gazebo/orb_002/evaluation/metrics.json": {
+      "total_query_frames": 118,
+      "evaluated_frames": 55,
+      "unlabeled_or_boundary": 63,
+      "gt_use": "evaluation_only; never used in matching, transitions, priors",
+      "image_only_top1_accuracy": 0.9818181818181818,
+      "graph_only_top1_accuracy": 1.0,
+      "odometry_fused_top1_accuracy": 1.0
+    }
+  },
+  "cross_session_exact_duplicate_images": {
+    "house_survey_001 vs ref_001": 0,
+    "house_survey_001 vs ref_002": 0,
+    "house_survey_001 vs test_001": 0,
+    "house_survey_001 vs test_002": 0,
+    "ref_001 vs ref_002": 0,
+    "ref_001 vs test_001": 0,
+    "ref_001 vs test_002": 0,
+    "ref_002 vs test_001": 0,
+    "ref_002 vs test_002": 0,
+    "test_001 vs test_002": 0
+  }
+}

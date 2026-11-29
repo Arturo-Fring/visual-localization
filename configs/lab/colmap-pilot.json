@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "id": "colmap-ref002-eight",
+      "argv": [
+        "{lab}/envs/cpu-geometry/bin/python",
+        "{repo}/scripts/lab_colmap_recording.py",
+        "--session",
+        "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_colmap_recording.py",
+        "{repo}/configs/lab/cpu-geometry.lock",
+        "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002/derived/frames.csv",
+        "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002/derived/camera_info.json",
+        "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002/derived/images"
+      ],
+      "timeout_s": 180,
+      "reserve_bytes": 1000000000
+    }
+  ]
+}

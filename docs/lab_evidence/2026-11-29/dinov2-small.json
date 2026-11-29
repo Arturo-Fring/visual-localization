@@ -1,0 +1,21 @@
+{
+  "status": "smoke_passed",
+  "model": "dinov2_vits14",
+  "device": "cuda",
+  "shape": [
+    1,
+    384
+  ],
+  "input_image": "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002/derived/images/frame_000050.png",
+  "input_sha256": "8f99ef1b8288e291c54750f796116beead3455c3547ba9624352f076945d2bf5",
+  "weights": "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth",
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "hubconf_sha256": "c1f5090e78ff940b72c076d2bf9c0310d1707c946b3d10e2d6f2b0bdf56a6f64",
+  "torch": "2.14.1+cu132",
+  "cuda_runtime": "13.2",
+  "opencv": "5.0.0",
+  "forward_seconds": 0.5447479590000057,
+  "peak_torch_allocated_bytes": 126725120,
+  "orb_keypoints": 9,
+  "note": "Functional checks only; no localization accuracy measured."
+}

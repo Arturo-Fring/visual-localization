@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "id": "existing-dinov2-small",
+      "argv": [
+        "/home/arthur-u/workbench/visual-localization/.venv/bin/python",
+        "{repo}/scripts/lab_existing_model_smoke.py",
+        "--image",
+        "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002/derived/images/frame_000050.png",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_existing_model_smoke.py",
+        "/home/arthur-u/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth",
+        "/home/arthur-u/workbench/visual-localization/data/recordings/ref_002/derived/images/frame_000050.png",
+        "/home/arthur-u/.cache/torch/hub/facebookresearch_dinov2_main"
+      ],
+      "timeout_s": 120,
+      "reserve_bytes": 1000000000,
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "HF_HUB_OFFLINE": "1"
+      }
+    }
+  ]
+}

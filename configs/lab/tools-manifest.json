@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "selection": "Installation order is not final architecture selection; all A-P candidates remain open",
+  "policy": {
+    "budget_bytes": 400000000000,
+    "system_reserve_bytes": 30000000000,
+    "max_concurrent_heavy_jobs": 1,
+    "physical_robot": false,
+    "download_sources": [
+      "https://pypi.org/simple",
+      "official author GitHub repositories",
+      "official author Hugging Face repositories"
+    ],
+    "weights_policy": "SHA256 aliases point to existing canonical files; new weights stored once under .lab/weights"
+  },
+  "tools": [
+    {
+      "id": "pycolmap",
+      "version": "3.13.0",
+      "status": "smoke_passed",
+      "environment": ".lab/envs/cpu-geometry",
+      "source": "https://pypi.org/project/pycolmap/3.13.0/",
+      "code_license": "BSD-3-Clause",
+      "license_evidence": "installed wheel METADATA; docs/lab_evidence/2026-11-29/cpu-packages.json",
+      "weights_license": "not_applicable",
+      "role": "Sparse SfM, matching, calibrated pose solvers",
+      "checks": "scripts/lab_smoke.py",
+      "limitations": "CPU only; synthetic checks do not measure Gazebo localization accuracy"
+    },
+    {
+      "id": "open3d",
+      "version": "0.19.0",
+      "status": "smoke_passed",
+      "environment": ".lab/envs/cpu-geometry",
+      "source": "https://pypi.org/project/open3d/0.19.0/",
+      "code_license": "MIT",
+      "license_evidence": "installed wheel METADATA; docs/lab_evidence/2026-11-29/cpu-packages.json",
+      "weights_license": "not_applicable",
+      "role": "Independent point-cloud/mesh processing",
+      "checks": "scripts/lab_smoke.py",
+      "limitations": "CPU only; synthetic checks do not measure Gazebo localization accuracy"
+    },
+    {
+      "id": "evo",
+      "version": "1.38.2",
+      "status": "smoke_passed",
+      "environment": ".lab/envs/cpu-geometry",
+      "source": "https://pypi.org/project/evo/1.38.2/",
+      "code_license": "GPL-3.0",
+      "license_evidence": "installed wheel METADATA; docs/lab_evidence/2026-11-29/cpu-packages.json",
+      "weights_license": "not_applicable",
+      "role": "Trajectory evaluation only",
+      "checks": "scripts/lab_smoke.py",
+      "limitations": "CPU only; synthetic checks do not measure Gazebo localization accuracy"
+    },
+    {
+      "id": "networkx",
+      "version": "3.7",
+      "status": "smoke_passed",
+      "environment": ".lab/envs/cpu-geometry",
+      "source": "https://pypi.org/project/networkx/3.7/",
+      "code_license": "BSD-3-Clause",
+      "license_evidence": "installed wheel METADATA; docs/lab_evidence/2026-11-29/cpu-packages.json",
+      "weights_license": "not_applicable",
+      "role": "Graph algorithms independent of map construction",
+      "checks": "scripts/lab_smoke.py",
+      "limitations": "CPU only; synthetic checks do not measure Gazebo localization accuracy"
+    },
+    {
+      "id": "faiss-cpu",
+      "version": "1.16.0",
+      "status": "smoke_passed",
+      "environment": ".lab/envs/cpu-geometry",
+      "source": "https://pypi.org/project/faiss-cpu/1.16.0/",
+      "code_license": "MIT",
+      "license_evidence": "installed wheel METADATA; docs/lab_evidence/2026-11-29/cpu-packages.json",
+      "weights_license": "not_applicable",
+      "role": "Descriptor retrieval independent of feature extractor",
+      "checks": "scripts/lab_smoke.py",
+      "limitations": "CPU only; synthetic checks do not measure Gazebo localization accuracy"
+    },
+    {
+      "id": "dinov2-small",
+      "source": "https://github.com/facebookresearch/dinov2",
+      "code_license": "Apache-2.0",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "smoke_passed",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Existing base .venv; offline CUDA forward 224x224; not a localization evaluation"
+    },
+    {
+      "id": "dinov2-base",
+      "source": "https://github.com/facebookresearch/dinov2",
+      "code_license": "Apache-2.0",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Not executed this session"
+    },
+    {
+      "id": "eigenplaces",
+      "source": "https://github.com/gmberton/EigenPlaces",
+      "code_license": "unverified",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Historical COLD results; not rerun this session"
+    },
+    {
+      "id": "cosplace",
+      "source": "https://github.com/gmberton/CosPlace",
+      "code_license": "unverified",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Not executed this session"
+    },
+    {
+      "id": "salad",
+      "source": "https://github.com/serizba/salad",
+      "code_license": "unverified",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Historical COLD results; not rerun this session"
+    },
+    {
+      "id": "megaloc",
+      "source": "https://github.com/gmberton/MegaLoc",
+      "code_license": "unverified",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "HF blob and snapshot share one physical payload"
+    },
+    {
+      "id": "mapanything",
+      "source": "https://github.com/facebookresearch/map-anything",
+      "code_license": "Apache-2.0",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Existing environment shares base site-packages through .pth; isolate before future installs"
+    },
+    {
+      "id": "mast3r",
+      "source": "https://github.com/naver/mast3r",
+      "code_license": "CC-BY-NC-SA-4.0",
+      "weights_license": "verify_model_card_for_exact_checkpoint",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Existing environment shares base site-packages through .pth; isolate before future installs"
+    },
+    {
+      "id": "depth-anything-v2-small",
+      "source": "https://github.com/DepthAnything/Depth-Anything-V2",
+      "code_license": "Apache-2.0",
+      "weights_license": "Apache-2.0",
+      "status": "existing_weights",
+      "version": "see SHA256 registry and source inventory",
+      "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
+      "notes": "Small weights Apache-2.0 per official README; larger variants have different licenses"
+    }
+  ],
+  "waves": [
+    {
+      "id": "cpu-geometry",
+      "status": "installed_smoke_passed",
+      "disk_reservation_bytes": 6000000000,
+      "downloads_bytes": 634993284,
+      "environment": ".lab/envs/cpu-geometry",
+      "install": "python3 scripts/lab_install.py --execute",
+      "verify": "python3 scripts/lab_queue.py configs/lab/cpu-checks.json --execute"
+    },
+    {
+      "id": "existing-model-verification",
+      "status": "dinov2_small_passed_others_pending",
+      "disk_reservation_bytes": 2000000000,
+      "policy": "Reuse weights; run one model at a time; preserve old envs"
+    },
+    {
+      "id": "local-matching",
+      "status": "planned",
+      "disk_reservation_bytes": 15000000000,
+      "candidates": [
+        "SIFT/ORB control",
+        "LightGlue/SuperPoint",
+        "XFeat",
+        "LoFTR"
+      ],
+      "gate": "Pin official repository commit and weight hash; verify separate licenses; create independent torch env; start with 2 frames at low resolution"
+    },
+    {
+      "id": "learned-geometry",
+      "status": "existing_sources_weights_audited_inference_pending",
+      "disk_reservation_bytes": 30000000000,
+      "candidates": [
+        "MapAnything",
+        "MASt3R",
+        "Depth Anything V2 Small",
+        "other A/B candidates after individual verification"
+      ],
+      "gate": "Remove dependency sharing only by creating NEW envs, not editing originals; profile one pair before larger batches; verify checkpoint provenance"
+    },
+    {
+      "id": "datasets-and-independent-runs",
+      "status": "planned",
+      "disk_reservation_bytes": 80000000000,
+      "candidates": [
+        "Gazebo reference/validation/test independent runs",
+        "COLD official source subset",
+        "7-Scenes or other indoor benchmark after license review"
+      ],
+      "gate": "Check official URL, license, archive expanded size; bounded subset first; retain split provenance"
+    },
+    {
+      "id": "alternative-representations",
+      "status": "open_not_excluded",
+      "disk_reservation_bytes": 40000000000,
+      "candidates": [
+        "occupancy/TSDF",
+        "pose/covisibility/topological graphs",
+        "NeRF/3DGS",
+        "active view planning"
+      ],
+      "gate": "Implement a small controlled comparison only when a measurable research question needs it; verify CUDA and RAM before compilation"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+test_classifies_out_of_map_and_missing_sync_separately (test_exp021_evaluation_coverage.EvaluationCoverageTests.test_classifies_out_of_map_and_missing_sync_separately) ... /home/arthur-u/uirs/research-lab/tests/test_exp021_evaluation_coverage.py:54: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpk2npla8h/out/evaluation/labeled_predictions.csv' mode='r' encoding='UTF-8'>
+  lines=list(csv.DictReader((base/"out/evaluation/labeled_predictions.csv").open()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_zero_accuracy_is_not_reported_for_no_evaluable_frames (test_exp021_evaluation_coverage.EvaluationCoverageTests.test_zero_accuracy_is_not_reported_for_no_evaluable_frames) ... ok
+test_bad_temperatures (test_exp021_gazebo_fusion.FusionTests.test_bad_temperatures) ... ok
+test_motion_changes_transition_prediction (test_exp021_gazebo_fusion.FusionTests.test_motion_changes_transition_prediction) ... ok
+test_no_graph_leak_and_unknown_start (test_exp021_gazebo_fusion.FusionTests.test_no_graph_leak_and_unknown_start) ... ok
+test_out_and_back_counts_as_motion (test_exp021_gazebo_fusion.FusionTests.test_out_and_back_counts_as_motion) ... ok
+test_uniform_start_and_posterior (test_exp021_gazebo_fusion.FusionTests.test_uniform_start_and_posterior) ... ok
+test_gt_border_ambiguity_and_missing (test_exp021_reference_selection.ReferenceSelectionTests.test_gt_border_ambiguity_and_missing) ... ok
+test_manifest_selects_independent_frames_nearest_to_nodes (test_exp021_reference_selection.ReferenceSelectionTests.test_manifest_selects_independent_frames_nearest_to_nodes) ... ok
+test_no_gt_leakage_in_ros_sensor_topic_contract (test_exp021_reference_selection.ReferenceSelectionTests.test_no_gt_leakage_in_ros_sensor_topic_contract) ... ok
+test_recording_manifest_contract (test_exp021_reference_selection.ReferenceSelectionTests.test_recording_manifest_contract) ... ok
+test_summary_with_real_file_provenance_and_null_scores (test_exp021_report.ReportTests.test_summary_with_real_file_provenance_and_null_scores) ... ok
+test_current_sdf_static_obstacles_are_found (test_exp021_visualization.GazeboMapReviewTests.test_current_sdf_static_obstacles_are_found) ... ok
+test_provisional_anchors_and_edges_do_not_cross_static_geometry (test_exp021_visualization.GazeboMapReviewTests.test_provisional_anchors_and_edges_do_not_cross_static_geometry) ... ok
+test_segment_collision_and_buffer (test_exp021_visualization.GazeboMapReviewTests.test_segment_collision_and_buffer) ... ok
+test_closest_time_rejects_bad_sync (test_exp021_visualization.GazeboVisualizationDataTests.test_closest_time_rejects_bad_sync) ... ok
+test_one_time_odom_alignment_does_not_correct_each_sample (test_exp021_visualization.GazeboVisualizationDataTests.test_one_time_odom_alignment_does_not_correct_each_sample) ... ok
+test_posterior_distribution_validation (test_exp021_visualization.GazeboVisualizationDataTests.test_posterior_distribution_validation) ... ok
+test_collect_survey_joins_exported_gt_without_zone_labels (test_exp022_survey_house.SurveyTests.test_collect_survey_joins_exported_gt_without_zone_labels) ... ok
+test_nearest_gt_tolerance (test_exp022_survey_house.SurveyTests.test_nearest_gt_tolerance) ... ok
+test_parse_world_points_are_not_fictional_obstacle_bounds (test_exp022_survey_house.SurveyTests.test_parse_world_points_are_not_fictional_obstacle_bounds) ... ok
+test_sample_evenly_with_endpoints (test_exp022_survey_house.SurveyTests.test_sample_evenly_with_endpoints) ... ok
+test_bgr_and_rgba (test_gazebo_bag_export.BagImageTests.test_bgr_and_rgba) ... ok
+test_mono_and_invalid (test_gazebo_bag_export.BagImageTests.test_mono_and_invalid) ... ok
+test_rgb_with_padding (test_gazebo_bag_export.BagImageTests.test_rgb_with_padding) ... ok
+test_camera_has_optical_frame_and_topics (test_gazebo_description.GazeboFilesTests.test_camera_has_optical_frame_and_topics) ... ok
+test_first_world_contains_landmarks (test_gazebo_description.GazeboFilesTests.test_first_world_contains_landmarks) ... ok
+test_launch_runs_sim_and_controller_and_sets_watchdog (test_gazebo_description.GazeboFilesTests.test_launch_runs_sim_and_controller_and_sets_watchdog) ... ok
+test_steering_pid_parameters_are_overridable (test_gazebo_description.GazeboFilesTests.test_steering_pid_parameters_are_overridable) ... ok
+test_xml_files_parse (test_gazebo_description.GazeboFilesTests.test_xml_files_parse) ... ok
+test_deleted_artifact_or_changed_input_invalidates_success (test_lab_queue.QueueTests.test_deleted_artifact_or_changed_input_invalidates_success) ... ok
+test_invalid_ids_and_duplicate_jobs_rejected (test_lab_queue.QueueTests.test_invalid_ids_and_duplicate_jobs_rejected) ... ok
+test_resume_skips_success_but_retries_failure_in_fresh_attempt (test_lab_queue.QueueTests.test_resume_skips_success_but_retries_failure_in_fresh_attempt) ... ok
+test_budget_counts_external_roots_beside_unreadable_system_storage (test_lab_runtime.LabRuntimeTests.test_budget_counts_external_roots_beside_unreadable_system_storage) ... ok
+test_checksum_does_not_trust_existing_filename (test_lab_runtime.LabRuntimeTests.test_checksum_does_not_trust_existing_filename) ... ok
+test_disk_budget_and_system_reserve (test_lab_runtime.LabRuntimeTests.test_disk_budget_and_system_reserve) ... ok
+test_job_retains_failure_timeout_and_stdout (test_lab_runtime.LabRuntimeTests.test_job_retains_failure_timeout_and_stdout) ... ok
+test_lock_refuses_concurrent_queue (test_lab_runtime.LabRuntimeTests.test_lock_refuses_concurrent_queue) ... ok
+test_running_job_rechecks_capacity (test_lab_runtime.LabRuntimeTests.test_running_job_rechecks_capacity) ... ok
+test_sigterm_cleans_child_before_releasing_lock (test_lab_runtime.LabRuntimeTests.test_sigterm_cleans_child_before_releasing_lock) ... ok
+test_cleanup_stops_only_children_with_this_run_marker (test_lab_simulation.SimulationGuardTests.test_cleanup_stops_only_children_with_this_run_marker) ... Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import time; time.sleep(60)
+                 ~~~~~~~~~~^^^^
+KeyboardInterrupt
+ok
+test_default_route_has_conservative_collision_clearance (test_lab_simulation.SimulationGuardTests.test_default_route_has_conservative_collision_clearance) ... ok
+test_duplicate_host_output_never_invokes_podman_or_cleanup (test_lab_simulation.SimulationGuardTests.test_duplicate_host_output_never_invokes_podman_or_cleanup) ... ok
+test_port_preflight_accepts_time_wait_but_rejects_live_listener (test_lab_simulation.SimulationGuardTests.test_port_preflight_accepts_time_wait_but_rejects_live_listener) ... ok
+test_simulator_guard_rejects_real_or_wrong_master (test_lab_simulation.SimulationGuardTests.test_simulator_guard_rejects_real_or_wrong_master) ... ok
+test_unverified_scene_pose_or_excess_speed_is_rejected (test_lab_simulation.SimulationGuardTests.test_unverified_scene_pose_or_excess_speed_is_rejected) ... ok
+test_aliases_deduplicate_and_resume_without_copying (test_lab_weights.WeightRegistryTests.test_aliases_deduplicate_and_resume_without_copying) ... ok
+test_askenavn_joint_signs_for_x_y_yaw (test_mecanum_model.MecanumModelTests.test_askenavn_joint_signs_for_x_y_yaw) ... ok
+test_config_maps_four_drive_wheels_not_steering (test_mecanum_model.MecanumModelTests.test_config_maps_four_drive_wheels_not_steering) ... ok
+test_drive_wheels_fixed_steering_and_roller_surrogate (test_mecanum_model.MecanumModelTests.test_drive_wheels_fixed_steering_and_roller_surrogate) ... ok
+test_dynamic_friction_adds_only_single_plugin (test_mecanum_model.MecanumModelTests.test_dynamic_friction_adds_only_single_plugin) ... ok
+test_explicit_passive_roller_model (test_mecanum_model.MecanumModelTests.test_explicit_passive_roller_model) ... ok
+test_fail_loudly_on_incompatible_upstream_model (test_mecanum_model.MecanumModelTests.test_fail_loudly_on_incompatible_upstream_model) ... ok
+test_mecanum_launch_uses_one_base_controller (test_mecanum_model.MecanumModelTests.test_mecanum_launch_uses_one_base_controller) ... ok
+test_can_add_new_representation_without_schema_change (test_place_memory.PlaceMemoryTests.test_can_add_new_representation_without_schema_change) ... ok
+test_duplicate_stream_name_is_rejected (test_place_memory.PlaceMemoryTests.test_duplicate_stream_name_is_rejected) ... ok
+test_missing_actual_material_requires_check_files (test_place_memory.PlaceMemoryTests.test_missing_actual_material_requires_check_files) ... ok
+test_mixed_materials_without_loading_images (test_place_memory.PlaceMemoryTests.test_mixed_materials_without_loading_images) ... ok
+test_truth_cannot_masquerade_as_sensor_input (test_place_memory.PlaceMemoryTests.test_truth_cannot_masquerade_as_sensor_input) ... ok
+test_unknown_place_escaping_path_and_unknown_source_are_rejected (test_place_memory.PlaceMemoryTests.test_unknown_place_escaping_path_and_unknown_source_are_rejected) ... ok
+test_workflow_reports_separate_odometry_and_truth (test_place_memory.PlaceMemoryTests.test_workflow_reports_separate_odometry_and_truth) ... ok
+test_existing_room_defaults_unchanged_and_spawn_is_configurable (test_small_house_integration.SmallHouseIntegrationTests.test_existing_room_defaults_unchanged_and_spawn_is_configurable) ... ok
+test_house_launch_reuses_camera_and_mecanum_controller (test_small_house_integration.SmallHouseIntegrationTests.test_house_launch_reuses_camera_and_mecanum_controller) ... ok
+test_model_asset_preflight_with_synthetic_local_fixtures (test_small_house_integration.SmallHouseIntegrationTests.test_model_asset_preflight_with_synthetic_local_fixtures) ... ok
+test_shell_tools_syntax_and_pin_match (test_small_house_integration.SmallHouseIntegrationTests.test_shell_tools_syntax_and_pin_match) ... ok
+test_demo_route_and_cost (test_topology.TopologyTests.test_demo_route_and_cost) ... ok
+test_invalid_map_schema (test_topology.TopologyTests.test_invalid_map_schema) ... ok
+test_invalid_nodes_or_edges (test_topology.TopologyTests.test_invalid_nodes_or_edges) ... ok
+test_known_start_is_not_camera_localization (test_topology.TopologyTests.test_known_start_is_not_camera_localization) ... ok
+test_one_way_and_disconnected (test_topology.TopologyTests.test_one_way_and_disconnected) ... ok
+test_prefers_shorter_weighted_path (test_topology.TopologyTests.test_prefers_shorter_weighted_path) ... ok
+test_reference_metadata_without_images (test_topology.TopologyTests.test_reference_metadata_without_images) ... ok
+test_reference_validation_and_yaw (test_topology.TopologyTests.test_reference_validation_and_yaw) ... ok
+
+----------------------------------------------------------------------
+Ran 73 tests in 6.305s
+
+OK

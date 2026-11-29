@@ -52,8 +52,8 @@ def main():
         parser.error("run-id must be a safe single directory name")
     if not 5 <= args.seconds <= 300:
         parser.error("seconds must be 5..300 simulated seconds")
-    if not shutil.which("rosbag") or not shutil.which("rosrun"):
-        raise RuntimeError("rosbag/rosrun must be installed inside the ROS Noetic container")
+    if not shutil.which("rosbag"):
+        raise RuntimeError("rosbag must be installed inside the ROS Noetic container")
 
     rospy.init_node("uirs_session_recorder", anonymous=True)
     if not rospy.get_param("/use_sim_time", False):
@@ -88,7 +88,9 @@ def main():
 
     success = False
     try:
-        start(["rosrun", "uirs_youbot_sim", "publish_ground_truth.py",
+        # Resolve beside this recorder: ROS overlays may contain several copies
+        # of the package, making rosrun prompt interactively and never publish GT.
+        start([sys.executable, str(Path(__file__).resolve().with_name("publish_ground_truth.py")),
                "--hz", "10"], "ground_truth_publisher.log")
         rospy.wait_for_message(GT_TOPIC, PoseStamped, timeout=15)
         start(["rosbag", "record", "-O", str(sensor_file), *SENSOR_TOPICS],

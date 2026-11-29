@@ -1,0 +1,16 @@
+{
+  "scene": "first_room",
+  "spawn": [0, 0, 0.15, 0],
+  "ros_port": 11371,
+  "gazebo_port": 11372,
+  "clearance_m": 0.75,
+  "max_displacement_m": 0.7,
+  "record_seconds": 12,
+  "wall_timeout_s": 300,
+  "segments": [
+    {"vx": 0.08, "vy": 0, "wz": 0, "seconds": 2},
+    {"vx": 0, "vy": 0, "wz": 0, "seconds": 1},
+    {"vx": -0.08, "vy": 0, "wz": 0, "seconds": 2},
+    {"vx": 0, "vy": 0, "wz": 0.15, "seconds": 1.5}
+  ]
+}

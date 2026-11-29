@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "id": "first-room-capture",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--execute",
+        "--output",
+        "{attempt}/capture",
+        "--run-id",
+        "first_room_smoke"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/configs/lab/first-room-smoke.json",
+        "{repo}/robot/ros1/uirs_youbot_sim",
+        "{repo}/scripts/exp021_review_map.py"
+      ],
+      "timeout_s": 700,
+      "reserve_bytes": 2000000000
+    }
+  ]
+}

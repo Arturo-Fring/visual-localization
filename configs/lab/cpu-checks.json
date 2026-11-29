@@ -1,0 +1,10 @@
+{
+  "jobs": [{
+    "id": "cpu-geometry-smoke",
+    "argv": ["{lab}/envs/cpu-geometry/bin/python", "{repo}/scripts/lab_smoke.py", "--output", "{attempt}/artifacts"],
+    "inputs": ["{repo}/scripts/lab_smoke.py", "{repo}/configs/lab/cpu-geometry.lock"],
+    "timeout_s": 120,
+    "reserve_bytes": 1000000000,
+    "env": {"XDG_CONFIG_HOME":"{lab}/config"}
+  }]
+}

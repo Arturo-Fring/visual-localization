@@ -27,7 +27,8 @@ class ReferenceSelectionTests(unittest.TestCase):
             graph = ROOT / "examples/gazebo_room_v1/map.json"
             frames = []
             truth = []
-            positions = [(0.,0.),(1.4,0.),(1.3,-1.1)]
+            # pretest-2026-11-17 moved this zone away from the table collision.
+            positions = [(0.,0.),(1.4,0.),(0.9,-1.3)]
             for index,(x,y) in enumerate(positions):
                 stamp = index + 1
                 name = "frame_%06d.png" % index
@@ -66,6 +67,8 @@ class ReferenceSelectionTests(unittest.TestCase):
 
     def test_gt_border_ambiguity_and_missing(self):
         graph=TopologicalMap.from_file(ROOT/"examples/gazebo_room_v1/map.json")
+        self.assertIsNone(prepare.label_pose(1.3, -1.1, graph))
+        self.assertEqual(prepare.label_pose(0.9, -1.3, graph), "table_approach")
         self.assertIsNone(prepare.label_pose(99,99,graph))
         self.assertIsNone(prepare.closest_gt([],1.0))
         self.assertIsNone(prepare.closest_gt([{"stamp":"1"}],2.0))
