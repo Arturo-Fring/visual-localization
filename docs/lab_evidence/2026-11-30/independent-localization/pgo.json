@@ -1,0 +1,160 @@
+{
+  "results": [
+    {
+      "method": "sift-forest",
+      "components": 1,
+      "edges": 9,
+      "evaluated": 5,
+      "median_position_m": 0.10888334288255212,
+      "median_rotation_deg": 0.6768655461487231,
+      "errors": [
+        {
+          "id": "reference_0016",
+          "rotation_error_deg": 0.15631212523909835,
+          "translation_error_m": 0.030327112897192268
+        },
+        {
+          "id": "reference_0032",
+          "rotation_error_deg": 0.6768655461487231,
+          "translation_error_m": 0.09963648466250924
+        },
+        {
+          "id": "reference_0048",
+          "rotation_error_deg": 0.6173722452569489,
+          "translation_error_m": 0.10888334288255212
+        },
+        {
+          "id": "reference_0064",
+          "rotation_error_deg": 0.9511323072195847,
+          "translation_error_m": 0.15684361015857434
+        },
+        {
+          "id": "reference_0080",
+          "rotation_error_deg": 0.8405493949138422,
+          "translation_error_m": 0.13255066141913163
+        }
+      ],
+      "converged": null,
+      "initial_residual": null,
+      "final_residual": null
+    },
+    {
+      "method": "sift-pgo",
+      "components": 1,
+      "edges": 9,
+      "evaluated": 5,
+      "median_position_m": 0.056813325799733444,
+      "median_rotation_deg": 0.9472188364375398,
+      "errors": [
+        {
+          "id": "reference_0016",
+          "rotation_error_deg": 0.5926797731131879,
+          "translation_error_m": 0.08535104904464914
+        },
+        {
+          "id": "reference_0032",
+          "rotation_error_deg": 0.9472188364375398,
+          "translation_error_m": 0.05026221183058302
+        },
+        {
+          "id": "reference_0048",
+          "rotation_error_deg": 0.8348998624386618,
+          "translation_error_m": 0.03942997841254694
+        },
+        {
+          "id": "reference_0064",
+          "rotation_error_deg": 1.1617116340892844,
+          "translation_error_m": 0.056813325799733444
+        },
+        {
+          "id": "reference_0080",
+          "rotation_error_deg": 1.0371595251915577,
+          "translation_error_m": 0.10156809334405363
+        }
+      ],
+      "converged": true,
+      "initial_residual": 11.189311702422494,
+      "final_residual": 2.544834769494849
+    },
+    {
+      "method": "superpoint-lightglue-forest",
+      "components": 1,
+      "edges": 15,
+      "evaluated": 5,
+      "median_position_m": 0.07337441856305998,
+      "median_rotation_deg": 0.7736661987292276,
+      "errors": [
+        {
+          "id": "reference_0016",
+          "rotation_error_deg": 0.2719471940102529,
+          "translation_error_m": 0.02255366525353904
+        },
+        {
+          "id": "reference_0032",
+          "rotation_error_deg": 0.39998230916165967,
+          "translation_error_m": 0.07337441856305998
+        },
+        {
+          "id": "reference_0048",
+          "rotation_error_deg": 1.3462594731404507,
+          "translation_error_m": 0.1495689772497415
+        },
+        {
+          "id": "reference_0064",
+          "rotation_error_deg": 1.648158950213861,
+          "translation_error_m": 0.1770769860486937
+        },
+        {
+          "id": "reference_0080",
+          "rotation_error_deg": 0.7736661987292276,
+          "translation_error_m": 0.06246100392843739
+        }
+      ],
+      "converged": null,
+      "initial_residual": null,
+      "final_residual": null
+    },
+    {
+      "method": "superpoint-lightglue-pgo",
+      "components": 1,
+      "edges": 15,
+      "evaluated": 5,
+      "median_position_m": 0.079301239994823,
+      "median_rotation_deg": 0.8485815177337354,
+      "errors": [
+        {
+          "id": "reference_0016",
+          "rotation_error_deg": 0.4829854673288066,
+          "translation_error_m": 0.16270685988097147
+        },
+        {
+          "id": "reference_0032",
+          "rotation_error_deg": 0.26361407881858523,
+          "translation_error_m": 0.10168700336290928
+        },
+        {
+          "id": "reference_0048",
+          "rotation_error_deg": 1.904165421893768,
+          "translation_error_m": 0.079301239994823
+        },
+        {
+          "id": "reference_0064",
+          "rotation_error_deg": 1.7823835636730638,
+          "translation_error_m": 0.04561087636238126
+        },
+        {
+          "id": "reference_0080",
+          "rotation_error_deg": 0.8485815177337354,
+          "translation_error_m": 0.018747883135958918
+        }
+      ],
+      "converged": true,
+      "initial_residual": 43.43570578926178,
+      "final_residual": 8.48320146439047
+    }
+  ],
+  "estimates_sha256": "b055dd2ae04f3bee84dbf3a1c52e540208e80ef04356dd70e0b2481c2ab2e979",
+  "sensor_mode": "RGB-D",
+  "edge_minimum_inliers": 12,
+  "protocol": "one evaluation anchor per connected component; roots excluded; same edges for forest and PGO"
+}

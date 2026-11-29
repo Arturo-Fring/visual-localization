@@ -1,0 +1,50 @@
+{
+  "tool": "XFeat",
+  "status": "smoke_passed",
+  "device": "cpu",
+  "seconds": 0.15796627800227725,
+  "images": [
+    {
+      "id": "query_0000",
+      "keypoints": 512,
+      "descriptor_dimension": 64
+    },
+    {
+      "id": "query_0001",
+      "keypoints": 512,
+      "descriptor_dimension": 64
+    },
+    {
+      "id": "query_0002",
+      "keypoints": 512,
+      "descriptor_dimension": 64
+    },
+    {
+      "id": "query_0003",
+      "keypoints": 512,
+      "descriptor_dimension": 64
+    },
+    {
+      "id": "query_0004",
+      "keypoints": 512,
+      "descriptor_dimension": 64
+    },
+    {
+      "id": "query_0005",
+      "keypoints": 512,
+      "descriptor_dimension": 64
+    }
+  ],
+  "assets": {
+    "source": "https://github.com/verlab/accelerated_features",
+    "commit": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "weight": "/home/arthur-u/uirs/research-lab/.lab/weights/0f5187fd7bedd26c7fe6acc9685444493a165a35ecc087b33c2db3627f3ea10b.pt",
+    "sha256": "0f5187fd7bedd26c7fe6acc9685444493a165a35ecc087b33c2db3627f3ea10b",
+    "bytes": 6247949,
+    "status": "downloaded",
+    "environment": ".lab/envs/local-matching"
+  },
+  "scope": "feature extraction, not localization benchmark"
+}

@@ -1,0 +1,12 @@
+test_area_boundaries_and_unknown (test_lab_localization.LocalizationTests.test_area_boundaries_and_unknown) ... ok
+test_exact_budget_even_when_graph_saturates (test_lab_localization.LocalizationTests.test_exact_budget_even_when_graph_saturates) ... ok
+test_graph_threshold_and_no_self_edges (test_lab_localization.LocalizationTests.test_graph_threshold_and_no_self_edges) ... ok
+test_physical_evidence_must_exist_and_match_hash (test_lab_localization.LocalizationTests.test_physical_evidence_must_exist_and_match_hash) ... ok
+test_ranking_zero_reject_and_max_node_aggregation (test_lab_localization.LocalizationTests.test_ranking_zero_reject_and_max_node_aggregation) ... ok
+test_unverified_visual_edge_cannot_be_physical (test_lab_localization.LocalizationTests.test_unverified_visual_edge_cannot_be_physical) ... ok
+test_zero_evidence_places_are_not_recall_candidates (test_lab_localization.LocalizationTests.test_zero_evidence_places_are_not_recall_candidates) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.018s
+
+OK

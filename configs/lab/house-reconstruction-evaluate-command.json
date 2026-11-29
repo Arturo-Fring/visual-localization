@@ -1,0 +1,14 @@
+[
+  ".lab/envs/cpu-geometry/bin/python",
+  "scripts/lab_evaluate_reconstruction.py",
+  "--rgb",
+  ".lab/datasets/house-v2/geometry-rgb.json",
+  "--capture",
+  "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+  "--output",
+  ".lab/results/house-reconstruction-v2-corrected",
+  "--estimates",
+  ".lab/results/house-colmap-reexport-v2/estimates-no-GT.json",
+  "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-mapanything-v2/attempt-1795971365039076146/artifacts/estimates-no-GT.json",
+  "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-mast3r-v2/attempt-1795971404940924794/artifacts/estimates-no-GT.json"
+]

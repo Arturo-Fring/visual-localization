@@ -1,0 +1,77 @@
+{
+  "method": "pycolmap",
+  "poses": {
+    "reference_0064": {
+      "T_map_camera": [
+        [
+          0.9977863357741578,
+          0.0175669437025044,
+          0.0641391505348541,
+          -1.7694027101483847
+        ],
+        [
+          -0.019855029967333158,
+          0.999182598417446,
+          0.03521239561229939,
+          -0.8142491085698762
+        ],
+        [
+          -0.06346814892035166,
+          -0.03640793194777505,
+          0.9973195358378929,
+          4.605020351585074
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "component": "0"
+    },
+    "reference_0048": {
+      "T_map_camera": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.7694027101483856
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.8142491085698769
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -4.605020351585073
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "component": "0"
+    }
+  },
+  "models": [
+    {
+      "component": 0,
+      "registered": 2,
+      "points3D": 33,
+      "mean_reprojection_error": 0.4367426380035337
+    }
+  ],
+  "version": "3.13.0",
+  "calibration": "known K; RGB only",
+  "optimization": "incremental mapping with local/global bundle adjustment; fixed intrinsics",
+  "seconds": 0.7592301309996401,
+  "reexport_from": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pycolmap-v2/attempt-1795971359990212474/artifacts",
+  "original_estimates_sha256": "4e8f25568752529b1d360df623514d7a185450248d40c153eb3358608e8accbc"
+}

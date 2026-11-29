@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "id": "house-sift-reference-v2",
+      "argv": [
+        "{lab}/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_rgb_scores.py",
+        "--reference",
+        "{lab}/datasets/house-v2/reference-rgb.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_rgb_scores.py",
+        "{repo}/scripts/lab_match_views.py",
+        "{lab}/datasets/house-v2/reference-rgb.json"
+      ],
+      "timeout_s": 300,
+      "reserve_bytes": 1000000000
+    },
+    {
+      "id": "house-sift-validation-v2",
+      "argv": [
+        "{lab}/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_rgb_scores.py",
+        "--reference",
+        "{lab}/datasets/house-v2/reference-rgb.json",
+        "--output",
+        "{attempt}/artifacts",
+        "--queries",
+        "{lab}/datasets/house-v2/validation-rgb.json"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_rgb_scores.py",
+        "{repo}/scripts/lab_match_views.py",
+        "{lab}/datasets/house-v2/reference-rgb.json",
+        "{lab}/datasets/house-v2/validation-rgb.json"
+      ],
+      "timeout_s": 300,
+      "reserve_bytes": 1000000000
+    },
+    {
+      "id": "house-sift-query-v2",
+      "argv": [
+        "{lab}/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_rgb_scores.py",
+        "--reference",
+        "{lab}/datasets/house-v2/reference-rgb.json",
+        "--output",
+        "{attempt}/artifacts",
+        "--queries",
+        "{lab}/datasets/house-v2/query-rgb.json"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_rgb_scores.py",
+        "{repo}/scripts/lab_match_views.py",
+        "{lab}/datasets/house-v2/reference-rgb.json",
+        "{lab}/datasets/house-v2/query-rgb.json"
+      ],
+      "timeout_s": 300,
+      "reserve_bytes": 1000000000
+    }
+  ]
+}

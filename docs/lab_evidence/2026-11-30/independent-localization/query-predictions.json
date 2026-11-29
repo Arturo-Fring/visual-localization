@@ -1,0 +1,7727 @@
+{
+  "query_ids": [
+    "query_0000",
+    "query_0001",
+    "query_0002",
+    "query_0003",
+    "query_0004",
+    "query_0005",
+    "query_0006",
+    "query_0007",
+    "query_0008",
+    "query_0009",
+    "query_0010",
+    "query_0011",
+    "query_0012",
+    "query_0013",
+    "query_0014",
+    "query_0015",
+    "query_0016",
+    "query_0017",
+    "query_0018",
+    "query_0019",
+    "query_0020",
+    "query_0021",
+    "query_0022",
+    "query_0023",
+    "query_0024",
+    "query_0025",
+    "query_0026",
+    "query_0027",
+    "query_0028",
+    "query_0029",
+    "query_0030",
+    "query_0031",
+    "query_0032",
+    "query_0033",
+    "query_0034",
+    "query_0035",
+    "query_0036",
+    "query_0037",
+    "query_0038",
+    "query_0039",
+    "query_0040",
+    "query_0041",
+    "query_0042",
+    "query_0043",
+    "query_0044",
+    "query_0045",
+    "query_0046",
+    "query_0047"
+  ],
+  "predictions": [
+    [
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 26.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 80.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 42.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell6"
+        ],
+        "score": 36.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 45.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell6"
+        ],
+        "score": 47.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell6",
+          "cell2"
+        ],
+        "score": 35.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 28.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 42.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 56.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell5",
+          "cell1"
+        ],
+        "score": 67.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 48.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 49.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 26.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 34.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 38.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell2",
+          "cell1"
+        ],
+        "score": 58.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 58.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 40.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 23.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 50.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 49.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 61.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 33.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 26.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell1"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 32.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 60.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell5",
+          "cell3",
+          "cell1"
+        ],
+        "score": 62.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1"
+        ],
+        "score": 27.0,
+        "prediction": "cell6",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 28.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6"
+        ],
+        "score": 7.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell2"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell3"
+        ],
+        "score": 53.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell4",
+          "cell5"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3"
+        ],
+        "score": 7.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell6"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 19.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell6"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5"
+        ],
+        "score": 26.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell4"
+        ],
+        "score": 25.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 35.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell2"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell2"
+        ],
+        "score": 33.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell2"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell4"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 20.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell4"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 31.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 38.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell1"
+        ],
+        "score": 25.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5"
+        ],
+        "score": 34.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell4"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell5"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 35.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 49.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell1"
+        ],
+        "score": 35.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell4",
+          "cell1"
+        ],
+        "score": 45.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell4"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell2"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell3"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1"
+        ],
+        "score": 50.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell5"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell3"
+        ],
+        "score": 20.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1"
+        ],
+        "score": 20.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 64.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 39.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell3"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 44.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 18.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 25.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 31.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 31.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell2"
+        ],
+        "score": 17.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell2"
+        ],
+        "score": 15.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 19.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 17.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 40.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell2"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 33.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell5",
+          "cell1",
+          "cell3"
+        ],
+        "score": 33.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 20.0,
+        "prediction": "unknown",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell4"
+        ],
+        "score": 26.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 18.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell4"
+        ],
+        "score": 35.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell3"
+        ],
+        "score": 32.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell6",
+          "cell2"
+        ],
+        "score": 43.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell5"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell5"
+        ],
+        "score": 29.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 30.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 31.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell3",
+          "cell5"
+        ],
+        "score": 23.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 20.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 28.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell4",
+          "cell2"
+        ],
+        "score": 33.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 16.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 20.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell4",
+          "cell3"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4"
+        ],
+        "score": 19.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell2"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell2"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2"
+        ],
+        "score": 20.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell4",
+          "cell5"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 18.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell2",
+          "cell3"
+        ],
+        "score": 34.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1"
+        ],
+        "score": 15.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell6",
+          "cell1"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 50.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell6"
+        ],
+        "score": 18.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell1"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell4",
+          "cell3",
+          "cell5"
+        ],
+        "score": 22.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell3"
+        ],
+        "score": 41.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell1",
+          "cell4"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 37.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6"
+        ],
+        "score": 27.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 19.0,
+        "prediction": "cell5",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 26.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5"
+        ],
+        "score": 46.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6"
+        ],
+        "score": 7.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell5"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell2"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell1"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 37.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell2"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell4"
+        ],
+        "score": 42.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell4"
+        ],
+        "score": 26.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell5"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell2"
+        ],
+        "score": 28.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell1",
+          "cell4"
+        ],
+        "score": 33.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell1"
+        ],
+        "score": 26.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3"
+        ],
+        "score": 30.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell2"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 22.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 27.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 18.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 48.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell6",
+          "cell1"
+        ],
+        "score": 32.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell5"
+        ],
+        "score": 45.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 22.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 16.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell3"
+        ],
+        "score": 41.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell4"
+        ],
+        "score": 17.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell3"
+        ],
+        "score": 50.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell2"
+        ],
+        "score": 20.0,
+        "prediction": "cell6",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 46.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 8.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4"
+        ],
+        "score": 53.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell6"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 15.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell4",
+          "cell2",
+          "cell3"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 45.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 40.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell6"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 35.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell6"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 35.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 32.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell4",
+          "cell3"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell2"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 46.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2"
+        ],
+        "score": 61.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell6"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell4",
+          "cell1"
+        ],
+        "score": 17.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell5",
+          "cell1",
+          "cell3"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell6",
+          "cell3"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2"
+        ],
+        "score": 50.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell2"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell3"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 28.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2"
+        ],
+        "score": 26.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 33.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 44.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell5",
+          "cell1",
+          "cell3"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 25.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 31.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 31.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 15.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 19.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 17.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 40.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 23.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 33.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 33.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 20.0,
+        "prediction": "unknown",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 28.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell2"
+        ],
+        "score": 19.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 64.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 21.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell3"
+        ],
+        "score": 56.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell6",
+          "cell5"
+        ],
+        "score": 53.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell4",
+          "cell1",
+          "cell6",
+          "cell5",
+          "cell3"
+        ],
+        "score": 29.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 30.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell6"
+        ],
+        "score": 26.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell6"
+        ],
+        "score": 31.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 23.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 20.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell2"
+        ],
+        "score": 28.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell6"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 33.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 20.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5",
+          "cell3"
+        ],
+        "score": 30.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell3"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell2"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5"
+        ],
+        "score": 20.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 23.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell3"
+        ],
+        "score": 34.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell3"
+        ],
+        "score": 23.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 50.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell2",
+          "cell6"
+        ],
+        "score": 18.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell2",
+          "cell4",
+          "cell1",
+          "cell3"
+        ],
+        "score": 22.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 41.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell4",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell3"
+        ],
+        "score": 37.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 27.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 19.0,
+        "prediction": "cell5",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 26.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 26.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5"
+        ],
+        "score": 46.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6"
+        ],
+        "score": 7.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell4",
+          "cell5"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell1"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell5"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 43.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell2"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell4"
+        ],
+        "score": 42.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 19.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 20.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell4"
+        ],
+        "score": 26.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 28.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell1",
+          "cell4"
+        ],
+        "score": 33.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell1"
+        ],
+        "score": 26.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 30.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 22.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 27.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6"
+        ],
+        "score": 18.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell1"
+        ],
+        "score": 48.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 32.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 45.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 22.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 16.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 41.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell4"
+        ],
+        "score": 17.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 50.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell2"
+        ],
+        "score": 20.0,
+        "prediction": "cell6",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell6",
+          "cell5"
+        ],
+        "score": 18.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 46.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 32.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 53.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 14.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell6"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell6"
+        ],
+        "score": 36.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 50.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 45.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell6"
+        ],
+        "score": 47.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell6"
+        ],
+        "score": 31.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 28.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell5",
+          "cell1",
+          "cell6"
+        ],
+        "score": 56.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 45.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 47.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 49.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 18.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 31.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 38.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell2",
+          "cell1"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell6",
+          "cell5",
+          "cell2",
+          "cell1"
+        ],
+        "score": 36.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 40.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 16.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 23.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 50.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 35.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 61.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 33.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 26.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell1"
+        ],
+        "score": 17.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 60.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 33.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 50.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1"
+        ],
+        "score": 27.0,
+        "prediction": "cell6",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 10.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 26.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell5"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 45.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 47.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 35.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 28.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 56.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 45.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 47.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 40.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 15.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 16.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 21.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 31.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 26.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 40.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 9.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 12.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 17.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 32.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 17.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 33.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5"
+        ],
+        "score": 13.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 33.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell1"
+        ],
+        "score": 11.0,
+        "prediction": "unknown",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1"
+        ],
+        "score": 20.0,
+        "prediction": "unknown",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 29.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell4"
+        ],
+        "score": 10.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 26.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 80.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 21.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 42.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell1",
+          "cell5"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 80.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 45.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell4",
+          "cell5"
+        ],
+        "score": 42.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 25.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell2",
+          "cell5",
+          "cell6"
+        ],
+        "score": 31.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 27.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 41.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 31.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 33.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 20.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell5"
+        ],
+        "score": 30.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell5"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 39.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell6",
+          "cell4"
+        ],
+        "score": 22.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell5"
+        ],
+        "score": 20.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 16.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 23.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell1"
+        ],
+        "score": 23.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 50.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 18.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell4"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell5"
+        ],
+        "score": 25.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 22.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell5"
+        ],
+        "score": 41.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell2",
+          "cell6",
+          "cell4"
+        ],
+        "score": 13.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6"
+        ],
+        "score": 27.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell6",
+          "cell1"
+        ],
+        "score": 19.0,
+        "prediction": "cell5",
+        "tied": false
+      }
+    ],
+    [
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell6",
+          "cell4"
+        ],
+        "score": 28.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 10.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 26.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 36.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 80.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell5",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell2",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell5"
+        ],
+        "score": 88.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell4",
+          "cell5"
+        ],
+        "score": 60.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 51.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell1",
+          "cell6"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6"
+        ],
+        "score": 21.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell6"
+        ],
+        "score": 37.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell5",
+          "cell1",
+          "cell4",
+          "cell6"
+        ],
+        "score": 29.0,
+        "prediction": "unknown",
+        "tied": true
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1"
+        ],
+        "score": 24.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell6",
+          "cell5"
+        ],
+        "score": 43.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell1",
+          "cell3",
+          "cell6",
+          "cell4",
+          "cell5",
+          "cell2"
+        ],
+        "score": 26.0,
+        "prediction": "cell1",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell2",
+          "cell5",
+          "cell1",
+          "cell6",
+          "cell4"
+        ],
+        "score": 42.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell5",
+          "cell6",
+          "cell2"
+        ],
+        "score": 35.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell4",
+          "cell5",
+          "cell6"
+        ],
+        "score": 23.0,
+        "prediction": "cell2",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 33.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell6"
+        ],
+        "score": 41.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 28.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell3",
+          "cell1",
+          "cell4",
+          "cell5",
+          "cell6",
+          "cell2"
+        ],
+        "score": 34.0,
+        "prediction": "cell3",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell6",
+          "cell1",
+          "cell4"
+        ],
+        "score": 36.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell3",
+          "cell5",
+          "cell6",
+          "cell2",
+          "cell1"
+        ],
+        "score": 21.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 26.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3",
+          "cell6"
+        ],
+        "score": 31.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 38.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell5"
+        ],
+        "score": 54.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell5",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 43.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell2"
+        ],
+        "score": 36.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell3",
+          "cell6",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 31.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell4",
+          "cell1",
+          "cell2"
+        ],
+        "score": 21.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell6",
+          "cell3",
+          "cell1",
+          "cell2"
+        ],
+        "score": 23.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6"
+        ],
+        "score": 48.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell2",
+          "cell3",
+          "cell1",
+          "cell6"
+        ],
+        "score": 32.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell4",
+          "cell6",
+          "cell2",
+          "cell1",
+          "cell5",
+          "cell3"
+        ],
+        "score": 53.0,
+        "prediction": "cell4",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell4",
+          "cell2",
+          "cell1",
+          "cell3"
+        ],
+        "score": 57.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell6",
+          "cell3",
+          "cell2",
+          "cell4",
+          "cell1"
+        ],
+        "score": 22.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell1",
+          "cell2",
+          "cell4"
+        ],
+        "score": 19.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 23.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell4"
+        ],
+        "score": 21.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell3",
+          "cell2",
+          "cell1",
+          "cell6"
+        ],
+        "score": 41.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell3",
+          "cell2",
+          "cell6"
+        ],
+        "score": 17.0,
+        "prediction": "cell5",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell5",
+          "cell3"
+        ],
+        "score": 50.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell2",
+          "cell3"
+        ],
+        "score": 52.0,
+        "prediction": "cell6",
+        "tied": false
+      },
+      {
+        "ranking": [
+          "cell6",
+          "cell3",
+          "cell5",
+          "cell4",
+          "cell1",
+          "cell2"
+        ],
+        "score": 20.0,
+        "prediction": "cell6",
+        "tied": false
+      }
+    ]
+  ]
+}

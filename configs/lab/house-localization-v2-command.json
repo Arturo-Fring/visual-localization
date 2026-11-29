@@ -1,0 +1,18 @@
+[
+  ".lab/envs/cpu-geometry/bin/python",
+  "scripts/lab_localization_sweep.py",
+  "--output",
+  ".lab/results/house-localization-v2-reviewed",
+  "--reference-scores",
+  "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-reference-v2/attempt-1795971178335331595/artifacts/scores.npz",
+  "--reference-labels",
+  ".lab/datasets/house-v2/reference-labels.json",
+  "--validation-scores",
+  "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-validation-v2/attempt-1795971228983243945/artifacts/scores.npz",
+  "--validation-labels",
+  ".lab/datasets/house-v2/validation-labels.json",
+  "--query-scores",
+  "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-query-v2/attempt-1795971253347397198/artifacts/scores.npz",
+  "--query-labels",
+  ".lab/datasets/house-v2/query-labels.json"
+]

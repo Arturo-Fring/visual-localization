@@ -1,0 +1,64 @@
+{
+  "focused_tests": 15,
+  "results": [
+    {
+      "command": [
+        ".lab/envs/cpu-geometry/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_lab_localization.py",
+        "-v"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        ".lab/envs/cpu-geometry/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_pose_optimization.py",
+        "-v"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        ".lab/envs/cpu-geometry/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_reconstruction_names.py",
+        "-v"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        ".lab/envs/cpu-geometry/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_rgbd_geometry.py",
+        "-v"
+      ],
+      "returncode": 0
+    }
+  ],
+  "pip_check": "No broken requirements found.\n",
+  "independent_review": "Recall@3 zero-evidence bug fixed with regression test; CPU device forced for XFeat",
+  "historical_tests_repeated": false
+}

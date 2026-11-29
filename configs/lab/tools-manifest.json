@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "selection": "Installation order is not final architecture selection; all A-P candidates remain open",
   "policy": {
     "budget_bytes": 400000000000,
@@ -188,6 +188,19 @@
       "environment": "existing ros1-nvidia",
       "version": "current project source manifest",
       "note": "20 reference candidates +20 controlled offset queries; not a physical traversal or validated house-wide coverage"
+    },
+    {
+      "id": "xfeat",
+      "version": "e92685f57f8318b18725c5c8c0bd28c7fe188d9a",
+      "status": "smoke_passed",
+      "environment": ".lab/envs/local-matching",
+      "source": "https://github.com/verlab/accelerated_features",
+      "code_license": "Apache-2.0",
+      "weights_license": "Apache-2.0 upstream repository LICENSE; no separate weight license found",
+      "license_evidence": ".lab/sources/XFeat/LICENSE",
+      "role": "Independent lightweight local feature candidate",
+      "checks": "configs/lab/house-xfeat-v2.json",
+      "limitations": "CPU extraction on 6 query images; localization comparison pending"
     }
   ],
   "waves": [
@@ -220,7 +233,7 @@
     },
     {
       "id": "learned-geometry",
-      "status": "existing_sources_weights_audited_inference_pending",
+      "status": "mapanything_and_mast3r_six_view_rgb_run_passed",
       "disk_reservation_bytes": 30000000000,
       "candidates": [
         "MapAnything",
@@ -232,7 +245,7 @@
     },
     {
       "id": "datasets-and-independent-runs",
-      "status": "planned",
+      "status": "gazebo_three_controlled_runs_192_views_passed_other_datasets_open",
       "disk_reservation_bytes": 80000000000,
       "candidates": [
         "Gazebo reference/validation/test independent runs",

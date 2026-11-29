@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "id": "house-geometry-matches-v2",
+      "argv": [
+        "{lab}/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_match_views.py",
+        "--capture",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+        "--pairs",
+        "{repo}/configs/scenarios/house-geometry-pairs-v2.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_match_views.py",
+        "{repo}/configs/scenarios/house-geometry-pairs-v2.json",
+        "{lab}/lightglue-assets.json",
+        "{lab}/datasets/house-v2/geometry-rgb.json"
+      ],
+      "timeout_s": 120,
+      "reserve_bytes": 500000000
+    }
+  ]
+}

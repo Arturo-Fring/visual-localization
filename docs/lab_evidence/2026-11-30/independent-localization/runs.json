@@ -1,0 +1,1018 @@
+[
+  {
+    "argv": [
+      "/home/arthur-u/workbench/model-lab/map-anything/.venv/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_geometry_models.py",
+      "--method",
+      "mapanything",
+      "--rgb",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/geometry-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-mapanything-v2/attempt-1795971365039076146/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971365.0398037,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "TMPDIR": "/home/arthur-u/uirs/research-lab/.lab/tmp"
+    },
+    "capacity_latest": {
+      "used_bytes": 26162941952,
+      "charged_budget_bytes": 101725093888,
+      "system_used_bytes": 75562151936,
+      "target_free_bytes": 857302249472,
+      "system_free_bytes": 857302249472,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26167730176,
+      "charged_budget_bytes": 101734612992,
+      "system_used_bytes": 75566882816,
+      "target_free_bytes": 857297518592,
+      "system_free_bytes": 857297518592,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 38.70325151399811,
+    "finished_unix_s": 1795971403.7433197,
+    "peak_sampled_group_rss_bytes": 4515397632,
+    "peak_sampled_device_vram_mib": 2750,
+    "gpu_sampling_available": true,
+    "id": "house-geometry-mapanything-v2",
+    "signature": "4d94ca72c535d397a0941da815e6ad75957548ce146c9590e826f5e6407d0369",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-mapanything-v2/attempt-1795971365039076146"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/workbench/model-lab/mast3r/.venv/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_geometry_models.py",
+      "--method",
+      "mast3r",
+      "--rgb",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/geometry-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-mast3r-v2/attempt-1795971404940924794/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971404.9425905,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "TMPDIR": "/home/arthur-u/uirs/research-lab/.lab/tmp"
+    },
+    "capacity_latest": {
+      "used_bytes": 26182328320,
+      "charged_budget_bytes": 101762564096,
+      "system_used_bytes": 75580235776,
+      "target_free_bytes": 857284165632,
+      "system_free_bytes": 857284165632,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26182328320,
+      "charged_budget_bytes": 101762809856,
+      "system_used_bytes": 75580481536,
+      "target_free_bytes": 857283919872,
+      "system_free_bytes": 857283919872,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 62.829106152999884,
+    "finished_unix_s": 1795971467.7720304,
+    "peak_sampled_group_rss_bytes": 6489145344,
+    "peak_sampled_device_vram_mib": 3670,
+    "gpu_sampling_available": true,
+    "id": "house-geometry-mast3r-v2",
+    "signature": "c0504ae46bdae9053fe75357458098a449cb176850da7f4178e37e67abe228a1",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-mast3r-v2/attempt-1795971404940924794"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_match_views.py",
+      "--capture",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+      "--pairs",
+      "/home/arthur-u/uirs/research-lab/configs/scenarios/house-geometry-pairs-v2.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971471.4680753,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26182377472,
+      "charged_budget_bytes": 101762899968,
+      "system_used_bytes": 75580522496,
+      "target_free_bytes": 857283878912,
+      "system_free_bytes": 857283878912,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26182676480,
+      "charged_budget_bytes": 101763579904,
+      "system_used_bytes": 75580903424,
+      "target_free_bytes": 857283497984,
+      "system_free_bytes": 857283497984,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 14.484558922998986,
+    "finished_unix_s": 1795971485.9528036,
+    "peak_sampled_group_rss_bytes": 526311424,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-geometry-matches-v2",
+    "signature": "926bdc3c80e38c4447177dcfc362237244bba588568c6f9db926942d01b92b9b",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/cpu-geometry/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_evaluate_pairs.py",
+      "--capture",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+      "--matches",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgb-v2/attempt-1795971606248144333/artifacts",
+      "--sensor-mode",
+      "rgb"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971606.2489665,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26183716864,
+      "charged_budget_bytes": 101767655424,
+      "system_used_bytes": 75583938560,
+      "target_free_bytes": 857280462848,
+      "system_free_bytes": 857280462848,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26183786496,
+      "charged_budget_bytes": 101767933952,
+      "system_used_bytes": 75584147456,
+      "target_free_bytes": 857280253952,
+      "system_free_bytes": 857280253952,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 4.011555136999959,
+    "finished_unix_s": 1795971610.2606668,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-geometry-pairs-rgb-v2",
+    "signature": "e46d045ee0b3d54d664139b089d41d3e4c467744e388428538c8a624b3869378",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgb-v2/attempt-1795971606248144333"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/cpu-geometry/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_evaluate_pairs.py",
+      "--capture",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+      "--matches",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgbd-v2/attempt-1795971611862312612/artifacts",
+      "--sensor-mode",
+      "rgbd"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971611.862907,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26183811072,
+      "charged_budget_bytes": 101768024064,
+      "system_used_bytes": 75584212992,
+      "target_free_bytes": 857280188416,
+      "system_free_bytes": 857280188416,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26183880704,
+      "charged_budget_bytes": 101768019968,
+      "system_used_bytes": 75584139264,
+      "target_free_bytes": 857280262144,
+      "system_free_bytes": 857280262144,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 4.398600487002113,
+    "finished_unix_s": 1795971616.261617,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-geometry-pairs-rgbd-v2",
+    "signature": "4c1ba10a123f24e26b2ea0a7d37211a715d712904e29c316fde398319de490e6",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgbd-v2/attempt-1795971611862312612"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/cpu-geometry/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_evaluate_pairs.py",
+      "--capture",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+      "--matches",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-v2/attempt-1795971577056628308/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971577.05725,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26183561216,
+      "charged_budget_bytes": 101767487488,
+      "system_used_bytes": 75583926272,
+      "target_free_bytes": 857280475136,
+      "system_free_bytes": 857280475136,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26183684096,
+      "charged_budget_bytes": 101767520256,
+      "system_used_bytes": 75583836160,
+      "target_free_bytes": 857280565248,
+      "system_free_bytes": 857280565248,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 4.100420692000625,
+    "finished_unix_s": 1795971581.1577797,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-geometry-pairs-v2",
+    "signature": "962ed93ba5d5f0e34d0a8fe46d4e9da4ab6ef079b8e0a2037512b7387ccf12c2",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-v2/attempt-1795971577056628308"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/cpu-geometry/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_geometry_models.py",
+      "--method",
+      "pycolmap",
+      "--rgb",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/geometry-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pycolmap-v2/attempt-1795971359990212474/artifacts",
+      "--camera",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971359.9908218,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "TMPDIR": "/home/arthur-u/uirs/research-lab/.lab/tmp"
+    },
+    "capacity_latest": {
+      "used_bytes": 26162368512,
+      "charged_budget_bytes": 101724024832,
+      "system_used_bytes": 75561656320,
+      "target_free_bytes": 857302745088,
+      "system_free_bytes": 857302745088,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26162843648,
+      "charged_budget_bytes": 101724553216,
+      "system_used_bytes": 75561709568,
+      "target_free_bytes": 857302691840,
+      "system_free_bytes": 857302691840,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 3.6322936350006785,
+    "finished_unix_s": 1795971363.6232483,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 12,
+    "gpu_sampling_available": true,
+    "id": "house-geometry-pycolmap-v2",
+    "signature": "fecb35d87e2fd42e64ec3f2cbf64e76c13eca743eea373bd93723664eb46cd56",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pycolmap-v2/attempt-1795971359990212474"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/cpu-geometry/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_optimize_poses.py",
+      "--estimates",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgbd-v2/attempt-1795971611862312612/artifacts/estimates-no-GT.json",
+      "--capture",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-pgo-v2/attempt-1795971647145803990/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971647.1465328,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26184290304,
+      "charged_budget_bytes": 101769334784,
+      "system_used_bytes": 75585044480,
+      "target_free_bytes": 857279356928,
+      "system_free_bytes": 857279356928,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26184474624,
+      "charged_budget_bytes": 101769531392,
+      "system_used_bytes": 75585056768,
+      "target_free_bytes": 857279344640,
+      "system_free_bytes": 857279344640,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 4.7091334229990025,
+    "finished_unix_s": 1795971651.8558946,
+    "peak_sampled_group_rss_bytes": 0,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-pgo-v2",
+    "signature": "496bea72768099841b8157c08d61da92ed4593d02c4ed53fd87e771c49e49151",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-pgo-v2/attempt-1795971647145803990"
+  },
+  {
+    "argv": [
+      "bash",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_simulation_host.sh",
+      "--house-camera",
+      "--config",
+      "/home/arthur-u/uirs/research-lab/configs/scenarios/house-query-v2.json",
+      "--execute",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-query-v2/attempt-1795971118805853796/capture"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971118.8065252,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26108063744,
+      "charged_budget_bytes": 101614845952,
+      "system_used_bytes": 75506782208,
+      "target_free_bytes": 857357619200,
+      "system_free_bytes": 857357619200,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26110844928,
+      "charged_budget_bytes": 101619093504,
+      "system_used_bytes": 75508248576,
+      "target_free_bytes": 857356152832,
+      "system_free_bytes": 857356152832,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 55.552428625000175,
+    "finished_unix_s": 1795971174.3590937,
+    "peak_sampled_group_rss_bytes": 48201728,
+    "peak_sampled_device_vram_mib": 1100,
+    "gpu_sampling_available": true,
+    "id": "house-query-v2",
+    "signature": "31fad153fdd986a6a3f705f9a5eaf0f3149618efda3d11a7ce549846c5e119cc",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-query-v2/attempt-1795971118805853796"
+  },
+  {
+    "argv": [
+      "bash",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_simulation_host.sh",
+      "--house-camera",
+      "--config",
+      "/home/arthur-u/uirs/research-lab/configs/scenarios/house-reference-v2.json",
+      "--execute",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795970979.999093,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26061324288,
+      "charged_budget_bytes": 101519405056,
+      "system_used_bytes": 75458080768,
+      "target_free_bytes": 857406320640,
+      "system_free_bytes": 857406320640,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26064859136,
+      "charged_budget_bytes": 101525598208,
+      "system_used_bytes": 75460739072,
+      "target_free_bytes": 857403662336,
+      "system_free_bytes": 857403662336,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 80.89135943099973,
+    "finished_unix_s": 1795971060.8905754,
+    "peak_sampled_group_rss_bytes": 48324608,
+    "peak_sampled_device_vram_mib": 1100,
+    "gpu_sampling_available": true,
+    "id": "house-reference-v2",
+    "signature": "9f67544bbe286f18db77fd75745831024d079d30edc700839309038720d11fa7",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_rgb_scores.py",
+      "--reference",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/reference-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-query-v2/attempt-1795971253347397198/artifacts",
+      "--queries",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/query-rgb.json"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971253.348008,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26161119232,
+      "charged_budget_bytes": 101720043520,
+      "system_used_bytes": 75558924288,
+      "target_free_bytes": 857305477120,
+      "system_free_bytes": 857305477120,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26161229824,
+      "charged_budget_bytes": 101720395776,
+      "system_used_bytes": 75559165952,
+      "target_free_bytes": 857305235456,
+      "system_free_bytes": 857305235456,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 23.222157628002606,
+    "finished_unix_s": 1795971276.5702786,
+    "peak_sampled_group_rss_bytes": 82333696,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-sift-query-v2",
+    "signature": "2128879b6fe1d66100490252ba8228fbf39aa0a08e7ed3dc0e4d8912c2d01df9",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-query-v2/attempt-1795971253347397198"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_rgb_scores.py",
+      "--reference",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/reference-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-reference-v2/attempt-1795971178335331595/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971178.335965,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26160549888,
+      "charged_budget_bytes": 101718695936,
+      "system_used_bytes": 75558146048,
+      "target_free_bytes": 857306255360,
+      "system_free_bytes": 857306255360,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26160660480,
+      "charged_budget_bytes": 101718966272,
+      "system_used_bytes": 75558305792,
+      "target_free_bytes": 857306095616,
+      "system_free_bytes": 857306095616,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 49.04901303299994,
+    "finished_unix_s": 1795971227.3851116,
+    "peak_sampled_group_rss_bytes": 76558336,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-sift-reference-v2",
+    "signature": "209337547bfaad5d3df33164cec94786e20ea1aaeb75a710559c264033715b8d",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-reference-v2/attempt-1795971178335331595"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_rgb_scores.py",
+      "--reference",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/reference-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-validation-v2/attempt-1795971228983243945/artifacts",
+      "--queries",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/validation-rgb.json"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971228.9837663,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26160844800,
+      "charged_budget_bytes": 101719318528,
+      "system_used_bytes": 75558473728,
+      "target_free_bytes": 857305927680,
+      "system_free_bytes": 857305927680,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26160947200,
+      "charged_budget_bytes": 101719511040,
+      "system_used_bytes": 75558563840,
+      "target_free_bytes": 857305837568,
+      "system_free_bytes": 857305837568,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 22.849749597997288,
+    "finished_unix_s": 1795971251.8336022,
+    "peak_sampled_group_rss_bytes": 82227200,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-sift-validation-v2",
+    "signature": "8ae55e50729facae95082495bd512305e4e13c7d80b068675a0139aaeafdf9a8",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-sift-validation-v2/attempt-1795971228983243945"
+  },
+  {
+    "argv": [
+      "bash",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_simulation_host.sh",
+      "--house-camera",
+      "--config",
+      "/home/arthur-u/uirs/research-lab/configs/scenarios/house-validation-v2.json",
+      "--execute",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-validation-v2/attempt-1795971062523699669/capture"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971062.5242705,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26082914304,
+      "charged_budget_bytes": 101563887616,
+      "system_used_bytes": 75480973312,
+      "target_free_bytes": 857383428096,
+      "system_free_bytes": 857383428096,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26084540416,
+      "charged_budget_bytes": 101565820928,
+      "system_used_bytes": 75481280512,
+      "target_free_bytes": 857383120896,
+      "system_free_bytes": 857383120896,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 54.97839238799861,
+    "finished_unix_s": 1795971117.502806,
+    "peak_sampled_group_rss_bytes": 47341568,
+    "peak_sampled_device_vram_mib": 1100,
+    "gpu_sampling_available": true,
+    "id": "house-validation-v2",
+    "signature": "7cd0497e0d8fb4aa5418d79894f7554c6298e58ff45426431dd751601972303a",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-validation-v2/attempt-1795971062523699669"
+  },
+  {
+    "argv": [
+      "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+      "/home/arthur-u/uirs/research-lab/scripts/lab_xfeat_check.py",
+      "--rgb",
+      "/home/arthur-u/uirs/research-lab/.lab/datasets/house-v2/query-rgb.json",
+      "--output",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-xfeat-v2/attempt-1795971873224170024/artifacts"
+    ],
+    "status": "passed",
+    "returncode": 0,
+    "started_unix_s": 1795971873.2249503,
+    "cwd": "/home/arthur-u/uirs/research-lab",
+    "environment_overrides": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MPLCONFIGDIR": "/home/arthur-u/uirs/research-lab/.lab/cache/matplotlib"
+    },
+    "capacity_latest": {
+      "used_bytes": 26184785920,
+      "charged_budget_bytes": 101768712192,
+      "system_used_bytes": 75583926272,
+      "target_free_bytes": 857280475136,
+      "system_free_bytes": 857280475136,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "capacity_after": {
+      "used_bytes": 26184798208,
+      "charged_budget_bytes": 101768744960,
+      "system_used_bytes": 75583946752,
+      "target_free_bytes": 857280454656,
+      "system_free_bytes": 857280454656,
+      "reserved_additional_bytes": 0,
+      "budget_bytes": 400000000000,
+      "reserve_bytes": 30000000000,
+      "accounted_roots": [
+        "/home/arthur-u/uirs/research-lab/.lab",
+        "/home/arthur-u/workbench",
+        "/home/arthur-u/youbot_sim_ws",
+        "/home/arthur-u/.cache/torch",
+        "/home/arthur-u/.cache/huggingface",
+        "/home/arthur-u/.cache/uv",
+        "/home/arthur-u/.local/share/uv/python"
+      ]
+    },
+    "elapsed_wall_s": 4.235626139998203,
+    "finished_unix_s": 1795971877.4606888,
+    "peak_sampled_group_rss_bytes": 299556864,
+    "peak_sampled_device_vram_mib": 0,
+    "gpu_sampling_available": false,
+    "id": "house-xfeat-v2",
+    "signature": "841c3560955ee0a9190664f14b2bed4890808035c7911822f9e6afff48cbdcc1",
+    "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-xfeat-v2/attempt-1795971873224170024"
+  }
+]

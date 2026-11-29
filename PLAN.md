@@ -134,3 +134,16 @@ Keyview coverage. Проверять далее только текущие за
 и unknown; графовая локализация по подтверждённым переходам; расширение ракурсов/сцены;
 collision-aware маршрут для youBot. Сохранять различие view graph, pose graph и
 физического навигационного графа. Детали: `docs/HOUSE_CAMERA_LAB.md`.
+
+## Этап 2026-11-30: независимые данные и измеренные сравнения
+
+- Выполнено:192кадра в3запусках, раздельные RGB manifests/GT, разнообразие высот/yaw.
+- Выполнено: полный reference vs uniform/greedy, бюджеты12/24/48, graph thresholds8/16/32;
+  validation-only rejection, независимые query predictions, графики и численные результаты.
+- Выполнено: общий шестикадровый RGB subset для PyCOLMAP/MapAnything/MASt3R,
+  отдельные RGB/RGB-D pair estimates, metric PGO и сравнение со spanning forest.
+- Выполнено: подготовка и CPU-проверка XFeat; 400GB budget/30GB reserve соблюдены.
+- Не завершено: весь дом, физические edges и маршруты, sequential graph localization,
+  unknown-place evaluation, surface reconstruction accuracy, полный MASt3R-SfM и новые семейства.
+- Приёмка следующего этапа: подтверждённые переходы + независимая последовательность
+  query, одинаковые scores для image-only/temporal/physical-graph comparison.

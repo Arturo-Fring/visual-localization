@@ -1,0 +1,119 @@
+{
+  "results": [
+    {
+      "method": "pycolmap",
+      "registered": 2,
+      "input": 6,
+      "components": 1,
+      "evaluation_scales": {
+        "0": 0.12889305479072943
+      },
+      "median_rotation_deg": 4.33114047919127,
+      "median_scaled_position_m": 0.2929949533207031,
+      "errors": [
+        {
+          "id": "reference_0064",
+          "raw_position_units_vs_m": 8.715995470504451,
+          "rotation_deg": 4.33114047919127,
+          "scale_aligned_position_m": 0.2929949533207031
+        }
+      ],
+      "estimates_sha256": "09eed58e9f327a29b34fc580a50c275fcc90a9aef69c2df2004a9d7ed1b4747e",
+      "calibration": "known K; RGB only",
+      "optimization": "incremental mapping with local/global bundle adjustment; fixed intrinsics"
+    },
+    {
+      "method": "mapanything",
+      "registered": 6,
+      "input": 6,
+      "components": 1,
+      "evaluation_scales": {
+        "0": 0.6320763895438702
+      },
+      "median_rotation_deg": 0.3947944670904678,
+      "median_scaled_position_m": 0.17097644963606431,
+      "errors": [
+        {
+          "id": "reference_0016",
+          "raw_position_units_vs_m": 0.9847064903247257,
+          "rotation_deg": 0.5103367619104163,
+          "scale_aligned_position_m": 0.17097644963606431
+        },
+        {
+          "id": "reference_0032",
+          "raw_position_units_vs_m": 1.8097692319510315,
+          "rotation_deg": 0.21401760041373447,
+          "scale_aligned_position_m": 0.19721902999797036
+        },
+        {
+          "id": "reference_0048",
+          "raw_position_units_vs_m": 2.324423472121457,
+          "rotation_deg": 0.3947944670904678,
+          "scale_aligned_position_m": 0.15926547803463045
+        },
+        {
+          "id": "reference_0064",
+          "raw_position_units_vs_m": 2.795039085133811,
+          "rotation_deg": 0.663604710266221,
+          "scale_aligned_position_m": 0.2511597356557304
+        },
+        {
+          "id": "reference_0080",
+          "raw_position_units_vs_m": 3.796361761233434,
+          "rotation_deg": 0.3425265401449233,
+          "scale_aligned_position_m": 0.1579505078238575
+        }
+      ],
+      "estimates_sha256": "0f02a77859749511f43ae083ea61ec342df3d6f43ddc53a90c881696924a77b6",
+      "calibration": "RGB only; intrinsics inferred",
+      "optimization": "feed-forward multiview; no supplied depth/poses/K"
+    },
+    {
+      "method": "mast3r",
+      "registered": 6,
+      "input": 6,
+      "components": 1,
+      "evaluation_scales": {
+        "0": 2.6561235259659166
+      },
+      "median_rotation_deg": 0.4134956545375644,
+      "median_scaled_position_m": 0.10791987082311066,
+      "errors": [
+        {
+          "id": "reference_0016",
+          "raw_position_units_vs_m": 0.7990735798508061,
+          "rotation_deg": 0.20306844087053708,
+          "scale_aligned_position_m": 0.09436236733203981
+        },
+        {
+          "id": "reference_0032",
+          "raw_position_units_vs_m": 1.5926939987976072,
+          "rotation_deg": 0.3072058233709539,
+          "scale_aligned_position_m": 0.09713095810012179
+        },
+        {
+          "id": "reference_0048",
+          "raw_position_units_vs_m": 2.422422240598559,
+          "rotation_deg": 0.5183415014028442,
+          "scale_aligned_position_m": 0.10791987082311066
+        },
+        {
+          "id": "reference_0064",
+          "raw_position_units_vs_m": 3.256076391128781,
+          "rotation_deg": 0.4845458725052984,
+          "scale_aligned_position_m": 0.12154510528393535
+        },
+        {
+          "id": "reference_0080",
+          "raw_position_units_vs_m": 4.101797239143333,
+          "rotation_deg": 0.4134956545375644,
+          "scale_aligned_position_m": 0.12893749601749593
+        }
+      ],
+      "estimates_sha256": "f985d01638acf16d401856360fad2fb900929b9fdebcabf538071d693e595b24",
+      "calibration": "RGB only; intrinsics inferred",
+      "optimization": "MASt3R pair pointmaps + DUSt3R global point-cloud alignment; not MASt3R-SfM sparse pipeline"
+    }
+  ],
+  "protocol": "Fixed root rotation and translation, one positive least-squares scale per component using evaluation GT. Roots excluded. Scale-aligned errors are not metric-scale accuracy. Registration coverage reported; failed images not hidden."
+}

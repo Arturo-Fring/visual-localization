@@ -1,0 +1,7 @@
+test_resolved_rgb_names_remain_distinct (test_reconstruction_names.NamesTests.test_resolved_rgb_names_remain_distinct) ... ok
+test_unknown_image_rejected (test_reconstruction_names.NamesTests.test_unknown_image_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK

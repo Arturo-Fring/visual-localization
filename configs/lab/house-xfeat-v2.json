@@ -1,0 +1,23 @@
+{
+  "jobs": [
+    {
+      "id": "house-xfeat-v2",
+      "argv": [
+        "{lab}/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_xfeat_check.py",
+        "--rgb",
+        "{lab}/datasets/house-v2/query-rgb.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_xfeat_check.py",
+        "{lab}/xfeat-assets.json",
+        "{lab}/datasets/house-v2/query-rgb.json",
+        "{lab}/sources/XFeat/modules"
+      ],
+      "timeout_s": 90,
+      "reserve_bytes": 500000000
+    }
+  ]
+}

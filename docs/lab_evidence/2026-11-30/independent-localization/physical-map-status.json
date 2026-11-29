@@ -1,0 +1,12 @@
+{
+  "areas": 6,
+  "confirmed_edges": 0,
+  "navigation_ready": false,
+  "reason": "Camera teleport observations do not validate robot footprint or physical transitions",
+  "map_sha256": "067c913f74e1ec6d1f4a0a0287e4c4e3cf36284440a876e29912ea146fa3cfac",
+  "required_edge_evidence": [
+    "robot_traversal or collision_checked_path",
+    "existing evidence_path",
+    "matching evidence_sha256"
+  ]
+}

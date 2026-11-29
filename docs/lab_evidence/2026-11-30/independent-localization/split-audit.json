@@ -1,0 +1,1180 @@
+{
+  "splits": {
+    "reference": {
+      "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+      "count": 96,
+      "quality": [
+        {
+          "id": "reference_0000",
+          "valid_depth_fraction": 0.83203125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.20221755391673
+        },
+        {
+          "id": "reference_0001",
+          "valid_depth_fraction": 0.9776302083333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.08969783825704
+        },
+        {
+          "id": "reference_0002",
+          "valid_depth_fraction": 1.0,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 44.7909178654269
+        },
+        {
+          "id": "reference_0003",
+          "valid_depth_fraction": 0.9798828125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 43.90632997480109
+        },
+        {
+          "id": "reference_0004",
+          "valid_depth_fraction": 0.9527473958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.2292991249694
+        },
+        {
+          "id": "reference_0005",
+          "valid_depth_fraction": 0.9657161458333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.888055818118545
+        },
+        {
+          "id": "reference_0006",
+          "valid_depth_fraction": 0.9745833333333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 46.17394069636602
+        },
+        {
+          "id": "reference_0007",
+          "valid_depth_fraction": 0.8861979166666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.67456909935307
+        },
+        {
+          "id": "reference_0008",
+          "valid_depth_fraction": 0.8972135416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 65.17541685837352
+        },
+        {
+          "id": "reference_0009",
+          "valid_depth_fraction": 0.9816145833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.73470438127502
+        },
+        {
+          "id": "reference_0010",
+          "valid_depth_fraction": 1.0,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 40.24907585453987
+        },
+        {
+          "id": "reference_0011",
+          "valid_depth_fraction": 0.9286067708333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 43.45045242369582
+        },
+        {
+          "id": "reference_0012",
+          "valid_depth_fraction": 0.8495703125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.176425066546905
+        },
+        {
+          "id": "reference_0013",
+          "valid_depth_fraction": 0.845390625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.88451200325642
+        },
+        {
+          "id": "reference_0014",
+          "valid_depth_fraction": 0.891171875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 46.61277821023491
+        },
+        {
+          "id": "reference_0015",
+          "valid_depth_fraction": 0.8902734375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.88402467114581
+        },
+        {
+          "id": "reference_0016",
+          "valid_depth_fraction": 0.8273958333333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.322190533406236
+        },
+        {
+          "id": "reference_0017",
+          "valid_depth_fraction": 0.9035286458333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.038994260853144
+        },
+        {
+          "id": "reference_0018",
+          "valid_depth_fraction": 0.9749869791666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.3355225326647
+        },
+        {
+          "id": "reference_0019",
+          "valid_depth_fraction": 0.9529296875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 41.13624494581252
+        },
+        {
+          "id": "reference_0020",
+          "valid_depth_fraction": 0.8857552083333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 48.145857757108004
+        },
+        {
+          "id": "reference_0021",
+          "valid_depth_fraction": 0.9215755208333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 43.3172611883333
+        },
+        {
+          "id": "reference_0022",
+          "valid_depth_fraction": 0.9464583333333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 46.09372397003002
+        },
+        {
+          "id": "reference_0023",
+          "valid_depth_fraction": 0.8778776041666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.90706723451926
+        },
+        {
+          "id": "reference_0024",
+          "valid_depth_fraction": 0.7658723958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 50.453458451042806
+        },
+        {
+          "id": "reference_0025",
+          "valid_depth_fraction": 0.9058203125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.1516061155962
+        },
+        {
+          "id": "reference_0026",
+          "valid_depth_fraction": 0.9955598958333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.315535641609124
+        },
+        {
+          "id": "reference_0027",
+          "valid_depth_fraction": 0.9013671875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 39.48884530459496
+        },
+        {
+          "id": "reference_0028",
+          "valid_depth_fraction": 0.7933854166666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 47.92101050019339
+        },
+        {
+          "id": "reference_0029",
+          "valid_depth_fraction": 0.8110677083333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 42.837065571783945
+        },
+        {
+          "id": "reference_0030",
+          "valid_depth_fraction": 0.8731640625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 48.638174934910055
+        },
+        {
+          "id": "reference_0031",
+          "valid_depth_fraction": 0.8376953125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.721263368789735
+        },
+        {
+          "id": "reference_0032",
+          "valid_depth_fraction": 0.86703125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.2269520505559
+        },
+        {
+          "id": "reference_0033",
+          "valid_depth_fraction": 0.9186848958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.91980602222619
+        },
+        {
+          "id": "reference_0034",
+          "valid_depth_fraction": 0.9430729166666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.52716365114064
+        },
+        {
+          "id": "reference_0035",
+          "valid_depth_fraction": 0.96671875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 76.26383334340647
+        },
+        {
+          "id": "reference_0036",
+          "valid_depth_fraction": 0.8591015625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.56545925335559
+        },
+        {
+          "id": "reference_0037",
+          "valid_depth_fraction": 0.8720442708333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 45.54840841418705
+        },
+        {
+          "id": "reference_0038",
+          "valid_depth_fraction": 0.939921875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.10141703476929
+        },
+        {
+          "id": "reference_0039",
+          "valid_depth_fraction": 0.8870182291666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.9328688903435
+        },
+        {
+          "id": "reference_0040",
+          "valid_depth_fraction": 0.8011197916666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.547445429589956
+        },
+        {
+          "id": "reference_0041",
+          "valid_depth_fraction": 0.9030338541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.08673233173769
+        },
+        {
+          "id": "reference_0042",
+          "valid_depth_fraction": 0.9876822916666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.94824886510553
+        },
+        {
+          "id": "reference_0043",
+          "valid_depth_fraction": 0.9550260416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 78.19311913695252
+        },
+        {
+          "id": "reference_0044",
+          "valid_depth_fraction": 0.7988541666666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.51916995737861
+        },
+        {
+          "id": "reference_0045",
+          "valid_depth_fraction": 0.83734375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.63329340069396
+        },
+        {
+          "id": "reference_0046",
+          "valid_depth_fraction": 0.8947005208333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.61362813686168
+        },
+        {
+          "id": "reference_0047",
+          "valid_depth_fraction": 0.8197265625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.84686169410927
+        },
+        {
+          "id": "reference_0048",
+          "valid_depth_fraction": 0.8775520833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.49512923311243
+        },
+        {
+          "id": "reference_0049",
+          "valid_depth_fraction": 0.9281380208333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.90216134065206
+        },
+        {
+          "id": "reference_0050",
+          "valid_depth_fraction": 0.9110416666666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 48.0806313099725
+        },
+        {
+          "id": "reference_0051",
+          "valid_depth_fraction": 0.9777604166666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 67.19465378711223
+        },
+        {
+          "id": "reference_0052",
+          "valid_depth_fraction": 0.8783723958333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.90384781504668
+        },
+        {
+          "id": "reference_0053",
+          "valid_depth_fraction": 0.8742317708333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 48.374073948665014
+        },
+        {
+          "id": "reference_0054",
+          "valid_depth_fraction": 0.9349348958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.69329159368874
+        },
+        {
+          "id": "reference_0055",
+          "valid_depth_fraction": 0.8884895833333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.66762884369696
+        },
+        {
+          "id": "reference_0056",
+          "valid_depth_fraction": 0.8511588541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.377916473484774
+        },
+        {
+          "id": "reference_0057",
+          "valid_depth_fraction": 0.9328125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.213429932437975
+        },
+        {
+          "id": "reference_0058",
+          "valid_depth_fraction": 0.9672526041666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.446714248876475
+        },
+        {
+          "id": "reference_0059",
+          "valid_depth_fraction": 0.9891145833333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 71.0176211212557
+        },
+        {
+          "id": "reference_0060",
+          "valid_depth_fraction": 0.9262890625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 69.34553809315217
+        },
+        {
+          "id": "reference_0061",
+          "valid_depth_fraction": 0.884609375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 51.75356570737483
+        },
+        {
+          "id": "reference_0062",
+          "valid_depth_fraction": 0.86703125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.60466772336278
+        },
+        {
+          "id": "reference_0063",
+          "valid_depth_fraction": 0.835078125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.64056085556114
+        },
+        {
+          "id": "reference_0064",
+          "valid_depth_fraction": 0.8489973958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 51.93813825237926
+        },
+        {
+          "id": "reference_0065",
+          "valid_depth_fraction": 0.9346744791666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.69587073886741
+        },
+        {
+          "id": "reference_0066",
+          "valid_depth_fraction": 0.9208463541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.43317668300805
+        },
+        {
+          "id": "reference_0067",
+          "valid_depth_fraction": 0.9624088541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.630088197058214
+        },
+        {
+          "id": "reference_0068",
+          "valid_depth_fraction": 0.9374479166666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 61.413185576392166
+        },
+        {
+          "id": "reference_0069",
+          "valid_depth_fraction": 0.9070182291666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 50.629124211996206
+        },
+        {
+          "id": "reference_0070",
+          "valid_depth_fraction": 0.9314583333333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.81700018229484
+        },
+        {
+          "id": "reference_0071",
+          "valid_depth_fraction": 0.8605598958333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 46.25587116680099
+        },
+        {
+          "id": "reference_0072",
+          "valid_depth_fraction": 0.8478125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.73053937440071
+        },
+        {
+          "id": "reference_0073",
+          "valid_depth_fraction": 0.9381770833333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 66.19803402530556
+        },
+        {
+          "id": "reference_0074",
+          "valid_depth_fraction": 0.9468880208333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.730539876216774
+        },
+        {
+          "id": "reference_0075",
+          "valid_depth_fraction": 0.9633984375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.629535088740425
+        },
+        {
+          "id": "reference_0076",
+          "valid_depth_fraction": 0.9408333333333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 61.55190079080168
+        },
+        {
+          "id": "reference_0077",
+          "valid_depth_fraction": 0.9047265625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 51.9247525332213
+        },
+        {
+          "id": "reference_0078",
+          "valid_depth_fraction": 0.8611328125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.60667312625353
+        },
+        {
+          "id": "reference_0079",
+          "valid_depth_fraction": 0.8295572916666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 45.719423397493316
+        },
+        {
+          "id": "reference_0080",
+          "valid_depth_fraction": 0.8768359375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.526740741778355
+        },
+        {
+          "id": "reference_0081",
+          "valid_depth_fraction": 0.9425651041666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 61.89361983014931
+        },
+        {
+          "id": "reference_0082",
+          "valid_depth_fraction": 0.9286588541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 66.31385624759491
+        },
+        {
+          "id": "reference_0083",
+          "valid_depth_fraction": 0.9493619791666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.757801442520005
+        },
+        {
+          "id": "reference_0084",
+          "valid_depth_fraction": 0.9220703125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.7757056772589
+        },
+        {
+          "id": "reference_0085",
+          "valid_depth_fraction": 0.9303125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.42625792716233
+        },
+        {
+          "id": "reference_0086",
+          "valid_depth_fraction": 0.9342317708333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.22980109192125
+        },
+        {
+          "id": "reference_0087",
+          "valid_depth_fraction": 0.8814713541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 42.253376815529165
+        },
+        {
+          "id": "reference_0088",
+          "valid_depth_fraction": 0.7990494791666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.64170378180371
+        },
+        {
+          "id": "reference_0089",
+          "valid_depth_fraction": 0.911484375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 64.02770564373726
+        },
+        {
+          "id": "reference_0090",
+          "valid_depth_fraction": 0.9811328125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 64.6916838688513
+        },
+        {
+          "id": "reference_0091",
+          "valid_depth_fraction": 0.96421875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.137860919117756
+        },
+        {
+          "id": "reference_0092",
+          "valid_depth_fraction": 0.9657942708333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.47316782967203
+        },
+        {
+          "id": "reference_0093",
+          "valid_depth_fraction": 0.9011328125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.62458899172399
+        },
+        {
+          "id": "reference_0094",
+          "valid_depth_fraction": 0.8667057291666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.602343866456515
+        },
+        {
+          "id": "reference_0095",
+          "valid_depth_fraction": 0.8300260416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 44.72252550530123
+        }
+      ],
+      "camera_sha256": "8c24c328bbf170160f3af924b61e8a5bbba4161f3d1255ece54b096be2a0fda3"
+    },
+    "validation": {
+      "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-validation-v2/attempt-1795971062523699669/capture",
+      "count": 48,
+      "quality": [
+        {
+          "id": "validation_0000",
+          "valid_depth_fraction": 0.9134635416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.52040711994124
+        },
+        {
+          "id": "validation_0001",
+          "valid_depth_fraction": 1.0,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.05614635032012
+        },
+        {
+          "id": "validation_0002",
+          "valid_depth_fraction": 1.0,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 46.83461516358343
+        },
+        {
+          "id": "validation_0003",
+          "valid_depth_fraction": 0.9920052083333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 44.38653147552817
+        },
+        {
+          "id": "validation_0004",
+          "valid_depth_fraction": 0.9891796875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 64.213123841137
+        },
+        {
+          "id": "validation_0005",
+          "valid_depth_fraction": 0.9694270833333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.00138977843805
+        },
+        {
+          "id": "validation_0006",
+          "valid_depth_fraction": 0.9741927083333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.78242635376238
+        },
+        {
+          "id": "validation_0007",
+          "valid_depth_fraction": 0.8900651041666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.64620877892819
+        },
+        {
+          "id": "validation_0008",
+          "valid_depth_fraction": 0.8885546875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 51.74850269231637
+        },
+        {
+          "id": "validation_0009",
+          "valid_depth_fraction": 0.9747265625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 70.8094988419139
+        },
+        {
+          "id": "validation_0010",
+          "valid_depth_fraction": 1.0,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 66.53782213700633
+        },
+        {
+          "id": "validation_0011",
+          "valid_depth_fraction": 0.963125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 44.79818192844721
+        },
+        {
+          "id": "validation_0012",
+          "valid_depth_fraction": 0.9247786458333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.60785160021794
+        },
+        {
+          "id": "validation_0013",
+          "valid_depth_fraction": 0.9581770833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 39.33097367335572
+        },
+        {
+          "id": "validation_0014",
+          "valid_depth_fraction": 0.9711979166666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 48.62194011144083
+        },
+        {
+          "id": "validation_0015",
+          "valid_depth_fraction": 0.8879817708333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.74923083403123
+        },
+        {
+          "id": "validation_0016",
+          "valid_depth_fraction": 0.9171223958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 50.91313480060413
+        },
+        {
+          "id": "validation_0017",
+          "valid_depth_fraction": 0.9582161458333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.625232127976965
+        },
+        {
+          "id": "validation_0018",
+          "valid_depth_fraction": 0.9717708333333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 65.88957729756008
+        },
+        {
+          "id": "validation_0019",
+          "valid_depth_fraction": 0.9636588541666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 78.38029076170132
+        },
+        {
+          "id": "validation_0020",
+          "valid_depth_fraction": 0.8750130208333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.98161423814513
+        },
+        {
+          "id": "validation_0021",
+          "valid_depth_fraction": 0.925546875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 42.88553146915296
+        },
+        {
+          "id": "validation_0022",
+          "valid_depth_fraction": 0.9567057291666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.636619773779664
+        },
+        {
+          "id": "validation_0023",
+          "valid_depth_fraction": 0.9068619791666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.90738663702057
+        },
+        {
+          "id": "validation_0024",
+          "valid_depth_fraction": 0.914375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.13558885504519
+        },
+        {
+          "id": "validation_0025",
+          "valid_depth_fraction": 0.9623307291666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.15884011812257
+        },
+        {
+          "id": "validation_0026",
+          "valid_depth_fraction": 0.9689322916666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.82871917216371
+        },
+        {
+          "id": "validation_0027",
+          "valid_depth_fraction": 0.9963802083333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 72.29935193964293
+        },
+        {
+          "id": "validation_0028",
+          "valid_depth_fraction": 0.8850260416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.39991210165173
+        },
+        {
+          "id": "validation_0029",
+          "valid_depth_fraction": 0.9237890625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.43562849294864
+        },
+        {
+          "id": "validation_0030",
+          "valid_depth_fraction": 0.9625520833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.38462859524947
+        },
+        {
+          "id": "validation_0031",
+          "valid_depth_fraction": 0.9072526041666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 54.8737617927168
+        },
+        {
+          "id": "validation_0032",
+          "valid_depth_fraction": 0.9171223958333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.74622142950659
+        },
+        {
+          "id": "validation_0033",
+          "valid_depth_fraction": 0.9732552083333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.83171994856931
+        },
+        {
+          "id": "validation_0034",
+          "valid_depth_fraction": 0.9656119791666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 50.62375087184114
+        },
+        {
+          "id": "validation_0035",
+          "valid_depth_fraction": 0.983984375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.101372402314034
+        },
+        {
+          "id": "validation_0036",
+          "valid_depth_fraction": 0.9494010416666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.95661580686525
+        },
+        {
+          "id": "validation_0037",
+          "valid_depth_fraction": 0.9469140625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.00630308168602
+        },
+        {
+          "id": "validation_0038",
+          "valid_depth_fraction": 0.9502604166666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.382756741906825
+        },
+        {
+          "id": "validation_0039",
+          "valid_depth_fraction": 0.8866015625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 46.77578464255223
+        },
+        {
+          "id": "validation_0040",
+          "valid_depth_fraction": 0.9352864583333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.208396997669
+        },
+        {
+          "id": "validation_0041",
+          "valid_depth_fraction": 0.9771875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 69.56449201473049
+        },
+        {
+          "id": "validation_0042",
+          "valid_depth_fraction": 0.9388020833333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 64.88481301224417
+        },
+        {
+          "id": "validation_0043",
+          "valid_depth_fraction": 0.9685026041666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.78875041544623
+        },
+        {
+          "id": "validation_0044",
+          "valid_depth_fraction": 0.9609375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.76999659179901
+        },
+        {
+          "id": "validation_0045",
+          "valid_depth_fraction": 0.9688541666666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.75912380725581
+        },
+        {
+          "id": "validation_0046",
+          "valid_depth_fraction": 0.955390625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.12235254802269
+        },
+        {
+          "id": "validation_0047",
+          "valid_depth_fraction": 0.9044270833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 47.616932819518354
+        }
+      ],
+      "camera_sha256": "8c24c328bbf170160f3af924b61e8a5bbba4161f3d1255ece54b096be2a0fda3"
+    },
+    "query": {
+      "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-query-v2/attempt-1795971118805853796/capture",
+      "count": 48,
+      "quality": [
+        {
+          "id": "query_0000",
+          "valid_depth_fraction": 0.9084635416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 61.84757537685747
+        },
+        {
+          "id": "query_0001",
+          "valid_depth_fraction": 1.0,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.4335210897174
+        },
+        {
+          "id": "query_0002",
+          "valid_depth_fraction": 0.999921875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 41.73679468247622
+        },
+        {
+          "id": "query_0003",
+          "valid_depth_fraction": 0.96046875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 47.715913532137016
+        },
+        {
+          "id": "query_0004",
+          "valid_depth_fraction": 0.9494010416666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.43518799199178
+        },
+        {
+          "id": "query_0005",
+          "valid_depth_fraction": 0.9758072916666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 39.65085194638823
+        },
+        {
+          "id": "query_0006",
+          "valid_depth_fraction": 0.9490885416666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.25561346578123
+        },
+        {
+          "id": "query_0007",
+          "valid_depth_fraction": 0.86359375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 50.38319575997942
+        },
+        {
+          "id": "query_0008",
+          "valid_depth_fraction": 0.8964453125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 51.84762904916317
+        },
+        {
+          "id": "query_0009",
+          "valid_depth_fraction": 0.9825,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 65.51855315230262
+        },
+        {
+          "id": "query_0010",
+          "valid_depth_fraction": 0.9933072916666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 58.676561893846504
+        },
+        {
+          "id": "query_0011",
+          "valid_depth_fraction": 0.9185026041666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 47.909328544307215
+        },
+        {
+          "id": "query_0012",
+          "valid_depth_fraction": 0.8984114583333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 48.551011333128685
+        },
+        {
+          "id": "query_0013",
+          "valid_depth_fraction": 0.9487630208333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 41.94069628579223
+        },
+        {
+          "id": "query_0014",
+          "valid_depth_fraction": 0.9402473958333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.94223537619677
+        },
+        {
+          "id": "query_0015",
+          "valid_depth_fraction": 0.8608463541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.89590735289322
+        },
+        {
+          "id": "query_0016",
+          "valid_depth_fraction": 0.92484375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.29430180498078
+        },
+        {
+          "id": "query_0017",
+          "valid_depth_fraction": 0.9703645833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.876704739971956
+        },
+        {
+          "id": "query_0018",
+          "valid_depth_fraction": 0.986328125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 68.72934173510008
+        },
+        {
+          "id": "query_0019",
+          "valid_depth_fraction": 0.9152864583333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 70.06862810015078
+        },
+        {
+          "id": "query_0020",
+          "valid_depth_fraction": 0.8510807291666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 40.963803582802605
+        },
+        {
+          "id": "query_0021",
+          "valid_depth_fraction": 0.9426692708333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 49.27187145444105
+        },
+        {
+          "id": "query_0022",
+          "valid_depth_fraction": 0.9450130208333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.19392912593232
+        },
+        {
+          "id": "query_0023",
+          "valid_depth_fraction": 0.8986588541666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.285516510749346
+        },
+        {
+          "id": "query_0024",
+          "valid_depth_fraction": 0.925390625,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.00803848410663
+        },
+        {
+          "id": "query_0025",
+          "valid_depth_fraction": 0.956796875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.0730537870585
+        },
+        {
+          "id": "query_0026",
+          "valid_depth_fraction": 0.9695182291666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 60.55418516980423
+        },
+        {
+          "id": "query_0027",
+          "valid_depth_fraction": 0.9494010416666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 67.39341786488369
+        },
+        {
+          "id": "query_0028",
+          "valid_depth_fraction": 0.902421875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 55.896428762961705
+        },
+        {
+          "id": "query_0029",
+          "valid_depth_fraction": 0.9531770833333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.911049905910254
+        },
+        {
+          "id": "query_0030",
+          "valid_depth_fraction": 0.9505078125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.45434253775566
+        },
+        {
+          "id": "query_0031",
+          "valid_depth_fraction": 0.891484375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 52.331104926571435
+        },
+        {
+          "id": "query_0032",
+          "valid_depth_fraction": 0.9254166666666667,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 62.703285868390815
+        },
+        {
+          "id": "query_0033",
+          "valid_depth_fraction": 0.9570052083333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 64.49981155755022
+        },
+        {
+          "id": "query_0034",
+          "valid_depth_fraction": 0.9565364583333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 53.37331378400246
+        },
+        {
+          "id": "query_0035",
+          "valid_depth_fraction": 0.975078125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 61.7090873522387
+        },
+        {
+          "id": "query_0036",
+          "valid_depth_fraction": 0.9474479166666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 57.722528834154055
+        },
+        {
+          "id": "query_0037",
+          "valid_depth_fraction": 0.9666536458333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 63.112906514397416
+        },
+        {
+          "id": "query_0038",
+          "valid_depth_fraction": 0.9160677083333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.16354981044663
+        },
+        {
+          "id": "query_0039",
+          "valid_depth_fraction": 0.851953125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 47.65262193696174
+        },
+        {
+          "id": "query_0040",
+          "valid_depth_fraction": 0.9387109375,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.294197309779
+        },
+        {
+          "id": "query_0041",
+          "valid_depth_fraction": 0.9800260416666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 67.46318799867444
+        },
+        {
+          "id": "query_0042",
+          "valid_depth_fraction": 0.97078125,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 62.42580250230221
+        },
+        {
+          "id": "query_0043",
+          "valid_depth_fraction": 0.9693489583333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 56.93112349789028
+        },
+        {
+          "id": "query_0044",
+          "valid_depth_fraction": 0.9673177083333333,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 61.37520179368887
+        },
+        {
+          "id": "query_0045",
+          "valid_depth_fraction": 0.9625651041666666,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 59.02668020760613
+        },
+        {
+          "id": "query_0046",
+          "valid_depth_fraction": 0.9289192708333334,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 39.30114367301192
+        },
+        {
+          "id": "query_0047",
+          "valid_depth_fraction": 0.8910546875,
+          "near_depth_fraction": 0.0,
+          "rgb_std": 44.78059966992337
+        }
+      ],
+      "camera_sha256": "8c24c328bbf170160f3af924b61e8a5bbba4161f3d1255ece54b096be2a0fda3"
+    }
+  },
+  "duplicate_rgb": 0,
+  "area_sha256": "067c913f74e1ec6d1f4a0a0287e4c4e3cf36284440a876e29912ea146fa3cfac",
+  "query_truth_for_evaluation_only": true
+}

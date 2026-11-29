@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    {
+      "id": "house-geometry-pairs-rgb-v2",
+      "argv": [
+        "{lab}/envs/cpu-geometry/bin/python",
+        "{repo}/scripts/lab_evaluate_pairs.py",
+        "--capture",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+        "--matches",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts",
+        "--output",
+        "{attempt}/artifacts",
+        "--sensor-mode",
+        "rgb"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_evaluate_pairs.py",
+        "{repo}/uirs/research/rgbd.py",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts/matches.json"
+      ],
+      "timeout_s": 90,
+      "reserve_bytes": 500000000
+    },
+    {
+      "id": "house-geometry-pairs-rgbd-v2",
+      "argv": [
+        "{lab}/envs/cpu-geometry/bin/python",
+        "{repo}/scripts/lab_evaluate_pairs.py",
+        "--capture",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+        "--matches",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts",
+        "--output",
+        "{attempt}/artifacts",
+        "--sensor-mode",
+        "rgbd"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_evaluate_pairs.py",
+        "{repo}/uirs/research/rgbd.py",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-matches-v2/attempt-1795971471467487903/artifacts/matches.json"
+      ],
+      "timeout_s": 90,
+      "reserve_bytes": 500000000
+    }
+  ]
+}

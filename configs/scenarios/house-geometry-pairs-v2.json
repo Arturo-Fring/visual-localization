@@ -1,0 +1,79 @@
+{
+  "pairs": [
+    {
+      "id": "p000",
+      "first": "reference_0000",
+      "second": "reference_0016"
+    },
+    {
+      "id": "p001",
+      "first": "reference_0000",
+      "second": "reference_0032"
+    },
+    {
+      "id": "p002",
+      "first": "reference_0000",
+      "second": "reference_0048"
+    },
+    {
+      "id": "p003",
+      "first": "reference_0000",
+      "second": "reference_0064"
+    },
+    {
+      "id": "p004",
+      "first": "reference_0000",
+      "second": "reference_0080"
+    },
+    {
+      "id": "p005",
+      "first": "reference_0016",
+      "second": "reference_0032"
+    },
+    {
+      "id": "p006",
+      "first": "reference_0016",
+      "second": "reference_0048"
+    },
+    {
+      "id": "p007",
+      "first": "reference_0016",
+      "second": "reference_0064"
+    },
+    {
+      "id": "p008",
+      "first": "reference_0016",
+      "second": "reference_0080"
+    },
+    {
+      "id": "p009",
+      "first": "reference_0032",
+      "second": "reference_0048"
+    },
+    {
+      "id": "p010",
+      "first": "reference_0032",
+      "second": "reference_0064"
+    },
+    {
+      "id": "p011",
+      "first": "reference_0032",
+      "second": "reference_0080"
+    },
+    {
+      "id": "p012",
+      "first": "reference_0048",
+      "second": "reference_0064"
+    },
+    {
+      "id": "p013",
+      "first": "reference_0048",
+      "second": "reference_0080"
+    },
+    {
+      "id": "p014",
+      "first": "reference_0064",
+      "second": "reference_0080"
+    }
+  ]
+}

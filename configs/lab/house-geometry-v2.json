@@ -1,0 +1,100 @@
+{
+  "jobs": [
+    {
+      "id": "house-xfeat-v2",
+      "argv": [
+        "{lab}/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_xfeat_check.py",
+        "--rgb",
+        "{lab}/datasets/house-v2/query-rgb.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_xfeat_check.py",
+        "{lab}/xfeat-assets.json",
+        "{lab}/datasets/house-v2/query-rgb.json",
+        "{lab}/sources/XFeat/modules"
+      ],
+      "timeout_s": 90,
+      "reserve_bytes": 500000000
+    },
+    {
+      "id": "house-geometry-pycolmap-v2",
+      "argv": [
+        "{lab}/envs/cpu-geometry/bin/python",
+        "{repo}/scripts/lab_geometry_models.py",
+        "--method",
+        "pycolmap",
+        "--rgb",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "--output",
+        "{attempt}/artifacts",
+        "--camera",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_geometry_models.py",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
+      ],
+      "env": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "TMPDIR": "{lab}/tmp"
+      },
+      "timeout_s": 360,
+      "reserve_bytes": 2000000000
+    },
+    {
+      "id": "house-geometry-mapanything-v2",
+      "argv": [
+        "/home/arthur-u/workbench/model-lab/map-anything/.venv/bin/python",
+        "{repo}/scripts/lab_geometry_models.py",
+        "--method",
+        "mapanything",
+        "--rgb",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_geometry_models.py",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
+      ],
+      "env": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "TMPDIR": "{lab}/tmp"
+      },
+      "timeout_s": 360,
+      "reserve_bytes": 2000000000
+    },
+    {
+      "id": "house-geometry-mast3r-v2",
+      "argv": [
+        "/home/arthur-u/workbench/model-lab/mast3r/.venv/bin/python",
+        "{repo}/scripts/lab_geometry_models.py",
+        "--method",
+        "mast3r",
+        "--rgb",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_geometry_models.py",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
+      ],
+      "env": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "TMPDIR": "{lab}/tmp"
+      },
+      "timeout_s": 360,
+      "reserve_bytes": 2000000000
+    }
+  ]
+}

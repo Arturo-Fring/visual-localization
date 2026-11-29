@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "id": "house-pgo-v2",
+      "argv": [
+        "{lab}/envs/cpu-geometry/bin/python",
+        "{repo}/scripts/lab_optimize_poses.py",
+        "--estimates",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgbd-v2/attempt-1795971611862312612/artifacts/estimates-no-GT.json",
+        "--capture",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_optimize_poses.py",
+        "{repo}/uirs/research/pose_optimization.py",
+        "{repo}/uirs/research/pose_map.py",
+        "/home/arthur-u/uirs/research-lab/.lab/queue/house-geometry-pairs-rgbd-v2/attempt-1795971611862312612/artifacts/estimates-no-GT.json"
+      ],
+      "timeout_s": 120,
+      "reserve_bytes": 500000000
+    }
+  ]
+}

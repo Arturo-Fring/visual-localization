@@ -78,7 +78,11 @@ def main() -> None:
     parser.add_argument("--capture", type=Path, required=True)
     parser.add_argument("--matches", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--sensor-mode", choices=("rgb", "rgbd", "both"), default="both"
+    )
     args = parser.parse_args()
+    modes = ("rgb", "rgbd") if args.sensor_mode == "both" else (args.sensor_mode,)
     args.output.mkdir(parents=True, exist_ok=False)
     info = json.loads((args.capture / "camera.json").read_text())
     k = np.asarray(info["K"]).reshape(3, 3)
@@ -93,10 +97,13 @@ def main() -> None:
             raise ValueError("Matches checksum failed")
         with np.load(path, allow_pickle=False) as data:
             p0, p1 = data["points0"], data["points1"]
-        depth = np.load(
-            args.capture / observations[record["first"]]["depth"], allow_pickle=False
-        )
-        for mode in ("rgb", "rgbd"):
+        depth = None
+        if "rgbd" in modes:
+            depth = np.load(
+                args.capture / observations[record["first"]]["depth"],
+                allow_pickle=False,
+            )
+        for mode in modes:
             result = estimate_pair(
                 p0,
                 p1,
@@ -145,7 +152,7 @@ def main() -> None:
             )
     summaries = []
     for method in sorted({r["method"] for r in estimates}):
-        for mode in ("rgb", "rgbd"):
+        for mode in modes:
             subset = [
                 r
                 for r in estimates
@@ -175,7 +182,7 @@ def main() -> None:
             "seed": 42,
             "results": estimates,
             "summary": summaries,
-            "protocol": "16 predetermined adjacent-anchor/equal-yaw pairs; no threshold tuning; failures retained; medians conditional on estimation success",
+            "protocol": "Explicit input pair list; no threshold tuning; failures retained; medians conditional on estimation success",
             "inputs": {
                 "camera_sha256": hash_file(args.capture / "camera.json"),
                 "matches_sha256": hash_file(args.matches / "matches.json"),
