@@ -1,0 +1,20 @@
+{
+  "jobs": [{
+    "id": "house-colmap-two-height",
+    "argv": ["{lab}/envs/cpu-geometry/bin/python", "{repo}/scripts/lab_geometry_models.py",
+      "--method", "pycolmap", "--rgb",
+      "{repo}/configs/scenarios/house-two-height-geometry-rgb.json",
+      "--camera",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json",
+      "--max-features", "4096", "--max-runtime-s", "90",
+      "--output", "{attempt}/artifacts"],
+    "inputs": [
+      "{repo}/scripts/lab_geometry_models.py",
+      "{repo}/uirs/methods/multiview.py",
+      "{repo}/configs/scenarios/house-two-height-geometry-rgb.json",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
+    ],
+    "timeout_s": 180,
+    "reserve_bytes": 2000000000
+  }]
+}

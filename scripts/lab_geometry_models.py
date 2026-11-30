@@ -9,91 +9,9 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from uirs.research.lab import hash_file, write_json
+from uirs.methods.multiview import ColmapOptions, image_identity, reconstruct_pycolmap
 
 MODEL_ROOT = Path("/home/arthur-u/workbench/model-lab")
-
-
-def image_identity(
-    name: str, directory: Path, images: list[str], ids: list[str]
-) -> str:
-    """COLMAP resolves symlinks; basenames such as rgb.png are not unique IDs."""
-    resolved = (directory / name).resolve()
-    mapping = {Path(image).resolve(): ident for image, ident in zip(images, ids)}
-    if resolved not in mapping:
-        raise ValueError("Unknown COLMAP image path: " + name)
-    return mapping[resolved]
-
-
-def colmap(images: list[str], ids: list[str], output: Path, camera: dict) -> dict:
-    import pycolmap
-
-    directory = output / "images"
-    directory.mkdir()
-    for ident, image in zip(ids, images):
-        (directory / (ident + ".png")).symlink_to(image)
-    reader = pycolmap.ImageReaderOptions()
-    reader.camera_model = "PINHOLE"
-    k = camera["K"]
-    reader.camera_params = ",".join(str(x) for x in (k[0], k[4], k[2], k[5]))
-    extraction = pycolmap.FeatureExtractionOptions()
-    extraction.num_threads = 2
-    extraction.max_image_size = 640
-    extraction.sift.max_num_features = 2048
-    database = str(output / "database.db")
-    pycolmap.extract_features(
-        database,
-        str(directory),
-        camera_mode=pycolmap.CameraMode.SINGLE,
-        camera_model="PINHOLE",
-        reader_options=reader,
-        extraction_options=extraction,
-        device=pycolmap.Device.cpu,
-    )
-    matching = pycolmap.FeatureMatchingOptions()
-    matching.num_threads = 2
-    pycolmap.match_exhaustive(
-        database, matching_options=matching, device=pycolmap.Device.cpu
-    )
-    options = pycolmap.IncrementalPipelineOptions()
-    options.num_threads = 2
-    options.random_seed = 42
-    options.min_model_size = 3
-    options.max_runtime_seconds = 90
-    options.ba_refine_focal_length = False
-    options.ba_refine_extra_params = False
-    options.ba_refine_principal_point = False
-    models_path = output / "models"
-    models_path.mkdir()
-    models = pycolmap.incremental_mapping(
-        database, str(directory), str(models_path), options=options
-    )
-    poses = {}
-    summaries = []
-    for component, model in models.items():
-        summaries.append(
-            {
-                "component": component,
-                "registered": model.num_reg_images(),
-                "points3D": model.num_points3D(),
-                "mean_reprojection_error": model.compute_mean_reprojection_error(),
-            }
-        )
-        for image in model.images.values():
-            if not image.has_pose:
-                continue
-            t = np.eye(4)
-            t[:3] = image.cam_from_world().matrix()
-            poses[image_identity(image.name, directory, images, ids)] = {
-                "T_map_camera": np.linalg.inv(t).tolist(),
-                "component": str(component),
-            }
-    return {
-        "poses": poses,
-        "models": summaries,
-        "version": pycolmap.__version__,
-        "calibration": "known K; RGB only",
-        "optimization": "incremental mapping with local/global bundle adjustment; fixed intrinsics",
-    }
 
 
 def neural(method: str, images: list[str], ids: list[str], output: Path) -> dict:
@@ -204,6 +122,8 @@ def main() -> None:
     p.add_argument("--rgb", type=Path, required=True)
     p.add_argument("--camera", type=Path)
     p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--max-features", type=int, default=2048)
+    p.add_argument("--max-runtime-s", type=int, default=90)
     a = p.parse_args()
     a.output.mkdir(parents=True, exist_ok=False)
     rows = json.loads(a.rgb.read_text())
@@ -225,7 +145,9 @@ def main() -> None:
     start = time.monotonic()
     ids = [r["id"] for r in rows]
     result = (
-        colmap(images, ids, a.output, json.loads(a.camera.read_text()))
+        reconstruct_pycolmap(images, ids, a.output, json.loads(a.camera.read_text()),
+                             ColmapOptions(max_num_features=a.max_features,
+                                           max_runtime_seconds=a.max_runtime_s))
         if a.method == "pycolmap"
         else neural(a.method, images, ids, a.output)
     )

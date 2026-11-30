@@ -35,6 +35,7 @@
       ],
       "inputs": [
         "{repo}/scripts/lab_geometry_models.py",
+        "{repo}/uirs/methods/multiview.py",
         "{lab}/datasets/house-v2/geometry-rgb.json",
         "/home/arthur-u/uirs/research-lab/.lab/queue/house-reference-v2/attempt-1795970979998432788/capture/camera.json"
       ],
