@@ -1,0 +1,101 @@
+# Аудит библиотеки УИРС и первый этап выделения компонентов
+
+Дата: 2026-12-01. Исходная точка: `665f46a`. Это аудит **кода, зафиксированных
+результатов, манифеста инструментов и доступных локальных данных**. Исторические
+эксперименты EXP001–022 и журнал не выполнялись повторно. Состояния ниже не
+означают выбора окончательного исследовательского стека.
+
+## Что уже можно переиспользовать
+
+| Направление | Реализация | Состояние и граница |
+|---|---|---|
+| Места и маршруты | `uirs/topology.py`, `place_materials.py`, `recordings.py` | Проверенные ID, физические направленные рёбра, Дейкстра, источники материалов/записей. Старый формат `map.json` остаётся действующим. |
+| Визуальная локализация | `uirs/methods/vpr.py`, `sequence_inference.py`, `workflows/sequence_localization.py` | EigenPlaces/CosPlace дают N×512 дескрипторы; max-cosine по месту, марковский фильтр, Viterbi и контролируемое сравнение графов. Модельный интерфейс здесь относится только к глобальным дескрипторам. |
+| Карта/съёмка/метрики | `uirs/research/sequences.py`, `localization.py`, `keyviews.py`, `rgbd.py`, `pose_optimization.py`, `pose_map.py`, `scene_geometry.py` | Разделение сенсоров и GT, подготовка последовательности, покрытие, геометрия, PGO, проверка проходимости. Прямоугольные области — текущая экспериментальная разметка, не окончательная онтология мест. |
+| Лаборатория | `uirs/research/lab.py`, `scripts/lab_install.py`, `lab_queue.py`, `lab_weights.py` | Изолированные среды, SHA256, бюджет диска, очередь/resume и профили ресурсов. Тяжёлые модели запускаются по одной. |
+| Виртуальная камера | `scripts/lab_house_camera.py` и новый `uirs/research/free_camera.py` | Реальная съёмка 40 RGB-D видов, K/depth/GT. `FreeCamera.capture(xyz_rpy, check)` теперь отдельно управляет уже запущенной виртуальной камерой; запуск мира, сохранение и ROS-подписки пока остаются в сценарии. |
+
+## Где реализации пока привязаны к экспериментальным сценариям
+
+- `scripts/lab_match_views.py`: SIFT и SuperPoint+LightGlue extraction/matching внутри одного сравнения. Есть реальный пилот, но нет самостоятельных контрактов локальных признаков и соответствий. XFeat установлен и проверен отдельно в `lab_xfeat_check.py`; ещё не включён в одно сравнение.
+- `scripts/lab_geometry_models.py`: PyCOLMAP, MASt3R+DUSt3R global aligner, MapAnything уже запускались на одних RGB. Их разные выходы не следует прятать за один «универсальный реконструктор». Параметры и профили локальны для шестикадрового пилота.
+- `scripts/lab_evaluate_pairs.py`: RGB essential-pose и RGB-D PnP ранее были внутри CLI. Метод выделен в `uirs/methods/camera_pose.py`; CLI вызывает его без изменения формата результата.
+- `scripts/lab_select_keyviews.py`, `lab_localization_sweep.py`, `lab_sequence_compare.py` содержат конкретные сравнения, пороги и вывод артефактов. Базовые математические функции уже находятся в `uirs/research`/`uirs/methods`, но сценарии ещё не образуют единый читаемый end-to-end workflow.
+- Многие `scripts/exp*.py` — исторические контрольные реализации на COLD/OpenLORIS, ORB, DINO, SALAD и MegaLoc. Они сохраняются как независимые результаты; переносить их целиком в библиотеку без повторного сценария применения нет смысла.
+
+## Установленные инструменты и открытые кандидаты
+
+Фактические версии, лицензии, веса и степени проверки перечислены в
+`configs/lab/tools-manifest.json`. PyCOLMAP/Open3D/evo/NetworkX/FAISS и XFeat имеют
+отдельные проверенные окружения/запуски. EigenPlaces/CosPlace проверены на
+независимых последовательностях. LightGlue/SuperPoint, MASt3R и MapAnything
+проверены в ограниченных пилотах. DINOv2-small прошёл offline forward; SALAD,
+MegaLoc и Depth Anything V2 имеют существующие веса, но в текущем Small House
+workflow не интегрированы. ALIKED, SuperGlue, Depth Anything 3, MUSIQ, JEPA,
+GNN и остальные позиции A–P в `TECHNOLOGY_CANDIDATES.md` остаются кандидатами;
+само упоминание в реестре не означает установку или измеренное качество.
+
+Совпадение архитектуры ResNet18/GeM у EigenPlaces/CosPlace позволяет разделить
+конструктор, но веса и происхождение результатов сохраняются раздельно.
+Повторяется обвязка чтения изображений/метаданных в нескольких `lab_*` CLI;
+стабилизировать следует контракт данных конкретного нового сценария, а не
+вводить универсальный загрузчик для всех исторических форматов. Есть также
+два источника графовых представлений: `uirs/topology.py` для маршрутов и
+матрицы из `workflows/sequence_localization.py` для вероятностного вывода.
+Они имеют разные назначения и не являются дублирующими реализациями Дейкстры.
+
+## Изменение архитектуры в этом этапе
+
+`uirs/research/layered_map.py` читает manifest v1 с независимыми слоями
+`places`, `physical`, `visual`, `observations`. Все ссылки на JSON относительны
+к каталогу манифеста; ID и размеры/семантика связей проверяются при загрузке.
+Физический маршрут строится **только** из рёбер со статусом
+`observed_both_directions`; визуальная матрица никогда не становится рёбрами
+маршрутизации. Вариант карты не копирует RGB и не открывает query/GT-метки.
+`scripts/lab_build_layered_map.py` связывает существующие reference-кадры с
+метками **только reference-сессии** и создаёт манифест. Ground truth pose/depth
+в локализационную карту не попадает. Это authoring, а не сам локализатор.
+
+Проверка на Small House: 4 места, 3 подтверждённых физических ребра, 143
+reference-наблюдения, 3 визуальных ребра при пороге 0.90 для EigenPlaces.
+Команда:
+
+```bash
+cd ~/uirs/research-lab
+.lab/envs/cpu-geometry/bin/python scripts/lab_build_layered_map.py
+.lab/envs/cpu-geometry/bin/python -m unittest discover -s tests -p 'test_layered_map.py' -v
+```
+
+Получившийся `layered-map.json` находится рядом с исходным
+`.lab/datasets/house-sequences-v1/map.json`. Исходные файлы, изображения и
+результаты предыдущих опытов не меняются. Для другого визуального графа можно
+передать `--visual`; для физического — другой `--map`, сохраняя те же
+reference-наблюдения. Манифест описывает только уже существующие слои; он не
+навязывает способ образования мест, covisibility или pose graph.
+
+Пример программного использования:
+
+```python
+from pathlib import Path
+from uirs.research.layered_map import LayeredMap
+
+place_map = LayeredMap.load(Path('.lab/datasets/house-sequences-v1/layered-map.json'))
+route = place_map.physical_graph.shortest_path('west', 'kitchen')
+print(route.node_ids, route.total_cost)
+print(len(place_map.observations), place_map.visual_adjacency)
+```
+
+## Следующие узкие шаги
+
+1. Вынести SIFT/SuperPoint+LightGlue/XFeat в отдельные адаптеры локальных
+   признаков и matching; сравнить на одних парах с фиксированными данными.
+2. Добавить явный workflow `recording → map → encoder → scores → inference →
+   evaluation`, где GT загружается только последним шагом. Включить новый
+   манифест в этот сценарий и зафиксировать контроль совместимости результата.
+3. Расширить FreeCamera параметрами сенсора/запуском отдельного мира через
+   простой объект сеанса; проверить один короткий симуляционный сбор до более
+   широкой съёмки. Текущий unit-test проверяет управление, не Gazebo runtime.
+4. Уточнить схему слоёв для pose/covisibility/observation/ambiguity graph по
+   мере появления реальных артефактов, не объявляя все эти типы готовыми.
+5. Расширить физическую карту развилками/циклами и визуально похожими местами,
+   предварительно проверив новую геометрию и независимо записав проходы.

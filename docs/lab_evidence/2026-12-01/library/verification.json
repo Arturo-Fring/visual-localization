@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "stage": "reusable-library-first-slice",
+  "source_commit": "665f46a",
+  "dataset": "house-sequences-v1",
+  "files": {
+    "map.json": "757379a285805c9b7d18790cff6d6e07e6bd9170336cffa3693f6db444f115a5",
+    "reference.json": "d96d7ac5935d05c933243eb83c3ff7e30277c15409da44cd5ae638a1ad7e4c0d",
+    "evaluation/reference.json": "a08272a66c58d5f9268da86595e0ff3b54f4afd2c7787b7c84fdf02f3f6142bd",
+    "layered-map.json": "7e95c42446cde75857f1c4b978297bbeefaac5068cd80c642254ba8523130d0f",
+    "reference-map-observations.json": "5664c513c1e499f7ab91adc2852aecdfc9824fdcdf080177dc7e049269beca79",
+    "reference-visual-eigenplaces.json": "cf800df858482feeefc331a082ead4b3327f6bcb8b12e9eb387fb53543188278"
+  },
+  "loaded": {
+    "places": 4,
+    "physical_edges": 3,
+    "reference_observations": 143,
+    "visual_edges": 3,
+    "route_west_to_kitchen_m": 8.341861989938279
+  },
+  "verification": {
+    "layered_map_tests": "3 passed",
+    "free_and_existing_camera_tests": "5 passed",
+    "rgbd_geometry_tests": "4 passed",
+    "compileall": "passed",
+    "git_diff_check": "passed",
+    "camera_dry_run": "20 views validated"
+  },
+  "free_bytes": 849764446208,
+  "runtime_gazebo_recheck": "not_run; existing 40-view capture retained"
+}

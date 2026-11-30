@@ -6,68 +6,17 @@ import argparse
 import json
 from pathlib import Path
 import sys
-import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from uirs.research.lab import hash_file, write_json
-from uirs.research.rgbd import backproject_pixels, relative_transform, pose_errors
+from uirs.research.rgbd import relative_transform, pose_errors
+from uirs.methods.camera_pose import estimate_pair_pose
 
 
 def estimate_pair(points0, points1, k, width: int, height: int, depth=None) -> dict:
-    """Both estimates map camera0 optical coordinates into camera1 coordinates.
-
-    RGB solves the calibrated essential matrix with LO-RANSAC, scale unknown.
-    RGB-D backprojects measured depth0 and solves 3D-to-2D PnP with LO-RANSAC
-    and nonlinear refinement. Neither path receives a world pose.
-    """
-    import numpy as np
-    import pycolmap
-
-    start = time.monotonic()
-    if depth is None:
-        if len(points0) < 8:
-            return {"status": "insufficient_matches", "input_matches": len(points0)}
-        rays = []
-        for pixels in (points0, points1):
-            homogeneous = np.column_stack((pixels, np.ones(len(pixels))))
-            directions = homogeneous @ np.linalg.inv(k).T
-            rays.append(directions / np.linalg.norm(directions, axis=1, keepdims=True))
-        options = pycolmap.RANSACOptions()
-        options.max_error = 2 / float((k[0, 0] + k[1, 1]) / 2)
-        options.random_seed = 42
-        options.max_num_trials = 10000
-        result = pycolmap.estimate_relative_pose(*rays, options)
-        key = "cam2_from_cam1"
-        count = len(points0)
-    else:
-        points3d, mask = backproject_pixels(points0, depth, k)
-        count = len(points3d)
-        if count < 6:
-            return {"status": "insufficient_valid_depth", "input_matches": count}
-        camera = pycolmap.Camera(
-            model="PINHOLE",
-            width=width,
-            height=height,
-            params=[k[0, 0], k[1, 1], k[0, 2], k[1, 2]],
-        )
-        options = pycolmap.AbsolutePoseEstimationOptions()
-        options.ransac.max_error = 2
-        options.ransac.random_seed = 42
-        result = pycolmap.estimate_and_refine_absolute_pose(
-            points1[mask], points3d, camera, options
-        )
-        key = "cam_from_world"
-    report = {
-        "status": "estimated" if result else "estimation_failed",
-        "input_matches": count,
-        "estimation_seconds": time.monotonic() - start,
-    }
-    if result:
-        matrix = np.eye(4)
-        matrix[:3, :] = result[key].matrix()
-        report.update(inliers=result["num_inliers"], T_second_first=matrix.tolist())
-    return report
+    """Backward-compatible entry point for the reusable RGB/RGB-D pose method."""
+    return estimate_pair_pose(points0, points1, k, width, height, depth)
 
 
 def main() -> None:

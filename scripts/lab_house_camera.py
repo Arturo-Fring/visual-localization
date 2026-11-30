@@ -18,6 +18,7 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 from uirs.research.lab import hash_file, stop_group, write_json, rss_for_environment
+from uirs.research.free_camera import FreeCamera, quaternion_from_rpy
 from lab_simulation import (
     assert_simulation,
     cleanup_owned_processes,
@@ -27,19 +28,6 @@ from lab_simulation import (
 HOUSE = Path.home() / "youbot_sim_ws/src/aws-robomaker-small-house-world"
 HOUSE_COMMIT = "dd44be6205b2e6577bf641300dacc1699cb2ca81"
 MODEL = "uirs_survey_camera"
-
-
-def quaternion_from_rpy(roll: float, pitch: float, yaw: float) -> list[float]:
-    """Quaternion xyzw for Rz(yaw) Ry(pitch) Rx(roll), active link-to-world."""
-    cr, sr = math.cos(roll / 2), math.sin(roll / 2)
-    cp, sp = math.cos(pitch / 2), math.sin(pitch / 2)
-    cy, sy = math.cos(yaw / 2), math.sin(yaw / 2)
-    return [
-        sr * cp * cy - cr * sp * sy,
-        cr * sp * cy + sr * cp * sy,
-        cr * cp * sy - sr * sp * cy,
-        cr * cp * cy + sr * sp * sy,
-    ]
 
 
 def world_from_optical(pose: list[float]) -> list[list[float]]:
@@ -201,11 +189,9 @@ def save_view(output: Path, view: dict, rgb, depth, pose: list[float], bridge) -
 def execute(config: dict, output: Path) -> None:
     import rospy
     from cv_bridge import CvBridge
-    from gazebo_msgs.msg import ModelState
-    from gazebo_msgs.srv import SpawnModel, SetModelState, GetModelState
+    from gazebo_msgs.srv import SpawnModel, GetModelState
     from geometry_msgs.msg import Pose
     from sensor_msgs.msg import Image, CameraInfo
-    from tf.transformations import euler_from_quaternion
 
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "config.json", config)
@@ -308,7 +294,6 @@ def execute(config: dict, output: Path) -> None:
         if not spawned.success:
             raise RuntimeError(spawned.status_message)
         get_pose = rospy.ServiceProxy("/gazebo/get_model_state", GetModelState)
-        set_pose = rospy.ServiceProxy("/gazebo/set_model_state", SetModelState)
         assert_simulation(
             rospy.get_param("/use_sim_time", False),
             master,
@@ -342,48 +327,16 @@ def execute(config: dict, output: Path) -> None:
             },
         )
         bridge = CvBridge()
+        camera = FreeCamera(MODEL, synchronized)
         for view in config["views"]:
             check()
-            requested = ModelState(model_name=MODEL, reference_frame="world")
-            p = view["pose"]
-            (
-                requested.pose.position.x,
-                requested.pose.position.y,
-                requested.pose.position.z,
-            ) = p[:3]
-            q = quaternion_from_rpy(*p[3:])
-            (
-                requested.pose.orientation.x,
-                requested.pose.orientation.y,
-                requested.pose.orientation.z,
-                requested.pose.orientation.w,
-            ) = q
-            result = set_pose(requested)
-            if not result.success:
-                raise RuntimeError(result.status_message)
-            earliest = rospy.Time.now().to_nsec() + 400_000_000
-            rgb, depth = synchronized.wait(earliest, 15, check)
-            actual = get_pose(MODEL, "world")
-            if not actual.success:
-                raise RuntimeError(actual.status_message)
-            xyz = [
-                actual.pose.position.x,
-                actual.pose.position.y,
-                actual.pose.position.z,
-            ]
-            aq = actual.pose.orientation
-            actual_q = [aq.x, aq.y, aq.z, aq.w]
-            if (
-                math.sqrt(sum((a - b) ** 2 for a, b in zip(xyz, p))) > 1e-4
-                or abs(sum(a * b for a, b in zip(q, actual_q))) < 1 - 1e-6
-            ):
-                raise RuntimeError("Virtual camera did not reach requested pose")
+            rgb, depth, actual_pose = camera.capture(view["pose"], check)
             record = save_view(
                 output,
                 view,
                 rgb,
                 depth,
-                xyz + list(euler_from_quaternion(actual_q)),
+                actual_pose,
                 bridge,
             )
             state["completed_views"].append(record)
