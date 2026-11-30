@@ -1,0 +1,41 @@
+{
+  "jobs": [
+    {
+      "id": "house-mapanything-adapter-v3",
+      "argv": [
+        "podman",
+        "exec",
+        "--user",
+        "arthur-u",
+        "--env",
+        "HF_HUB_OFFLINE=1",
+        "--env",
+        "TRANSFORMERS_OFFLINE=1",
+        "--env",
+        "TMPDIR={lab}/tmp",
+        "ros1-nvidia",
+        "/home/arthur-u/workbench/model-lab/map-anything/.venv/bin/python",
+        "{repo}/scripts/lab_geometry_models.py",
+        "--method",
+        "mapanything",
+        "--rgb",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "--output",
+        "{attempt}/artifacts"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_geometry_models.py",
+        "{repo}/uirs/methods/neural_multiview.py",
+        "{lab}/datasets/house-v2/geometry-rgb.json",
+        "/home/arthur-u/workbench/model-lab/weights/mapanything-v1/model.safetensors"
+      ],
+      "env": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "TMPDIR": "{lab}/tmp"
+      },
+      "timeout_s": 360,
+      "reserve_bytes": 2000000000
+    }
+  ]
+}

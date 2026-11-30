@@ -1,0 +1,15 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture",
+  "status": "passed",
+  "views": 32,
+  "valid_depth_fraction": [
+    0.5263,
+    0.79955
+  ],
+  "rgb_std": [
+    36.67601407068745,
+    59.390705222805884
+  ],
+  "camera": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/camera.json",
+  "rgb_manifest": "configs/scenarios/house-camera-dense-geometry-rgb.json"
+}

@@ -1,0 +1,16 @@
+{
+  "loftr-indoor": {
+    "path": "/home/arthur-u/.cache/torch/hub/checkpoints/loftr_indoor.ckpt",
+    "sha256": "d73c54720370ba0690cd477e38404a626e881292cc0be09a6801da0cc6f53198",
+    "bytes": 46336731,
+    "source": "https://huggingface.co/kornia/loftr/resolve/main/loftr_indoor.ckpt",
+    "checkpoint_license": "MIT (official Kornia Hugging Face model card)"
+  },
+  "disk-depth": {
+    "path": "/home/arthur-u/.cache/torch/hub/checkpoints/depth-save.pth",
+    "sha256": "9c2ee4ded238892dfa51569941372601e35e4a74aa6f84ea80053d2ab1c07abe",
+    "bytes": 4375832,
+    "source": "https://huggingface.co/kornia/disk/resolve/main/depth-save.pth",
+    "checkpoint_license": "MIT (official Kornia Hugging Face model card)"
+  }
+}

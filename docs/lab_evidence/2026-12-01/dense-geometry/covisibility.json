@@ -1,0 +1,2683 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "id": "grid_h0_r0_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 117
+    },
+    {
+      "id": "grid_h0_r0_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 119
+    },
+    {
+      "id": "grid_h0_r0_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 126
+    },
+    {
+      "id": "grid_h0_r0_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 106
+    },
+    {
+      "id": "grid_h0_r1_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 107
+    },
+    {
+      "id": "grid_h0_r1_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 120
+    },
+    {
+      "id": "grid_h0_r1_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 119
+    },
+    {
+      "id": "grid_h0_r1_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 116
+    },
+    {
+      "id": "grid_h0_r2_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 98
+    },
+    {
+      "id": "grid_h0_r2_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 108
+    },
+    {
+      "id": "grid_h0_r2_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 106
+    },
+    {
+      "id": "grid_h0_r2_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 82
+    },
+    {
+      "id": "grid_h0_r3_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r3_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 67
+    },
+    {
+      "id": "grid_h0_r3_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r3_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 108
+    },
+    {
+      "id": "grid_h0_r3_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r3_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 67
+    },
+    {
+      "id": "grid_h0_r3_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r3_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 96
+    },
+    {
+      "id": "grid_h1_r0_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r0_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 136
+    },
+    {
+      "id": "grid_h1_r0_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r0_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 149
+    },
+    {
+      "id": "grid_h1_r0_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r0_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 171
+    },
+    {
+      "id": "grid_h1_r0_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r0_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 127
+    },
+    {
+      "id": "grid_h1_r1_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r1_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 135
+    },
+    {
+      "id": "grid_h1_r1_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r1_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 152
+    },
+    {
+      "id": "grid_h1_r1_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r1_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 161
+    },
+    {
+      "id": "grid_h1_r1_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r1_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 138
+    },
+    {
+      "id": "grid_h1_r2_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r2_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 130
+    },
+    {
+      "id": "grid_h1_r2_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r2_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 132
+    },
+    {
+      "id": "grid_h1_r2_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r2_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 140
+    },
+    {
+      "id": "grid_h1_r2_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r2_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 96
+    },
+    {
+      "id": "grid_h1_r3_c0",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r3_c0/rgb.png",
+      "registered": true,
+      "tracked_points": 100
+    },
+    {
+      "id": "grid_h1_r3_c1",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r3_c1/rgb.png",
+      "registered": true,
+      "tracked_points": 120
+    },
+    {
+      "id": "grid_h1_r3_c2",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r3_c2/rgb.png",
+      "registered": true,
+      "tracked_points": 98
+    },
+    {
+      "id": "grid_h1_r3_c3",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r3_c3/rgb.png",
+      "registered": true,
+      "tracked_points": 114
+    }
+  ],
+  "edges": [
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r0_c1",
+      "shared_points": 68
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r0_c2",
+      "shared_points": 73
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r0_c3",
+      "shared_points": 52
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r1_c0",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r1_c1",
+      "shared_points": 67
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r1_c2",
+      "shared_points": 52
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 53
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 43
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 29
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 36
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 5
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r0_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r0_c2",
+      "shared_points": 76
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r0_c3",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r1_c0",
+      "shared_points": 62
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r1_c1",
+      "shared_points": 65
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r1_c2",
+      "shared_points": 62
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 50
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 55
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 35
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 33
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 55
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 27
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 41
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 6
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r0_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r0_c3",
+      "shared_points": 63
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r1_c0",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r1_c1",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r1_c2",
+      "shared_points": 58
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 58
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 45
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 31
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 34
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 61
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 24
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 24
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 28
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 6
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r0_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r1_c0",
+      "shared_points": 52
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r1_c1",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r1_c2",
+      "shared_points": 52
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 67
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 42
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 49
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 38
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 44
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 24
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 46
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 7
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r0_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r1_c1",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r1_c2",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 51
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 44
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 28
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 40
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 51
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 27
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 36
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r1_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r1_c2",
+      "shared_points": 65
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 73
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 53
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 34
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 33
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 30
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 45
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 28
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 32
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 27
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 24
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r1_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r1_c3",
+      "shared_points": 65
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 52
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 50
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 41
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 36
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 44
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 28
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 50
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 27
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 24
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r1_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r2_c0",
+      "shared_points": 56
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 56
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 30
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 50
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 31
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 56
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 29
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 26
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 28
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 27
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 27
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r1_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r2_c1",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 32
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 39
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 28
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 43
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 7
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r2_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h0_r2_c2",
+      "shared_points": 66
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 45
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 38
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 53
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 35
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 44
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r2_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h0_r2_c3",
+      "shared_points": 49
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 33
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 31
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r2_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h0_r3_c0",
+      "shared_points": 32
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 36
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 32
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 45
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 5
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r2_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h0_r3_c1",
+      "shared_points": 49
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 37
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 34
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 6
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 10
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 7
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 7
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 6
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 6
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r3_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 7
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h0_r3_c2",
+      "shared_points": 44
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 53
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 25
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 23
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 22
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 16
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r3_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h0_r3_c3",
+      "shared_points": 39
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 3
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 8
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 14
+    },
+    {
+      "source": "grid_h0_r3_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r0_c0",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 17
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 9
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 19
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 12
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 20
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 11
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 18
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 15
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 13
+    },
+    {
+      "source": "grid_h0_r3_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 21
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r0_c1",
+      "shared_points": 82
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 83
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 50
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 66
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 76
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 68
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 63
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 30
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 40
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 51
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 35
+    },
+    {
+      "source": "grid_h1_r0_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 42
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r0_c2",
+      "shared_points": 102
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 69
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 69
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 83
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 80
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 81
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 36
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 65
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 37
+    },
+    {
+      "source": "grid_h1_r0_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 58
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r0_c3",
+      "shared_points": 77
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 74
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 99
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 89
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 88
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 69
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 65
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 75
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 52
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 63
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 45
+    },
+    {
+      "source": "grid_h1_r0_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r1_c0",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 53
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 80
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 75
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 41
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 49
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 46
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 35
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 33
+    },
+    {
+      "source": "grid_h1_r0_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 55
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r1_c1",
+      "shared_points": 85
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 77
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 61
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 72
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 40
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 61
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 36
+    },
+    {
+      "source": "grid_h1_r1_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r1_c2",
+      "shared_points": 84
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 80
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 75
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 35
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 73
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 44
+    },
+    {
+      "source": "grid_h1_r1_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r1_c3",
+      "shared_points": 87
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 76
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 78
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 55
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 53
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 66
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h1_r1_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 74
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r2_c0",
+      "shared_points": 55
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 61
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 78
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 42
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 56
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 45
+    },
+    {
+      "source": "grid_h1_r1_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 67
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r2_c1",
+      "shared_points": 71
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 59
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 33
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 35
+    },
+    {
+      "source": "grid_h1_r2_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 43
+    },
+    {
+      "source": "grid_h1_r2_c1",
+      "target": "grid_h1_r2_c2",
+      "shared_points": 75
+    },
+    {
+      "source": "grid_h1_r2_c1",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 51
+    },
+    {
+      "source": "grid_h1_r2_c1",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h1_r2_c1",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 70
+    },
+    {
+      "source": "grid_h1_r2_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 49
+    },
+    {
+      "source": "grid_h1_r2_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 60
+    },
+    {
+      "source": "grid_h1_r2_c2",
+      "target": "grid_h1_r2_c3",
+      "shared_points": 61
+    },
+    {
+      "source": "grid_h1_r2_c2",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 48
+    },
+    {
+      "source": "grid_h1_r2_c2",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 66
+    },
+    {
+      "source": "grid_h1_r2_c2",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 51
+    },
+    {
+      "source": "grid_h1_r2_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 64
+    },
+    {
+      "source": "grid_h1_r2_c3",
+      "target": "grid_h1_r3_c0",
+      "shared_points": 40
+    },
+    {
+      "source": "grid_h1_r2_c3",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 39
+    },
+    {
+      "source": "grid_h1_r2_c3",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 47
+    },
+    {
+      "source": "grid_h1_r2_c3",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 49
+    },
+    {
+      "source": "grid_h1_r3_c0",
+      "target": "grid_h1_r3_c1",
+      "shared_points": 58
+    },
+    {
+      "source": "grid_h1_r3_c0",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 57
+    },
+    {
+      "source": "grid_h1_r3_c0",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 46
+    },
+    {
+      "source": "grid_h1_r3_c1",
+      "target": "grid_h1_r3_c2",
+      "shared_points": 54
+    },
+    {
+      "source": "grid_h1_r3_c1",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 62
+    },
+    {
+      "source": "grid_h1_r3_c2",
+      "target": "grid_h1_r3_c3",
+      "shared_points": 52
+    }
+  ],
+  "min_shared": 3,
+  "reconstruction_sha256": "ab702ba18431d9cf61ac723caff77b04ce4ff811125932902c9d495a8d6b9a64",
+  "rgb_manifest_sha256": "2e33e105f010e403532122b43ac3579787ea35f1bb289fae1ec2e6c0b2df56f8",
+  "semantics": "shared SfM 3D landmarks, not physical traversability or VPR similarity"
+}

@@ -1,0 +1,16 @@
+{
+  "jobs": [{
+    "id": "house-dense-pycolmap",
+    "argv": ["{lab}/envs/cpu-geometry/bin/python", "{repo}/scripts/lab_geometry_models.py",
+      "--method", "pycolmap", "--rgb", "{repo}/configs/scenarios/house-camera-dense-geometry-rgb.json",
+      "--camera", "{lab}/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/camera.json",
+      "--max-features", "4096", "--max-runtime-s", "240", "--output", "{attempt}/artifacts"],
+    "inputs": [
+      "{repo}/scripts/lab_geometry_models.py", "{repo}/uirs/methods/multiview.py",
+      "{repo}/configs/scenarios/house-camera-dense-geometry-rgb.json",
+      "{lab}/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/camera.json"
+    ],
+    "timeout_s": 360,
+    "reserve_bytes": 2000000000
+  }]
+}

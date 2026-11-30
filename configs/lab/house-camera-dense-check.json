@@ -1,0 +1,18 @@
+{
+  "jobs": [{
+    "id": "house-camera-dense-geometry",
+    "argv": ["bash", "{repo}/scripts/lab_simulation_host.sh", "--house-camera",
+      "--config", "{repo}/configs/scenarios/house-camera-dense-geometry.json",
+      "--execute", "--output", "{attempt}/capture"],
+    "inputs": [
+      "{repo}/scripts/lab_house_camera.py",
+      "{repo}/uirs/research/free_camera.py",
+      "{repo}/scripts/lab_simulation_host.sh",
+      "{repo}/scripts/lab_ros_entry.sh",
+      "{repo}/configs/scenarios/house-camera-dense-geometry.json",
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world"
+    ],
+    "timeout_s": 420,
+    "reserve_bytes": 3000000000
+  }]
+}

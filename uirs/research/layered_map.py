@@ -59,6 +59,23 @@ def _visual_matrix(value: dict[str, Any], place_ids: tuple[str, ...]) -> tuple[t
     return tuple(matrix)
 
 
+def _geometric_graph(value: dict[str, Any], observation_ids: set[str]) -> dict[str, Any]:
+    """Keep observation geometry distinct from place and route adjacency."""
+    nodes, edges = value.get("nodes"), value.get("edges")
+    if not isinstance(nodes, list) or not isinstance(edges, list):
+        raise MapLayerError("Geometric graph requires nodes and edges lists")
+    ids = [node.get("id") for node in nodes if isinstance(node, dict)]
+    if len(ids) != len(nodes) or len(set(ids)) != len(ids) or set(ids) - observation_ids:
+        raise MapLayerError("Geometric graph references unknown observation")
+    for edge in edges:
+        if (not isinstance(edge, dict) or edge.get("source") not in ids or
+                edge.get("target") not in ids or edge.get("source") == edge.get("target")):
+            raise MapLayerError("Geometric edge references unknown observation")
+        if "shared_points" in edge and (type(edge["shared_points"]) is not int or edge["shared_points"] <= 0):
+            raise MapLayerError("shared_points must be a positive count")
+    return value
+
+
 @dataclass(frozen=True)
 class LayeredMap:
     """Loaded views of one map, with physical and visual semantics kept apart."""
@@ -68,6 +85,7 @@ class LayeredMap:
     observations: tuple[dict[str, Any], ...]
     visual_adjacency: tuple[tuple[float, ...], ...] | None
     visual_graphs: dict[str, tuple[tuple[float, ...], ...]] = field(default_factory=dict)
+    geometric_graphs: dict[str, dict[str, Any]] = field(default_factory=dict)
 
     @property
     def place_ids(self) -> tuple[str, ...]:
@@ -87,6 +105,10 @@ class LayeredMap:
         """Select a visual hypothesis by identity; it never creates route edges."""
         return self.visual_graphs[name]
 
+    def geometric_graph(self, name: str) -> dict[str, Any]:
+        """Select a named graph whose nodes are observation IDs."""
+        return self.geometric_graphs[name]
+
     @classmethod
     def load(cls, manifest: Path) -> "LayeredMap":
         """Load v1 or hashed v2 layers without reading image pixels or GT."""
@@ -101,17 +123,25 @@ class LayeredMap:
         if not isinstance(layers, dict) or "places" not in layers:
             raise MapLayerError("Map requires a places layer")
         allowed = {"places", "physical", "observations", "visual" if version == 1 else "visual_graphs"}
+        if version == 2:
+            allowed.add("geometric_graphs")
         if set(layers) - allowed:
             raise MapLayerError("Unknown layer type")
         visual_names = layers.get("visual_graphs", {}) if version == 2 else {}
+        geometric_names = layers.get("geometric_graphs", {}) if version == 2 else {}
         if version == 2 and (not isinstance(visual_names, dict) or
                              any(not isinstance(key, str) or not key or not isinstance(value, str)
                                  for key, value in visual_names.items())):
             raise MapLayerError("visual_graphs must map names to layer paths")
-        regular = {key: value for key, value in layers.items() if key != "visual_graphs"}
+        if version == 2 and (not isinstance(geometric_names, dict) or
+                             any(not isinstance(key, str) or not key or not isinstance(value, str)
+                                 for key, value in geometric_names.items())):
+            raise MapLayerError("geometric_graphs must map names to layer paths")
+        regular = {key: value for key, value in layers.items()
+                   if key not in ("visual_graphs", "geometric_graphs")}
         if any(not isinstance(value, str) for value in regular.values()):
             raise MapLayerError("Each layer path must be a string")
-        paths = list(regular.values()) + list(visual_names.values())
+        paths = list(regular.values()) + list(visual_names.values()) + list(geometric_names.values())
         if version == 2:
             checksums = info.get("layer_sha256")
             if not isinstance(checksums, dict) or set(checksums) != set(paths):
@@ -158,11 +188,13 @@ class LayeredMap:
             graphs["default"] = _visual_matrix(data["visual"], ids)
         for name, path in visual_names.items():
             graphs[name] = _visual_matrix(_read_layer(manifest.parent, path), ids)
+        geometry = {name: _geometric_graph(_read_layer(manifest.parent, path), seen)
+                    for name, path in geometric_names.items()}
         default_name = info.get("default_visual_graph", "default" if version == 1 else None)
         if default_name is not None and default_name not in graphs:
             raise MapLayerError("Default visual graph is not listed")
         visual = graphs.get(default_name)
-        return cls(tuple(places), tuple(edges), tuple(observations), visual, graphs)
+        return cls(tuple(places), tuple(edges), tuple(observations), visual, graphs, geometry)
 
 
 def write_reference_observations(

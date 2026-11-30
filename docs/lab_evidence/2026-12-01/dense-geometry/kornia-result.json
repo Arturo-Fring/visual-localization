@@ -1,0 +1,24 @@
+{
+  "first": "grid_h0_r0_c0",
+  "second": "grid_h0_r0_c1",
+  "image_size": [
+    320,
+    240
+  ],
+  "rgb_only": true,
+  "kornia": "0.9.2",
+  "torch": "2.14.1+cpu",
+  "loftr_indoor": {
+    "matches": 534,
+    "seconds": 1.7365400799999975,
+    "mean_confidence": 0.8082427978515625
+  },
+  "disk_depth": {
+    "features": 348,
+    "dimension": 128,
+    "finite": true,
+    "seconds": 0.3359303979999879
+  },
+  "input_manifest_sha256": "2e33e105f010e403532122b43ac3579787ea35f1bb289fae1ec2e6c0b2df56f8",
+  "scope": "real-image functional check; no pose accuracy or VPR claim"
+}

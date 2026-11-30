@@ -10,6 +10,33 @@ from uirs.research.lab import hash_file
 
 
 class LayeredMapTests(unittest.TestCase):
+    def test_v2_geometric_graph_references_observations_not_places(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            contents = {
+                "places.json": {"areas": [{"id": "room"}]},
+                "observations.json": {"frames": [
+                    {"id": "a", "rgb": "a.png", "place": "room"},
+                    {"id": "b", "rgb": "b.png", "place": "room"}]},
+                "geometry.json": {"nodes": [{"id": "a"}, {"id": "b"}],
+                    "edges": [{"source": "a", "target": "b", "shared_points": 7}]},
+            }
+            for name, value in contents.items():
+                (root / name).write_text(json.dumps(value))
+            manifest = {"schema_version": 2,
+                "layers": {"places": "places.json", "observations": "observations.json",
+                           "geometric_graphs": {"sfm": "geometry.json"}},
+                "layer_sha256": {name: hash_file(root / name) for name in contents}}
+            (root / "map.json").write_text(json.dumps(manifest))
+            layered = LayeredMap.load(root / "map.json")
+            self.assertEqual(layered.geometric_graph("sfm")["edges"][0]["shared_points"], 7)
+            contents["geometry.json"]["edges"][0]["target"] = "missing"
+            (root / "geometry.json").write_text(json.dumps(contents["geometry.json"]))
+            manifest["layer_sha256"]["geometry.json"] = hash_file(root / "geometry.json")
+            (root / "map.json").write_text(json.dumps(manifest))
+            with self.assertRaisesRegex(MapLayerError, "unknown observation"):
+                LayeredMap.load(root / "map.json")
+
     def test_v2_independent_visual_graphs_and_layer_hashes(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

@@ -1,0 +1,10 @@
+{
+  "mast3r_started_local": "2026-12-01 02:47:56 +07",
+  "last_prior_boot_kernel_event": "2026-12-01 02:50:54 NVRM: nvAssertFailedNoLog: Assertion failed: 0 @ osapi.c:2116",
+  "prior_boot_journal_oom_events": 0,
+  "checkpoint_status": "interrupted_after_host_reboot",
+  "container_state_after_reboot": "exited",
+  "causality": "unconfirmed",
+  "rss_caveat": "queue group_rss_bytes measured podman client, not Python process in container",
+  "retry_policy": "do not restart MASt3R until container RAM/cgroup profiling and driver diagnosis"
+}
