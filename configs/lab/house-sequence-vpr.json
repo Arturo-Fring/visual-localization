@@ -15,6 +15,7 @@
       "inputs": [
         "{repo}/scripts/lab_vpr_descriptors.py",
         "{repo}/uirs/methods/vpr.py",
+        "{repo}/uirs/workflows/image_descriptors.py",
         "{repo}/.lab/datasets/house-sequences-v1",
         "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_eigenplaces.pth",
         "/home/arthur-u/.cache/torch/hub/gmberton_eigenplaces_main/eigenplaces_model"
@@ -40,6 +41,7 @@
       "inputs": [
         "{repo}/scripts/lab_vpr_descriptors.py",
         "{repo}/uirs/methods/vpr.py",
+        "{repo}/uirs/workflows/image_descriptors.py",
         "{repo}/.lab/datasets/house-sequences-v1",
         "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth",
         "/home/arthur-u/.cache/torch/hub/gmberton_cosplace_main/cosplace_model"

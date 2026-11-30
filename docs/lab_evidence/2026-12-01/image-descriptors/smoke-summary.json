@@ -1,0 +1,20 @@
+{
+  "purpose": "Three-image real EigenPlaces integration smoke; no localization evaluation",
+  "dataset_indices_sha256": {
+    "reference": "1468479cf785c6e514f212c07637c5fa2332eaa14db0e6628fd3b1bf1fb5a773",
+    "validation": "c7db4a5c2ad58c22b7c798f51119fe32270e4ffa5bf8258d8a1cf84c005c6165",
+    "query": "313ee92cbe1b6f45d43d78bb2929ab86c9f50d804ee7b4f9a4b9fe35c121931e"
+  },
+  "feature_output": "/home/arthur-u/uirs/research-lab/.lab/features/descriptor-workflow-smoke/eigenplaces",
+  "descriptor_sha256": {
+    "reference": "8840e05bbba2248694ca9d545e185c9dff6b19923f7f67eb4ca29f6cbc52aa5f",
+    "validation": "e5922e3c6cb29c45e5a73ea20da0176dabc71302ec02324fd1b9ba5a65bf00c7",
+    "query": "ea939549cb86cf674823d3e6eea1a9bdeb8984b41bbaa394ab3826e576a43333"
+  },
+  "model_sha256": "28d83b1d9dc9d0ba8921913a1795e56887202448f01c6d27a4e53a62cd6d1219",
+  "computed_descriptors": 2,
+  "reused_descriptors": 1,
+  "descriptor_dimension": 512,
+  "elapsed_wall_s": 3.4,
+  "process_max_rss_kb": 397784
+}

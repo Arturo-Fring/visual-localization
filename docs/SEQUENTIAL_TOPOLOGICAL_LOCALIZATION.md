@@ -209,3 +209,36 @@ MPLCONFIGDIR=.lab/cache/matplotlib .lab/envs/scene-geometry/bin/python scripts/l
 разбиений мест, явно моделируемые unknown/edge-состояния, альтернативные VPR и сопоставление.
 Не переносить лучшее значение из exploratory sweep в подтверждающий результат без нового
 независимого теста. Текущие ограничения не являются основанием исключать графовые методы.
+
+## 2026-12-01: независимый шаг извлечения дескрипторов
+
+`uirs.workflows.image_descriptors.encode_dataset(dataset, output, encoder,
+identity)` принимает любой encoder с методом `encode([PIL.Image]) -> N×D`.
+Вход — индексы `reference/validation/query.json` с `id`, `rgb`, `rgb_sha256`;
+выход — упорядоченные массивы `split.npy`, manifest `split.json`, per-image
+кэш `frames/<RGB SHA>.npy` и `model.json`. Идентичность модели должна включать
+хеши весов, preprocessing и адаптера. Признаки конечны, имеют единичную L2-норму
+и общую размерность; тогда скалярное произведение равно cosine similarity.
+Ни глубина, ни GT, ни метки мест не читаются. Повторный запуск проверяет
+содержимое кэша и использует готовые кадры; разные split могут ссылаться на
+одинаковые пиксели без повторного вычисления. Производящий шаг заменён в
+`scripts/lab_vpr_descriptors.py`, а downstream-формат остался совместимым.
+
+Тест с реальными PNG и детерминированным encoder проверил общий кэш,
+повторный запуск, испорченные признаки и несовпадение изображения. Отдельно
+реальный EigenPlaces ResNet18/512 обработал по одному ранее записанному кадру
+из каждого split через прежний CLI: 2 рассчитаны, 1 повторно использован;
+3.40с и max RSS≈398МБ (CPU, без Gazebo). Это интеграционная проверка формата,
+не локализационная оценка; исторические 470 дескрипторов не пересчитывались.
+[Сводка с SHA](lab_evidence/2026-12-01/image-descriptors/smoke-summary.json).
+
+Для нового набора передайте его index-каталог сценарию; пример:
+
+```bash
+.lab/envs/local-matching/bin/python scripts/lab_vpr_descriptors.py \
+  --dataset .lab/datasets/house-sequences-v1 --model eigenplaces \
+  --output .lab/features/my-eigenplaces-run
+```
+
+Для другого encoder вызывайте `encode_dataset` со своим объектом и отдельной
+`identity`/output. Один и тот же output с другой моделью отклоняется.

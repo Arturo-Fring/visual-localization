@@ -177,3 +177,7 @@ collision-aware маршрут для youBot. Сохранять различи�
 - Выполнено: параметры сенсора и создание FreeCamera выделены из Small House
   runner; двухвысотная Gazebo-проверка с новой оптикой прошла. Далее — заменяемый
   encoder в workflow, сравнение matching и расширение физически подтверждённой карты.
+- Выполнено: VPR extraction вынесен в `uirs.workflows.image_descriptors` с
+  независимым encoder-контрактом и per-image resume; трёхкадровый реальный
+  EigenPlaces smoke через CLI прошёл. Далее — сравнение локального matching на
+  общем наборе пар и расширение физической карты, без выбора итогового стека.
