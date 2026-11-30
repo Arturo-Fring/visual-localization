@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "result": "passed",
+  "scope": "first 12 saved query frames, cached EigenPlaces descriptors; regression only",
+  "query_count": 12,
+  "reference_count": 143,
+  "validation_count": 177,
+  "known_validation_count": 177,
+  "methods": [
+    "image",
+    "temporal",
+    "physical",
+    "visual",
+    "physical_odometry",
+    "temporal_odometry",
+    "physical_viterbi"
+  ],
+  "image_known_accuracy_on_prefix": 1.0,
+  "causal_equivalence": "six causal methods: labels exactly equal and posterior allclose to first 12 of saved full-query run",
+  "viterbi_equivalence": "not expected; truncated sequence changes offline future context",
+  "output_files": {
+    "evaluation.json": "d23cba2264ad2ca1ece116e96833442ccd9b9aa56a9c034cf1c6534dcc45b931",
+    "predictions.json": "1c7f580d665b9a5ddc2247c149a2df1d1fc005af180114ea2e1e7c72c749c614",
+    "inputs.json": "f65f1d830a9928819a804a42ffb34d5d09fda6389248c7feef0459931e3e3819"
+  },
+  "source_map_sha256": "7e95c42446cde75857f1c4b978297bbeefaac5068cd80c642254ba8523130d0f",
+  "query_GT_used_for_inference": false
+}

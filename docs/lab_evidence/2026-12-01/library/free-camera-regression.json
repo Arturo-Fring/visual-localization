@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "result": "passed",
+  "queue_attempt": ".lab/queue/free-camera-regression/attempt-1796059572936486006",
+  "queue_status": "passed",
+  "view_id": "anchor01_yaw000",
+  "width": 320,
+  "height": 240,
+  "valid_depth_fraction": 0.8611848958333334,
+  "peak_sampled_container_rss_sum_bytes": 975294464,
+  "files": {
+    "capture/views/anchor01_yaw000/rgb.png": "0166e37ad8f451abbb7be99197a20a33a685814d3dbca2a2a66f92d339706c6e",
+    "capture/views/anchor01_yaw000/depth_m.npy": "e8c263a474b6a2ff64b5943f09185c76ef585ddc5af486c17440277fca84cdb6",
+    "capture/camera.json": "8c24c328bbf170160f3af924b61e8a5bbba4161f3d1255ece54b096be2a0fda3",
+    "capture/evaluation/anchor01_yaw000.json": "4f2006aa361b224aee683baf8a02135193d2ba599ef8f89d16f0ba155a24d494"
+  },
+  "source": "existing AWS Small House world and one existing camera configuration view",
+  "physical_robot_used": false,
+  "scope": "single-view ROS/Gazebo regression of extracted FreeCamera component"
+}

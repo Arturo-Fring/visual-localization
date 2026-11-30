@@ -168,5 +168,9 @@ collision-aware маршрут для youBot. Сохранять различи�
   pair-pose метода из сценарных скриптов; focused unit/integration checks.
 - Выполнено: отдельные адаптеры SIFT, SuperPoint/LightGlue и XFeat; по одному
   ограниченному сохранённому примеру для последних двух.
-- Далее: явный workflow над новым manifest, контролируемое сравнение matching,
-  короткая Gazebo runtime-проверка FreeCamera, затем расширение покрытия.
+- Выполнено: однокадровый Gazebo runtime-регрессионный запуск FreeCamera,
+  `passed` с отдельными RGB, глубиной, K и evaluation pose.
+- Выполнено: явный replay-workflow над новым manifest; первые 12 query-кадров
+  и шесть причинных методов совпали с ранее сохранёнными результатами.
+- Далее: запуск encoder как отдельного шага workflow, контролируемое сравнение
+  matching, расширение параметров FreeCamera, затем расширение покрытия.
