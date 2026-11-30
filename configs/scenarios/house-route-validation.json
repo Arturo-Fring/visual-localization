@@ -1,0 +1,8 @@
+{
+  "run_id": "house_sequence_validation",
+  "route_id": "validation",
+  "certificate": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+  "certificate_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+  "speed": 0.12,
+  "record_seconds": 210
+}

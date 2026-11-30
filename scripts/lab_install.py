@@ -18,7 +18,7 @@ def main() -> None:
     parser.add_argument('--root', type=Path, default=ROOT/'.lab')
     parser.add_argument('--python', default=str(Path.home()/'workbench/visual-localization/.venv/bin/python'))
     parser.add_argument('--execute', action='store_true', help='Default is dry-run')
-    parser.add_argument('--group',choices=['cpu-geometry','test-tools','local-matching'],default='cpu-geometry')
+    parser.add_argument('--group',choices=['cpu-geometry','test-tools','local-matching','scene-geometry'],default='cpu-geometry')
     args = parser.parse_args()
     root = args.root.resolve()
     root.mkdir(parents=True, exist_ok=True)
@@ -39,6 +39,13 @@ def main() -> None:
                        '--no-cache-dir', '-r', str(lock)]),
         ('dependency_check', [str(environment/'bin/python'), '-m', 'pip', 'check']),
     ]
+    if args.group == 'scene-geometry':
+        # uv can synchronize this small environment even when it has no pip.
+        # Wheels stay in the shared uv cache; the lock pins every artifact hash.
+        jobs = [jobs[0],
+                ('installed', ['uv', 'pip', 'sync', '--python', str(environment/'bin/python'),
+                               '--require-hashes', '--index-url', 'https://pypi.org/simple', str(lock)]),
+                ('dependency_check', ['uv', 'pip', 'check', '--python', str(environment/'bin/python')])]
     if args.group == 'local-matching':
         jobs[1][1].extend(['--extra-index-url','https://download.pytorch.org/whl/cpu'])
     print(json.dumps({'capacity':capacity, 'jobs': jobs, 'execute':args.execute}, indent=2))

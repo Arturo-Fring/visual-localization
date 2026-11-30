@@ -1,0 +1,56 @@
+{
+  "recorded_configurations": 21065,
+  "max_collision_radius_m": 0.3258128300791732,
+  "collision_z_range_m": [
+    -0.08150000004166635,
+    0.4432134105134148
+  ],
+  "certified_radius_m": 0.6,
+  "fits_radius": true,
+  "camera_optical_from_base_footprint": [
+    [
+      4.872115077025492e-12,
+      0.09983341665170027,
+      0.995004165277537,
+      0.24
+    ],
+    [
+      -1.0,
+      -5.551115123125783e-17,
+      4.896583138958022e-12,
+      0.0
+    ],
+    [
+      4.888978584841243e-13,
+      -0.995004165277537,
+      0.09983341665170027,
+      0.3
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_hashes": {
+    "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-validation/attempt-1796025147024110167/capture/robot.urdf": "ebe2db2886e0d8a39846d3fb51028df5ec0e29d3808c1ba5ac0d7baac7877162",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/sensors/hokuyo_convex.dae": "42fa74b5f9f5d4c54eb7e4aaba82e7eeb933c77f8bb6a1a9a9f9bdb312351ce3",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_arm/arm0_convex.dae": "2e8533629e889209c7a6bde91d331e7c57ba7f2ab4d2c61e7ef8fd97c5ecd11c",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_arm/arm1_convex.dae": "f533ef4e2cf5fa87bb0593dfbbc0dabf90984340fe5540e6683741c91399b791",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_arm/arm2_convex.dae": "ce283e5157391d7f9b9a49cc466a7e77624ad84e965069f245d6347f175397d1",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_arm/arm3_convex.dae": "43841fe948761e449d97676baf88f0385a2bc2994e33943d569019cef6f88429",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_arm/arm4_convex.dae": "569027c8032a626351696dbf66f741dabd111e171379417f8a8efc2e3ff3072b",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_arm/arm5_convex.dae": "4b9b5daf3ca7c19aef834ea9b0475ad38dcf1221080a2b365d2958ca3f63149a",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_base/base_convex.dae": "5940c9d71a0734baaa00f2c5aa5f19a1336534fcf70776904ace0f1ee18770a5",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_gripper/finger_convex.dae": "f963db7ec4127e426b9733af9d3a999f629a92e8872f8309bd5213a5eb2b53b7",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_gripper/palm_convex.dae": "eb1a6226eb745a230291e088773cc594d51721a05bf343eb4d7c3128c683056f",
+    "/home/arthur-u/youbot_sim_ws/src/youbot_description/meshes/youbot_plate/plate_convex.dae": "f48e8d14d489c1fd96d726bf65bb673ffa83fae222f213c8e50a055790ed1b62"
+  },
+  "joint_trace_sha256": "b5ed7a0b2f05b44fe3c501254b7c75650ff642e013e815836780d53232536915",
+  "limitations": [
+    "Recorded articulation only, not all reachable arm configurations",
+    "Wheel/roller joint rotation set to zero; cylinder/box circumradius bound used",
+    "Body roll/pitch controlled separately by runner; vertical slab assumes flat floor"
+  ]
+}

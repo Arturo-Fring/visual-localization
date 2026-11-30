@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "areas": [
+    {
+      "id": "west",
+      "bounds_xy": [
+        -4.6,
+        -0.8,
+        -2.4,
+        1.1
+      ],
+      "center_xy": [
+        -3.2,
+        -0.25
+      ]
+    },
+    {
+      "id": "doorway",
+      "bounds_xy": [
+        -2.4,
+        -0.8,
+        -0.2,
+        1.1
+      ],
+      "center_xy": [
+        -1.4,
+        0.2
+      ]
+    },
+    {
+      "id": "living",
+      "bounds_xy": [
+        -0.2,
+        -0.3,
+        2.6,
+        1.2
+      ],
+      "center_xy": [
+        1.2,
+        0.7
+      ]
+    },
+    {
+      "id": "kitchen",
+      "bounds_xy": [
+        2.6,
+        -0.3,
+        4.8,
+        1.2
+      ],
+      "center_xy": [
+        4.2,
+        0.2
+      ]
+    }
+  ],
+  "physical_edges": [
+    {
+      "source": "west",
+      "target": "doorway",
+      "length_m": 2.25,
+      "bidirectional": true,
+      "evidence_kind": "collision_checked_path",
+      "evidence_path": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+      "evidence_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+      "traversal_status": "pending"
+    },
+    {
+      "source": "doorway",
+      "target": "living",
+      "length_m": 3.050480724789169,
+      "bidirectional": true,
+      "evidence_kind": "collision_checked_path",
+      "evidence_path": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+      "evidence_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+      "traversal_status": "pending"
+    },
+    {
+      "source": "living",
+      "target": "kitchen",
+      "length_m": 3.0413812651491097,
+      "bidirectional": true,
+      "evidence_kind": "collision_checked_path",
+      "evidence_path": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+      "evidence_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+      "traversal_status": "pending"
+    }
+  ],
+  "unknown": "outside all declared areas",
+  "notes": "Exploratory route-conditioned physical place graph; not complete house topology; no visual edges implied"
+}

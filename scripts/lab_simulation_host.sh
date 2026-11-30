@@ -4,6 +4,7 @@ set -euo pipefail
 LAB_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LAB_RUNNER=lab_simulation.py
 if [[ "${1:-}" == --house-camera ]]; then LAB_RUNNER=lab_house_camera.py; shift; fi
+if [[ "${1:-}" == --house-route ]]; then LAB_RUNNER=lab_house_route.py; shift; fi
 LAB_EXECUTE=false
 for arg in "$@"; do [[ "$arg" != --execute ]] || LAB_EXECUTE=true; done
 if [[ "$LAB_EXECUTE" == false ]]; then

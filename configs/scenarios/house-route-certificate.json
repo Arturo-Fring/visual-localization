@@ -1,0 +1,377 @@
+{
+  "scene": "AWS Small House",
+  "footprint_radius_m": 0.6,
+  "tracking_margin_m": 0.1,
+  "vertical_slab_m": [
+    0.04,
+    1.2
+  ],
+  "source_hashes": {
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_AirconditionerA_01/meshes/aws_AirconditionerA_01_collision.DAE": "368f5c40e819afb1d9ba5c87c805f5ac430cbfc18b5148eb50471ea55090283a",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_AirconditionerA_01/model.config": "c649b2afd1de626f5950dcd43965558737c8245d773fcb43b46ae79a21ee3954",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_AirconditionerA_01/model.sdf": "3f620ac82b8cef89cca52b28afea7d6033e8e9bd875e07eab1b1a0d0cfd4bf46",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_AirconditionerB_01/meshes/aws_AirconditionerB_01_collision.DAE": "5011f5a17c9b23e1250d6e9a35d36c717bfe7f91ef2c09e700755e68bece4a7e",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_AirconditionerB_01/model.config": "b8ce3fd21b56b1a36cf8cfde0515c2f7cdb6765ba94efabf9b59a223bd65c9ed",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_AirconditionerB_01/model.sdf": "e9d3b3394951d826046be87555be146ad11aad6c0cf4698724cce81b6e3e9c0b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_BalconyTable_01/meshes/aws_BalconyTable_01_collision.DAE": "c40aa457df15d22096cea4d6fc9ea226774ae0a833ca4294bb666f99ed454a3c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_BalconyTable_01/model.config": "53937cab847805d925d1b62fc52ac199bba5148fecfd4219f927a08ced472755",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_BalconyTable_01/model.sdf": "5fdcba0fb2f957db01ec53c7737b9f680d4f5fea3a85975dd47ebe1b7b31cdb0",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Ball_01/model.config": "7b1dc5123849f56cea02e8dcdbc0662b818228779ad634fd595f9622d4bf3833",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Ball_01/model.sdf": "00928cb1d9ba63de1141135cfaf5a90194be3d47d2d5e9f3dd828d2d37942eaf",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Bed_01/meshes/aws_Bed_01_collision.DAE": "a4b8e8c8fb129a0e3e984743f066254febf7492dbd11634b7ecd2e846263e464",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Bed_01/model.config": "476a774f3a72cfe4ba30e3713b4fe82e906e91fc2241905dc59d5980d6d1f119",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Bed_01/model.sdf": "0ce182082a584e1bd5bd69ddcfeab124c3eb2b8c928928135615fe9e8fa4fefc",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Board_01/meshes/aws_Board_01_collision.DAE": "2e1d2bbfe35207b6aa59772f3bc5744c175bba4d1f6e29bfbab6ef073839312b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Board_01/model.config": "21ea9df0dad50f9341baa5904c212419fcb1f8aa39036dd6e2f14f50e92b66a8",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Board_01/model.sdf": "ec29e1e646a610ecce25e9b1029551937bb59c0153ad1fce12855c253a413841",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Carpet_01/meshes/aws_Carpet_01_collision.DAE": "44f3ee9d4be182016f4e20a01cd18cd7f5e61c24d76e2e2ef181a281c5438d42",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Carpet_01/model.config": "feb070246f4a120937b361938438a66ad098e3b3b00c5fe9460edd24616f2e2c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Carpet_01/model.sdf": "3a974a320b0c99e61bd8adfc558f0df34c6c09469d55840909c6c122e9398450",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ChairA_01/meshes/aws_ChairA_01_collision.DAE": "2763098ea4411dc89256ecde2b2df4646520b0b9a5f89a9101750648e09dcba4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ChairA_01/model.config": "9c1d704aa4d53f4e5c7e0a5aa89ed969e8d67138cd218d18cd12d870033686eb",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ChairA_01/model.sdf": "145737f636315b7db89591e62f72ffa3c8e4cd8db9cb14337b4d6d8d7c52078b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ChairD_01/meshes/aws_ChairD_01_collision.DAE": "4cb613af05615762143bc21272cd75058ad7dc9ff9abd07269464c432e199434",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ChairD_01/model.config": "d1d282e4e4184710ce1961afa8d6d3a3316866f8fee9bbb791bf6a2bd17d1271",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ChairD_01/model.sdf": "39939f76d3185018f310c45f1f13d2fe00544e499b9d1d644ccef409fb092ea5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Chandelier_01/meshes/aws_Chandelier_01_collision.DAE": "09bdf383d60196ef61cd495cf6e43a0ae7bd257473028f3776dea35c6b45581f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Chandelier_01/model.config": "626ad4cc4765442214f4db6355cd413c7f5146cc9853044a28d7f295b9a60fea",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Chandelier_01/model.sdf": "19c264eaef6902d0bd2926db676c7f1744f041cc5f114efb007306ebc6546c07",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CoffeeTable_01/meshes/aws_CoffeeTable_01_collision.DAE": "96d855fbd04032b9eb55f38ad66cf4d8e989fccc9d889eaa43943a75b6f62385",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CoffeeTable_01/model.config": "04092669b049895f53f213c6cd559b1c4d299371985b3c9a2b86f0b6db6f8b10",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CoffeeTable_01/model.sdf": "0f097fc06b55a3fa22ffb2645a82d0e700b1a1db156b27b215ffdfc94c983bb1",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CookingBench_01/meshes/aws_CookingBench_01_collision.DAE": "094106327ad818bf79f338ce9aa0b29df481664bdb4d717f491da414074739c0",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CookingBench_01/model.config": "056ca398bf0fea7e777cf85cfbe7ad815e8e6c92c3ab28efea81869114cf722c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CookingBench_01/model.sdf": "ced95a89fec4223ec3ea5863a577bc2b28d7d1f516cdfea3d9301c2eaebbf550",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Curtain_01/meshes/aws_Curtain_01_collision.DAE": "f67d458a949a4a95f0453f3e28fb5ec897eb5caa9cb2d9ebeb1a43f0b5efbf0b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Curtain_01/model.config": "20bda8c2f36a2e62205e4be6ee46fa18b0f08801d311b574304f2b5239f4efac",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Curtain_01/model.sdf": "38871934b30a018d0a9ff800cc7fe18229ada591714b5b945743cd8eacbbe407",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_01/meshes/aws_DeskPortraitA_01_collision.DAE": "15623c054ecfc72a78bae6d2c219bcb196908e1671916472f6ec872348b42894",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_01/model.config": "c1afbfaff2f55e95a4b2f6133dc2d6d9d381c5ae108d4a9bd3ce3b868829d80f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_01/model.sdf": "5193c9c33299c5b7a5a5d775f1d4968ac896fec7555450640e2802f1d0e63885",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_02/meshes/aws_DeskPortraitA_01_collision.DAE": "15623c054ecfc72a78bae6d2c219bcb196908e1671916472f6ec872348b42894",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_02/model.config": "4c40c57037476a3b6c14223ca47123947a084d19a0498adaabf069ae6663b49b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_02/model.sdf": "63e785f0e611023e92535d700a8d42227cef9aaa8118f883cddf5813247974fc",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_01/meshes/aws_DeskPortraitB_01_collision.DAE": "12913e1bfa0272fc6aceccb36225e8a8e30733ca214f0158c6283b31f5768c3d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_01/model.config": "827a3aa93f8576fb3829116f4932a765589d519d464795194142c207b88cab67",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_01/model.sdf": "0558782080105028cfef538010b7b608b03737b5d4d8cbd320b18efac9dad48c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_02/meshes/aws_DeskPortraitB_01_collision.DAE": "12913e1bfa0272fc6aceccb36225e8a8e30733ca214f0158c6283b31f5768c3d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_02/model.config": "cd72c5091585bc0bb282863b192d7d0b29e8ea684080031dbd4cccdbcae61ad4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_02/model.sdf": "49d1e2d8b8126ae5278d66473c2602f3820f6b1a1e8ac5551f46c172a2c8b798",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_01/meshes/aws_DeskPortraitC_01_collision.DAE": "dadf3e39f67b424c289473d467de560e8e9b714933ed23308b0fc1c6d48fe555",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_01/model.config": "f5ea0b56c10a919110b4985ff546336c7161ca1aeb22a03e0cbffb1f3cc88d34",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_01/model.sdf": "603ac9e16ebafe638888c7332341f72cbee98537a93bbf9b2c167790e4ce0e9f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_02/meshes/aws_DeskPortraitC_01_collision.DAE": "dadf3e39f67b424c289473d467de560e8e9b714933ed23308b0fc1c6d48fe555",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_02/model.config": "f5ea0b56c10a919110b4985ff546336c7161ca1aeb22a03e0cbffb1f3cc88d34",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_02/model.sdf": "2fe2cb039b52b4dd888f23dc49c651152370d88fa0cb0beaa7d05e7fc0e5e7d5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_01/meshes/aws_DeskPortraitD_01_collision.DAE": "a8f503041861bd94df453015bff2d53dbfd83813fc3faa2d1951d9413496a6a9",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_01/model.config": "54be2429104edac6bd5ae5b561014193676f55bd7c5650232e8ac73c5cc576d6",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_01/model.sdf": "287f6a8e560d1bfd4e3fc3f32b59b66e9091b72e30fd7a1bbd783729bf7a34d5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_02/meshes/aws_DeskPortraitD_01_collision.DAE": "a8f503041861bd94df453015bff2d53dbfd83813fc3faa2d1951d9413496a6a9",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_02/model.config": "9b91ebd8fc874db3d7769bbbacb71dcc4a9dad8fa40facc19046562c7e7edb1f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_02/model.sdf": "0a741b6758eadef687feaf65f72c0e8910a971447d7506f74ba0013974739d53",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_03/meshes/aws_DeskPortraitD_01_collision.DAE": "a8f503041861bd94df453015bff2d53dbfd83813fc3faa2d1951d9413496a6a9",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_03/model.config": "54be2429104edac6bd5ae5b561014193676f55bd7c5650232e8ac73c5cc576d6",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_03/model.sdf": "8da6f1e0478af475c903beb2b60ccf012b0ce648e21c8be1bdc46e50a653cddc",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_04/meshes/aws_DeskPortraitD_01_collision.DAE": "a8f503041861bd94df453015bff2d53dbfd83813fc3faa2d1951d9413496a6a9",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_04/model.config": "a754668841278958116caa17d9e7899a74e5ef40a279a930d1ce4a7b26f49d87",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_04/model.sdf": "bf8b0d82d0456d2a10d367713271af7bfbffe82864217f29a8d10b3b992a10b2",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Door_01/meshes/aws_Door_01_collision.DAE": "e88bde13dbcbfcdd16c15611a68ebfbb70baf8428b8ad3eff1104c62e4cd727b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Door_01/model.config": "3a9b65612a5a668c02d9ea69c07e51628bd1fcbe8b2e84b406296eed831a68ae",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Door_01/model.sdf": "492ffa16c8c320e917072960f49a3f60e06382f164751069a2524d07a5826c9f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Dumbbell_01/meshes/aws_Dumbbell_01_collision.DAE": "96588c7cec38bcf6abe8123a3d1899ac23a4d81f1a7902c5e02e179307dd88a5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Dumbbell_01/model.config": "8424e8c71fca221b7c5317632ca5352d7f103a111f7a3baebe4f8e1e414bb139",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Dumbbell_01/model.sdf": "bb6f3d0a78a9e525b7a27c870e6511e064795908e08cf67907a298b811c1afc7",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FitnessEquipment_01/meshes/aws_FitnessEquipment_01_collision.DAE": "3deb8d43b411c0725894cddc358cf5d4e0917ffe5010e095790d9c0330c99f85",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FitnessEquipment_01/model.config": "b12f15a5496cdf8b312bf969ad2bbdf684a3f64d5be8c3ac98516d01b846e554",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FitnessEquipment_01/model.sdf": "2dbd6f8867095556df549d521a743f1e28443a7186ef4f6caa483a5278193eec",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FloorB_01/meshes/aws_FloorB_01_collision.DAE": "ed8283a0860e18b97b0607a5d8e92fd32bc985a925cdce62a548ee210db36c8d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FloorB_01/model.config": "b5df975d4ac7fd2f212739de26e1cb8c1ffad8da5cf407d7a197d4fe0521dba5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FloorB_01/model.sdf": "f50887f119e768056f33b190c14db7143c08f142ed282c84c17d484ca036a7a4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FoldingDoor_01/meshes/aws_FoldingDoor_01_collision.DAE": "cd3152a9dbea869d37efb013f4a040a94c70946919330d3b5196721fdae05e2e",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FoldingDoor_01/model.config": "18c7a5a9e796c047928db20184dd4a6e63456f0fa59171e8d993ba240f0ee1eb",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FoldingDoor_01/model.sdf": "67f95e8735b0cfe8b86964d5599c26483627daa516ae4410e622e5295cbb50ad",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FoldingDoor_02/meshes/aws_FoldingDoor_02_collision.DAE": "5800c1ff33f973219eb830a9c63e274cbd41c759dea2c834b0fafa81b5dc9d93",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FoldingDoor_02/model.config": "5bec0bfd3c831358db55efb2f2329852adb36d242ef2e5c6529a464a8d1a1247",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_FoldingDoor_02/model.sdf": "2a46e34a2886d96e444e698f4c7d45f9cc25e7c5e3947bd953a0ed835e6462e2",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Handle_01/meshes/aws_Handle_01_collision.DAE": "58bf9f3bcb1d7aae36d41d1762dfdfdab8142b99d99b37d9dd12c4faed220c34",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Handle_01/model.config": "a80dce1fabef86b1f970ce2fb5c7e5a9ebb2f9942d9b2a9604507b88da654a36",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Handle_01/model.sdf": "753ad97063c29852465fe35e52896abd0d839199181065b09661741a467d3d6d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_HouseWallB_01/meshes/aws_HouseWallB_01_collision.DAE": "206d5f29afce56beddd82d1ecf75c0494c090c12a8994b3bb5efc8cc1d709a39",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_HouseWallB_01/model.config": "7689d0df106ab877d24d98290d482f10351aa6bf75e945abf57b03443f2febaf",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_HouseWallB_01/model.sdf": "30fd630ea6e671cb5699ca4701970c2bdb641a0fc698360cbabbca1f33d90f45",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenCabinet_01/meshes/aws_KitchenCabinet_01_collision.DAE": "32357200643818e37dc1ea27f419dbb8d4acd6e0a4e485f2a93239365b18740f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenCabinet_01/model.config": "1f0aa87f904ef9cfe96bcb5a75013ca5b032bbe853487787d7ff4a0ceaacd0d0",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenCabinet_01/model.sdf": "215fe51f7a37c6f7980fe3fb9667b93a79b05624ca1fb321eeaf050d3a69654f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenTable_01/meshes/aws_KitchenTable_01_collision.DAE": "2bc587c03b78dcd9515bb2dde969a262bc9299d593c2e41f0e025b113705b949",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenTable_01/model.config": "114904f05490929e6b26ca8e7d1781c605a0718edcf931b2858714fc21686e8c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenTable_01/model.sdf": "fba7b235381ef025b99a9853127c60211e93394d2267bbf45697d97b233fa2be",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenUtensils_01/meshes/aws_KitchenUtensils_01_collision.DAE": "2ae42dd8221451228f2b51349221f87360a040ed7fa6f3da0a63acc148919948",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenUtensils_01/model.config": "d8abd3400a9ae54a9a23e34907ad01d9216162f809f687ebd330714a81e6f904",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_KitchenUtensils_01/model.sdf": "6874c44e52a666174f450a0c7ba333e9370f3148a7b147d04ee2f7cfe165d6f8",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_LightC_01/meshes/aws_LightC_01_collision.DAE": "81170c680b9acac72b33faf39bdc8776ba989652d4f3efe1fab793bf1caaef5d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_LightC_01/model.config": "6d6a534b3e0e8b0f2c463a2560c9a5fae7712a78a5c72eb699b946447ad9e212",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_LightC_01/model.sdf": "13aedde6d38bb69abddda5e96504f63aa5e077759dfa918000a62ae6ceeefab3",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_NightStand_01/meshes/aws_NightStand_01_collision.DAE": "08411370aa61fa499c31e75963b01eea4a6c2d16746547ef8d4ada9cbeb2af34",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_NightStand_01/model.config": "e2f579831af2c25d3aa543fb04e4b362719645115191ddbf2c33f1f950cd1087",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_NightStand_01/model.sdf": "8360355351ce5d93fbd84e7297fe1a10e70a532f1237806ed1cd6d45c697fe4b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_collision.DAE": "bbd1e639e1b858f9ada90d122410bb54954150a4121b98b5cc502ced9054ac9d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_01/model.config": "be4591181782387f4b1556fbe10c4720a0135609275189ed7d66824e5bf9d1a7",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_01/model.sdf": "14f02d79e5ac6fda00a08760b705659feeec9109081e2dda32bb97b7f4e96d3c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_02/meshes/aws_PortraitA_01_collision.DAE": "bbd1e639e1b858f9ada90d122410bb54954150a4121b98b5cc502ced9054ac9d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_02/model.config": "121bfb29324225364e03954d09db65bb7a4974db7d4f728daeab0be1c51d6ad9",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_02/model.sdf": "f203d89e8cd626f3e55d0238a11d383546678806e0bcf9c22eb6cba9d59dc11b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_01/meshes/aws_PortraitB_01_collision.DAE": "3fe4bb9e27002eeb15506a9b88fea3f8b5bbfe24275c158271b4caef65db6cbe",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_01/model.config": "1ad5e940df596824c192214aefe824e79ec871fcd6aa115b3a6381e69711a64e",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_01/model.sdf": "9de440aa71a0a13ee2bfb29bb9dc8ace54e964de1e53defefe7256d43f6f7d30",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_02/meshes/aws_PortraitB_01_collision.DAE": "3fe4bb9e27002eeb15506a9b88fea3f8b5bbfe24275c158271b4caef65db6cbe",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_02/model.config": "701c798537288724268e25e5039ba70666eee903a36aa7163b3ce6a3f01e424c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_02/model.sdf": "069d2dad5e50feffa8b8bcef4c08a74df08403d5b4b63d0478a49fc656fcf45d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_03/meshes/aws_PortraitB_01_collision.DAE": "3fe4bb9e27002eeb15506a9b88fea3f8b5bbfe24275c158271b4caef65db6cbe",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_03/model.config": "795953687e59c2a39df93a1385ae9742794bd0f1b24ef5991b180a317ed39d10",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_03/model.sdf": "19a60232648ed018337d748065454d2d206bfd8cb0f1c3a7815252575239c837",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitC_01/meshes/aws_PortraitC_01_collision.DAE": "b22c209c7240f796dde85de4192e482c0b901d4395d01160399e7abf503c09e0",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitC_01/model.config": "6a874e83429dab2da5b4ac4aaa09ef5c0bc54a2529c70dd08431184ecf71624b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitC_01/model.sdf": "1f65d4a17fe64783f7fe5f3787b20b42ca87da1e26b5005561277d72438ca3a5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_collision.DAE": "0ac6e26f0f3824fd59d9cba632753c22fda0c4b76d207c2a8a7e8a504a3dd9ba",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_01/model.config": "bcc1dccadb547a4d99339806d7e5724ae71f5fb1d24f9d74ce3fbcd75bd115ac",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_01/model.sdf": "c6f91b5f8db5bd6947be676af7d62f7809b2e6c2ee627710d60019cd51aece80",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_collision.DAE": "0ac6e26f0f3824fd59d9cba632753c22fda0c4b76d207c2a8a7e8a504a3dd9ba",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_02/model.config": "d22bfca4b3812c92c72662c2c36dec2ed938b00b69bff4b6efb03409d3a92851",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_02/model.sdf": "43b7d859fa6f6a26f0691346d54bdff47be4d3bd2d68d43dbac7e7c4e41e0836",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_collision.DAE": "4df38d5be895416e925f0f09664bc53e0ddfe889ff236dd22f6b3c7acb36d754",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_01/model.config": "15722be89804afb74604814ea6539d0dd8bd1485793c059a3a86c7ca4fd8ac90",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_01/model.sdf": "1a724de26b45e80058d707bde670b4d50252b9c22f6a95938cfe3a9efb423556",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_collision.DAE": "4df38d5be895416e925f0f09664bc53e0ddfe889ff236dd22f6b3c7acb36d754",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_02/model.config": "35a57595189edcbfa1dea091a896ba0777054ba5477c3e31cfcc912c99f4ebec",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_02/model.sdf": "4fa0d31763fadf52dcd707c282f2c9de612013d87e8904815a7dc5f390c0f926",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Rangehood_01/meshes/aws_Rangehood_01_collision.DAE": "7a38053ee97d3058b16e4361967d47f27048f4e50f4d8a98bef7cae1a0a158bc",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Rangehood_01/model.config": "965ea1333c2a12a8be01748ef34187e576641a45284bd690e7e60174e2edc1c0",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Rangehood_01/model.sdf": "28a345bb27e227b40c4d18ed192869305e500681ae5a673dee3224f5978d35cc",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ReadingDesk_01/meshes/aws_ReadingDesk_01_collision.DAE": "2e07ecffd6748046f2ab44b13ec45a88c3a05a91f2d56c481b2d2113820dfe86",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ReadingDesk_01/model.config": "7184f1af7b97b62461758cd200fd4ccb138a1697ffd160da67bc5f88aeda584d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ReadingDesk_01/model.sdf": "6a8d0f772f7a14d7972c61a9ce85ee8f62954371fb7bab760755ec59b5145f36",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Refrigerator_01/meshes/aws_Refrigerator_01_collision.DAE": "5e77d4d3040da42f95c602e202fad7ac5e2ac19ab1da6a31ae66465074ba5bdb",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Refrigerator_01/model.config": "5d4e2f7dbef2d1c42ba4c895d42d5240a4aa8c64d13fae80455bd32bfefdfaef",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Refrigerator_01/model.sdf": "35d7e5f4a7ba1d2cf074ac91a41573e66fda6aa3d0847225f2d354aaf1560f98",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_RoomWall_01/meshes/aws_RoomWall_01_collision.DAE": "6e642ca1fdaa7ef795c89eb86d4630b123a5266541a30c6a656e92afe8271907",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_RoomWall_01/model.config": "42565e0d8f36a2d18be3cb12f25152cd57fbe9c6ec509c3913cb262e919e51cd",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_RoomWall_01/model.sdf": "1f79d2d40832176b19fbb36d977b79a042972524c96fc4d614383ee57892e4e0",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_RoomWindow_01/meshes/aws_RoomWindow_01_collision.DAE": "f5abe4a46b922e6f00c206ad2bdab23209a0c41b86ebb618368104d07f644fa1",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_RoomWindow_01/model.config": "61c472e603fde71c93f2295e490820ee350f024ec8cf40a0e381d54e7afcb186",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_RoomWindow_01/model.sdf": "843d2c28d5fefa683bbacb5187c0f54c4857ee1875a5124a9a96b5e4564a5e6e",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SeasoningBox_01/meshes/aws_SeasoningBox_01_collision.DAE": "e286d937056dd5a146a54d70085d17fe1bb692f15fea4d5ab48cef9b4f6ac2ca",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SeasoningBox_01/model.config": "eb91ffc1d3d915e42770e928e4267140729a3c304e340531b26db3c0050863ee",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SeasoningBox_01/model.sdf": "1c021f3ca5e3476f7025205a4318a02d14080ffe92f7a0a665ca3edc99fa4fb4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SecurityCamera_01/meshes/aws_SecurityCamera_01_collision.DAE": "b1c1eab4ecd1c41824ef6b95224f5227bf2e30d73d04e2d7c271912dc143a900",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SecurityCamera_01/model.config": "9fb125f7278825e8e80d77a76c0db9928d3539f562548736063125456e58ae52",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SecurityCamera_01/model.sdf": "a3780507cdb14ff00fec8a5ab8f929595141b33ece5ecf1c60151bd3f5438c71",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ShoeRack_01/meshes/aws_ShoeRack_01_collision.DAE": "85222bdf2247bd57e8f557c677e2e8f20e0d63d7175c6a6f23d78e568ef1953f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ShoeRack_01/model.config": "1a105b1837c84cd64c21149719bb2308d8648ea0daaa7f4209ba2eb9f63ffe71",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_ShoeRack_01/model.sdf": "ff996b09be1ee9ffe403bb671e7113c63d20acec25899ff0c552817252d8858c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SofaC_01/meshes/aws_SofaC_01_collision.DAE": "74f3953205c9243c023692930e945ca5151a4264577487b12cae2c1300e0cc9d",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SofaC_01/model.config": "c66b9a26c48e78c4091ab34cd4e5accd0f9b85bbad20907dabb4f73a6a8ef479",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_SofaC_01/model.sdf": "030cf71ce4f3787e560836cc58856901eb7518d54bb5b4b24b8ec57f21e88613",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TVCabinet_01/meshes/aws_TVCabinet_01_collision.DAE": "b0318e75b88dda614af95997dcc96608bc0804e6490ca81dc2fcfbbbbd3500f4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TVCabinet_01/model.config": "ad413a60ed26ac1b561d1c2c6b97ead01c3b731acfa9ddbf62d697197f92a34c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TVCabinet_01/model.sdf": "5555192a8cc8975d047184ab986d1b812bf9fa229eaaee504f6373fac1c78d12",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TV_01/meshes/aws_TV_01_collision.DAE": "b4701986e4d0e4091643c738a72ca4cf04b8f5a2f337dab7e1e1b25784e862d3",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TV_01/model.config": "a1e9d6ef727d4e308da6249614077e92832722a59454c6833e970fa3043ebec4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TV_01/model.sdf": "4f8d83d54e325b87d7601bff48d90a7426de4e902f0cd85421d59f2610e462b4",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TV_02/meshes/aws_TV_01_collision.DAE": "b4701986e4d0e4091643c738a72ca4cf04b8f5a2f337dab7e1e1b25784e862d3",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TV_02/model.config": "3866add90ce8d8447ad8b40b6052d38f4d5dff72c91d6a9095742d349a6bd56f",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_TV_02/model.sdf": "294d01c9ea66a6976a3de683dfa7a457374c718f16dd414b4570f1dc10f094f5",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Tablet_01/meshes/aws_Tablet_01_collision.DAE": "02f6b5210a5cfa6c0c418c80a32b0b8c80089af6c2debf6b523b7acc12621cd2",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Tablet_01/model.config": "4c8049daa11d679704bc1374c2c2d7fdd078cfff83fbeac36b660d7bc9247814",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Tablet_01/model.sdf": "0eda1a07db396654b43a84e07572ba668b07d32ff7eccd1396b26919c3e34832",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Tableware_01/meshes/aws_Tableware_01_collision.DAE": "98b160d133bcada49bf069e11d9402926693c39543c74d7fa29d8f2f8e401e35",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Tableware_01/model.config": "bb09a3b4c6d214168c1285f35f6ae887f3547412e46ebde86d11bef77ff4e118",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Tableware_01/model.sdf": "f3dfbe5ee62902f45446875af3ab920a9b70755c8ca0b5772f2189b589385648",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Trash_01/meshes/aws_Trash_01_collision.DAE": "ac7024fbbc1e1745c9385203285e5b5f0186a50d00fa8e3d82fd5d17265b6f52",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Trash_01/model.config": "1df49e8d8203d5684efac86b46ca0420e8eb002c538ce6ecd7d43b15e7b2182c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Trash_01/model.sdf": "12bcb2979814cf5b9df23f53801e1508f7ecf680de25da12460d2aa083c8b93b",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Vase_01/meshes/aws_Vase_01_collision.DAE": "3a1b268b56dc41cbe3c0ebfb8ae9bd2de1a1e5e359c74c5cc6abf1d5a0fb7577",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Vase_01/model.config": "3531cbc3fa8dba34fcdb2a5735c41cc5ac379647db8b65f0899f0501b52b94e3",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Vase_01/model.sdf": "8b4b512b8bade1d5f59db59c60044a6fad50b320aee44eb10b86daa5a4f99923",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Wardrobe_01/meshes/aws_Wardrobe_01_collision.DAE": "d8951bbaac273ae27e5d258492de82fb892e1c1c9ba1d9706bc93210c935628a",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Wardrobe_01/model.config": "37faa5735a4d56b434cf748ad918cfda15823ac67b7e612164f109af0f0f0324",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Wardrobe_01/model.sdf": "f33876499121fc7c148832b3c2b22a892132eeee0040e09fd041a735e99a7a9c",
+    "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world": "8eef40841c462e3f015dc092f24a1b696ea10f8f05b662b529b76ddd720b544f"
+  },
+  "collision_map_sha256": "dcad8a5ad532d07148ac5687c9ad90311fca140c022231a4b82c16016b60e319",
+  "routes": {
+    "reference": {
+      "waypoints": [
+        [
+          -4,
+          -0.25,
+          0.0
+        ],
+        [
+          -1.4,
+          -0.25,
+          0.0
+        ],
+        [
+          -1.4,
+          0.65,
+          0.0
+        ],
+        [
+          1.2,
+          0.7,
+          0.0
+        ],
+        [
+          4.2,
+          0.2,
+          0.0
+        ],
+        [
+          4.2,
+          0.2,
+          3.141592653589793
+        ],
+        [
+          1.2,
+          0.7,
+          3.141592653589793
+        ],
+        [
+          -1.4,
+          0.65,
+          3.141592653589793
+        ],
+        [
+          -1.4,
+          -0.25,
+          3.141592653589793
+        ],
+        [
+          -4,
+          -0.25,
+          3.141592653589793
+        ]
+      ],
+      "extra_clearance_m": 0.2363046704779339,
+      "length_m": 18.283723979876555
+    },
+    "validation": {
+      "waypoints": [
+        [
+          4.2,
+          0.2,
+          3.141592653589793
+        ],
+        [
+          1.2,
+          0.7,
+          3.141592653589793
+        ],
+        [
+          -1.4,
+          0.65,
+          3.141592653589793
+        ],
+        [
+          -1.4,
+          -0.25,
+          3.141592653589793
+        ],
+        [
+          -4,
+          -0.25,
+          3.141592653589793
+        ],
+        [
+          -4,
+          -0.25,
+          0.0
+        ],
+        [
+          -1.4,
+          -0.25,
+          0.0
+        ],
+        [
+          -1.4,
+          0.65,
+          0.0
+        ],
+        [
+          1.2,
+          0.7,
+          0.0
+        ],
+        [
+          4.2,
+          0.2,
+          0.0
+        ]
+      ],
+      "extra_clearance_m": 0.2363046704779339,
+      "length_m": 18.283723979876555
+    },
+    "query": {
+      "waypoints": [
+        [
+          1.2,
+          0.7,
+          3.141592653589793
+        ],
+        [
+          -1.4,
+          0.65,
+          3.141592653589793
+        ],
+        [
+          -1.4,
+          -0.25,
+          3.141592653589793
+        ],
+        [
+          -4,
+          -0.25,
+          3.141592653589793
+        ],
+        [
+          -4,
+          -0.25,
+          0.0
+        ],
+        [
+          -1.4,
+          -0.25,
+          0.0
+        ],
+        [
+          -1.4,
+          0.65,
+          0.0
+        ],
+        [
+          1.2,
+          0.7,
+          0.0
+        ],
+        [
+          4.2,
+          0.2,
+          0.0
+        ],
+        [
+          4.2,
+          -2.8,
+          0.0
+        ],
+        [
+          4.2,
+          0.2,
+          0.0
+        ]
+      ],
+      "extra_clearance_m": 0.2363046704779339,
+      "length_m": 21.242342714727446
+    }
+  },
+  "status": "collision_checked_path; dynamic traversal pending"
+}

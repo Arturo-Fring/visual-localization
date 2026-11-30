@@ -1,0 +1,94 @@
+{
+  "jobs": [
+    {
+      "id": "house-route-reference",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-route",
+        "--execute",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-reference.json",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-reference.json",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+        "{repo}/scripts/lab_house_route.py",
+        "{repo}/uirs/research/route_control.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/robot/ros1/uirs_youbot_sim",
+        "{repo}/scripts/lab_simulation.py",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_description",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_simulation/youbot_gazebo_control",
+        "/home/arthur-u/youbot_sim_ws/src/mecanum_drive_controller",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libmecanum_drive_controller.so",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libuirs_mecanum_friction_plugin.so"
+      ],
+      "timeout_s": 640,
+      "reserve_bytes": 6000000000
+    },
+    {
+      "id": "house-route-validation",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-route",
+        "--execute",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-validation.json",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-validation.json",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+        "{repo}/scripts/lab_house_route.py",
+        "{repo}/uirs/research/route_control.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/robot/ros1/uirs_youbot_sim",
+        "{repo}/scripts/lab_simulation.py",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_description",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_simulation/youbot_gazebo_control",
+        "/home/arthur-u/youbot_sim_ws/src/mecanum_drive_controller",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libmecanum_drive_controller.so",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libuirs_mecanum_friction_plugin.so"
+      ],
+      "timeout_s": 640,
+      "reserve_bytes": 6000000000
+    },
+    {
+      "id": "house-route-query",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-route",
+        "--execute",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-query.json",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-query.json",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+        "{repo}/scripts/lab_house_route.py",
+        "{repo}/uirs/research/route_control.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/robot/ros1/uirs_youbot_sim",
+        "{repo}/scripts/lab_simulation.py",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_description",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_simulation/youbot_gazebo_control",
+        "/home/arthur-u/youbot_sim_ws/src/mecanum_drive_controller",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libmecanum_drive_controller.so",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libuirs_mecanum_friction_plugin.so"
+      ],
+      "timeout_s": 640,
+      "reserve_bytes": 6000000000
+    }
+  ]
+}
