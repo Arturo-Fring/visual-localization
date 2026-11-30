@@ -6,9 +6,39 @@ import tempfile
 import unittest
 
 from uirs.research.layered_map import LayeredMap, MapLayerError, write_reference_observations
+from uirs.research.lab import hash_file
 
 
 class LayeredMapTests(unittest.TestCase):
+    def test_v2_independent_visual_graphs_and_layer_hashes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            contents = {
+                "places.json": {"areas": [{"id": "a"}, {"id": "b"}]},
+                "physical.json": {"physical_edges": []},
+                "observations.json": {"frames": []},
+                "vpr-a.json": {"nodes": ["a", "b"], "visual_adjacency": [[0, 1], [1, 0]]},
+                "vpr-b.json": {"nodes": ["a", "b"], "visual_adjacency": [[0, 0], [0, 0]]},
+            }
+            for name, value in contents.items():
+                (root / name).write_text(json.dumps(value))
+            manifest = {
+                "schema_version": 2,
+                "layers": {"places": "places.json", "physical": "physical.json",
+                           "observations": "observations.json",
+                           "visual_graphs": {"first": "vpr-a.json", "second": "vpr-b.json"}},
+                "default_visual_graph": "first",
+                "layer_sha256": {name: hash_file(root / name) for name in contents},
+            }
+            (root / "map.json").write_text(json.dumps(manifest))
+            layered = LayeredMap.load(root / "map.json")
+            self.assertEqual(layered.visual_adjacency, ((0., 1.), (1., 0.)))
+            self.assertEqual(layered.visual_graph("second"), ((0., 0.), (0., 0.)))
+            (root / "vpr-b.json").write_text(json.dumps({"nodes": ["a", "b"],
+                "visual_adjacency": [[0, 1], [1, 0]]}))
+            with self.assertRaisesRegex(MapLayerError, "hash"):
+                LayeredMap.load(root / "map.json")
+
     def test_load_independent_layers_and_reject_visual_as_physical(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

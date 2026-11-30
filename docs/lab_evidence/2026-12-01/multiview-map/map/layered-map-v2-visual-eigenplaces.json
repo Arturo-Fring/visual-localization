@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    "west",
+    "doorway",
+    "living",
+    "kitchen"
+  ],
+  "visual_adjacency": [
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "visual_threshold": 0.9,
+  "source_sha256": "91f84a669d16220b8b3df7c2faf6338d0c468c69e718e487126355fc8b880335"
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "physical_edges": [
+    {
+      "source": "west",
+      "target": "doorway",
+      "length_m": 2.25,
+      "bidirectional": true,
+      "evidence_kind": "collision_checked_path",
+      "evidence_path": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+      "evidence_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+      "traversal_status": "observed_both_directions",
+      "traversal_evidence": [
+        {
+          "split": "reference",
+          "from": "house_sequence_reference:00009",
+          "to": "house_sequence_reference:00010",
+          "direction": [
+            "west",
+            "doorway"
+          ]
+        },
+        {
+          "split": "reference",
+          "from": "house_sequence_reference:00130",
+          "to": "house_sequence_reference:00131",
+          "direction": [
+            "doorway",
+            "west"
+          ]
+        },
+        {
+          "split": "validation",
+          "from": "house_sequence_validation:00067",
+          "to": "house_sequence_validation:00068",
+          "direction": [
+            "doorway",
+            "west"
+          ]
+        },
+        {
+          "split": "validation",
+          "from": "house_sequence_validation:00108",
+          "to": "house_sequence_validation:00109",
+          "direction": [
+            "west",
+            "doorway"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "doorway",
+      "target": "living",
+      "length_m": 3.050480724789169,
+      "bidirectional": true,
+      "evidence_kind": "collision_checked_path",
+      "evidence_path": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+      "evidence_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+      "traversal_status": "observed_both_directions",
+      "traversal_evidence": [
+        {
+          "split": "reference",
+          "from": "house_sequence_reference:00032",
+          "to": "house_sequence_reference:00033",
+          "direction": [
+            "doorway",
+            "living"
+          ]
+        },
+        {
+          "split": "reference",
+          "from": "house_sequence_reference:00107",
+          "to": "house_sequence_reference:00108",
+          "direction": [
+            "living",
+            "doorway"
+          ]
+        },
+        {
+          "split": "validation",
+          "from": "house_sequence_validation:00038",
+          "to": "house_sequence_validation:00039",
+          "direction": [
+            "living",
+            "doorway"
+          ]
+        },
+        {
+          "split": "validation",
+          "from": "house_sequence_validation:00137",
+          "to": "house_sequence_validation:00138",
+          "direction": [
+            "doorway",
+            "living"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "living",
+      "target": "kitchen",
+      "length_m": 3.0413812651491097,
+      "bidirectional": true,
+      "evidence_kind": "collision_checked_path",
+      "evidence_path": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+      "evidence_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+      "traversal_status": "observed_both_directions",
+      "traversal_evidence": [
+        {
+          "split": "reference",
+          "from": "house_sequence_reference:00052",
+          "to": "house_sequence_reference:00053",
+          "direction": [
+            "living",
+            "kitchen"
+          ]
+        },
+        {
+          "split": "reference",
+          "from": "house_sequence_reference:00087",
+          "to": "house_sequence_reference:00088",
+          "direction": [
+            "kitchen",
+            "living"
+          ]
+        },
+        {
+          "split": "validation",
+          "from": "house_sequence_validation:00013",
+          "to": "house_sequence_validation:00014",
+          "direction": [
+            "kitchen",
+            "living"
+          ]
+        },
+        {
+          "split": "validation",
+          "from": "house_sequence_validation:00162",
+          "to": "house_sequence_validation:00163",
+          "direction": [
+            "living",
+            "kitchen"
+          ]
+        }
+      ]
+    }
+  ]
+}

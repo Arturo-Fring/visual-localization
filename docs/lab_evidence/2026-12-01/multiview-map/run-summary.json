@@ -1,0 +1,46 @@
+{
+  "reconstruction": {
+    "status": "passed",
+    "input_manifest": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-two-height-geometry-rgb.json",
+    "input_sha256": "4bd9cb62e05e9cf24c357b4f2388561f8aa80b873a74c0c6e6cc8b55a6a4e04d",
+    "input_images": 6,
+    "registered_images": 0,
+    "models": [],
+    "options": {
+      "num_threads": 2,
+      "max_image_size": 640,
+      "max_num_features": 4096,
+      "random_seed": 42,
+      "min_model_size": 3,
+      "max_runtime_seconds": 90
+    },
+    "pycolmap_version": "3.13.0",
+    "compute_seconds": 0.5187277380027808,
+    "queue_attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-colmap-two-height/attempt-1796066895900160544",
+    "failure_observation": "No stable initial image pair; no 3D model produced"
+  },
+  "layered_map": {
+    "manifest": "/home/arthur-u/uirs/research-lab/docs/lab_evidence/2026-12-01/multiview-map/map/layered-map-v2.json",
+    "manifest_sha256": "cff31b86efef79548744ffdd3ae20fd54c776e52d00e71aad5e635235d49b32f",
+    "places": 4,
+    "verified_physical_edges": 3,
+    "reference_observations": 143,
+    "visual_graphs": [
+      "eigenplaces",
+      "cosplace"
+    ],
+    "visual_edge_counts": {
+      "eigenplaces": 3,
+      "cosplace": 3
+    },
+    "same_edge_sets_on_this_four_place_map": true
+  },
+  "replay": {
+    "prediction_sha256": "1c7f580d665b9a5ddc2247c149a2df1d1fc005af180114ea2e1e7c72c749c614",
+    "inputs_sha256": "8f2c5a13fab55ba32774cb6eb3cb80a740ed409cb4ae6f4fe34301d06b84b334",
+    "query_prefix_frames": 12,
+    "features": "eigenplaces",
+    "visual_graph": "cosplace",
+    "purpose": "v2 format and graph selection regression, not independent evaluation"
+  }
+}

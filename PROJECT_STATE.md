@@ -239,3 +239,15 @@ query-кадрах; шесть причинных методов совпали 
 хешей входов, identity модели, L2-нормы и возобновляемым кэшем по RGB SHA.
 Существующий EigenPlaces CLI прошёл на3 сохранённых кадрах без повторения
 исторического benchmark; см. `docs/SEQUENTIAL_TOPOLOGICAL_LOCALIZATION.md`.
+
+## 2026-12-01 — SfM-компонент и LayeredMap v2
+
+PyCOLMAP incremental SfM выделен из экспериментального скрипта в
+`uirs.methods.multiview` с настраиваемыми ограниченными параметрами.
+Exploratory запуск на6 RGB (3 позиции × 2 высоты) не нашёл устойчивую
+начальную пару:0/6 зарегистрированных, без GT-входа. LayeredMap v2 отделяет
+places/physical/observations и именованные визуальные графы; загрузчик
+проверяет SHA256 каждого payload. Реальный manifest с EigenPlaces/CosPlace,
+143 reference и3 проверенными переходами сохранён в evidence. Короткий replay
+через выбранный граф прошёл. Математика, команды, ограничения и рисунок:
+`docs/MULTIVIEW_LAYERED_MAP_2026-12-01.md`.

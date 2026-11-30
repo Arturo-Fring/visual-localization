@@ -73,6 +73,8 @@ def main() -> None:
     parser.add_argument("--map", type=Path, default=dataset_default / "layered-map.json")
     parser.add_argument("--dataset", type=Path, default=dataset_default)
     parser.add_argument("--features", type=Path, default=ROOT / ".lab/features/house-sequences-v1/eigenplaces")
+    parser.add_argument("--visual-graph", type=str,
+                        help="Named graph in a v2 map; defaults to manifest selection")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--query-limit", type=int, default=0,
                         help="Positive count for a bounded regression; 0 means complete query")
@@ -80,7 +82,11 @@ def main() -> None:
     if args.query_limit < 0 or args.output.exists():
         parser.error("Query limit must be nonnegative and output must be new")
     place_map = LayeredMap.load(args.map)
-    if place_map.visual_adjacency is None:
+    if args.visual_graph and args.visual_graph not in place_map.visual_graphs:
+        parser.error("Requested visual graph is not in the map")
+    visual_graph = (place_map.visual_graph(args.visual_graph) if args.visual_graph
+                    else place_map.visual_adjacency)
+    if visual_graph is None:
         parser.error("This comparison requires an explicit visual graph layer")
     nodes = list(place_map.place_ids)
     reference_frames, reference = load_descriptors(args.dataset, args.features, "reference")
@@ -105,7 +111,7 @@ def main() -> None:
     scores = node_scores(query @ reference.T, labels, nodes)
     inference = infer_all(scores, [row["stamp"] for row in query_frames],
                           physical_lengths(place_map),
-                          np.asarray(place_map.visual_adjacency),
+                          np.asarray(visual_graph),
                           [row["odom_distance_m"] for row in query_frames])
     rejected = scores.max(axis=1) < threshold
     predictions = {}
@@ -121,6 +127,7 @@ def main() -> None:
     write_json(args.output / "inputs.json", {
         "map": str(args.map.resolve()), "map_sha256": hash_file(args.map),
         "dataset": str(args.dataset.resolve()), "features": str(args.features.resolve()),
+        "visual_graph": args.visual_graph or "manifest_default",
         "feature_model_sha256": hash_file(args.features / "model.json"),
         "query_limit": args.query_limit, "reference_count": len(reference_frames),
         "validation_count": len(validation_frames), "query_count": len(query_frames),

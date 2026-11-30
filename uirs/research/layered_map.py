@@ -10,11 +10,11 @@ from __future__ import annotations
 import json
 import math
 from pathlib import Path, PurePosixPath
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any
 
 from uirs.topology import TopologicalMap
-from uirs.research.lab import write_json
+from uirs.research.lab import hash_file, write_json
 
 
 class MapLayerError(ValueError):
@@ -67,6 +67,7 @@ class LayeredMap:
     physical_edges: tuple[dict[str, Any], ...]
     observations: tuple[dict[str, Any], ...]
     visual_adjacency: tuple[tuple[float, ...], ...] | None
+    visual_graphs: dict[str, tuple[tuple[float, ...], ...]] = field(default_factory=dict)
 
     @property
     def place_ids(self) -> tuple[str, ...]:
@@ -82,23 +83,49 @@ class LayeredMap:
             edges.append({**edge, "cost": edge["length_m"]})
         return TopologicalMap(list(self.places), edges)
 
+    def visual_graph(self, name: str) -> tuple[tuple[float, ...], ...]:
+        """Select a visual hypothesis by identity; it never creates route edges."""
+        return self.visual_graphs[name]
+
     @classmethod
     def load(cls, manifest: Path) -> "LayeredMap":
-        """Load schema v1; each optional layer can be exchanged independently."""
+        """Load v1 or hashed v2 layers without reading image pixels or GT."""
         try:
             info = json.loads(manifest.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as exc:
             raise MapLayerError(f"Cannot read map manifest: {exc}") from exc
-        if not isinstance(info, dict) or info.get("schema_version") != 1:
-            raise MapLayerError("Expected layered map schema_version 1")
+        if not isinstance(info, dict) or info.get("schema_version") not in (1, 2):
+            raise MapLayerError("Expected layered map schema_version 1 or 2")
+        version = info["schema_version"]
         layers = info.get("layers")
         if not isinstance(layers, dict) or "places" not in layers:
             raise MapLayerError("Map requires a places layer")
-        if any(not isinstance(value, str) for value in layers.values()):
-            raise MapLayerError("Each layer path must be a string")
-        if set(layers) - {"places", "physical", "visual", "observations"}:
+        allowed = {"places", "physical", "observations", "visual" if version == 1 else "visual_graphs"}
+        if set(layers) - allowed:
             raise MapLayerError("Unknown layer type")
-        data = {key: _read_layer(manifest.parent, value) for key, value in layers.items()}
+        visual_names = layers.get("visual_graphs", {}) if version == 2 else {}
+        if version == 2 and (not isinstance(visual_names, dict) or
+                             any(not isinstance(key, str) or not key or not isinstance(value, str)
+                                 for key, value in visual_names.items())):
+            raise MapLayerError("visual_graphs must map names to layer paths")
+        regular = {key: value for key, value in layers.items() if key != "visual_graphs"}
+        if any(not isinstance(value, str) for value in regular.values()):
+            raise MapLayerError("Each layer path must be a string")
+        paths = list(regular.values()) + list(visual_names.values())
+        if version == 2:
+            checksums = info.get("layer_sha256")
+            if not isinstance(checksums, dict) or set(checksums) != set(paths):
+                raise MapLayerError("v2 requires a hash for every layer path")
+            for name in paths:
+                # _read_layer checks confinement before any file is accepted.
+                _read_layer(manifest.parent, name)
+                if hash_file(manifest.parent / name) != checksums[name]:
+                    raise MapLayerError("Layer hash mismatch: " + name)
+        data = {key: _read_layer(manifest.parent, value) for key, value in regular.items()}
+        if version == 1 and "physical_map_sha256" in info.get("provenance", {}):
+            physical_path = layers.get("physical")
+            if physical_path and hash_file(manifest.parent / physical_path) != info["provenance"]["physical_map_sha256"]:
+                raise MapLayerError("Physical layer hash mismatch")
         places = data["places"].get("areas")
         if not isinstance(places, list):
             raise MapLayerError("Places layer requires areas list")
@@ -126,10 +153,16 @@ class LayeredMap:
             if not isinstance(row.get("rgb"), str) or not row["rgb"]:
                 raise MapLayerError("Observation requires RGB path")
             seen.add(row["id"])
-        visual = None
+        graphs = {}
         if "visual" in data:
-            visual = _visual_matrix(data["visual"], ids)
-        return cls(tuple(places), tuple(edges), tuple(observations), visual)
+            graphs["default"] = _visual_matrix(data["visual"], ids)
+        for name, path in visual_names.items():
+            graphs[name] = _visual_matrix(_read_layer(manifest.parent, path), ids)
+        default_name = info.get("default_visual_graph", "default" if version == 1 else None)
+        if default_name is not None and default_name not in graphs:
+            raise MapLayerError("Default visual graph is not listed")
+        visual = graphs.get(default_name)
+        return cls(tuple(places), tuple(edges), tuple(observations), visual, graphs)
 
 
 def write_reference_observations(

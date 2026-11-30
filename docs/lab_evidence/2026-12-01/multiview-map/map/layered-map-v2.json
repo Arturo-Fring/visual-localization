@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "layers": {
+    "places": "layered-map-v2-places.json",
+    "physical": "layered-map-v2-physical.json",
+    "observations": "layered-map-v2-observations.json",
+    "visual_graphs": {
+      "eigenplaces": "layered-map-v2-visual-eigenplaces.json",
+      "cosplace": "layered-map-v2-visual-cosplace.json"
+    }
+  },
+  "default_visual_graph": "eigenplaces",
+  "layer_sha256": {
+    "layered-map-v2-places.json": "d4c119d836736e5a66babc12f33ba88fe884385a31c2648177cffa7f9fbc8451",
+    "layered-map-v2-physical.json": "71c1a6996b0e37294b326f880e65de72ef5b247fbf70d3cb067612f77591cb18",
+    "layered-map-v2-observations.json": "5664c513c1e499f7ab91adc2852aecdfc9824fdcdf080177dc7e049269beca79",
+    "layered-map-v2-visual-eigenplaces.json": "cf800df858482feeefc331a082ead4b3327f6bcb8b12e9eb387fb53543188278",
+    "layered-map-v2-visual-cosplace.json": "cf800df858482feeefc331a082ead4b3327f6bcb8b12e9eb387fb53543188278"
+  },
+  "provenance": {
+    "reference_sha256": "d96d7ac5935d05c933243eb83c3ff7e30277c15409da44cd5ae638a1ad7e4c0d",
+    "reference_labels_sha256": "a08272a66c58d5f9268da86595e0ff3b54f4afd2c7787b7c84fdf02f3f6142bd",
+    "physical_source_sha256": "757379a285805c9b7d18790cff6d6e07e6bd9170336cffa3693f6db444f115a5"
+  },
+  "semantics": "reference labels author map; visual graphs do not imply traversability"
+}

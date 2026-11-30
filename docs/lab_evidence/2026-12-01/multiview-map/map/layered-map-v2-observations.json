@@ -1,0 +1,863 @@
+{
+  "schema_version": 1,
+  "frames": [
+    {
+      "id": "house_sequence_reference:00000",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000002.png",
+      "rgb_sha256": "d859eccc92592a3554b180cf655c60aac9b33734c6ea2e072b82e0d3141a8f1e",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00001",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000003.png",
+      "rgb_sha256": "90864e9a1469c48b33a78ccba90c988995bee5f52d191dccfb6c55f7941326f8",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00002",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000004.png",
+      "rgb_sha256": "6821209270d7651aac5ed234801524aede735915ee2e7413baed92b417c61b87",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00003",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000005.png",
+      "rgb_sha256": "7f11ed8297fde3712dc88d4fd9331a0e00208124ab7a7a98a6196f19bd6ea057",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00004",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000006.png",
+      "rgb_sha256": "1ff00d7673362b23d56458cc33c98a21e1f2fe5e8147a0db0d168370c8142bd6",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00005",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000007.png",
+      "rgb_sha256": "39fbff13ff85aed6afe309e36e45461184bc64961ad8b011bb7206ea3ed78fd2",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00006",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000008.png",
+      "rgb_sha256": "487edf9bc231de877d48abf5d53a13f4b0517569c17f44207d36d8a9dc1b8650",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00007",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000009.png",
+      "rgb_sha256": "ebf6360f2d9d19154e3cf2f72b08ef324a38e60407cf1bf97122bad6e00a08fc",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00008",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000010.png",
+      "rgb_sha256": "8901c14df59fd802b1be383d7e7b54d83a30c448310537c02b0bbc2ea88ac4a9",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00009",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000011.png",
+      "rgb_sha256": "827b5cec2be802e9703b333d0e25da49b79801165c6b94b33ba01c3e960a19de",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00010",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000012.png",
+      "rgb_sha256": "bd9b2c52054585052032f82f92e0a4f8e72e44d3262686182f24f59b1e1b03ba",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00011",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000013.png",
+      "rgb_sha256": "d4a5f2b4f561246dca509bf22cf80ea91aa36eb0bda6437f9d3abc701541fcbf",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00012",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000014.png",
+      "rgb_sha256": "13c8ae7034ba3d4d9e29b35e9422bd9332aea6df6d28cec53ef77dda690e76a2",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00013",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000015.png",
+      "rgb_sha256": "c43819b0286c71f38da63ecbd9a48d3c932430299c67691ea6791226defe0e62",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00014",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000016.png",
+      "rgb_sha256": "44474240b9beddea54a7a6c76f34e4f9420ac73adad47711515e7e0ef51625d2",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00015",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000017.png",
+      "rgb_sha256": "c8aad707b03dfffb32b2c81a77644443dd0c66f0d85a10b115f9775c1c2e19a9",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00016",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000018.png",
+      "rgb_sha256": "ea8cf3c39ea81a5e45c52c7372fb1a650d4080e2fdc9194256f33ebcbfcc55f4",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00017",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000019.png",
+      "rgb_sha256": "347cebdc5f38a3dcd6cb0b2badd6b86ff057f7fcad6bc645cc317889061a7425",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00018",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000020.png",
+      "rgb_sha256": "49c5dff9073538ad52e922d567f206b37f21eeb27f70e0ce1d93f3c4aff8dba8",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00019",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000021.png",
+      "rgb_sha256": "ba716838027cff579a3a91f8da6892e9b6aa4c5daea6082096590a6fd7db5919",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00020",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000022.png",
+      "rgb_sha256": "3e74df3c990d45329214477dda7b9465c8c4e367d7e67cbe4ea39b42c7ed5bb0",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00021",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000023.png",
+      "rgb_sha256": "460ce3c44bc29cdc8fcff8696375694e683c2bbded6c9a1b46b1fbd001564b0f",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00022",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000024.png",
+      "rgb_sha256": "4ec03c01b8ff0c91f238e9c0324d3783263e567a590a6b551c82ef5d39e5b487",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00023",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000025.png",
+      "rgb_sha256": "1a3e9b0898cb6c0a439a21e2f49dca96049fe81d8de3ae5260b749bf02a0a5eb",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00024",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000026.png",
+      "rgb_sha256": "17d4dedc559b4b6595ab6cb014b8c24b244dbb6d63a68dd37e38aa5c73200c55",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00025",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000027.png",
+      "rgb_sha256": "e4a99e01aa27ea35d84b53eecdfdfd1af89b5771a706cb8fa29dbab8330aa82b",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00026",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000028.png",
+      "rgb_sha256": "4a021ecc47e705dd5b53fa4ab9d444a20c2543f8533c0d8bb6803c6c756fdb5f",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00027",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000029.png",
+      "rgb_sha256": "b72f364e39478d999ed8f8080e8849ef955f50bad10343c2778874ec6f9ff114",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00028",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000030.png",
+      "rgb_sha256": "727c9a34fc9290b89d57b2ac4db078b5576714ec3fe1e56ef654bc238845d532",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00029",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000031.png",
+      "rgb_sha256": "6c266c63f72f31bd8088d0c79ea20a0936cb7006d6932a75fb10d3cd0de6d4a3",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00030",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000032.png",
+      "rgb_sha256": "e2ceb860436c3dcaa0f3c0c87b48245223e6b808de9656063509702d2ebc394a",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00031",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000033.png",
+      "rgb_sha256": "ba6f43eb042cb7f84289ed881f16065705775f444ef8e4f95eeaf37e0a4854ce",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00032",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000034.png",
+      "rgb_sha256": "8d978e83f1aa1e9eefd8654b9faef4238141771821c6e137f961ca52070d8460",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00033",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000035.png",
+      "rgb_sha256": "f7f854f868c355552d5eaf716c915555b8ea4772276ad9c759731923a7b86ce6",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00034",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000036.png",
+      "rgb_sha256": "632d8e7e8088dd4139185df00eb7d35c62f8211384c2904fdf82b25a2d385101",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00035",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000037.png",
+      "rgb_sha256": "756e3c488017ee147ca83ad393cc3bd967d1e1dfaf6663076069b24a8d0935d9",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00036",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000038.png",
+      "rgb_sha256": "6dae5fa5b6f37ef5ceee8a8756c8ce691f27d05b55b65c02ec47f776c1235b89",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00037",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000039.png",
+      "rgb_sha256": "bf5f072b9248d2c201e56a3c164c912be3f2e9abdd265219ff9155f75998ba91",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00038",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000040.png",
+      "rgb_sha256": "c77779764d9fe2e36410c1e16a96956cd8987ba4672762e3e88f770c81d33c6b",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00039",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000041.png",
+      "rgb_sha256": "0edf80e60cd4d356f43da9deb495d1e8e7ddc3ab1a8475dffb4b24ecdb5fda7e",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00040",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000042.png",
+      "rgb_sha256": "65b58db9005b87c5cd09cdb658061f982fb699dba8b696a6c4cb7a4cb587cd14",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00041",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000043.png",
+      "rgb_sha256": "93aadbf4c6ac79ecb31294e51d1768c185d30559d5ef6124387e6a505f7cf3d0",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00042",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000044.png",
+      "rgb_sha256": "14d3718f37374ac264fbae7fbc41f9eda5ade5a89f2d3dca00de6f2a5b2cdd6a",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00043",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000045.png",
+      "rgb_sha256": "f051ad6e3f1d36429e2767133e596e792dd6800a27bdc50bb7fe83535dd0ed8c",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00044",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000046.png",
+      "rgb_sha256": "85f74f14f78b5298e611407c2ac199fe68b61e341145ace492bb98994f29d3e2",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00045",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000047.png",
+      "rgb_sha256": "f8141d761ae182fb27dc156a61df97b52b8ad4284f2ac6e4a78f86f7811fc9a9",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00046",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000048.png",
+      "rgb_sha256": "9bf6ba8e7f2898be259fb4c3224135dbee994e458e9592d9f48ed6df6582051d",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00047",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000049.png",
+      "rgb_sha256": "1be7605bd91213633d5090232d7dcea5b31686721b95512bf75458cf26202d97",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00048",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000050.png",
+      "rgb_sha256": "fb40b7d9cfc99f58b8a3556b10e3179d354bfde849509aa02ab7fd1d15132f96",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00049",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000051.png",
+      "rgb_sha256": "2cb0ea88017fd738514240aa8ea7990e0b805983e16de4824e7b412444dd94e3",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00050",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000052.png",
+      "rgb_sha256": "bf24fd6ffbffb9e6f74281a157aad3e051d930c05262e19f990f3c45a21e2586",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00051",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000053.png",
+      "rgb_sha256": "132309fded20cd7db1b957f729eff99832739426bbe24e00cefa231118ad1696",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00052",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000054.png",
+      "rgb_sha256": "46b719cd0ef0f1abfc0580b3cd44b09bb5b8e3506c13f9f16ea8328bcf5af24c",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00053",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000055.png",
+      "rgb_sha256": "3917c031339c606291942211e7ecd47c8e6f700d8041523ddbeba1b336477a37",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00054",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000056.png",
+      "rgb_sha256": "7407718746bdf709cf86579036b7ec9b5180d6311e21063c64feca7f4b41a2eb",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00055",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000057.png",
+      "rgb_sha256": "828c8f094c42a3b669b1d59d5c9fc3a7e05d71d22b6711ba6c39ea756bdd66ec",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00056",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000058.png",
+      "rgb_sha256": "6cd89a4f4d7cd57b1dd7561e5f5181fea0341beb06dfe92ff095d07ab02c9a91",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00057",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000059.png",
+      "rgb_sha256": "cd21000935743d6f508a4129430c32ce60daca91784c5f06673867a0530c51c1",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00058",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000060.png",
+      "rgb_sha256": "6c6eda9c22384a8a71f4829b5099ecb31b6cca8c48ed6dd5d07985db52009ff1",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00059",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000061.png",
+      "rgb_sha256": "d258fba0600045f44dc9d25040cf90586e152376b720c739626ed4db5042b964",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00060",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000062.png",
+      "rgb_sha256": "127c7872522602e5fc1c8aac94fca00c52ec27d0f5656184385d5be2a167c2b2",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00061",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000063.png",
+      "rgb_sha256": "aba5f2af0cff284755bc0d59dc834b7ccf5aae65c5ebed0bf888fa1ac46a0af8",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00062",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000064.png",
+      "rgb_sha256": "9c47da69f7e33221a6a0ec0430a9ac01266e7751f49e555ea194d45894917dfe",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00063",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000065.png",
+      "rgb_sha256": "f4aef745a0de6dd48e6ed996caa267bd8a36eca635bcf5181d4ae95d003172ad",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00064",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000066.png",
+      "rgb_sha256": "b0dff5bc51520b48576ad5c07c7f525a8b9c2a9b72da5151180c0e90cf876ae2",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00065",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000067.png",
+      "rgb_sha256": "4eeb011f77f9fd9d0296891d744eeb65a304324ce30d27592c86876f870babd6",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00066",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000068.png",
+      "rgb_sha256": "a05bbd8067cf1cb3e3050965e63a290bf6f0891507c3f78c6a19e166204f0fb1",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00067",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000069.png",
+      "rgb_sha256": "3b07b6cbdd86ea8587ae9e3a4547119aa7f8e2212d2313e1d1c11da4c1684644",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00068",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000070.png",
+      "rgb_sha256": "63d535a14e7ae1a6bab98b99760db7e4957d5f6cf2cdd3bf8a6dfeebdff507c9",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00069",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000071.png",
+      "rgb_sha256": "05ca55c84bdf415d7443592f38bfd85019fb394aed110d27b75ad55fe6b8bc8b",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00070",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000072.png",
+      "rgb_sha256": "cc06c3cb06c6c646a16edb1981d2124d2a34df19251e63c8fd43a57c7ba42932",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00071",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000073.png",
+      "rgb_sha256": "709eecbe83414f48444df01e6d37cea69419d1c48500e42de8ce6dbf34a0dc36",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00072",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000074.png",
+      "rgb_sha256": "3f3910b456874405031f6dbd4782346e70338b323add8284bc19a0c29af7c7aa",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00073",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000075.png",
+      "rgb_sha256": "f5961ad3d48ab2c9239ec233af5f202272efc53bbb37ba07049ed0cefd810f5f",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00074",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000076.png",
+      "rgb_sha256": "4d66e7dc13852a37a4fefd9388696c9b5553ee3b1c61d00e62844a5d8e9f3d2e",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00075",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000077.png",
+      "rgb_sha256": "e9488d6135992fc0197ae267190529e498c2cf9abc9e83479a8debf500a5af44",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00076",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000078.png",
+      "rgb_sha256": "044282b8372d4699dba0467562de4ba5c7fac39f4d1387b537b6c862d2f18ea6",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00077",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000079.png",
+      "rgb_sha256": "0ec6453e97265f0d7b6e41c4bd48eca4411518b5b5cabd5c1c715b0394f99f0f",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00078",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000080.png",
+      "rgb_sha256": "72de98f512f3a640f56f385a87fd744da1b144ca5765545a3bbac99787fd92ce",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00079",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000081.png",
+      "rgb_sha256": "bde57876196ef98e6fed337667e0f30b059086e00262af568e5677fa60667289",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00080",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000082.png",
+      "rgb_sha256": "826af6a5c68a2de6edf94830ecd994aebb7e9118d4e1fd3e937ecc72aceb7927",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00081",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000083.png",
+      "rgb_sha256": "2c8c6d52bb7fe0e8553f1de5dd114fa8684cffecc57665ab7898c11057a36f86",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00082",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000084.png",
+      "rgb_sha256": "d113a89a6ff5c655c4e3a895e3e81c79df89b8512ce5f3bc399375a4caaaf209",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00083",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000085.png",
+      "rgb_sha256": "3e2c4b7e21ee87eabc16f074c528ad8bdd0918145e7530d7880111fe8dbaf127",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00084",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000086.png",
+      "rgb_sha256": "980f08d58450001494f4727a2fa3f8ea2f1bbf5562c1c9f5a0c90a69aa06f4d1",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00085",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000087.png",
+      "rgb_sha256": "3a974ea016412c32b66f43795ae26ceb711be0c71d6a64bf7fd05f96e4a95259",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00086",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000088.png",
+      "rgb_sha256": "25ff4527550c47026089d195ea8a0f689d126b818505739d7ce2cc492f2c28e0",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00087",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000089.png",
+      "rgb_sha256": "a6c2def0ce9da1a46a935e07c3d81435da248a19e03c794a2ddb883f51f69cc0",
+      "place": "kitchen"
+    },
+    {
+      "id": "house_sequence_reference:00088",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000090.png",
+      "rgb_sha256": "1995b08421254061ee5dae5f9e0342d2e4f94557dcaeb6a91e8cf765e373f966",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00089",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000091.png",
+      "rgb_sha256": "0bc1973a5869cd1eda9c0921f11639c49001a9ddc4bd525dd477284aaed214cf",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00090",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000092.png",
+      "rgb_sha256": "d2b8431c0f55abbb0efae14ef561dc0db932b26170953634dda39162996c5225",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00091",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000093.png",
+      "rgb_sha256": "33451c3cd39d2c93dfd5992aa05e94fce66a9b107e78eaaa2367211051afa5ce",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00092",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000094.png",
+      "rgb_sha256": "7b9fd7baeb115ad5b21173251138683bb58c91fc45e2a258ffab87dd3f30a008",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00093",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000095.png",
+      "rgb_sha256": "031326eedcf1a2f500a1d8114b5348cddb06ddef02b30a17e491c35233747ea8",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00094",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000096.png",
+      "rgb_sha256": "aab693cd7d6ae0eb3a559aeb710b28dbbbf15f473379bb4e284ec4d71b114ad1",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00095",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000097.png",
+      "rgb_sha256": "28dffeb0ab47efd0868b46b3baad4c3054dcdeca8fe3debbf299966e290c08a0",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00096",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000098.png",
+      "rgb_sha256": "450ef5fed514cea35cadbe48a6f2f191d78f6d6322a3a4c9d509d862f54ce134",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00097",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000099.png",
+      "rgb_sha256": "a55717f0205f74726ac5a3744559802d7a1568943ab9ee347c8892c778bfa06a",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00098",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000100.png",
+      "rgb_sha256": "d056891870010782c72d50abe2bf107c06f33335d482001b548b63cb41d7bbaf",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00099",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000101.png",
+      "rgb_sha256": "de3a5cc12e14ca7f652dd30b94a327ae8ca4f426dd713b5776e1127ac2a2fbc7",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00100",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000102.png",
+      "rgb_sha256": "c954aecc31adb2bff98f5e72812f2387e885cc3bb3f8b737030fb26ec207a656",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00101",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000103.png",
+      "rgb_sha256": "c16b8bcd67d3e1ee99f58408d10cd1939ac15b8f1e72626a3c5d6a747f60747e",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00102",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000104.png",
+      "rgb_sha256": "db9fd1a6a96ad50f2ce30c709e64f13bd85613ff0f5cb10e879325d8650c79c3",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00103",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000105.png",
+      "rgb_sha256": "dddc77d2645184ad36ce30fb4906230092e84e9f96ce4b5ef5d3fb7509ea9d31",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00104",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000106.png",
+      "rgb_sha256": "aa96a04ecf2d6a4a0005cd85ee6814abc61666758cd3741f10dc251b0d4befb6",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00105",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000107.png",
+      "rgb_sha256": "37fffd26b67dabf8f67ef87dd1644514df4594ba3ef2b47420975bcda9eaa668",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00106",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000108.png",
+      "rgb_sha256": "b315152883e709debbd1445845981b6dbee8f38a62d06242c156e3721f619b1b",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00107",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000109.png",
+      "rgb_sha256": "11a6777fc60c06eb3b185b2f2939808f32f53e419aaf2b97147da7c8c7c6a3dc",
+      "place": "living"
+    },
+    {
+      "id": "house_sequence_reference:00108",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000110.png",
+      "rgb_sha256": "4b40321235cf590e55feaeec722ca4f1a31c8a3ff635caeaa60f03e7fa975793",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00109",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000111.png",
+      "rgb_sha256": "f96037ee670f7140793521ba3b443e9679bc1415073307f62fb8ef50c6e82107",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00110",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000112.png",
+      "rgb_sha256": "4d1db95b08653ed2d56b20b756a7d558270fe694b91128ba2379021c23c43f5b",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00111",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000113.png",
+      "rgb_sha256": "8bb1c4c7311258509fd0a01088901276caaff6deb91dd4f3e5db8578617d0da9",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00112",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000114.png",
+      "rgb_sha256": "6c618e4fcfbf7d6d4bfca59b943717925c215887fef3af4e772300afd786e2cd",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00113",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000115.png",
+      "rgb_sha256": "c93f34f3cf387f5315a046212cbecd88f01652af2091b1f419a97624b1c4351e",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00114",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000116.png",
+      "rgb_sha256": "54f33578e0846b8f56b4fba81874bc4f3375965cc852e77eefbd3b628d16eaf7",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00115",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000117.png",
+      "rgb_sha256": "9d5a1c526ca668a0a8bc4a4df75e3cbe54b9541836d7ba86ae1d6bd21aa0dfc7",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00116",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000118.png",
+      "rgb_sha256": "6910d1bfd58999bbed51adfcaffe19ebc2b76fba6d7944b66ed80de753088704",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00117",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000119.png",
+      "rgb_sha256": "4e0f710c28d3cfbfd9a88af5bd3ce95a24e4982886137e4fda1de493f7564812",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00118",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000120.png",
+      "rgb_sha256": "a003b04c9ec3995c26cb198d9825ebe90d118fcbfcdad055c797280992c70a09",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00119",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000121.png",
+      "rgb_sha256": "4143151c6c5d3b8aef2b231f43af4e2a674fbea7cc50ace436b4920f279eeb42",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00120",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000122.png",
+      "rgb_sha256": "74863c4816d9c9c8cf537fbba11e3d39d3cbd02c02a694888f5324cdf4eba962",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00121",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000123.png",
+      "rgb_sha256": "3996360a7436cc65cee6c7947c8e898e8f0cb6d346d3a2dbea0d89ed07f5808d",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00122",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000124.png",
+      "rgb_sha256": "e920bdbf3f2d995dfedd83224b793c668aa99c4871116ebb1e6cb0793625d8fb",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00123",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000125.png",
+      "rgb_sha256": "f043acfa5a004fcdd170f45a3599e67b2fce04beb744b6fc1f7dc2d745dc1f62",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00124",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000126.png",
+      "rgb_sha256": "3c13685f538072fbd1759ef9e00b3333cedecc917d849189f35ed89ef3dcc89f",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00125",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000127.png",
+      "rgb_sha256": "bfb4111773097fe8e5fd45fc9ca63134b1aaf74d80d016ae2970b353c8e612d3",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00126",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000128.png",
+      "rgb_sha256": "db0e2e05f392263651d6c85c1c9d91bc4e02bf9d4f833e8fd82283a6f2d80c3e",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00127",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000129.png",
+      "rgb_sha256": "ad74d1b11f7ab707fd03be3226ead4c96c1675ab6923486e6688ab61fa467a10",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00128",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000130.png",
+      "rgb_sha256": "634ce3c581b70a8cf088bcd4f243f32872b9a83b5db53b7c9983a41ddd4347d9",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00129",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000131.png",
+      "rgb_sha256": "1a354d90a63b2333297637ac0e76d524972d95640595814b4a61dbb0781a1d14",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00130",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000132.png",
+      "rgb_sha256": "2209d66c910a7140bee3cd04e20647a9731b05f5d998415a80eaebd9bf2a9279",
+      "place": "doorway"
+    },
+    {
+      "id": "house_sequence_reference:00131",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000133.png",
+      "rgb_sha256": "d2425eedfe4b45d43c62db30246e52e6e5f9b51c289189edda0051f2ba28100c",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00132",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000134.png",
+      "rgb_sha256": "d8a67f68f51bc0fb00d968e3ce37fcbfaa4f268d3f72105f0f5bb84a3d72e9c1",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00133",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000135.png",
+      "rgb_sha256": "d4be19d822e8d97137cba8b5081b5e69b80e416312457e6055112ad7a7311c2a",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00134",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000136.png",
+      "rgb_sha256": "9a4ec9556b4059a4f0acc93379d9cd6c5c132a1f89bcb7622b7ba75be2d6a5a0",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00135",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000137.png",
+      "rgb_sha256": "a2e01d80b4f4abd4ac004b37706afafe21263084ff6b437226ab0ffc05d11e77",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00136",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000138.png",
+      "rgb_sha256": "20829debeae3fab070d59f26bae22a9626af853760935c7bb668174c00e7011c",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00137",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000139.png",
+      "rgb_sha256": "0bff6c11eeab48a7d02929a6ccda85e47705c3100952ff3efe4ddd96f119fda4",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00138",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000140.png",
+      "rgb_sha256": "79075c654c7bd4be31ef085c9f72babfd47dea1f583e5b5447f4ec3559d974f4",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00139",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000141.png",
+      "rgb_sha256": "12d3a807989c7338f552e3077650ce5c5fdea95ad678c9f67ed8551b4b1d2e2b",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00140",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000142.png",
+      "rgb_sha256": "f2106cb76264e25e21fd1adf996896a638ab2f4f2831b780b524781e644bff60",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00141",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000143.png",
+      "rgb_sha256": "b1cf310927b9b26356ef8132d23734667764fad8936551fa6ac50d4e08621705",
+      "place": "west"
+    },
+    {
+      "id": "house_sequence_reference:00142",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture/recordings/house_sequence_reference/derived/images/frame_000144.png",
+      "rgb_sha256": "bc2cc80074af61d0b789fb794ec3ce158e1b79f1c543a81c29e0b933ab207c9e",
+      "place": "west"
+    }
+  ]
+}
