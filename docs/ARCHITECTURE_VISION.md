@@ -247,6 +247,8 @@ estimates = workflow.run(recording)
 - `uirs/methods/vpr.py` для глобальных RGB-дескрипторов и
   `uirs/methods/sequence_inference.py` для временного/графового вывода;
 - `uirs/methods/camera_pose.py` с раздельными RGB и RGB-D контрактами;
+- `uirs/methods/local_features.py` и `feature_matching.py` с отдельными
+  SIFT, SuperPoint/LightGlue и XFeat контрактами;
 - `uirs/research/free_camera.py` для программного перемещения уже запущенной
   виртуальной камеры и получения свежей синхронизированной пары;
 - `uirs/research/layered_map.py` для ссылок на отдельные слои места,

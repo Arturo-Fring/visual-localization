@@ -15,6 +15,7 @@ import torch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from uirs.research.lab import hash_file, write_json
+from uirs.methods.local_features import XFeatExtractor
 
 
 def main() -> None:
@@ -26,14 +27,11 @@ def main() -> None:
     registry = json.loads((ROOT / ".lab/xfeat-assets.json").read_text())
     if hash_file(Path(registry["weight"])) != registry["sha256"]:
         raise ValueError("Weight integrity failed")
-    sys.path.insert(0, str(ROOT / ".lab/sources/XFeat"))
-    from modules.xfeat import XFeat
-
     torch.set_num_threads(2)
     torch.manual_seed(42)
-    model = XFeat(
-        weights=torch.load(registry["weight"], map_location="cpu", weights_only=True),
-        top_k=512,
+    model = XFeatExtractor(
+        ROOT / ".lab/sources/XFeat", Path(registry["weight"]),
+        registry["sha256"], max_keypoints=512,
     )
     rows = json.loads(a.rgb.read_text())
     results = []
@@ -42,7 +40,7 @@ def main() -> None:
         if hash_file(Path(row["rgb"])) != row["sha256"]:
             raise ValueError("RGB integrity failed")
         image = cv2.cvtColor(cv2.imread(row["rgb"]), cv2.COLOR_BGR2RGB)
-        features = model.detectAndCompute(image)[0]
+        features = model.extract(image)
         assert torch.isfinite(features["descriptors"]).all()
         results.append(
             {
@@ -56,7 +54,7 @@ def main() -> None:
         {
             "tool": "XFeat",
             "status": "smoke_passed",
-            "device": str(model.dev),
+            "device": str(model.model.dev),
             "seconds": time.monotonic() - start,
             "images": results,
             "assets": registry,

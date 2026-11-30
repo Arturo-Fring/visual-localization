@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "stage": "local-feature-adapters",
+  "input": "existing house-sequences-v1 reference RGB; no new capture",
+  "sift_unit_tests": "2 passed",
+  "xfeat": {
+    "frame_id": "house_sequence_reference:00000",
+    "keypoints": 512,
+    "descriptor_shape": [
+      512,
+      64
+    ],
+    "device": "cpu"
+  },
+  "superpoint_lightglue": {
+    "frame_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00001"
+    ],
+    "matches": 206,
+    "coordinate_shape": [
+      206,
+      2
+    ],
+    "device": "cpu"
+  },
+  "compileall": "passed",
+  "git_diff_check": "passed",
+  "limitations": "one-image/one-pair API smoke, not a localization or matching accuracy benchmark"
+}

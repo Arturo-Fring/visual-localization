@@ -17,7 +17,7 @@
 
 ## Где реализации пока привязаны к экспериментальным сценариям
 
-- `scripts/lab_match_views.py`: SIFT и SuperPoint+LightGlue extraction/matching внутри одного сравнения. Есть реальный пилот, но нет самостоятельных контрактов локальных признаков и соответствий. XFeat установлен и проверен отдельно в `lab_xfeat_check.py`; ещё не включён в одно сравнение.
+- `scripts/lab_match_views.py`: первоначально SIFT и SuperPoint+LightGlue extraction/matching были внутри одного сравнения. Теперь CLI вызывает `uirs/methods/local_features.py` и `feature_matching.py`. XFeat также вынесен в самостоятельный CPU-адаптер; общий контролируемый benchmark трёх методов ещё не выполнен.
 - `scripts/lab_geometry_models.py`: PyCOLMAP, MASt3R+DUSt3R global aligner, MapAnything уже запускались на одних RGB. Их разные выходы не следует прятать за один «универсальный реконструктор». Параметры и профили локальны для шестикадрового пилота.
 - `scripts/lab_evaluate_pairs.py`: RGB essential-pose и RGB-D PnP ранее были внутри CLI. Метод выделен в `uirs/methods/camera_pose.py`; CLI вызывает его без изменения формата результата.
 - `scripts/lab_select_keyviews.py`, `lab_localization_sweep.py`, `lab_sequence_compare.py` содержат конкретные сравнения, пороги и вывод артефактов. Базовые математические функции уже находятся в `uirs/research`/`uirs/methods`, но сценарии ещё не образуют единый читаемый end-to-end workflow.
@@ -85,10 +85,33 @@ print(route.node_ids, route.total_cost)
 print(len(place_map.observations), place_map.visual_adjacency)
 ```
 
+## Второй срез: локальные признаки и соответствия
+
+`uirs/methods/local_features.py` содержит три предметных адаптера:
+`extract_sift(gray)` принимает `uint8 H×W` и возвращает OpenCV keypoints и
+`N×128` дескрипторы; `SuperPointExtractor.extract(path)` возвращает штатный
+словарь LightGlue с пиксельными координатами после явно заданного resize;
+`XFeatExtractor.extract(rgb)` возвращает штатные `N×2` keypoints и `N×64`
+дескрипторы. Они не принудительно приведены к одному базовому классу.
+
+`uirs/methods/feature_matching.py` содержит отдельные `sift_ratio_mutual`
+(Lowe ratio 0.8 и двусторонняя ближайшая пара) и
+`SuperPointLightGlueMatcher.match`. Выход каждого — соответствующие массивы
+`N×2` координат; геометрическая проверка выполняется позднее в
+`camera_pose.py`. Исторический `lab_match_views.py` теперь использует эти
+компоненты, сохраняя формат результатов. `lab_xfeat_check.py` использует
+XFeat-адаптер; модель намеренно допускается только в CPU-only процессе.
+
+Проверка на одном сохранённом reference-кадре дала XFeat 512 признаков
+размерности 64. На соседней паре reference-кадров SuperPoint+LightGlue дал
+206 соответствий размерности `206×2`. Это проверка API, **не** новая оценка
+точности или превосходства метода. Два unit-теста SIFT подтвердили extraction,
+matching и проверку входа.
+
 ## Следующие узкие шаги
 
-1. Вынести SIFT/SuperPoint+LightGlue/XFeat в отдельные адаптеры локальных
-   признаков и matching; сравнить на одних парах с фиксированными данными.
+1. Адаптеры SIFT/SuperPoint+LightGlue/XFeat уже выделены; следующий шаг —
+   сравнить их на одних парах с фиксированными данными и бюджетом признаков.
 2. Добавить явный workflow `recording → map → encoder → scores → inference →
    evaluation`, где GT загружается только последним шагом. Включить новый
    манифест в этот сценарий и зафиксировать контроль совместимости результата.
