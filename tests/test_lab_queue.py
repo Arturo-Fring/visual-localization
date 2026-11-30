@@ -41,6 +41,19 @@ class QueueTests(unittest.TestCase):
             source.write_text('two')
             self.assertEqual(queue.run_queue(config,root,True)[0]['status'],'passed')
 
+    def test_external_artifact_changes_invalidate_success(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(queue,'disk_preflight',return_value={}), \
+                patch('uirs.research.lab.disk_preflight',return_value={}):
+            root = Path(temp)
+            artifact = root/'shared'/'descriptor.txt'
+            code = "from pathlib import Path; p=Path("+repr(str(artifact))+"); p.parent.mkdir(exist_ok=True); p.write_text('valid')"
+            config = {'jobs':[{'id':'external','argv':[sys.executable,'-c',code],
+                              'outputs':[str(artifact)],'timeout_s':5}]}
+            self.assertEqual(queue.run_queue(config,root,True)[0]['status'],'passed')
+            self.assertEqual(queue.run_queue(config,root,True)[0]['status'],'already_passed')
+            artifact.write_text('corrupted')
+            self.assertEqual(queue.run_queue(config,root,True)[0]['status'],'passed')
+
     def test_invalid_ids_and_duplicate_jobs_rejected(self):
         for jobs in [[{'id':'../escape'}],[{'id':'a'},{'id':'a'}]]:
             with self.assertRaises(ValueError):

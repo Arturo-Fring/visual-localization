@@ -1,0 +1,37 @@
+[
+  {
+    "job": "route-reference",
+    "elapsed_wall_s": 515.0268544320006,
+    "peak_container_marked_rss_bytes": 1588281344,
+    "peak_device_vram_mib": 1117,
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture"
+  },
+  {
+    "job": "route-validation",
+    "elapsed_wall_s": 366.8150477020008,
+    "peak_container_marked_rss_bytes": 1541976064,
+    "peak_device_vram_mib": 1117,
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-validation/attempt-1796025147024110167/capture"
+  },
+  {
+    "job": "route-query",
+    "elapsed_wall_s": 266.7449233260013,
+    "peak_container_marked_rss_bytes": 1656426496,
+    "peak_device_vram_mib": 1117,
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture"
+  },
+  {
+    "job": "eigenplaces",
+    "elapsed_wall_s": 41.968942635000076,
+    "peak_group_rss_bytes": 395108352,
+    "peak_device_vram_mib": 12,
+    "attempt": ".lab/queue/house-sequence-eigenplaces/attempt-1796044601621227532"
+  },
+  {
+    "job": "cosplace",
+    "elapsed_wall_s": 34.379861611000024,
+    "peak_group_rss_bytes": 398094336,
+    "peak_device_vram_mib": 12,
+    "attempt": ".lab/queue/house-sequence-cosplace/attempt-1796044644559966245"
+  }
+]

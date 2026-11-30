@@ -1,0 +1,86 @@
+[
+  {
+    "model": "eigenplaces",
+    "method": "image",
+    "same_predictions": true,
+    "max_posterior_difference": 0.0
+  },
+  {
+    "model": "eigenplaces",
+    "method": "temporal",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "eigenplaces",
+    "method": "physical",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "eigenplaces",
+    "method": "visual",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "eigenplaces",
+    "method": "physical_odometry",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "eigenplaces",
+    "method": "temporal_odometry",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "eigenplaces",
+    "method": "physical_viterbi",
+    "same_predictions": true,
+    "max_posterior_difference": null
+  },
+  {
+    "model": "cosplace",
+    "method": "image",
+    "same_predictions": true,
+    "max_posterior_difference": 0.0
+  },
+  {
+    "model": "cosplace",
+    "method": "temporal",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "cosplace",
+    "method": "physical",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "cosplace",
+    "method": "visual",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "cosplace",
+    "method": "physical_odometry",
+    "same_predictions": true,
+    "max_posterior_difference": 3.3306690738754696e-16
+  },
+  {
+    "model": "cosplace",
+    "method": "temporal_odometry",
+    "same_predictions": true,
+    "max_posterior_difference": 4.440892098500626e-16
+  },
+  {
+    "model": "cosplace",
+    "method": "physical_viterbi",
+    "same_predictions": true,
+    "max_posterior_difference": null
+  }
+]

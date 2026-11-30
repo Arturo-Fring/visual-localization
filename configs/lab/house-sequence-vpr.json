@@ -1,0 +1,54 @@
+{
+  "jobs": [
+    {
+      "id": "house-sequence-eigenplaces",
+      "argv": [
+        "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "--dataset",
+        "{repo}/.lab/datasets/house-sequences-v1",
+        "--model",
+        "eigenplaces",
+        "--output",
+        "{repo}/.lab/features/house-sequences-v1/eigenplaces"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "{repo}/uirs/methods/vpr.py",
+        "{repo}/.lab/datasets/house-sequences-v1",
+        "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_eigenplaces.pth",
+        "/home/arthur-u/.cache/torch/hub/gmberton_eigenplaces_main/eigenplaces_model"
+      ],
+      "timeout_s": 900,
+      "reserve_bytes": 500000000,
+      "outputs": [
+        "{repo}/.lab/features/house-sequences-v1/eigenplaces"
+      ]
+    },
+    {
+      "id": "house-sequence-cosplace",
+      "argv": [
+        "/home/arthur-u/uirs/research-lab/.lab/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "--dataset",
+        "{repo}/.lab/datasets/house-sequences-v1",
+        "--model",
+        "cosplace",
+        "--output",
+        "{repo}/.lab/features/house-sequences-v1/cosplace"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "{repo}/uirs/methods/vpr.py",
+        "{repo}/.lab/datasets/house-sequences-v1",
+        "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth",
+        "/home/arthur-u/.cache/torch/hub/gmberton_cosplace_main/cosplace_model"
+      ],
+      "timeout_s": 900,
+      "reserve_bytes": 500000000,
+      "outputs": [
+        "{repo}/.lab/features/house-sequences-v1/cosplace"
+      ]
+    }
+  ]
+}

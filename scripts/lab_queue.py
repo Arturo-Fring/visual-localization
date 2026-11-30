@@ -74,7 +74,15 @@ def run_queue(config: dict, root: Path, execute: bool) -> list[dict]:
                 result.update(id=job['id'],signature=signature,attempt=str(attempt))
                 write_json(checkpoint,result)
             raise
-        result['output_hashes'] = file_manifest([attempt]) if result['status'] == 'passed' else {}
+        result['output_hashes'] = {}
+        if result['status'] == 'passed':
+            outputs = [Path(p.replace('{repo}', str(ROOT)).replace('{lab}', str(root))
+                            .replace('{attempt}', str(attempt)))
+                       for p in job.get('outputs', [])]
+            try:
+                result['output_hashes'] = file_manifest([attempt] + outputs)
+            except OSError as exc:
+                result.update(status='failed', error='Declared output missing: ' + str(exc))
         result.update(id=job['id'],signature=signature,attempt=str(attempt),capacity_before=capacity)
         write_json(checkpoint,result)
         records.append(result)

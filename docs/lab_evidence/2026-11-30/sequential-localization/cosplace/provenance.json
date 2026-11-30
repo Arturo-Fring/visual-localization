@@ -1,0 +1,24 @@
+{
+  "dataset": "/home/arthur-u/uirs/research-lab/.lab/datasets/house-sequences-v1",
+  "features": "/home/arthur-u/uirs/research-lab/.lab/features/house-sequences-v1/cosplace",
+  "map_sha256": "757379a285805c9b7d18790cff6d6e07e6bd9170336cffa3693f6db444f115a5",
+  "model_sha256": "20930e59f7bea698b86e0582433a36a175e38279fe14479b90e2d2b980a06459",
+  "parameters": {
+    "temperature": 0.07,
+    "time_rate_per_second": 0.2,
+    "uniform_recovery": 0.02
+  },
+  "rejection_policy": "shared observation-only rejection; hidden belief continues across unknown frames",
+  "limitations": [
+    "Single static house, only four route-conditioned places; correlated frames are not independent trials",
+    "Similarity softmax is a pseudo-likelihood, not a calibrated posterior",
+    "Viterbi uses future frames; compare separately from causal methods",
+    "Edge length is authored route length, not measured query displacement",
+    "No RGB-D or GT information supplied to visual scores or inference"
+  ],
+  "dataset_hashes": {
+    "reference": "d96d7ac5935d05c933243eb83c3ff7e30277c15409da44cd5ae638a1ad7e4c0d",
+    "validation": "5de3eb911c7403edc90c11a5bbf544cd906e7ebc46f27aa32700d6f42e12a0e1",
+    "query": "13f4ff2b1adf8010a3f0a566378caa3173f3af7a456b242cd808491a07f76ce0"
+  }
+}

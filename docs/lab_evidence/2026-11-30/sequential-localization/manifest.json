@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "captures": {
+    "reference": ".lab/queue/house-route-reference/attempt-1796024628836010030/capture",
+    "validation": ".lab/queue/house-route-validation/attempt-1796025147024110167/capture",
+    "query": ".lab/queue/house-route-query/attempt-1796025515526909504/capture"
+  },
+  "indexes": {
+    "reference": {
+      "sensor_sha256": "d96d7ac5935d05c933243eb83c3ff7e30277c15409da44cd5ae638a1ad7e4c0d",
+      "evaluation_sha256": "a08272a66c58d5f9268da86595e0ff3b54f4afd2c7787b7c84fdf02f3f6142bd",
+      "frames": 143
+    },
+    "validation": {
+      "sensor_sha256": "5de3eb911c7403edc90c11a5bbf544cd906e7ebc46f27aa32700d6f42e12a0e1",
+      "evaluation_sha256": "84a2cd3bb680b8f52270365898b47cc74563b51ad43db114b52bcc592d8b2689",
+      "frames": 177
+    },
+    "query": {
+      "sensor_sha256": "13f4ff2b1adf8010a3f0a566378caa3173f3af7a456b242cd808491a07f76ce0",
+      "evaluation_sha256": "ccb78179fd315d6499e7b3f00f8083a83443f2a83d1ea57762febcb56efc8adf",
+      "frames": 150
+    }
+  },
+  "map_sha256": "757379a285805c9b7d18790cff6d6e07e6bd9170336cffa3693f6db444f115a5",
+  "limitations": [
+    "same static scene and route corridor; session-disjoint, not environment-disjoint",
+    "GT controller is privileged experiment machinery, not a localization method",
+    "map bounds are route-conditioned place labels, not full-room free-space polygons"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "scores_sha256": "c60254e0e0c1bc3c561ce0ba767893a48fdd5877e0ec909f7299acce491ab2e0",
+  "parameters": "main settings unchanged; sweeps are exploratory query analysis",
+  "unknown_policy": "shared validation threshold; no per-method tuning",
+  "belief_loss": "reset to each possible state at N//3; report wrong and correct-prior controls; not a physical teleport",
+  "dropout": "ten neutral-emission frames at N//2; reject during missing frames"
+}

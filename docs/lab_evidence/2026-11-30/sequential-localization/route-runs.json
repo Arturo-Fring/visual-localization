@@ -10,7 +10,7 @@
       "total": 9
     },
     "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-reference/attempt-1796024628836010030/capture",
-    "duration_wall_s": null,
+    "duration_wall_s": 515.0268544320006,
     "resource_summary": {
       "status": "passed",
       "returncode": 0,
@@ -79,7 +79,7 @@
       "total": 9
     },
     "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-validation/attempt-1796025147024110167/capture",
-    "duration_wall_s": null,
+    "duration_wall_s": 366.8150477020008,
     "resource_summary": {
       "status": "passed",
       "returncode": 0,
@@ -148,7 +148,7 @@
       "total": 10
     },
     "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture",
-    "duration_wall_s": null,
+    "duration_wall_s": 266.7449233260013,
     "resource_summary": {
       "status": "passed",
       "returncode": 0,

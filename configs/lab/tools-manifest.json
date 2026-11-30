@@ -103,22 +103,36 @@
     {
       "id": "eigenplaces",
       "source": "https://github.com/gmberton/EigenPlaces",
-      "code_license": "unverified",
-      "weights_license": "verify_model_card_for_exact_checkpoint",
-      "status": "existing_weights",
-      "version": "see SHA256 registry and source inventory",
+      "code_license": "MIT",
+      "weights_license": "No separate checkpoint license found in cached source; repository MIT, redistribution needs exact-checkpoint confirmation",
+      "status": "sequence_pilot_passed",
+      "version": "ResNet18_512; exact checkpoint and cached source SHA256 in evidence",
       "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
-      "notes": "Historical COLD results; not rerun this session"
+      "notes": "470 new Small House RGB images encoded on CPU; no weight download or duplication; not a final model choice",
+      "environment": ".lab/envs/local-matching",
+      "license_evidence": {
+        "path": "/home/arthur-u/.cache/torch/hub/gmberton_eigenplaces_main/LICENSE",
+        "sha256": "0a57a9615d9e20f19b6bf7028e9f469e15cfd0546e0772dc177eaf8090d6f105"
+      },
+      "checks": "scripts/lab_vpr_descriptors.py",
+      "model_evidence": "docs/lab_evidence/2026-11-30/sequential-localization/eigenplaces/model.json"
     },
     {
       "id": "cosplace",
       "source": "https://github.com/gmberton/CosPlace",
-      "code_license": "unverified",
-      "weights_license": "verify_model_card_for_exact_checkpoint",
-      "status": "existing_weights",
-      "version": "see SHA256 registry and source inventory",
+      "code_license": "MIT",
+      "weights_license": "No separate checkpoint license found in cached source; repository MIT, redistribution needs exact-checkpoint confirmation",
+      "status": "sequence_pilot_passed",
+      "version": "ResNet18_512; exact checkpoint and cached source SHA256 in evidence",
       "weights_registry": "docs/lab_evidence/2026-11-29/existing-weights.json",
-      "notes": "Not executed this session"
+      "notes": "470 new Small House RGB images encoded on CPU; no weight download or duplication; not a final model choice",
+      "environment": ".lab/envs/local-matching",
+      "license_evidence": {
+        "path": "/home/arthur-u/.cache/torch/hub/gmberton_cosplace_main/LICENSE",
+        "sha256": "67af56acce16b1a2809d4e71ef05397dee1ff06b088497eaad316436e5efde30"
+      },
+      "checks": "scripts/lab_vpr_descriptors.py",
+      "model_evidence": "docs/lab_evidence/2026-11-30/sequential-localization/cosplace/model.json"
     },
     {
       "id": "salad",
@@ -201,6 +215,30 @@
       "role": "Independent lightweight local feature candidate",
       "checks": "configs/lab/house-xfeat-v2.json",
       "limitations": "CPU extraction on 6 query images; localization comparison pending"
+    },
+    {
+      "id": "pycollada",
+      "version": "0.9.3",
+      "status": "scene_geometry_passed",
+      "environment": ".lab/envs/scene-geometry",
+      "source": "https://pypi.org/project/pycollada/0.9.3/",
+      "code_license": "BSD",
+      "weights_license": "not_applicable",
+      "checks": "tests/test_scene_clearance.py",
+      "license_evidence": "docs/lab_evidence/2026-11-30/sequential-localization/scene-packages.json",
+      "role": "Collision mesh transforms and footprint geometry; no renderer or physical control"
+    },
+    {
+      "id": "shapely",
+      "version": "2.2.0",
+      "status": "scene_geometry_passed",
+      "environment": ".lab/envs/scene-geometry",
+      "source": "https://pypi.org/project/shapely/2.2.0/",
+      "code_license": "BSD-3-Clause",
+      "weights_license": "not_applicable",
+      "checks": "tests/test_scene_clearance.py",
+      "license_evidence": "docs/lab_evidence/2026-11-30/sequential-localization/scene-packages.json",
+      "role": "Collision mesh transforms and footprint geometry; no renderer or physical control"
     }
   ],
   "waves": [
