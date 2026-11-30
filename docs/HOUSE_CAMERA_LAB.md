@@ -168,3 +168,48 @@ reference selection и графовой локализации, с отдель�
 свободная камера эту задачу не решает. Для расширения обзора доступны другие модели,
 представления карты и сбор при других высотах/ракурсах, без смены общего формата файлов.
 Окончательный исследовательский стек не выбран, альтернативы A–P не исключены.
+
+## 2026-12-01: настраиваемая FreeCamera
+
+`uirs.research.free_camera.CameraSettings` теперь задаёт имя модели, namespace,
+разрешение, горизонтальный FOV, ближнюю/дальнюю границы глубины и частоту кадров.
+`camera_sdf(settings)` создаёт SDF с одинаковыми clipping limits в сенсоре и
+ROS-плагине. `FreeCamera.spawn(settings)` создаёт виртуальную камеру в уже
+запущенном Gazebo, подписывается на RGB/depth и получает `camera_info`;
+`capture([x,y,z,roll,pitch,yaw], check)` возвращает синхронные ROS-сообщения
+и проверенную фактическую позу. `close()` снимает подписки. Запуск мира и
+сохранение файлов остаются обязанностью сценария, а математические методы не
+зависят от ROS.
+
+Пример внутри ROS Noetic после `rospy.init_node()` и запуска Gazebo:
+
+```python
+from uirs.research.free_camera import CameraSettings, FreeCamera
+
+settings = CameraSettings(width=400, height=300, horizontal_fov=1.0,
+                          near_m=0.1, far_m=8.0, update_hz=7.5)
+camera = FreeCamera.spawn(settings)
+try:
+    rgb, depth, actual_xyz_rpy = camera.capture(
+        [-3.87, 0.15, 0.85, 0, 0.1, 0], lambda: None
+    )
+    intrinsics = camera.camera_info.K
+finally:
+    camera.close()
+```
+
+Команда воспроизведения рабочего Small House сценария с двумя высотами:
+
+```bash
+python3 scripts/lab_queue.py configs/lab/house-camera-optics-pilot-check.json --execute
+```
+
+Окончательный запуск очереди прошёл за18.7с: два кадра400×300, FOV1.0рад,
+clipping0.1..8м и7.5Гц; K=(fx=fy≈366.10,cx=200.5,cy=150.5).
+Доли валидной глубины0.7037/0.600925, RGB std52.30/52.69. Измеренные
+пики: сумма RSS процессов контейнера≈920МБ, device-wide VRAM1104MiB.
+[Сводка и пути к полным артефактам](lab_evidence/2026-12-01/free-camera-optics/run-summary.json),
+[сравнение высот](lab_evidence/2026-12-01/free-camera-optics/height-comparison.png).
+Полный набор RGB, depth, SDF, K, отдельные GT-позы и логи лежат в `.lab/queue/`;
+queue checkpoint позволяет не повторять успешный запуск. Этот опыт проверяет
+управление параметрами камеры, а не эффективность локализации или проходимость.

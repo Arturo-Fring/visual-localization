@@ -12,13 +12,15 @@ import re
 import signal
 import subprocess
 import sys
-import threading
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 from uirs.research.lab import hash_file, stop_group, write_json, rss_for_environment
-from uirs.research.free_camera import FreeCamera, quaternion_from_rpy
+from uirs.research.free_camera import (
+    CameraSettings, FreeCamera, SynchronizedImages,
+    camera_sdf as render_camera_sdf, quaternion_from_rpy,
+)
 from lab_simulation import (
     assert_simulation,
     cleanup_owned_processes,
@@ -48,6 +50,7 @@ def world_from_optical(pose: list[float]) -> list[list[float]]:
 
 
 def validate_views(config: dict) -> None:
+    CameraSettings.from_mapping(config)
     if not (
         64 <= config["width"] <= 640
         and 64 <= config["height"] <= 480
@@ -69,25 +72,8 @@ def validate_views(config: dict) -> None:
 
 
 def camera_sdf(config: dict) -> str:
-    """Static camera teleports intentionally; no inertial/physical robot model."""
-    return """<sdf version="1.6"><model name="%s"><static>true</static>
-<link name="camera_link"><gravity>false</gravity>
-<sensor name="rgbd" type="depth"><always_on>true</always_on><update_rate>5</update_rate>
-<camera><horizontal_fov>%s</horizontal_fov><image><width>%s</width><height>%s</height>
-<format>R8G8B8</format></image><clip><near>0.05</near><far>15</far></clip></camera>
-<plugin name="rgbd_ros" filename="libgazebo_ros_openni_kinect.so">
-<robotNamespace>/uirs_survey</robotNamespace><cameraName>camera</cameraName>
-<frameName>survey_camera_optical</frameName><imageTopicName>rgb</imageTopicName>
-<cameraInfoTopicName>camera_info</cameraInfoTopicName><depthImageTopicName>depth</depthImageTopicName>
-<depthImageCameraInfoTopicName>depth_info</depthImageCameraInfoTopicName>
-<pointCloudTopicName>points</pointCloudTopicName><pointCloudCutoff>0.05</pointCloudCutoff>
-<pointCloudCutoffMax>15</pointCloudCutoffMax><updateRate>0</updateRate>
-</plugin></sensor></link></model></sdf>""" % (
-        MODEL,
-        config["horizontal_fov"],
-        config["width"],
-        config["height"],
-    )
+    """Compatibility entry point for existing Small House survey configs."""
+    return render_camera_sdf(CameraSettings.from_mapping(config))
 
 
 def remaining_config(capture: Path) -> dict:
@@ -107,38 +93,8 @@ def remaining_config(capture: Path) -> dict:
     return config
 
 
-class SynchronizedImages:
-    """Exact simulator timestamps; old pose frames are excluded by a lower bound."""
-
-    def __init__(self) -> None:
-        self.condition = threading.Condition()
-        self.frames: dict = {}
-
-    def receive(self, message, kind: str) -> None:
-        with self.condition:
-            stamp = message.header.stamp.to_nsec()
-            self.frames.setdefault(stamp, {})[kind] = message
-            for old in sorted(self.frames)[:-12]:
-                del self.frames[old]
-            self.condition.notify_all()
-
-    def wait(self, earliest_ns: int, timeout_s: float, check) -> tuple:
-        deadline = time.monotonic() + timeout_s
-        while time.monotonic() < deadline:
-            check()
-            with self.condition:
-                for stamp, pair in sorted(self.frames.items()):
-                    if stamp >= earliest_ns and set(pair) == {"rgb", "depth"}:
-                        return pair["rgb"], pair["depth"]
-                self.condition.wait(0.1)
-        available = {stamp: sorted(pair) for stamp, pair in self.frames.items()}
-        raise RuntimeError(
-            "No new exact-timestamp RGB/depth pair after pose settling: "
-            + str(available)
-        )
-
-
-def save_view(output: Path, view: dict, rgb, depth, pose: list[float], bridge) -> dict:
+def save_view(output: Path, view: dict, rgb, depth, pose: list[float],
+              bridge, settings: CameraSettings | None = None) -> dict:
     import cv2
     import numpy as np
 
@@ -159,7 +115,8 @@ def save_view(output: Path, view: dict, rgb, depth, pose: list[float], bridge) -
     np.save(destination / "depth_m.npy", distances, allow_pickle=False)
     # Old ROS numpy warns on NaN comparison; invalid rays remain explicitly invalid.
     finite_distances = np.where(np.isfinite(distances), distances, 0)
-    valid = (finite_distances > 0.05) & (finite_distances < 15)
+    optics = settings or CameraSettings()
+    valid = (finite_distances > optics.near_m) & (finite_distances < optics.far_m)
     observed = {
         "id": view["id"],
         "stamp_ns": rgb.header.stamp.to_nsec(),
@@ -189,9 +146,7 @@ def save_view(output: Path, view: dict, rgb, depth, pose: list[float], bridge) -
 def execute(config: dict, output: Path) -> None:
     import rospy
     from cv_bridge import CvBridge
-    from gazebo_msgs.srv import SpawnModel, GetModelState
-    from geometry_msgs.msg import Pose
-    from sensor_msgs.msg import Image, CameraInfo
+    from gazebo_msgs.srv import GetModelState
 
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "config.json", config)
@@ -210,6 +165,8 @@ def execute(config: dict, output: Path) -> None:
     state = {"status": "running", "completed_views": []}
     process = None
     log = None
+    camera = None
+    settings = CameraSettings.from_mapping(config)
     deadline = time.monotonic() + 300
     resources = []
     next_sample = 0.0
@@ -239,7 +196,7 @@ def execute(config: dict, output: Path) -> None:
         ).strip()
         if commit != HOUSE_COMMIT:
             raise RuntimeError("AWS assets differ from pinned commit")
-        sdf = camera_sdf(config)
+        sdf = render_camera_sdf(settings)
         (output / "camera.sdf").write_text(sdf)
         write_json(
             output / "provenance.json",
@@ -285,35 +242,15 @@ def execute(config: dict, output: Path) -> None:
             "uirs_house_camera_survey", anonymous=True, disable_signals=True
         )
         signal.signal(signal.SIGINT, interrupted)
-        rospy.wait_for_service("/gazebo/spawn_sdf_model", timeout=120)
-        spawn = rospy.ServiceProxy("/gazebo/spawn_sdf_model", SpawnModel)
-        initial = Pose()
-        initial.position.z = 1.1
-        initial.orientation.w = 1
-        spawned = spawn(MODEL, sdf, "/uirs_survey", initial, "world")
-        if not spawned.success:
-            raise RuntimeError(spawned.status_message)
+        camera = FreeCamera.spawn(settings, timeout_s=120)
         get_pose = rospy.ServiceProxy("/gazebo/get_model_state", GetModelState)
         assert_simulation(
             rospy.get_param("/use_sim_time", False),
             master,
             11381,
-            get_pose(MODEL, "world").success,
+            get_pose(settings.model_name, "world").success,
         )
-        synchronized = SynchronizedImages()
-        subscribers = [
-            rospy.Subscriber(
-                "/uirs_survey/camera/" + kind,
-                Image,
-                synchronized.receive,
-                callback_args=kind,
-                queue_size=4,
-            )
-            for kind in ("rgb", "depth")
-        ]
-        info = rospy.wait_for_message(
-            "/uirs_survey/camera/camera_info", CameraInfo, timeout=30
-        )
+        info = camera.camera_info
         write_json(
             output / "camera.json",
             {
@@ -324,10 +261,15 @@ def execute(config: dict, output: Path) -> None:
                 "frame": info.header.frame_id,
                 "depth_unit": "metre",
                 "depth_convention": "optical Z, not Euclidean ray range",
+                "model_name": settings.model_name,
+                "namespace": settings.namespace,
+                "horizontal_fov": settings.horizontal_fov,
+                "near_m": settings.near_m,
+                "far_m": settings.far_m,
+                "update_hz": settings.update_hz,
             },
         )
         bridge = CvBridge()
-        camera = FreeCamera(MODEL, synchronized)
         for view in config["views"]:
             check()
             rgb, depth, actual_pose = camera.capture(view["pose"], check)
@@ -338,6 +280,7 @@ def execute(config: dict, output: Path) -> None:
                 depth,
                 actual_pose,
                 bridge,
+                settings,
             )
             state["completed_views"].append(record)
             write_json(output / "observations.json", state["completed_views"])
@@ -349,13 +292,13 @@ def execute(config: dict, output: Path) -> None:
                 record["valid_depth_fraction"],
                 flush=True,
             )
-        for subscriber in subscribers:
-            subscriber.unregister()
         state["status"] = "passed"
     except BaseException as exc:
         state.update(status="failed", error=repr(exc))
         raise
     finally:
+        if camera is not None:
+            camera.close()
         if process is not None:
             stop_group(process, grace=15)
         cleanup_owned_processes(output / "ros-logs")

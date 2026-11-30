@@ -1,0 +1,65 @@
+{
+  "queue_id": "house-camera-optics-pilot",
+  "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/house-camera-optics-pilot/attempt-1796065053072755339",
+  "status": "passed",
+  "camera": {
+    "K": [
+      366.0975443424904,
+      0.0,
+      200.5,
+      0.0,
+      366.0975443424904,
+      150.5,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "D": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "width": 400,
+    "height": 300,
+    "frame": "uirs_optics_camera_optical",
+    "depth_unit": "metre",
+    "depth_convention": "optical Z, not Euclidean ray range",
+    "model_name": "uirs_optics_camera",
+    "namespace": "/uirs_optics",
+    "horizontal_fov": 1.0,
+    "near_m": 0.1,
+    "far_m": 8.0,
+    "update_hz": 7.5
+  },
+  "observations": [
+    {
+      "id": "low_yaw000",
+      "stamp_ns": 8809000000,
+      "rgb": "views/low_yaw000/rgb.png",
+      "depth": "views/low_yaw000/depth_m.npy",
+      "depth_encoding": "float32 metres, optical Z; invalid NaN/Inf retained",
+      "width": 400,
+      "height": 300,
+      "valid_depth_fraction": 0.7037,
+      "rgb_std": 52.295211667287376,
+      "near_depth_fraction": 0.0
+    },
+    {
+      "id": "high_yaw000",
+      "stamp_ns": 9343000000,
+      "rgb": "views/high_yaw000/rgb.png",
+      "depth": "views/high_yaw000/depth_m.npy",
+      "depth_encoding": "float32 metres, optical Z; invalid NaN/Inf retained",
+      "width": 400,
+      "height": 300,
+      "valid_depth_fraction": 0.600925,
+      "rgb_std": 52.690350965210214,
+      "near_depth_fraction": 0.0
+    }
+  ],
+  "peak_sampled_container_rss_sum_bytes": 919552000,
+  "elapsed_wall_s": 18.71833762299866,
+  "peak_sampled_device_vram_mib": 1104
+}

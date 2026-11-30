@@ -2,11 +2,42 @@
 
 from types import SimpleNamespace as NS
 import unittest
+import xml.etree.ElementTree as ET
 
-from uirs.research.free_camera import FreeCamera, quaternion_from_rpy
+from uirs.research.free_camera import (
+    CameraSettings, FreeCamera, camera_sdf, quaternion_from_rpy,
+)
 
 
 class CameraControlTests(unittest.TestCase):
+    def test_sdf_uses_nondefault_sensor_settings_consistently(self):
+        settings = CameraSettings(
+            model_name="test_cam", namespace="/test_cam", width=400,
+            height=300, horizontal_fov=1.0, near_m=0.1, far_m=8.0,
+            update_hz=7.5,
+        )
+        root = ET.fromstring(camera_sdf(settings))
+        self.assertEqual(root.find("./model").attrib["name"], "test_cam")
+        self.assertEqual(root.findtext(".//image/width"), "400")
+        self.assertEqual(root.findtext(".//image/height"), "300")
+        self.assertEqual(root.findtext(".//horizontal_fov"), "1.0")
+        self.assertEqual(root.findtext(".//sensor/update_rate"), "7.5")
+        self.assertEqual(root.findtext(".//clip/near"), "0.1")
+        self.assertEqual(root.findtext(".//clip/far"), "8.0")
+        self.assertEqual(root.findtext(".//pointCloudCutoff"), "0.1")
+        self.assertEqual(root.findtext(".//pointCloudCutoffMax"), "8.0")
+        self.assertEqual(root.findtext(".//robotNamespace"), "/test_cam")
+        self.assertEqual(root.findtext(".//frameName"), "test_cam_optical")
+
+    def test_invalid_sensor_settings_are_rejected_before_spawn(self):
+        for kwargs in (
+            {"near_m": 0}, {"near_m": 5, "far_m": 4},
+            {"update_hz": float("nan")}, {"width": 0},
+            {"namespace": "/bad name"}, {"model_name": "../other"},
+        ):
+            with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
+                CameraSettings(**kwargs)
+
     def test_capture_requires_attained_pose_and_fresh_pair(self):
         camera = FreeCamera.__new__(FreeCamera)
         camera.model_name = "virtual_camera"
