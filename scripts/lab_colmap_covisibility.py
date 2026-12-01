@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export a real observation graph from COLMAP's shared reconstructed points."""
+"""Сохранить граф совместной видимости по общим 3D-точкам COLMAP."""
 
 from __future__ import annotations
 

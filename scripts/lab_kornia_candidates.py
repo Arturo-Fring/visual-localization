@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run LoFTR Indoor and DISK Depth independently on declared RGB inputs."""
+"""Независимо проверить LoFTR Indoor и DISK Depth на заданных RGB-кадрах."""
 
 from __future__ import annotations
 

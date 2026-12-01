@@ -1,4 +1,4 @@
-"""Calibrated RGB pose recovery has unknown translation scale."""
+"""У калиброванной RGB-оценки позы неизвестен масштаб переноса."""
 
 import numpy as np
 

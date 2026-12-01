@@ -1,0 +1,137 @@
+{
+  "nodes": 32,
+  "anchor": "grid_h0_r0_c0",
+  "median_orientation_error_deg": 0.603457758198825,
+  "max_orientation_error_deg": 2.596919567941029,
+  "errors": [
+    {
+      "id": "grid_h0_r0_c0",
+      "orientation_error_deg": 0.0
+    },
+    {
+      "id": "grid_h0_r0_c1",
+      "orientation_error_deg": 0.32107412996738277
+    },
+    {
+      "id": "grid_h0_r0_c2",
+      "orientation_error_deg": 0.5738171738643646
+    },
+    {
+      "id": "grid_h0_r0_c3",
+      "orientation_error_deg": 0.7815046985094583
+    },
+    {
+      "id": "grid_h0_r1_c0",
+      "orientation_error_deg": 0.07643351187069236
+    },
+    {
+      "id": "grid_h0_r1_c1",
+      "orientation_error_deg": 0.25882231371923975
+    },
+    {
+      "id": "grid_h0_r1_c2",
+      "orientation_error_deg": 0.7559185179607587
+    },
+    {
+      "id": "grid_h0_r1_c3",
+      "orientation_error_deg": 1.199494873678444
+    },
+    {
+      "id": "grid_h0_r2_c0",
+      "orientation_error_deg": 0.9536528393180091
+    },
+    {
+      "id": "grid_h0_r2_c1",
+      "orientation_error_deg": 0.19909394161104244
+    },
+    {
+      "id": "grid_h0_r2_c2",
+      "orientation_error_deg": 0.1757430940417258
+    },
+    {
+      "id": "grid_h0_r2_c3",
+      "orientation_error_deg": 0.8605660007174669
+    },
+    {
+      "id": "grid_h0_r3_c0",
+      "orientation_error_deg": 0.9125552656820343
+    },
+    {
+      "id": "grid_h0_r3_c1",
+      "orientation_error_deg": 2.05545702236455
+    },
+    {
+      "id": "grid_h0_r3_c2",
+      "orientation_error_deg": 1.850073671339235
+    },
+    {
+      "id": "grid_h0_r3_c3",
+      "orientation_error_deg": 2.596919567941029
+    },
+    {
+      "id": "grid_h1_r0_c0",
+      "orientation_error_deg": 0.16763228334819097
+    },
+    {
+      "id": "grid_h1_r0_c1",
+      "orientation_error_deg": 0.3332277841374847
+    },
+    {
+      "id": "grid_h1_r0_c2",
+      "orientation_error_deg": 0.5524615229299216
+    },
+    {
+      "id": "grid_h1_r0_c3",
+      "orientation_error_deg": 0.9136912830456786
+    },
+    {
+      "id": "grid_h1_r1_c0",
+      "orientation_error_deg": 0.09571489883589783
+    },
+    {
+      "id": "grid_h1_r1_c1",
+      "orientation_error_deg": 0.16188905937345166
+    },
+    {
+      "id": "grid_h1_r1_c2",
+      "orientation_error_deg": 0.6228854485171635
+    },
+    {
+      "id": "grid_h1_r1_c3",
+      "orientation_error_deg": 0.836443039594203
+    },
+    {
+      "id": "grid_h1_r2_c0",
+      "orientation_error_deg": 0.6205437789879483
+    },
+    {
+      "id": "grid_h1_r2_c1",
+      "orientation_error_deg": 0.5674998211885163
+    },
+    {
+      "id": "grid_h1_r2_c2",
+      "orientation_error_deg": 0.39155702139371124
+    },
+    {
+      "id": "grid_h1_r2_c3",
+      "orientation_error_deg": 0.5863717374097015
+    },
+    {
+      "id": "grid_h1_r3_c0",
+      "orientation_error_deg": 0.2742500429111293
+    },
+    {
+      "id": "grid_h1_r3_c1",
+      "orientation_error_deg": 1.6042146127626709
+    },
+    {
+      "id": "grid_h1_r3_c2",
+      "orientation_error_deg": 0.8883019594951835
+    },
+    {
+      "id": "grid_h1_r3_c3",
+      "orientation_error_deg": 1.212187011109287
+    }
+  ],
+  "protocol": "GT используется только после записи RGB-оценок; глобальный поворот фиксирован по первой камере."
+}

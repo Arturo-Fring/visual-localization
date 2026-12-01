@@ -1,7 +1,7 @@
-"""PoseLib calibrated two-view RGB motion, independent of feature matcher.
+"""Калиброванное движение RGB-пары через PoseLib, независимо от matcher.
 
-T_second_first maps 3D coordinates in camera 1 to camera 2. Essential-matrix
-translation has arbitrary scale; only its direction can be interpreted.
+T_second_first переводит 3D-координаты первой камеры во вторую. Масштаб
+переноса из существенной матрицы произволен; интерпретируется лишь направление.
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ def estimate_relative_pose(
     points0: np.ndarray, points1: np.ndarray, k: np.ndarray,
     width: int, height: int, max_error_px: float = 2.0,
 ) -> dict:
-    """Robust calibrated pose from matched N×2 pixel coordinates."""
+    """Оценить относительную позу по N сопоставленным пиксельным точкам."""
     import poselib
 
     if (points0.shape != points1.shape or points0.ndim != 2 or points0.shape[1] != 2

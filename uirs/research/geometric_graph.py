@@ -1,8 +1,8 @@
-"""Observation-level graphs derived from reconstructed 3D landmark tracks.
+"""Граф наблюдений по трекам восстановленных трёхмерных ориентиров.
 
-Two image nodes are co-visible iff the SfM model assigned observations in
-both images to the same 3D point. This does not imply a robot can travel
-between camera positions or that their images look globally similar.
+Два кадра видят общий ориентир, если SfM связал их наблюдения с одной
+3D-точкой. Это не доказывает проходимость между позициями камер или
+глобальное визуальное сходство изображений.
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ from collections.abc import Mapping, Iterable
 def covisibility_edges(
     tracks_by_image: Mapping[str, Iterable[int]], min_shared: int = 2,
 ) -> list[dict[str, int | str]]:
-    """Count |P_i ∩ P_j| after deduplicating each image's point IDs."""
+    """Подсчитать |P_i ∩ P_j| после устранения повторов ID точек в кадре."""
     if type(min_shared) is not int or min_shared <= 0:
         raise ValueError("min_shared must be a positive integer")
     tracks = {name: set(points) for name, points in tracks_by_image.items()}

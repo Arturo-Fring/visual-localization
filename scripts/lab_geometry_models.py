@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded common-RGB reconstruction adapters; existing environments stay unchanged."""
+"""Ограниченные RGB-адаптеры реконструкции без изменения рабочих окружений."""
 
 from __future__ import annotations
 import argparse, json, sys, time

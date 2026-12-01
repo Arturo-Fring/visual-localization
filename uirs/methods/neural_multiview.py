@@ -1,9 +1,9 @@
-"""Independent RGB-only MASt3R and MapAnything reconstruction adapters.
+"""Независимые RGB-адаптеры реконструкции MASt3R и MapAnything.
 
-Each call consumes ordered image paths and IDs, writes estimated poses and
-per-view geometry, and returns provenance. Neither method reads depth or
-ground truth. Camera translation scale is method-dependent and must be
-aligned only during evaluation.
+Каждый вызов принимает упорядоченные пути и ID кадров, сохраняет оценённые
+позы и геометрию видов, возвращает происхождение результата. Методы не читают
+глубину и истинные позы. Масштаб переноса зависит от метода и выравнивается
+только при последующей оценке.
 """
 
 from __future__ import annotations
@@ -35,7 +35,7 @@ def validate_neural_inputs(
     images: list[str], ids: list[str], output: Path,
     options: NeuralOptions = NeuralOptions(),
 ) -> None:
-    """Guard filename safety and the quadratic MASt3R pair budget."""
+    """Проверить безопасные ID и квадратичный бюджет пар MASt3R."""
     if (not images or len(images) != len(ids) or len(set(ids)) != len(ids)
             or any(not re.fullmatch(r"[A-Za-z0-9_-]+", ident) for ident in ids)):
         raise ValueError("Reconstruction requires aligned unique safe image IDs")
@@ -74,7 +74,7 @@ def reconstruct_mapanything(
     images: list[str], ids: list[str], output: Path, source: Path, weights: Path,
     options: NeuralOptions = NeuralOptions(),
 ) -> dict:
-    """Feed-forward MapAnything inference without supplied depth, poses or K."""
+    """Прямой вывод MapAnything без переданных глубины, поз и K."""
     validate_neural_inputs(images, ids, output, options)
     import numpy as np
     torch, provenance = _prepare(source, weights, options)
@@ -113,7 +113,7 @@ def reconstruct_mast3r(
     images: list[str], ids: list[str], output: Path, source: Path, weights: Path,
     options: NeuralOptions = NeuralOptions(image_size=512),
 ) -> dict:
-    """MASt3R pair pointmaps with DUSt3R global point-cloud alignment."""
+    """Попарные pointmap MASt3R и глобальное согласование облака DUSt3R."""
     validate_neural_inputs(images, ids, output, options)
     import numpy as np
     torch, provenance = _prepare(source, weights, options)

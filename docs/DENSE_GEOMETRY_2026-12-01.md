@@ -154,3 +154,80 @@ Checkpoint отмечен `interrupted_after_host_reboot`; GPU-контейне�
 MASt3R повторно не запускается. Прежде чем возобновлять его, нужны точный
 container RSS/cgroup мониторинг и отдельная диагностика драйвера. Новый
 набор данных и CPU-графы сохранены без повреждения.
+
+## Завершение CPU-этапа: согласование вращений и отрицательный SfM-результат
+
+`uirs.methods.rotation_graph.average_rotations` принимает только относительные
+вращения рёбер RGB-графа. Для ребра `i→j` матрица `R_ji` переводит координаты
+камеры `i` в `j`. Оцениваются `R_i` (камера→общая система) из
+`min Σ_{e,k} ρ(Log(R_jiᵀ R_jᵀ R_i)_k²)` с закреплённым `R_0=I`;
+покомпонентная функция потерь Huber ослабляет влияние несогласованных
+циклов. Граф должен быть связным.
+Алгоритм не знает масштаба, координат камер, глубины и GT, поэтому не
+восстанавливает положения. Список пар заранее задаёт экспериментальную
+выборку, не физическую карту проходимости.
+
+На 64 PoseLib-рёбрах получены 32 ориентации; медианный остаток ребра 0,411°,
+максимальный 6,517°. После фиксации глобального поворота **только при
+оценке** по первой GT-камере медианная ошибка ориентации равна **0,603°**,
+максимальная 2,597°. Это локальная сетка с короткими базисами. Результат не
+доказывает качество трансляций, большого маршрута или робота. Пробная
+оценка положений из одних направлений переноса оказалась плохо обусловленной:
+для каждого ребра неизвестен отдельный масштаб. Она не оформлена как метод
+и не включена в граф ориентаций.
+
+```bash
+.lab/envs/cpu-geometry/bin/python scripts/lab_average_rotation_graph.py \
+  --graph docs/lab_evidence/2026-12-01/dense-geometry/pose-edge-graph.json \
+  --output .lab/results/my-rotation-graph
+.lab/envs/cpu-geometry/bin/python scripts/lab_evaluate_rotation_graph.py \
+  --rotations .lab/results/my-rotation-graph/rotation-graph.json \
+  --capture .lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture \
+  --output .lab/results/my-rotation-evaluation
+```
+
+[RGB-оценки вращений](lab_evidence/2026-12-01/dense-geometry/rotation-graph.json),
+[отдельная GT-оценка](lab_evidence/2026-12-01/dense-geometry/rotation-evaluation.json).
+
+![Ошибки ориентаций](lab_evidence/2026-12-01/dense-geometry/rotation-errors.png)
+
+Для PyCOLMAP дополнительный тест выравнивает все 32 центра одной собственной
+Sim(3): масштаб 0,09993, медиана ошибки центров 0,07375 м. Однако та же
+матрица поворота оставляет медианную ошибку ориентации **174,53°**. Проверка
+отдельных соседних пар также выявила расхождение направлений переноса с
+PoseLib и GT. Значит, малая ошибка центров после свободного выравнивания и
+1,119 px внутренней репроекции здесь не подтверждают правильную метрическую
+реконструкцию. Причину (геометрическая неоднозначность, конфигурация SfM,
+условные системы координат) этот опыт не устанавливает; исправлять COLMAP
+ценой подгонки к GT на данном этапе не требуется.
+
+```bash
+.lab/envs/cpu-geometry/bin/python scripts/lab_evaluate_sim3_poses.py \
+  --estimates .lab/queue/house-dense-pycolmap/attempt-1796067611487531036/artifacts/estimates-no-GT.json \
+  --capture .lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture \
+  --rgb configs/scenarios/house-camera-dense-geometry-rgb.json \
+  --output .lab/results/my-pycolmap-sim3
+```
+
+[Числа по всем кадрам](lab_evidence/2026-12-01/dense-geometry/pycolmap-sim3-evaluation.json).
+
+![Центры и ошибки полных поз PyCOLMAP](lab_evidence/2026-12-01/dense-geometry/pycolmap-aligned-poses.png)
+
+Форматы остаются раздельными: `pose-edge-graph.json` содержит RGB-измерения
+пар; `rotation-graph.json` содержит оценки ориентаций узлов и ссылается на
+исходный граф; `evaluation.json` хранит GT-метрики после оценки. Узлы этих
+файлов — ID **наблюдений**, а не топологических мест. Только первый граф
+содержит рёбра, пригодные для слоя `geometric_graphs` LayeredMap v2.
+
+Проверка кода без GPU выполняется в двух окружениях, так как PoseLib не
+установлен в `cpu-geometry`, а SciPy отсутствует в `pose-solvers`:
+
+```bash
+PYTHONPATH=.lab/envs/test-tools/lib/python3.12/site-packages \
+  .lab/envs/cpu-geometry/bin/python -m pytest -q \
+  tests/test_rotation_graph.py tests/test_sim3_alignment.py \
+  tests/test_geometric_graph.py tests/test_layered_map.py \
+  tests/test_layered_replay.py tests/test_neural_multiview.py \
+  tests/test_reconstruction_names.py tests/test_house_camera.py
+.lab/envs/pose-solvers/bin/python -m pytest -q tests/test_poselib_pose.py
+```

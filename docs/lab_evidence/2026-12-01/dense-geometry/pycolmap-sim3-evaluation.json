@@ -1,0 +1,171 @@
+{
+  "method": "pycolmap",
+  "registered": 32,
+  "input": 32,
+  "alignment_scale": 0.099930675850474,
+  "median_center_error_m": 0.07375331032726073,
+  "median_orientation_error_deg": 174.53113749033866,
+  "errors": [
+    {
+      "id": "grid_h0_r0_c0",
+      "center_error_m": 0.09621268095975967,
+      "orientation_error_deg": 174.2934369615644
+    },
+    {
+      "id": "grid_h0_r0_c1",
+      "center_error_m": 0.0530954678877564,
+      "orientation_error_deg": 174.38931879204725
+    },
+    {
+      "id": "grid_h0_r0_c2",
+      "center_error_m": 0.06160713438214179,
+      "orientation_error_deg": 174.05133327949642
+    },
+    {
+      "id": "grid_h0_r0_c3",
+      "center_error_m": 0.12460952097092462,
+      "orientation_error_deg": 174.00292642546057
+    },
+    {
+      "id": "grid_h0_r1_c0",
+      "center_error_m": 0.10994492522831155,
+      "orientation_error_deg": 174.73592378084334
+    },
+    {
+      "id": "grid_h0_r1_c1",
+      "center_error_m": 0.07516296182091542,
+      "orientation_error_deg": 174.48257654850417
+    },
+    {
+      "id": "grid_h0_r1_c2",
+      "center_error_m": 0.04907071505421914,
+      "orientation_error_deg": 174.6200814613368
+    },
+    {
+      "id": "grid_h0_r1_c3",
+      "center_error_m": 0.10692244605879922,
+      "orientation_error_deg": 174.73870427419862
+    },
+    {
+      "id": "grid_h0_r2_c0",
+      "center_error_m": 0.1567148626016879,
+      "orientation_error_deg": 174.86453488043819
+    },
+    {
+      "id": "grid_h0_r2_c1",
+      "center_error_m": 0.06568933512646045,
+      "orientation_error_deg": 174.8868150101303
+    },
+    {
+      "id": "grid_h0_r2_c2",
+      "center_error_m": 0.041881612287251645,
+      "orientation_error_deg": 174.76915139147155
+    },
+    {
+      "id": "grid_h0_r2_c3",
+      "center_error_m": 0.08757848781487325,
+      "orientation_error_deg": 174.68982114956356
+    },
+    {
+      "id": "grid_h0_r3_c0",
+      "center_error_m": 0.15489738316570703,
+      "orientation_error_deg": 175.65055563175923
+    },
+    {
+      "id": "grid_h0_r3_c1",
+      "center_error_m": 0.09488588111739643,
+      "orientation_error_deg": 175.1871212288993
+    },
+    {
+      "id": "grid_h0_r3_c2",
+      "center_error_m": 0.05292204152349853,
+      "orientation_error_deg": 174.46092014260546
+    },
+    {
+      "id": "grid_h0_r3_c3",
+      "center_error_m": 0.05121174940043839,
+      "orientation_error_deg": 175.3405073624731
+    },
+    {
+      "id": "grid_h1_r0_c0",
+      "center_error_m": 0.08667984272410284,
+      "orientation_error_deg": 174.75640283349819
+    },
+    {
+      "id": "grid_h1_r0_c1",
+      "center_error_m": 0.06720390552390859,
+      "orientation_error_deg": 174.5770119735498
+    },
+    {
+      "id": "grid_h1_r0_c2",
+      "center_error_m": 0.05069152857262834,
+      "orientation_error_deg": 174.47973214724993
+    },
+    {
+      "id": "grid_h1_r0_c3",
+      "center_error_m": 0.14231706238396538,
+      "orientation_error_deg": 174.87725564940166
+    },
+    {
+      "id": "grid_h1_r1_c0",
+      "center_error_m": 0.07846776314194454,
+      "orientation_error_deg": 174.70088584344043
+    },
+    {
+      "id": "grid_h1_r1_c1",
+      "center_error_m": 0.015218701166346665,
+      "orientation_error_deg": 174.48526300712754
+    },
+    {
+      "id": "grid_h1_r1_c2",
+      "center_error_m": 0.07946804229542423,
+      "orientation_error_deg": 173.85947398181614
+    },
+    {
+      "id": "grid_h1_r1_c3",
+      "center_error_m": 0.06127787783865627,
+      "orientation_error_deg": 174.18177925946512
+    },
+    {
+      "id": "grid_h1_r2_c0",
+      "center_error_m": 0.07234365883360605,
+      "orientation_error_deg": 174.63082176078572
+    },
+    {
+      "id": "grid_h1_r2_c1",
+      "center_error_m": 0.027864544748537726,
+      "orientation_error_deg": 174.27909109267492
+    },
+    {
+      "id": "grid_h1_r2_c2",
+      "center_error_m": 0.06908617614965719,
+      "orientation_error_deg": 174.41827279441293
+    },
+    {
+      "id": "grid_h1_r2_c3",
+      "center_error_m": 0.09868063046650069,
+      "orientation_error_deg": 174.3447740388706
+    },
+    {
+      "id": "grid_h1_r3_c0",
+      "center_error_m": 0.15507895798556473,
+      "orientation_error_deg": 174.5969580821675
+    },
+    {
+      "id": "grid_h1_r3_c1",
+      "center_error_m": 0.061595775034848414,
+      "orientation_error_deg": 173.90091893186732
+    },
+    {
+      "id": "grid_h1_r3_c2",
+      "center_error_m": 0.0340255615723493,
+      "orientation_error_deg": 173.85723097063484
+    },
+    {
+      "id": "grid_h1_r3_c3",
+      "center_error_m": 0.08649167867651708,
+      "orientation_error_deg": 173.90295816703963
+    }
+  ],
+  "protocol": "One proper Sim(3) fitted to GT centers after RGB-only reconstruction; orientation checked under same rotation. GT not a method input."
+}

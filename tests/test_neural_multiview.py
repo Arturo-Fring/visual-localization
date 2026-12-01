@@ -1,4 +1,4 @@
-"""Public RGB-only adapters must reject malformed inputs before loading models."""
+"""RGB-адаптеры проверяют входы до загрузки моделей."""
 
 from pathlib import Path
 

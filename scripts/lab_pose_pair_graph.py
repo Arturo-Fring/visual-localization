@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build a calibrated RGB-only pose-edge graph for a declared image-pair list.
+"""Построить калиброванный RGB-граф поз по заданному списку пар.
 
-The pair list is an experimental sampling design, never a traversability map.
-Depth and ground-truth poses are absent from this workflow.
+Список пар задаёт экспериментальную выборку, но не карту проходимости.
+Этот Workflow не получает глубину и истинные позы.
 """
 
 from __future__ import annotations

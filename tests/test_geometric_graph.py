@@ -1,4 +1,4 @@
-"""Co-visibility records must represent shared reconstructed landmarks."""
+"""Рёбра совместной видимости отражают общие восстановленные ориентиры."""
 
 import pytest
 

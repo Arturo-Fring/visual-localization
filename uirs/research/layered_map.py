@@ -1,8 +1,8 @@
-"""Small, explicit links between independently stored map layers.
+"""Явные связи между независимо хранимыми слоями карты.
 
-Layer paths are relative to the manifest and confined to its directory. The
-loader validates identities, but does not read or copy image pixels. Evaluation
-annotations deliberately have no layer type here: they are not map inputs.
+Пути слоёв заданы относительно манифеста и ограничены его каталогом.
+Загрузчик проверяет идентификаторы, но не читает и не копирует пиксели.
+Оценочные аннотации не имеют здесь типа слоя: они не входят в карту метода.
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from uirs.research.lab import hash_file, write_json
 
 
 class MapLayerError(ValueError):
-    """Inconsistent map manifest or layer references."""
+    """Несогласованные ссылки или манифест карты."""
 
 
 def _read_layer(root: Path, name: str) -> dict[str, Any]:
@@ -60,7 +60,7 @@ def _visual_matrix(value: dict[str, Any], place_ids: tuple[str, ...]) -> tuple[t
 
 
 def _geometric_graph(value: dict[str, Any], observation_ids: set[str]) -> dict[str, Any]:
-    """Keep observation geometry distinct from place and route adjacency."""
+    """Не смешивать геометрию наблюдений со смежностью мест и маршрутов."""
     nodes, edges = value.get("nodes"), value.get("edges")
     if not isinstance(nodes, list) or not isinstance(edges, list):
         raise MapLayerError("Geometric graph requires nodes and edges lists")
@@ -78,7 +78,7 @@ def _geometric_graph(value: dict[str, Any], observation_ids: set[str]) -> dict[s
 
 @dataclass(frozen=True)
 class LayeredMap:
-    """Loaded views of one map, with physical and visual semantics kept apart."""
+    """Загруженные слои карты с раздельной физической и визуальной семантикой."""
 
     places: tuple[dict[str, Any], ...]
     physical_edges: tuple[dict[str, Any], ...]
@@ -93,7 +93,7 @@ class LayeredMap:
 
     @property
     def physical_graph(self) -> TopologicalMap:
-        """Only verified traversals become route edges; visual edges never enter."""
+        """В маршрут входят только проверенные переходы, но не визуальные связи."""
         edges = []
         for edge in self.physical_edges:
             if edge.get("traversal_status") != "observed_both_directions":
@@ -102,16 +102,16 @@ class LayeredMap:
         return TopologicalMap(list(self.places), edges)
 
     def visual_graph(self, name: str) -> tuple[tuple[float, ...], ...]:
-        """Select a visual hypothesis by identity; it never creates route edges."""
+        """Выбрать визуальную гипотезу по имени без создания маршрутных рёбер."""
         return self.visual_graphs[name]
 
     def geometric_graph(self, name: str) -> dict[str, Any]:
-        """Select a named graph whose nodes are observation IDs."""
+        """Выбрать граф с узлами по ID наблюдений."""
         return self.geometric_graphs[name]
 
     @classmethod
     def load(cls, manifest: Path) -> "LayeredMap":
-        """Load v1 or hashed v2 layers without reading image pixels or GT."""
+        """Загрузить слои v1/v2 с хешами без чтения пикселей и GT."""
         try:
             info = json.loads(manifest.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as exc:
@@ -147,7 +147,7 @@ class LayeredMap:
             if not isinstance(checksums, dict) or set(checksums) != set(paths):
                 raise MapLayerError("v2 requires a hash for every layer path")
             for name in paths:
-                # _read_layer checks confinement before any file is accepted.
+                # _read_layer проверяет границы каталога до принятия файла.
                 _read_layer(manifest.parent, name)
                 if hash_file(manifest.parent / name) != checksums[name]:
                     raise MapLayerError("Layer hash mismatch: " + name)
@@ -159,7 +159,7 @@ class LayeredMap:
         places = data["places"].get("areas")
         if not isinstance(places, list):
             raise MapLayerError("Places layer requires areas list")
-        # Reuse the existing stable-ID/edge validation instead of duplicating it.
+        # Повторно используем проверку устойчивых ID и рёбер.
         TopologicalMap(places, [])
         ids = tuple(place["id"] for place in places)
         edges = data.get("physical", {}).get("physical_edges", [])
@@ -200,11 +200,11 @@ class LayeredMap:
 def write_reference_observations(
     frames: list[dict[str, Any]], labels: list[dict[str, Any]], destination: Path
 ) -> None:
-    """Join only reference-session labels to sensor rows by stable frame ID.
+    """Связать метки reference-сессии с кадрами по устойчивому ID.
 
-    Authoring uses privileged labels to assign a place. Pose, depth and query
-    annotations are never copied into the localization map. RGB paths are
-    retained as references to existing files, so this adds no image copies.
+    При создании карты привилегированные метки назначают места. Позы, глубина
+    и query-аннотации в карту локализации не копируются. RGB-пути остаются
+    ссылками на существующие файлы, без повторного хранения изображений.
     """
     label_by_id = {row["id"]: row["place"] for row in labels}
     frame_ids = [row["id"] for row in frames]

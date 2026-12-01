@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evaluate and plot observation edges without feeding GT to reconstruction."""
+"""Оценить и изобразить рёбра после реконструкции, не подавая ей GT."""
 
 from __future__ import annotations
 
