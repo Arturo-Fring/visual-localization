@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static, inspectable figures linked to saved sequence/graph/prediction artifacts."""
+"""Построить статические рисунки по сохранённым последовательностям, графам и оценкам."""
 
 from __future__ import annotations
 import argparse

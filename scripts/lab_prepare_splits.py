@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create RGB-only inputs and separate area annotations from completed captures."""
+"""Подготовить RGB-входы и отдельные метки областей из готовых записей."""
 
 from __future__ import annotations
 import argparse, json, sys

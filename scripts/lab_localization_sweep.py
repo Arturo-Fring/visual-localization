@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Select on reference graph, calibrate on validation, then evaluate frozen query."""
+"""Выбрать по эталонному графу, настроить на validation и оценить фиксированный query."""
 
 from __future__ import annotations
 import argparse, json, sys

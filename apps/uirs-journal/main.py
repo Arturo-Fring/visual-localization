@@ -1,8 +1,4 @@
-"""UIRS Journal v0.3 · A botanical, file-based research planner for PySide6.
-
-Run: uv run python main.py
-Storage: plan/*.yaml, docs/daily/*.md, docs/time/*.json, docs/rewards.json.
-"""
+"""Журнал УИРС v0.3: файловый исследовательский планировщик PySide6."""
 from __future__ import annotations
 
 import calendar
@@ -139,7 +135,7 @@ def wipe(layout):
 
 
 class Flowers(QWidget):
-    """Tiny hand-drawn botanical stamp; no external assets or fonts needed."""
+    """Небольшой рисованный растительный знак без внешних ресурсов и шрифтов."""
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setFixedSize(140, 80)
@@ -366,7 +362,7 @@ class MilestoneDialog(QDialog):
 
 
 class Popout(QMainWindow):
-    """Temporarily reparents the *same* editor widget: there cannot be two conflicting copies."""
+    """Временно переносит тот же виджет редактора без создания конфликтующей копии."""
     returning = Signal(str, object)
 
     def __init__(self, kind: str, panel: QWidget):
@@ -1299,7 +1295,7 @@ class JournalWindow(QMainWindow):
 
 
 def initialize_semester(store: Store):
-    """Tentative, editable semester milestones. Never replace a user's existing file."""
+    """Предварительные изменяемые этапы семестра; не заменять файл пользователя."""
     if store.semester_path.exists():
         return
     milestones = [

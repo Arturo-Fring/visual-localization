@@ -1,4 +1,4 @@
-"""Conservative 2-D robot clearance from explicit SDF collision geometry."""
+"""Консервативная 2D-проверка проходимости по collision-геометрии SDF."""
 
 from __future__ import annotations
 from pathlib import Path
@@ -19,12 +19,11 @@ def pose_matrix(text: str | None) -> np.ndarray:
 
 
 def projected_obstacle(vertices: np.ndarray, radius: float):
-    """Whole-object convex projection, inflated by footprint circumradius.
+    """Проецировать выпуклую оболочку объекта и расширить на радиус робота.
 
-    Collision vertices outside the vertical robot slab [0.04,1.2] are ignored
-    only if the WHOLE shape is outside. Projection is deliberately conservative:
-    under-table clearance and concave holes may be rejected, never invented.
-    """
+    Формы вне вертикального интервала робота [0,04;1,2] м исключаются
+    только целиком. Консервативная оценка может отвергать проход под столом
+    и в вогнутых областях, но не выдумывает свободное пространство."""
     if len(vertices) == 0 or not np.isfinite(vertices).all():
         raise ValueError("Invalid collision vertices")
     if vertices[:, 2].max() <= 0.04 or vertices[:, 2].min() >= 1.2:
@@ -38,12 +37,10 @@ def path_is_clear(points: list[list[float]], obstacles: list) -> bool:
 
 
 def projected_surfaces(triangles: np.ndarray, radius: float):
-    """Clip each collision triangle to robot height, then buffer its XY projection.
+    """Обрезать каждый треугольник по высоте робота и расширить XY-проекцию.
 
-    Unlike a whole-mesh hull, this preserves gaps between disconnected walls.
-    Inflation covers surface contact; interior occupancy of a solid must still
-    be excluded by route initialization outside solids and continuous paths.
-    """
+    Отдельные стены остаются раздельными; внутреннюю занятость сплошных тел
+    следует учитывать при выборе стартов и непрерывных маршрутов."""
     from shapely.ops import unary_union
 
     polygons = []
@@ -78,7 +75,7 @@ def projected_surfaces(triangles: np.ndarray, radius: float):
 
 
 def collision_shapes(world: Path, models: Path) -> tuple[list[dict], set[Path]]:
-    """Resolve nested model/include/link/collision transforms; no visual meshes."""
+    """Разрешить вложенные преобразования model/include/link/collision без visual mesh."""
     import collada
 
     shapes = []

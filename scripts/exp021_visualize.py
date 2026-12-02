@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Plot EXP-021 trajectory, ground truth and causal place posteriors.
-
-Offline evaluation ONLY, after exp021_gazebo_vpr_odometry.py has finished.
-Gazebo GT never feeds the VPR/graph/odometry inference stage.
-"""
+"""Показать траекторию EXP-021, GT и причинные распределения по местам."""
 from __future__ import annotations
 
 import argparse
@@ -29,7 +25,7 @@ def read_csv(path):
 
 
 def nearest_time(rows, t, limit=.25):
-    """Select nearest time sample; reject missing or stale synchronization."""
+    """Выбрать ближайший по времени образец; отвергнуть устаревшую синхронизацию."""
     if not rows:
         return None
     stamps=[float(row["stamp"]) for row in rows]
@@ -42,11 +38,7 @@ def nearest_time(rows, t, limit=.25):
 
 
 def align_odometry(odom, gt):
-    """Align a whole odometry run by ONE initial SE(2) transformation.
-
-    Uses true pose only at the first matched sample, for plotting/evaluation.
-    No future GT information or per-point registration is used.
-    """
+    """Выровнять весь проход одометрии одним начальным преобразованием SE(2)."""
     if not odom or not gt:
         raise ValueError("Need both non-empty odometry and evaluation GT")
     odom=sorted(odom,key=lambda r:float(r["stamp"]))
@@ -78,7 +70,7 @@ def align_odometry(odom, gt):
 
 
 def trajectory_error(aligned_odom, gt, max_dt=.25):
-    """Evaluation only, with strictly time-synchronized nearest samples."""
+    """Только оценка по ближайшим строго синхронизированным по времени образцам."""
     truth=sorted(gt,key=lambda r:float(r["stamp"]))
     odom=sorted(aligned_odom,key=lambda r:float(r["stamp"]))
     # Sample at GT rate to avoid overcounting 800-Hz odometry.

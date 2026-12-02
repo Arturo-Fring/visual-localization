@@ -1,12 +1,5 @@
 #!/usr/bin/env python3
-"""EXP-021: independent visual place scores vs graph vs wheel-odometry HMM.
-
-REFERENCE: independent session with references.csv (GT allowed when authoring).
-QUERY: sensors/derived ONLY during inference. Evaluation GT loaded afterwards,
-only when --evaluate was explicitly given, into a separate output directory.
-
-Uses the repository's existing ORB and DINOv2-CLS concepts, not a metric SLAM.
-"""
+"""EXP-021: сравнение независимых визуальных оценок, графа и HMM с одометрией."""
 from __future__ import annotations
 
 import argparse
@@ -40,7 +33,7 @@ def write_csv(path, rows):
 
 
 class DinoCLS:
-    """Same ViT-S/14 CLS baseline and Resize((518,518)) as EXP-004."""
+    """Тот же базовый ViT-S/14 CLS и Resize((518,518)), что в EXP-004."""
     def __init__(self):
         try:
             import torch
@@ -72,7 +65,7 @@ class DinoCLS:
 
 
 class OrbBaseline:
-    """EXP-001-style ORB + Hamming ratio; score normalized by keypoints."""
+    """ORB и Hamming ratio как в EXP-001; оценка нормирована по числу точек."""
     def __init__(self):
         try:
             import cv2
@@ -101,7 +94,7 @@ class OrbBaseline:
 
 
 def evaluate_later(predictions, test_dir, graph, output):
-    """Only evaluation can access test GT; never called by the visual filter."""
+    """Только оценка читает тестовый GT; визуальный фильтр эту функцию не вызывает."""
     from exp021_prepare_references import closest_gt, label_pose
     gt=read_csv(test_dir/"evaluation/ground_truth.csv")
     gt.sort(key=lambda r:float(r["stamp"]))

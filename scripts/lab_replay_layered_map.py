@@ -1,13 +1,5 @@
 #!/usr/bin/env python3
-"""Replay one saved RGB VPR sequence through independent map graph layers.
-
-Source: immutable reference/validation/query indexes and cached RGB descriptors.
-Map: places, observed physical edges, reference observations, optional visual
-graph. Model: the cached descriptor file, already computed by a named encoder.
-Method: max cosine per place, validation-only rejection, matched-observation
-image/temporal/physical/visual/odometry inference. Evaluation GT is opened
-only after query predictions have been written. No camera or model is launched.
-"""
+"""Воспроизвести RGB VPR-последовательность с независимыми графовыми слоями карты."""
 
 from __future__ import annotations
 
@@ -27,7 +19,7 @@ from uirs.workflows.sequence_localization import aligned_reference_labels, infer
 
 
 def load_descriptors(dataset: Path, features: Path, split: str) -> tuple[list[dict], np.ndarray]:
-    """Read N×D cached vectors only if source index, IDs and payload hashes match."""
+    """Читать N×D кэш только при совпадении индекса, ID и хешей данных."""
     index_path = dataset / f"{split}.json"
     info = json.loads((features / f"{split}.json").read_text())
     frames = json.loads(index_path.read_text())["frames"]
@@ -43,7 +35,7 @@ def load_descriptors(dataset: Path, features: Path, split: str) -> tuple[list[di
 
 
 def physical_lengths(place_map: LayeredMap) -> np.ndarray:
-    """Use verified traversal lengths; zero means no direct physical edge."""
+    """Использовать проверенные длины переходов; ноль означает отсутствие прямого ребра."""
     nodes = place_map.place_ids
     result = np.zeros((len(nodes), len(nodes)), dtype=float)
     for edge in place_map.physical_graph.edges:
@@ -60,7 +52,7 @@ def validation_rejection_threshold(
     vectors: np.ndarray, references: np.ndarray, labels: list[str],
     nodes: list[str], known: list[bool],
 ) -> float:
-    """5% quantile of max place similarity on known validation frames only."""
+    """Взять 5%-квантиль максимального сходства по известным validation-кадрам."""
     if len(known) != len(vectors) or not any(known):
         raise ValueError("Need aligned known validation frames")
     scores = node_scores(vectors @ references.T, labels, nodes)

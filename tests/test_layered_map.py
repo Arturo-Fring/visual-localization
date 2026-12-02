@@ -1,4 +1,4 @@
-"""A map layer may be replaced without copying images or changing other layers."""
+"""Слой карты заменяется без копирования изображений и изменения других слоёв."""
 
 import json
 from pathlib import Path

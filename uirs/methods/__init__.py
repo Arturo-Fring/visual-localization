@@ -1,1 +1,1 @@
-"""Independent research methods. No mandatory common neural-network interface."""
+"""Независимые исследовательские методы без обязательного общего интерфейса моделей."""

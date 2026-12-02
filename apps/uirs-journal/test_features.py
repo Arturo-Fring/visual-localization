@@ -1,4 +1,4 @@
-"""Pure-Python regression tests: no Qt/display required."""
+"""Регрессионные проверки на Python без Qt и дисплея."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from datetime import date

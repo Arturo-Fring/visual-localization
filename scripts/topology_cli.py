@@ -1,8 +1,4 @@
-"""Validate a physical navigation graph and optionally compute a route.
-
-python scripts/topology_cli.py --map examples/topology_demo/map.json \
-    --references examples/topology_demo/references.csv --start room_a --goal room_b
-"""
+"""Проверить физический навигационный граф и при необходимости найти маршрут."""
 
 from __future__ import annotations
 

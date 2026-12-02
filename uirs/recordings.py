@@ -1,8 +1,4 @@
-"""Metadata for recorded, independently timestamped sensor streams.
-
-An evaluation-only stream (ground truth) is deliberately not an observation
-stream. Actual decoding, timestamp synchronization and rosbag import come later.
-"""
+"""Метаданные записанных потоков сенсоров с независимыми временными метками."""
 from __future__ import annotations
 
 import json

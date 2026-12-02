@@ -1,4 +1,4 @@
-"""Camera PNG exporter tests require no ROS installation."""
+"""Проверки PNG-экспорта камеры не требуют установки ROS."""
 from pathlib import Path
 import importlib.util
 import struct

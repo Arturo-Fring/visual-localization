@@ -1,4 +1,4 @@
-"""Static checks for our own Gazebo / ROS launch files; does not need ROS."""
+"""Статические проверки Gazebo/ROS launch-файлов без установки ROS."""
 from pathlib import Path
 import unittest
 import xml.etree.ElementTree as ET

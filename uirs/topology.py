@@ -1,8 +1,4 @@
-"""Validated physical topological maps, image-reference metadata and routing.
-
-Navigation edges represent *verified traversability*, never VPR similarity.
-This module neither estimates metric pose nor commands robot movement.
-"""
+"""Проверенные физические топологические карты, метаданные эталонов и маршруты."""
 
 from __future__ import annotations
 
@@ -15,11 +11,11 @@ from pathlib import Path, PurePosixPath
 
 
 class MapFormatError(ValueError):
-    """The map or reference manifest is inconsistent or malformed."""
+    """Несогласованный или некорректный манифест карты либо эталонов."""
 
 
 class NoRouteError(ValueError):
-    """The start and goal are known, but no directed path connects them."""
+    """Начало и цель известны, но ориентированный путь между ними отсутствует."""
 
 
 @dataclass(frozen=True)
@@ -38,7 +34,7 @@ class ImageReference:
 
 
 class TopologicalMap:
-    """Physical navigation graph with positive weights and optional one-way edges."""
+    """Физический граф маршрутов с положительными весами и односторонними рёбрами."""
 
     def __init__(self, nodes: list[dict], edges: list[dict]):
         if not isinstance(nodes, list) or not nodes:
@@ -133,11 +129,7 @@ class TopologicalMap:
 def load_references(
     path: str | Path, graph: TopologicalMap, *, check_images: bool = False
 ) -> list[ImageReference]:
-    """Validate a reference manifest; images remain outside the Git repository.
-
-    `image_path` is relative to the manifest directory. This checks *metadata*
-    only, unless `check_images=True`; it does not load or embed images.
-    """
+    """Проверить манифест эталонов; изображения остаются вне Git."""
     manifest = Path(path)
     with manifest.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)

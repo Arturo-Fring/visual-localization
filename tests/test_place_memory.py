@@ -1,4 +1,4 @@
-"""No ROS, GPU, images or Torch needed: metadata contracts and composition."""
+"""Контракты метаданных и композиции без ROS, GPU, изображений и Torch."""
 from __future__ import annotations
 
 import json

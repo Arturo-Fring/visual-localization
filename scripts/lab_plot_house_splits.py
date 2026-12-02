@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evaluation-only acquisition plots: true poses never feed localization."""
+"""Оценочные графики съёмки: истинные позы не подаются локализатору."""
 
 from __future__ import annotations
 import argparse, json

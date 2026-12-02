@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Execute explicit argv jobs sequentially, checkpoint each attempt, resume successes.
-
-This is a small local queue, not a daemon or a model framework. Commands must
-consume explicit files; ground truth belongs only in evaluation jobs.
-"""
+"""Последовательно выполнить задания argv с checkpoints попыток и resume успешных."""
 from __future__ import annotations
 import argparse
 import hashlib
@@ -19,7 +15,7 @@ from uirs.research.lab import disk_preflight, exclusive_lock, hash_file, run_job
 
 
 def file_manifest(paths: list[Path]) -> dict[str, str]:
-    """Hash explicit inputs, or every regular file within an input directory."""
+    """Хешировать явные входы либо каждый обычный файл во входном каталоге."""
     result = {}
     for path in paths:
         files = sorted(path.rglob('*')) if path.is_dir() else [path]

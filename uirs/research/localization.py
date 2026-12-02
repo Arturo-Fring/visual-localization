@@ -1,4 +1,4 @@
-"""RGB score consumers. No poses or depth enter ranking or visual selection."""
+"""Потребители RGB-оценок: позы и глубина не входят в ранжирование."""
 
 from __future__ import annotations
 import numpy as np
@@ -6,7 +6,7 @@ from uirs.research.keyviews import greedy_cover
 
 
 def area_label(x: float, y: float, areas: list[dict]) -> str:
-    """Half-open rectangles; ambiguous overlaps are invalid annotations."""
+    """Назначить метку по полуоткрытым прямоугольникам; пересечения недопустимы."""
     labels = [
         a["id"]
         for a in areas
@@ -39,7 +39,7 @@ def visual_graph(scores: np.ndarray, threshold: float) -> dict[str, set[str]]:
 def select_views(
     scores: np.ndarray, budget: int, method: str, threshold: float
 ) -> list[int]:
-    """Equal cardinality: fill saturated greedy coverage in stable index order."""
+    """Сохранить одинаковый бюджет: после насыщения greedy дополнить по порядку."""
     n = len(scores)
     if not 1 <= budget <= n:
         raise ValueError("Budget outside reference size")
@@ -79,7 +79,7 @@ def rank_places(scores: list[float], labels: list[str], minimum: float) -> dict:
 
 
 def validate_physical_edges(nodes: list[str], edges: list[dict]) -> None:
-    """Only explicit independent evidence may authorize routing constraints."""
+    """Допускать маршрутные ограничения только по независимым явным данным."""
     for edge in edges:
         if edge["source"] not in nodes or edge["target"] not in nodes:
             raise ValueError("Unknown physical endpoint")

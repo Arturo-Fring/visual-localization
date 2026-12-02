@@ -1,4 +1,4 @@
-"""EXP-021 reference selection + GT separation contracts; no ROS or CV."""
+"""Контракты отбора эталонов и отделения GT в EXP-021 без ROS и CV."""
 import csv
 import importlib.util
 import json

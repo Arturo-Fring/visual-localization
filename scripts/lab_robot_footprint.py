@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bound URDF collision footprint for recorded joint configurations (offline)."""
+"""Оценить collision-габарит URDF для записанных конфигураций суставов."""
 
 from __future__ import annotations
 import argparse

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare temporal and greedy Keyview selection on estimated covisibility."""
+"""Сравнить временной и жадный отбор Keyviews по оценённой совместной видимости."""
 
 from __future__ import annotations
 import argparse

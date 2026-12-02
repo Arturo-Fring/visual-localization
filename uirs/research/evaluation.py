@@ -1,4 +1,4 @@
-"""Evaluation-only metrics for place predictions, never used during inference."""
+"""Метрики предсказаний мест только для оценки, вне вывода метода."""
 
 from __future__ import annotations
 
@@ -7,12 +7,7 @@ import numpy as np
 
 def place_metrics(prediction: list[str], labels: list[str],
                   posterior: np.ndarray | None = None) -> dict:
-    """Known accuracy, unknown rejection and uncertainty for aligned frame IDs.
-
-    `unknown` is an explicit rejection/annotation category. Known rejections
-    count as errors. Posterior entropy is in nats and is only descriptive;
-    model softmax scores are not calibrated probabilities by default.
-    """
+    """Вычислить точность известных мест, отказ для неизвестных и неопределённость."""
     if len(prediction) != len(labels) or posterior is not None and posterior.shape[0] != len(labels):
         raise ValueError("Prediction, labels and posterior must align")
     known = np.array([label != "unknown" for label in labels])

@@ -1,8 +1,7 @@
-"""Causal topological place filter: visual likelihood + wheel-odometry travel.
+"""Причинный фильтр места: визуальное правдоподобие и путь по колёсной одометрии.
 
-Works on a validated graph of places. NOT metric map/pose correction.
-No ROS, GPU, CV or ground-truth dependencies.
-"""
+Работает на проверенном графе мест, не корректирует метрические позы.
+Не требует ROS, GPU, CV или GT."""
 from __future__ import annotations
 
 import bisect
@@ -10,7 +9,7 @@ import math
 
 
 def softmax_scores(scores: list[float], temperature: float) -> list[float]:
-    """Transform similarity scores into relative *pseudo*-likelihoods."""
+    """Преобразовать сходства в относительные псевдоправдоподобия."""
     if temperature <= 0 or not scores or not all(math.isfinite(s) for s in scores):
         raise ValueError("Invalid scores or temperature")
     shift = max(scores)
@@ -19,11 +18,10 @@ def softmax_scores(scores: list[float], temperature: float) -> list[float]:
 
 
 def odometry_travel(rows: list[dict], start: float, end: float) -> float:
-    """Path length from consecutive wheel-odom positions within time interval.
+    """Вычислить длину пути по последовательным положениям одометрии.
 
-    A near-same initial/final pose still counts as motion when a robot drives
-    away and comes back. Interpolates endpoints; input rows must be ordered.
-    """
+    Возврат к начальной точке всё равно учитывает движение. Границы интервала
+    интерполируются; временные метки входа должны быть строго возрастающими."""
     if end < start or not rows:
         raise ValueError("Bad odometry timestamps")
     times = [float(r["stamp"]) for r in rows]
@@ -55,7 +53,7 @@ def odometry_travel(rows: list[dict], start: float, end: float) -> float:
 
 
 class CausalPlaceFilter:
-    """No true starting node; uniform initial state; never peeks at future."""
+    """Неизвестный начальный узел: равномерное состояние без доступа к будущим кадрам."""
 
     def __init__(self, graph, *, mode: str, temperature: float,
                  stationary_stay: float = 0.96,

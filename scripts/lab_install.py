@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the locked CPU group without touching existing Python/ROS environments."""
+"""Установить закреплённую CPU-группу без изменения рабочих Python/ROS-окружений."""
 from __future__ import annotations
 import argparse
 import json

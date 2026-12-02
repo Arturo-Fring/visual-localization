@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare RGB-D forest and robust pose graph; evaluate after saving both models."""
+"""Сравнить RGB-D остов и устойчивый граф поз; оценить после сохранения моделей."""
 
 from __future__ import annotations
 import argparse, json, sys

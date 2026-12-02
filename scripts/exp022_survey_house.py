@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""EXP-022: inspect an exploratory AWS house recording for OFFLINE map authoring.
-
-Uses Gazebo GT only to build a draft map / frame-location diagnostics, NEVER
-for inference or tuning on an independent query/test. Does not assign node IDs.
-"""
+"""EXP-022: изучить запись AWS Small House для офлайн-создания карты."""
 from __future__ import annotations
 
 import argparse
@@ -33,7 +29,7 @@ def nearest_gt(gt: list[dict], stamps: list[float], t: float,
 
 
 def choose_frames(aligned: list[dict], count: int) -> list[dict]:
-    """Chronological representative thumbnails across recorded time."""
+    """Выбрать репрезентативные миниатюры по времени записи."""
     if count < 1:
         raise ValueError("samples must be positive")
     if len(aligned) <= count:
@@ -44,7 +40,7 @@ def choose_frames(aligned: list[dict], count: int) -> list[dict]:
 
 
 def landmarks_from_world(path: Path) -> list[dict]:
-    """Markers are the world SDF's nominal *model origins*, NOT collision bounds."""
+    """Маркеры показывают начала моделей SDF, а не границы столкновений."""
     root = ET.parse(path).getroot()
     points = []
     for model in root.findall("./world/model"):

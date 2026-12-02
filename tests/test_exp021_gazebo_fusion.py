@@ -1,4 +1,4 @@
-"""Pure-python EXP-021 odometry and topological fusion tests."""
+"""Проверки одометрии и топологического слияния EXP-021 на чистом Python."""
 import csv
 import tempfile
 import unittest

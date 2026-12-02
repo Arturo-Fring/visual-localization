@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Controlled RGB-D keyviews in pinned AWS Small House, without a robot driver."""
+"""Управляемая RGB-D съёмка AWS Small House без драйвера робота."""
 
 from __future__ import annotations
 
@@ -33,11 +33,11 @@ MODEL = "uirs_survey_camera"
 
 
 def world_from_optical(pose: list[float]) -> list[list[float]]:
-    """T_world_optical maps optical points to world: p_w=R_wl R_lo p_o+t.
+    """T_world_optical переводит оптические точки в мир: p_w=R_wl R_lo p_o+t.
 
-    Gazebo camera link: +X forward,+Y left,+Z up. ROS optical: +Z forward,
-    +X right,+Y down. R_lo columns are (0,-1,0),(0,0,-1),(1,0,0).
-    """
+    Ось +X link направлена вперёд, +Y влево, +Z вверх. Оптическая +Z
+    направлена вперёд, +X вправо, +Y вниз. Столбцы R_lo: (0,-1,0),
+    (0,0,-1), (1,0,0). Перенос задан в метрах."""
     x, y, z, qw = quaternion_from_rpy(*pose[3:])
     rotation = [
         [1 - 2 * (y * y + z * z), 2 * (x * y - z * qw), 2 * (x * z + y * qw)],
@@ -72,12 +72,12 @@ def validate_views(config: dict) -> None:
 
 
 def camera_sdf(config: dict) -> str:
-    """Compatibility entry point for existing Small House survey configs."""
+    """Совместимый вход для существующих конфигов съёмки Small House."""
     return render_camera_sdf(CameraSettings.from_mapping(config))
 
 
 def remaining_config(capture: Path) -> dict:
-    """Continue into a NEW output; completed views stay in their original capture."""
+    """Продолжить съёмку в новом каталоге, сохранив готовые виды в прежней записи."""
     config = json.loads((capture / "config.json").read_text())
     index = capture / "observations.json"
     observations = json.loads(index.read_text()) if index.exists() else []
@@ -113,7 +113,7 @@ def save_view(output: Path, view: dict, rgb, depth, pose: list[float],
     if not cv2.imwrite(str(destination / "rgb.png"), color):
         raise RuntimeError("RGB write failed")
     np.save(destination / "depth_m.npy", distances, allow_pickle=False)
-    # Old ROS numpy warns on NaN comparison; invalid rays remain explicitly invalid.
+    # Старый NumPy в ROS предупреждает при сравнении с NaN; такие лучи остаются недействительными.
     finite_distances = np.where(np.isfinite(distances), distances, 0)
     optics = settings or CameraSettings()
     valid = (finite_distances > optics.near_m) & (finite_distances < optics.far_m)
@@ -226,15 +226,15 @@ def execute(config: dict, output: Path) -> None:
             stderr=subprocess.STDOUT,
             start_new_session=True,
         )
-        # rospy chooses its clock during init_node. Wait until roslaunch has set
-        # /use_sim_time; otherwise a startup race leaves this node on wall time.
+        # rospy выбирает часы при init_node. Ждём установки /use_sim_time,
+        # иначе гонка запуска оставляет узел на системном времени.
         ready_until = time.monotonic() + 30
         while True:
             try:
                 if rospy.get_param("/use_sim_time", False) is True:
                     break
             except Exception:
-                pass  # master is still starting; bounded by the deadline below
+                pass  # master ещё запускается; ожидание ограничено сроком ниже
             if time.monotonic() >= ready_until:
                 raise RuntimeError("Isolated ROS master did not enable sim time")
             time.sleep(0.1)

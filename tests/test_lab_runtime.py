@@ -1,4 +1,4 @@
-"""Resource/provenance controls, without network, GPU or ROS."""
+"""Проверки ресурсов и происхождения без сети, GPU и ROS."""
 import hashlib
 import json
 from pathlib import Path

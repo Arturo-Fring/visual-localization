@@ -1,4 +1,4 @@
-"""Selection on an explicit observation graph, independent of feature models."""
+"""Отбор на явном графе наблюдений независимо от моделей признаков."""
 
 from __future__ import annotations
 
@@ -6,13 +6,11 @@ from __future__ import annotations
 def greedy_cover(
     neighbors: dict[str, set[str]], budget: int
 ) -> tuple[list[str], set[str]]:
-    """Greedy maximum closed-neighborhood coverage, with lexical tie breaking.
+    """Жадно увеличить покрытие замкнутых окрестностей при бюджете |S|≤B.
 
-    For S selected views maximize f(S)=|union_{v in S} ({v} union N(v))|
-    subject to |S|<=budget. Edges are supplied observations of covisibility,
-    not navigable robot transitions. This optimizes a finite graph proxy;
-    coverage is not a probability of successful localization on new images.
-    """
+    Целевая функция f(S)=|∪_{v∈S} ({v}∪N(v))|. Равные выигрыши
+    разрешаются лексически. Рёбра описывают наблюдения совместной видимости,
+    не проходимость; покрытие не равно вероятности успешной локализации."""
     if budget < 0 or any(
         not adjacent.issubset(neighbors) for adjacent in neighbors.values()
     ):

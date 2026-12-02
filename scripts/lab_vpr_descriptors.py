@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract cached VPR descriptors with input-keyed per-image resume checkpoints."""
+"""Извлечь VPR-дескрипторы с покадровыми checkpoints, привязанными к входам."""
 
 from __future__ import annotations
 import argparse

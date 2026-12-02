@@ -1,16 +1,5 @@
 #!/usr/bin/env python3
-"""EXP-001: ORB image retrieval baseline for a small indoor-place dataset.
-
-Expected dataset (JPG/JPEG/PNG/WEBP):
-  data/raw/dataset_v0/reference/<place>/ref1.jpg ... ref3.jpg
-  data/raw/dataset_v0/query/<place>/q1.jpg ... q6.jpg
-
-Usage (from the visual-localization repository root):
-  uv run --no-sync python scripts/exp001_orb_vpr.py --check-only
-  uv run --no-sync python scripts/exp001_orb_vpr.py
-
-Only reads originals. Writes results/exp001_orb_v0/.
-"""
+"""EXP-001: базовый поиск изображений ORB на небольшом наборе помещений."""
 from __future__ import annotations
 
 import argparse

@@ -1,9 +1,4 @@
-"""Offline adapters for cached ResNet18/512 CosPlace and EigenPlaces weights.
-
-RGB PIL images in, unit-normalized float32 descriptors out. No scene, depth,
-poses, ROS or network downloads. The architecture follows the upstream model;
-only its constructor's redundant ImageNet/CosPlace downloads are bypassed.
-"""
+"""Офлайн-адаптеры для сохранённых весов CosPlace и EigenPlaces на ResNet."""
 
 from __future__ import annotations
 
@@ -18,7 +13,7 @@ from PIL import Image
 
 class ImageEncoder(Protocol):
     def encode(self, images: Sequence[Image.Image]) -> np.ndarray:
-        """Return an N x D array of descriptors for RGB images."""
+        """Вернуть массив дескрипторов N×D для N RGB-изображений."""
         ...
 
 
@@ -28,12 +23,7 @@ def sha256(path: Path) -> str:
 
 
 class ResNetGeMEncoder:
-    """Shared published architecture; model identity comes from trained weights.
-
-    GeM pools each channel as (mean(x**p))**(1/p), followed by the trained
-    projection and L2 normalization. Both methods use their own learned p and
-    projection. A strict state-dict load prevents silently missing parameters.
-    """
+    """Общая опубликованная архитектура; идентичность модели задают обученные веса."""
 
     def __init__(
         self,
@@ -52,7 +42,7 @@ class ResNetGeMEncoder:
         if min(width, height, threads) <= 0:
             raise ValueError("Positive image dimensions and CPU thread count required")
         torch.set_num_threads(threads)
-        # Load the cached upstream pooling implementation without executing hubconf.
+        # Загружаем исходный pooling из кэша без выполнения hubconf.
         layers_path = source / "layers.py"
         spec = importlib.util.spec_from_file_location(
             "uirs_cached_vpr_layers", layers_path

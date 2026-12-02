@@ -1,4 +1,4 @@
-"""First executable workflow: inspect a mixed-material map and its recording."""
+"""Первый исполняемый Workflow просмотра карты с разными материалами и записи."""
 from __future__ import annotations
 
 from pathlib import Path

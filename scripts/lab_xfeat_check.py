@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the pinned XFeat candidate on actual held-out scene images, CPU only."""
+"""Проверить закреплённый XFeat на независимых кадрах сцены, только CPU."""
 
 from __future__ import annotations
 import argparse, json, sys, time

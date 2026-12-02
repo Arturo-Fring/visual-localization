@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Frozen-observation topological inference ablations; GT loaded only for metrics."""
+"""Сравнить топологический вывод на одинаковых наблюдениях; GT только для метрик."""
 
 from __future__ import annotations
 import argparse

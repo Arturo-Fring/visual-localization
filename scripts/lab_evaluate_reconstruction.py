@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evaluate saved estimates with one orientation anchor and one scale per component."""
+"""Оценить сохранённые позы с одним ориентиром и масштабом на компоненту."""
 
 from __future__ import annotations
 import argparse, json, sys

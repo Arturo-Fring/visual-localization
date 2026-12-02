@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a reference-only layered map from existing Small House artifacts."""
+"""Собрать слоистую карту только по эталонным материалам Small House."""
 
 from __future__ import annotations
 
@@ -59,7 +59,7 @@ def main() -> None:
 
 
 def build_v2(args, source: dict, reference: dict, labels: dict) -> None:
-    """Store each physical/visual hypothesis independently, without pixel copies."""
+    """Сохранить физические и визуальные гипотезы раздельно без копирования пикселей."""
     prefix = args.output.stem
     specifications = {}
     for spec in args.visual_graph:

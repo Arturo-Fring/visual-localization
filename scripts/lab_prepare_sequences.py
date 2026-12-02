@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create disjoint sensor indexes, map observations and separate GT annotations."""
+"""Создать непересекающиеся сенсорные индексы, наблюдения карты и отдельный GT."""
 
 from __future__ import annotations
 import argparse

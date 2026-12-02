@@ -1,4 +1,4 @@
-"""Small Linux helpers for bounded, resumable research jobs (no model interface)."""
+"""Linux-утилиты для ограниченных и возобновляемых исследовательских заданий."""
 from __future__ import annotations
 
 from contextlib import contextmanager
@@ -17,7 +17,7 @@ GB = 1_000_000_000
 
 
 def storage_roots() -> list[Path]:
-    """Conservatively count shared research/code/cache/container storage too."""
+    """Учитывать также общее хранилище кода, кэшей и контейнеров."""
     home = Path.home()
     return [home/p for p in ('workbench','youbot_sim_ws','.cache/torch',
             '.cache/huggingface','.cache/uv',
@@ -25,7 +25,7 @@ def storage_roots() -> list[Path]:
 
 
 def write_json(path: Path, value: object) -> None:
-    """Atomic checkpoint; an interruption leaves the previous complete JSON."""
+    """Атомарно записать JSON: после прерывания остаётся предыдущая целая версия."""
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + '.tmp')
     temporary.write_text(json.dumps(value, indent=2, ensure_ascii=False) + '\n')
@@ -47,11 +47,7 @@ def verify_file(path: Path, expected_sha256: str) -> bool:
 def check_capacity(target_free: int, system_free: int, used: int,
                    additional: int, budget: int = 400 * GB,
                    reserve: int = 30 * GB) -> None:
-    """Conservative reservation includes downloads, unpacking and outputs.
-
-    Require F_target - A >= R, F_system - A >= R, U + A <= B.
-    On separate filesystems this deliberately also reserves A on the system FS.
-    """
+    """Консервативно зарезервировать место под загрузку, распаковку и результат."""
     if min(target_free, system_free, used, additional, budget, reserve) < 0:
         raise ValueError('Capacity values must be nonnegative')
     if min(target_free, system_free) - additional < reserve:
@@ -63,16 +59,16 @@ def check_capacity(target_free: int, system_free: int, used: int,
 def disk_preflight(root: Path, additional: int, external: list[Path] | None = None) -> dict:
     roots = [root, *(external or [])]
     existing = [str(p) for p in roots if p.exists()]
-    # A single du invocation deduplicates hard links; does not follow symlinks.
+    # Один вызов du учитывает hard links один раз и не следует symlinks.
     output = subprocess.check_output(['du', '-sc', '-B1', *existing], text=True)
     used = int(output.splitlines()[-1].split()[0])
     target_free = shutil.disk_usage(root).free
     system = shutil.disk_usage('/')
     system_free = system.free
-    # Rootless container layers may be unreadable to host du. Charge the whole
-    # system occupancy plus all listed research roots, even across filesystems.
-    # This deliberately double-counts research already on /, but cannot omit
-    # unreadable container data or an external cache mounted on another disk.
+    # Слои rootless-контейнера могут быть недоступны host du. Учитываем занятое
+    # место всего раздела и все исследовательские корни, включая другие FS.
+    # Это консервативный двойной учёт данных на /, зато не пропускает кэш
+    # на внешнем разделе или недоступные слои контейнера.
     charged = used + system.used
     check_capacity(target_free, system_free, charged, additional)
     return dict(used_bytes=used, charged_budget_bytes=charged, system_used_bytes=system.used, target_free_bytes=target_free,
@@ -82,7 +78,7 @@ def disk_preflight(root: Path, additional: int, external: list[Path] | None = No
 
 @contextmanager
 def exclusive_lock(path: Path) -> Iterator[None]:
-    """Kernel releases this lock on crash. Never unlink the lock inode."""
+    """Ядро снимает блокировку при сбое; inode файла блокировки не удаляется."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open('a+') as stream:
         try:
@@ -96,7 +92,7 @@ def exclusive_lock(path: Path) -> Iterator[None]:
 
 
 def stop_group(proc: subprocess.Popen, grace: float = 10) -> None:
-    """Signal only this job's new session, including children on parent exit."""
+    """Остановить только группу процессов этого задания, включая дочерние."""
     for sig, wait in [(signal.SIGINT, grace), (signal.SIGTERM, 3), (signal.SIGKILL, 1)]:
         try:
             os.killpg(proc.pid, sig)
@@ -106,7 +102,7 @@ def stop_group(proc: subprocess.Popen, grace: float = 10) -> None:
             proc.wait(timeout=wait)
         except subprocess.TimeoutExpired:
             continue
-        # Parent may have exited but children can still be present.
+        # Родитель мог завершиться раньше дочерних процессов.
         try:
             os.killpg(proc.pid, 0)
         except ProcessLookupError:
@@ -117,10 +113,7 @@ def stop_group(proc: subprocess.Popen, grace: float = 10) -> None:
 
 
 def resource_sample(pgid: int) -> dict:
-    """RSS sums process-group residents (shared pages may be counted twice).
-
-    GPU usage is device-wide, sampled, not torch's allocator peak.
-    """
+    """Суммировать RSS группы; общие страницы могут учитываться дважды."""
     sample = {'monotonic_s': time.monotonic(), 'group_rss_bytes': 0,
               'device_vram_used_mib': None}
     try:
@@ -140,11 +133,7 @@ def resource_sample(pgid: int) -> dict:
 
 
 def rss_for_environment(key: str, value: str) -> dict:
-    """Sum readable process RSS with an exact initial-environment run marker.
-
-    Useful inside containers where descendants form multiple process groups.
-    Shared pages may be counted more than once; this is a sampled RSS sum.
-    """
+    """Суммировать RSS процессов с точным маркером окружения запуска."""
     marker=(key+'='+value).encode()
     residents=0
     processes=0
@@ -163,11 +152,7 @@ def rss_for_environment(key: str, value: str) -> dict:
 def run_job(argv: list[str], output: Path, timeout: float,
             env: dict[str, str] | None = None, cwd: Path | None = None,
             capacity_root: Path | None = None, external_roots: list[Path] | None = None) -> dict:
-    """Run one process tree; retain log, resource samples and final checkpoint.
-
-    No shell interpolation. A new output directory is mandatory for every attempt.
-    Resume is handled by the queue, which skips only previously successful jobs.
-    """
+    """Запустить одно дерево процессов и сохранить лог, ресурсы и checkpoint."""
     if not argv or timeout <= 0:
         raise ValueError('An argv and positive wall timeout are required')
     output.mkdir(parents=True, exist_ok=False)
@@ -216,7 +201,7 @@ def run_job(argv: list[str], output: Path, timeout: float,
         status['error'] = repr(exc)
         raise
     finally:
-        # Repeated cancellation must not interrupt cleanup and release the lock early.
+        # Повторный сигнал не должен прервать cleanup и преждевременно снять lock.
         signal.signal(signal.SIGTERM, signal.SIG_IGN)
         if proc is not None:
             stop_group(proc)

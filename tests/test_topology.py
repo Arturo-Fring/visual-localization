@@ -1,4 +1,4 @@
-"""Standard-library tests; no ROS, GPU, network, Torch or real images needed."""
+"""Проверки на стандартной библиотеке без ROS, GPU, сети, Torch и реальных кадров."""
 
 from __future__ import annotations
 

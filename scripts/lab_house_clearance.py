@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract collision plan and a conservative free-space grid for route authoring."""
+"""Построить collision-план и консервативную сетку свободного пространства."""
 
 from __future__ import annotations
 import argparse, sys

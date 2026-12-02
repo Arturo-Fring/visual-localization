@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Label reference frames ONCE using eval-only GT and a predeclared place map.
-
-Only for map/reference creation; NEVER call this from online inference.
-"""
+"""Однократно разметить эталонные кадры по GT и заранее заданной карте мест."""
 from __future__ import annotations
 
 import argparse
@@ -51,11 +48,7 @@ def closest_gt(truth, stamp, limit=.25):
 
 
 def inspect_coverage(session, graph):
-    """Diagnostic report from REFERENCE session GT, never from test inference.
-
-    The reference images are sampled at 2 Hz by default; count coverage at
-    image timestamps, not just robot positions between recorded images.
-    """
+    """Диагностика покрытия по GT эталонной сессии, не по тестовому выводу."""
     frames = load_csv(session / "derived/frames.csv")
     truth = load_csv(session / "evaluation/ground_truth.csv")
     if not truth:

@@ -1,4 +1,4 @@
-"""Research Mecanum adapter contract, no ROS/Gazebo required."""
+"""Контракт исследовательского адаптера mecanum без ROS и Gazebo."""
 from pathlib import Path
 import ast
 import importlib.util

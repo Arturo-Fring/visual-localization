@@ -1,4 +1,4 @@
-"""Regression tests for the optional ROS1 AWS Small House integration."""
+"""Регрессионные проверки необязательной интеграции ROS1 и AWS Small House."""
 import importlib.util
 from pathlib import Path
 import subprocess

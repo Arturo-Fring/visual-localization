@@ -1,4 +1,4 @@
-"""A small baseline method: report which known places have each material kind."""
+"""Базовый подсчёт доступных видов материалов для известных мест."""
 from __future__ import annotations
 
 from collections import Counter
@@ -7,7 +7,7 @@ from ..place_materials import PlaceMaterialCatalog
 
 
 def material_coverage(catalog: PlaceMaterialCatalog) -> dict[str, dict]:
-    """Count materials and covered places by kind, without claiming VPR accuracy."""
+    """Подсчитать материалы и места по видам без вывода о точности VPR."""
     counts = Counter(item.kind for item in catalog.materials)
     kinds = sorted(counts)
     return {

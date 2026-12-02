@@ -1,4 +1,4 @@
-"""Plot authored place regions and separate physical/visual edge semantics."""
+"""Изобразить области мест с отдельными физическими и визуальными рёбрами."""
 
 from __future__ import annotations
 
@@ -9,11 +9,7 @@ from uirs.research.layered_map import LayeredMap
 
 
 def plot_place_graphs(place_map: LayeredMap, visual_name: str, output: Path) -> None:
-    """Draw an XY authoring plan in metres, with observation counts per place.
-
-    Solid blue links are observed traversals. Dashed orange arcs are visual
-    similarity and do not imply that the robot can move between places.
-    """
+    """Нарисовать план XY в метрах с числом наблюдений для каждого места."""
     import matplotlib.pyplot as plt
     from matplotlib.patches import FancyArrowPatch, Rectangle
 

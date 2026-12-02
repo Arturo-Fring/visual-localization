@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent SIFT and SuperPoint/LightGlue matching; RGB-only inputs, no GT."""
+"""Независимое сопоставление SIFT и SuperPoint/LightGlue по RGB без GT."""
 
 from __future__ import annotations
 import argparse
@@ -17,7 +17,7 @@ from uirs.methods.feature_matching import sift_ratio_mutual, SuperPointLightGlue
 
 
 def sift_matches(first: tuple, second: tuple) -> tuple:
-    """Compatibility name for historical callers; see reusable matcher."""
+    """Совместимое имя для исторических вызовов переиспользуемого matcher."""
     return sift_ratio_mutual(first, second)
 
 

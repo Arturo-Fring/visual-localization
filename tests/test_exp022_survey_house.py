@@ -1,4 +1,4 @@
-"""EXP-022 survey must only inspect exported exploratory data, never query GT."""
+"""EXP-022 просматривает экспортированные данные без доступа к query GT."""
 from __future__ import annotations
 
 import csv

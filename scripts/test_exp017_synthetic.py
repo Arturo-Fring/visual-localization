@@ -1,4 +1,4 @@
-"""End-to-end EXP-017 test on synthetic data, without downloading MegaLoc."""
+"""Сквозной синтетический тест EXP-017 без загрузки MegaLoc."""
 import csv
 import io
 import importlib.util

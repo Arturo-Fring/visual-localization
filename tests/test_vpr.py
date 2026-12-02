@@ -1,4 +1,4 @@
-"""Adapter contract independent of trained weights and scene data."""
+"""Контракт адаптера независимо от обученных весов и данных сцены."""
 
 import unittest
 from pathlib import Path

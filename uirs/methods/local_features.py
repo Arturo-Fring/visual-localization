@@ -1,10 +1,8 @@
-"""Local feature extractors with separate, concrete model contracts.
+"""Извлечение локальных признаков с конкретными контрактами моделей.
 
-SIFT returns OpenCV keypoints/descriptors. SuperPoint returns LightGlue's
-feature dictionary (including pixel coordinates in its own tensor layout).
-XFeat returns the upstream N×2/N×64 tensors. No common model superclass is
-needed: matching adapters consume the corresponding explicit output type.
-"""
+SIFT возвращает OpenCV-точки и дескрипторы, SuperPoint — исходный
+словарь LightGlue, XFeat — тензоры N×2 и N×64. Общий базовый класс
+для несовместимых выходов здесь не нужен."""
 
 from __future__ import annotations
 
@@ -14,7 +12,7 @@ import numpy as np
 
 
 def extract_sift(gray: np.ndarray, *, max_keypoints: int = 512):
-    """OpenCV SIFT on a single uint8 H×W image; returns (keypoints, N×128)."""
+    """Извлечь SIFT из grayscale uint8 H×W; вернуть точки и дескрипторы N×128."""
     import cv2
 
     if gray.ndim != 2 or gray.dtype != np.uint8 or max_keypoints <= 0:
@@ -23,7 +21,7 @@ def extract_sift(gray: np.ndarray, *, max_keypoints: int = 512):
 
 
 class SuperPointExtractor:
-    """Pinned LightGlue/SuperPoint source; image path in, upstream features out."""
+    """Адаптер закреплённого SuperPoint: путь кадра → исходные признаки LightGlue."""
 
     def __init__(self, source: Path, *, max_keypoints: int = 512, resize: int = 320):
         if max_keypoints <= 0 or resize <= 0 or not (source / "lightglue").is_dir():
@@ -37,12 +35,12 @@ class SuperPointExtractor:
         self.resize = resize
 
     def extract(self, path: Path) -> dict:
-        """Return LightGlue tensors with N pixel keypoints after resize."""
+        """Вернуть тензоры LightGlue с N точками в пикселях после resize."""
         return self.model.extract(self.load_image(path), resize=self.resize)
 
 
 class XFeatExtractor:
-    """Pinned XFeat sparse detector on CPU; RGB H×W×3 uint8 image in."""
+    """CPU-детектор XFeat для RGB uint8 размера H×W×3."""
 
     def __init__(self, source: Path, weight: Path, expected_sha256: str,
                  *, max_keypoints: int = 512):
@@ -61,7 +59,7 @@ class XFeatExtractor:
                            top_k=max_keypoints)
 
     def extract(self, rgb: np.ndarray) -> dict:
-        """Return upstream keypoints N×2, scores N, descriptors N×64."""
+        """Вернуть исходные точки N×2, оценки N и дескрипторы N×64."""
         if rgb.ndim != 3 or rgb.shape[2] != 3 or rgb.dtype != np.uint8:
             raise ValueError("XFeat expects uint8 RGB H×W×3")
         return self.model.detectAndCompute(rgb)[0]

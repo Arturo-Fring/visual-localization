@@ -1,8 +1,4 @@
-"""Metadata linking known places to images, descriptors, geometry and other materials.
-
-Materials are references to files, not the file contents. A place can have any
-number of representations. This module does not assume a particular VPR method.
-"""
+"""Метаданные связи мест с изображениями, дескрипторами и геометрией."""
 from __future__ import annotations
 
 import json
@@ -14,11 +10,11 @@ from .topology import TopologicalMap
 
 
 class MaterialFormatError(ValueError):
-    """Invalid place-material catalog or inconsistent provenance."""
+    """Некорректный каталог материалов места или несогласованное происхождение."""
 
 
 def _relative_file(value: Any, label: str) -> str:
-    """Store portable relative paths; never allow absolute/escaping paths."""
+    """Хранить переносимые относительные пути без выхода из каталога."""
     if (
         not isinstance(value, str)
         or not value
@@ -51,7 +47,7 @@ class PlaceMaterial:
 
 
 class PlaceMaterialCatalog:
-    """A manifest of representations for a particular version of a place map."""
+    """Манифест представлений конкретной версии карты мест."""
 
     def __init__(
         self, map_name: str, map_version: str,
@@ -131,7 +127,7 @@ class PlaceMaterialCatalog:
                 generated_by=generated_by, metadata=metadata,
             ))
 
-        # Check source references and cycles, regardless of row order.
+        # Проверяем ссылки на источники и циклы независимо от порядка строк.
         by_id = {material.material_id: material for material in materials}
         visited: set[str] = set()
         visiting: set[str] = set()

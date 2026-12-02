@@ -1,4 +1,4 @@
-"""File based data store for UIRS Journal. No Qt dependency."""
+"""Файловое хранилище журнала УИРС без зависимости от Qt."""
 from __future__ import annotations
 
 import os

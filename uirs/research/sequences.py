@@ -1,4 +1,4 @@
-"""Prepare sensor-only sequences and separate evaluation annotations from exports."""
+"""Подготовить сенсорные последовательности отдельно от оценочных аннотаций."""
 
 from __future__ import annotations
 
@@ -18,12 +18,7 @@ def read_rows(path: Path) -> list[dict[str, str]]:
 
 
 def prepare_sequence(capture: Path, areas: list[dict]) -> tuple[dict, dict]:
-    """GT labels are returned separately; only reference labels belong in a map.
-
-    Clip by the controller's start/end timestamps to exclude stationary recording
-    padding. This trim uses experiment timing, never pose or recognition quality.
-    No query images or GT are used to create place bounds or physical edges.
-    """
+    """Вернуть GT-метки отдельно: только reference-метки входят в карту."""
     status = json.loads((capture / "status.json").read_text())
     if status["status"] != "passed":
         raise ValueError("Require a successfully completed capture")
@@ -90,7 +85,7 @@ def prepare_sequence(capture: Path, areas: list[dict]) -> tuple[dict, dict]:
 
 
 def navigation_map(topology: dict):
-    """Adapt observed physical transitions to the existing routing component."""
+    """Передать наблюдённые физические переходы существующему маршрутизатору."""
     from uirs.topology import TopologicalMap
     edges = []
     for edge in topology['physical_edges']:

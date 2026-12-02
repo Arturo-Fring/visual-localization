@@ -1,4 +1,4 @@
-"""Interchangeable inference over saved visual scores, without image/GT dependencies."""
+"""Взаимозаменяемый вывод по сохранённым визуальным оценкам без кадров и GT."""
 
 from __future__ import annotations
 import numpy as np
@@ -9,14 +9,12 @@ from scipy.special import log_softmax, softmax
 def transition_matrix(
     adjacency: np.ndarray, exposure: float, rate: float = 0.2
 ) -> np.ndarray:
-    """Continuous-time random walk: exp(rate*exposure*Q), row-stochastic.
+    """Построить строково-стохастическую матрицу exp(rate·exposure·Q).
 
-    Adjacency stores nonnegative transition affinities. Unit row sum before
-    setting Q_ii=-1 gives equal departure rates across degrees. Isolated states
-    retain mass. Multi-edge transitions arise from the matrix exponential.
-    Exposure may be elapsed time, or travelled distance with inverse-length
-    affinities using `distance_transition` below.
-    """
+    Неотрицательная матрица смежности нормируется по строкам; Q_ii=-1
+    для неизолированных состояний. Изолированные состояния сохраняют массу.
+    exposure задаётся временем либо пройденным расстоянием при соответствующих
+    весах рёбер; многорёберные переходы возникают из матричной экспоненты."""
     a = np.asarray(adjacency, float).copy()
     if (
         a.ndim != 2
@@ -36,7 +34,9 @@ def transition_matrix(
 
 
 def distance_transition(lengths: np.ndarray, distance: float) -> np.ndarray:
-    """Per-metre hazard 1/edge length, split across available edges; no GT travel."""
+    """Переход по расстоянию: интенсивность 1/длина ребра на метр пути.
+
+    Интенсивность делится между доступными рёбрами; GT-перемещение не используется."""
     lengths = np.asarray(lengths, float).copy()
     if (
         lengths.ndim != 2
@@ -109,12 +109,7 @@ def filter_sequence(
     distance_increments: list[float] | None = None,
     initial: np.ndarray | None = None,
 ) -> np.ndarray:
-    """Causal Bayes filter; default initial place is unknown (uniform prior).
-
-    A uniform recovery mixture prevents permanent exclusion after a wrong
-    hypothesis. Scores become pseudo-likelihoods, not calibrated probabilities.
-    Unknown-place decisions are an external observation rejection policy.
-    """
+    """Причинный фильтр Байеса с равномерным априорным распределением мест."""
     log_likelihood, times = _inputs(scores, times, adjacency, temperature, recovery, rate)
     n = log_likelihood.shape[1]
     belief = np.ones(n) / n if initial is None else np.asarray(initial, float).copy()
@@ -142,7 +137,7 @@ def filter_sequence(
             )
             belief = belief @ transition
             belief = (1 - recovery) * belief + recovery / n
-        # Log-space update preserves a hard prior even for very strong scores.
+        # Логарифмическое обновление сохраняет жёсткий prior при сильных оценках.
         with np.errstate(divide="ignore"):
             belief = softmax(np.log(belief) + row)
         output.append(belief.copy())
@@ -158,7 +153,7 @@ def viterbi_sequence(
     rate: float = 0.2,
     recovery: float = 0.02,
 ) -> list[int]:
-    """Offline maximum-probability path; explicitly noncausal comparison."""
+    """Непричинный офлайн-путь максимального правдоподобия для сравнения."""
     log_likelihood, times = _inputs(scores, times, adjacency, temperature, recovery, rate)
     n = log_likelihood.shape[1]
     logp = log_likelihood[0].copy()

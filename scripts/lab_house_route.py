@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Execute a pre-certified Small House route with simulated youBot, record RGB/odom/GT."""
+"""Пройти заранее проверенный маршрут Small House виртуальным youBot и записать RGB/odom/GT."""
 
 from __future__ import annotations
 import argparse, json, math, os, signal, subprocess, sys, time

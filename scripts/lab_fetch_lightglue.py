@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch pinned official source/checkpoints; one payload with SHA256 cache aliases."""
+"""Скачать закреплённые официальные исходники и checkpoints с SHA256-алиасами."""
 
 from __future__ import annotations
 import json
@@ -20,11 +20,7 @@ from uirs.research.lab import (
 
 
 def fetch_weight(asset: dict, root: Path, previous: dict | None) -> dict:
-    """Trust HTTPS publisher origin on first fetch; verify the recorded hash on reuse.
-
-    Release API supplies exact sizes but no digest for these two older assets.
-    A local digest is an integrity baseline, not a publisher signature.
-    """
+    """При первом скачивании доверять HTTPS издателя; далее проверять сохранённый хеш."""
     if previous is not None:
         if previous["url"] != asset["url"] or previous["bytes"] != asset["bytes"]:
             raise ValueError(

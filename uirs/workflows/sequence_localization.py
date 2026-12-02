@@ -1,9 +1,4 @@
-"""Compare independent images, temporal memory and explicit graph constraints.
-
-Inputs are fixed RGB similarities, reference place labels, graph and odometry.
-Ground-truth query labels never enter this workflow. Node emissions are maxima
-across selected reference views, so all inference methods see identical scores.
-"""
+"""Сравнить независимые кадры, временную память и явные графовые ограничения."""
 
 from __future__ import annotations
 import numpy as np
@@ -14,7 +9,7 @@ from uirs.methods.sequence_inference import filter_sequence, viterbi_sequence
 def node_scores(
     similarities: np.ndarray, labels: list[str], nodes: list[str]
 ) -> np.ndarray:
-    """Maximum cosine similarity per place; require every place represented."""
+    """Взять максимум cosine similarity по каждому месту при полном покрытии мест."""
     if similarities.ndim != 2 or similarities.shape[1] != len(labels):
         raise ValueError("Reference labels and similarity columns disagree")
     if (
@@ -35,7 +30,7 @@ def node_scores(
 def reference_visual_graph(
     descriptors: np.ndarray, labels: list[str], nodes: list[str], threshold: float
 ) -> np.ndarray:
-    """Reference-only place similarity graph; never implies traversability."""
+    """Граф сходства мест только по эталонам; он не доказывает проходимость."""
     scores = node_scores(descriptors @ descriptors.T, labels, nodes)
     affinity = np.stack(
         [
@@ -59,12 +54,7 @@ def infer_all(
     rate: float = 0.2,
     recovery: float = 0.02,
 ) -> dict[str, dict]:
-    """Matched-observation ablations, plus clearly marked noncausal Viterbi.
-
-    Complete graph is the temporal-only control. Physical and visual graphs are
-    separate prior hypotheses. Odometry replaces elapsed-time transition hazard
-    with travelled distance; it is not fed into the image scores.
-    """
+    """Сравнить методы на одинаковых наблюдениях, отдельно пометив непричинный Viterbi."""
     physical = (lengths > 0).astype(float)
     complete = np.ones_like(physical) - np.eye(len(physical))
     parameters = dict(temperature=temperature, rate=rate, recovery=recovery)
@@ -78,7 +68,7 @@ def infer_all(
     posteriors["physical_odometry"] = filter_sequence(
         scores, times, lengths, distance_increments=odometry, **parameters
     )
-    # Same odometry with all pairs connected separates odometry from topology.
+    # Одинаковая одометрия при полном графе отделяет её вклад от топологии.
     mean_length = float(lengths[lengths > 0].mean())
     posteriors["temporal_odometry"] = filter_sequence(
         scores,
@@ -102,7 +92,7 @@ def infer_all(
 def aligned_reference_labels(
     observations: list[dict], reference_ids: list[str]
 ) -> list[str]:
-    """Refuse positional joins unless unique observation identities match."""
+    """Запретить соединение по позициям без совпадения уникальных ID наблюдений."""
     ids = [row["id"] for row in observations]
     if ids != reference_ids or len(set(ids)) != len(ids):
         raise ValueError("Map observations do not align with reference descriptor IDs")

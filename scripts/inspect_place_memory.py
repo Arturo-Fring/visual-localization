@@ -1,10 +1,4 @@
-"""Inspect mixed place representations. Does not run localization or Gazebo.
-
-python scripts/inspect_place_memory.py \\
-  --map examples/topology_demo/map.json \\
-  --materials examples/place_memory_demo/materials.json \\
-  --recording examples/place_memory_demo/recording.json
-"""
+"""Просмотреть материалы мест без запуска локализации или Gazebo."""
 from __future__ import annotations
 
 import argparse

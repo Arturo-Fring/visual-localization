@@ -1,10 +1,9 @@
-"""Resumable RGB descriptor extraction, independent of the encoder architecture.
+"""Возобновляемое извлечение RGB-дескрипторов независимо от архитектуры encoder.
 
-Each input index lists image IDs, absolute RGB paths and SHA256 hashes. A model
-identity pins weights, preprocessing and adapter code for one output directory.
-Only unit-length finite descriptors are accepted: downstream dot products then
-equal cosine similarity. No camera pose, depth or evaluation label is opened.
-"""
+Входной индекс хранит ID, абсолютные RGB-пути и SHA256. Идентификатор
+модели закрепляет веса и предобработку. Принимаются только конечные
+дескрипторы единичной длины: скалярное произведение равно cosine similarity.
+Позы, глубина и GT-метки не читаются."""
 
 from __future__ import annotations
 
@@ -45,12 +44,10 @@ def encode_dataset(
     *,
     splits: Sequence[str] = ("reference", "validation", "query"),
 ) -> dict:
-    """Cache descriptors by image content and write ordered N×D split arrays.
+    """Кэшировать дескрипторы по содержимому кадра и записать массивы N×D.
 
-    Existing per-image checkpoints are verified before reuse. A failed or
-    interrupted run may be invoked again with the same model identity; split
-    arrays and indexes are rebuilt from checked checkpoints.
-    """
+    Проверенные покадровые checkpoints можно использовать после прерывания;
+    индексы и массивы split пересобираются в стабильном порядке."""
     if not splits or len(set(splits)) != len(splits):
         raise ValueError("Require nonempty distinct dataset splits")
     output.mkdir(parents=True, exist_ok=True)

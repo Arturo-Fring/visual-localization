@@ -1,4 +1,4 @@
-"""The camera motion contract can be checked without launching Gazebo."""
+"""Контракт движения камеры проверяется без запуска Gazebo."""
 
 from types import SimpleNamespace as NS
 import unittest

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build separate metric pose maps from each matcher, then evaluate anchored drift."""
+"""Построить отдельные метрические карты поз для каждого matcher и оценить drift."""
 
 from __future__ import annotations
 import argparse

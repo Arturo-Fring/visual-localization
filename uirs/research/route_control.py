@@ -1,4 +1,4 @@
-"""Pure bounded holonomic waypoint control for simulator experiments only."""
+"""Ограниченное голономное управление по waypoint только в симуляторе."""
 
 from __future__ import annotations
 import math
@@ -13,7 +13,7 @@ def velocity_to_waypoint(
     target_yaw: float,
     speed: float,
 ) -> tuple[float, float, float]:
-    """Proportional world displacement, rotated to body; yaw independent of motion."""
+    """Повернуть пропорциональное мировое смещение в систему корпуса; yaw независим."""
     if not 0 < speed <= 0.2:
         raise ValueError("Simulation speed outside bounds")
     dx, dy = gx - x, gy - y

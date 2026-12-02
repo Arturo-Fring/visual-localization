@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read existing research assets; compact evidence, no modification of source data."""
+"""Проверить существующие материалы, сохранив компактные доказательства без изменения данных."""
 from __future__ import annotations
 import argparse
 from collections import Counter

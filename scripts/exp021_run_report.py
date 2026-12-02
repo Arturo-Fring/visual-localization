@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Run EXP-021 and render an evaluation report from two independent recordings.
-
-Ground Truth remains evaluation-only: VPR/filtering runs first, then the
-visualization tool reads the separate evaluation CSV.
-"""
+"""Выполнить EXP-021 и построить отчёт по двум независимым записям."""
 from __future__ import annotations
 
 import argparse

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic functional checks, explicitly synthetic; no scientific accuracy claim."""
+"""Детерминированные синтетические проверки без утверждения научной точности."""
 from __future__ import annotations
 import argparse
 from importlib import metadata

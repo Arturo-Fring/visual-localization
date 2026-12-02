@@ -1,4 +1,4 @@
-"""Exercise the real image/cache boundary with a tiny deterministic encoder."""
+"""Проверить границу изображения и кэша небольшим детерминированным encoder."""
 
 import json
 from pathlib import Path

@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Preflight review of the provisional Gazebo place graph vs SDF obstacles.
-
-This is a map-authoring tool: NEVER use GT/world geometry as VPR input.
-A clear geometric segment is not a verified traversable edge.
-"""
+"""Предварительно проверить граф мест Gazebo по SDF-препятствиям."""
 from __future__ import annotations
 
 import argparse
@@ -28,7 +24,7 @@ def sdf_pose(text):
 
 
 def parse_world_obstacles(path):
-    """Read axis-aligned ground footprints of static collision boxes."""
+    """Прочитать осевые проекции статических collision-боксов на пол."""
     world = ET.parse(path).getroot()
     obstacles = []
     for model in world.findall("./world/model"):
@@ -69,7 +65,7 @@ def within_box(x, y, bounds, clearance):
 
 
 def zone_overlaps_box(center, radius, bounds, clearance=0):
-    """Warn when *any part* of a place's circular zone may be obstructed."""
+    """Предупредить, если любая часть круглой области места пересекает препятствие."""
     a,b,c,d=bounds
     dx=max(a-clearance-center[0],0,center[0]-(b+clearance))
     dy=max(c-clearance-center[1],0,center[1]-(d+clearance))
@@ -78,7 +74,7 @@ def zone_overlaps_box(center, radius, bounds, clearance=0):
 
 
 def crosses_box(p, q, bounds, clearance=0):
-    """Liang-Barsky clipping for axis-aligned collision rectangle."""
+    """Отсечение отрезка прямоугольником по алгоритму Лянга–Барски."""
     a,b,c,d = bounds
     a-=clearance
     b+=clearance

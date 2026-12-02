@@ -1,4 +1,4 @@
-"""Offline guards for the deliberately narrow first-room capture scenario."""
+"""Офлайн-проверки ограниченного сценария съёмки first-room."""
 import copy
 import importlib.util
 import json

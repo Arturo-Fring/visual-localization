@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cache RGB-only SIFT scores, with F/H geometric verification; no truth inputs."""
+"""Кэшировать RGB-оценки SIFT с F/H-проверкой геометрии без GT."""
 
 from __future__ import annotations
 import argparse, json, sys, time

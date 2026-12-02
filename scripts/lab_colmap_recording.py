@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Small CPU SfM trial on existing RGB and K; no ground truth enters reconstruction."""
+"""Небольшой CPU-пилот SfM по RGB и K без подачи GT в реконструкцию."""
 from __future__ import annotations
 import argparse
 import csv

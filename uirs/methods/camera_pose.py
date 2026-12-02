@@ -1,9 +1,9 @@
-"""Calibrated two-view camera motion, with RGB and RGB-D kept explicit.
+"""Калиброванная оценка движения по двум кадрам с явным разделением RGB и RGB-D.
 
-Both solvers return T_second_first. For RGB the essential matrix determines
-translation *direction* only; the reported norm is arbitrary. RGB-D uses
-measured optical-Z depth from the first view and returns metric translation.
-"""
+Оба метода возвращают T_second_first: координаты первой камеры → второй.
+Для RGB известны только направление переноса и вращение; его длина условна.
+RGB-D использует глубину optical-Z первого кадра в метрах и даёт
+метрический перенос."""
 
 from __future__ import annotations
 
@@ -21,12 +21,11 @@ def estimate_pair_pose(
     height: int,
     depth_m: np.ndarray | None = None,
 ) -> dict:
-    """Estimate camera0→camera1 from matched N×2 pixel coordinates.
+    """Оценить T_second_first по N соответствиям пикселей размера N×2.
 
-    K is 3×3 in pixels. `depth_m` is H×W optical-axis depth in metres. We
-    delegate robust estimation to PyCOLMAP: normalized-ray essential matrix
-    for RGB, or 3D→2D absolute pose/PnP for RGB-D. Ground truth is never read.
-    """
+    K имеет размер 3×3 и единицы пикселей; depth_m имеет размер H×W и
+    содержит глубину по optical-Z в метрах. RGB использует существенную
+    матрицу по нормированным лучам; RGB-D — 3D→2D PnP. GT не читается."""
     import pycolmap
 
     if points0.shape != points1.shape or points0.ndim != 2 or points0.shape[1] != 2:

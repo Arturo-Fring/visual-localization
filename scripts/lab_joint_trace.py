@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export arm/gripper joint configurations from a saved simulated sensor bag."""
+"""Экспортировать конфигурации руки и захвата из записи симуляции."""
 
 import argparse
 import json

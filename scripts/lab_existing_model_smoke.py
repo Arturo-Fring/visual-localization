@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline inference with already installed DINOv2 weights; no implicit download."""
+"""Офлайн-вывод с уже установленными весами DINOv2 без скрытой загрузки."""
 from __future__ import annotations
 import argparse
 from importlib import metadata

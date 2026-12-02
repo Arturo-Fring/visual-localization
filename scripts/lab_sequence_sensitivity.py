@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Post-hoc sensitivity and controlled belief-loss tests on saved emissions.
-
-This exploratory query analysis does NOT select parameters for the main result.
-A future confirmatory experiment must freeze choices and collect a new query.
-"""
+"""Проверить чувствительность и потерю уверенности на сохранённых emissions."""
 
 from __future__ import annotations
 import argparse
@@ -26,7 +22,7 @@ from lab_sequence_compare import metrics
 def first_stable_correct(
     prediction: list[str], truth: list[str], times: np.ndarray, start: int
 ) -> float | None:
-    """Delay until three consecutive correct, non-unknown decisions (evaluation only)."""
+    """Задержка до трёх подряд верных известных решений; только оценка."""
     for index in range(start, len(truth) - 2):
         if all(
             truth[k] != "unknown" and prediction[k] == truth[k]

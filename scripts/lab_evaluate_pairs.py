@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare RGB essential-pose and RGB-D PnP; GT is read only after estimation."""
+"""Сравнить RGB essential pose и RGB-D PnP; GT читать только после оценки."""
 
 from __future__ import annotations
 import argparse
@@ -15,7 +15,7 @@ from uirs.methods.camera_pose import estimate_pair_pose
 
 
 def estimate_pair(points0, points1, k, width: int, height: int, depth=None) -> dict:
-    """Backward-compatible entry point for the reusable RGB/RGB-D pose method."""
+    """Совместимый с прежним кодом вход в переиспользуемый метод RGB/RGB-D позы."""
     return estimate_pair_pose(points0, points1, k, width, height, depth)
 
 

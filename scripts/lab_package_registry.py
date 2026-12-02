@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export installed metadata; unknown licenses remain explicit, never guessed."""
+"""Экспортировать метаданные установок; неизвестные лицензии помечать явно."""
 from __future__ import annotations
 import argparse
 from importlib import metadata

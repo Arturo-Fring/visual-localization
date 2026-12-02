@@ -1,9 +1,8 @@
-"""RGB-only calibrated incremental SfM with the installed PyCOLMAP solver.
+"""Калиброванная инкрементальная RGB-реконструкция через PyCOLMAP.
 
-Output poses are camera-to-component transforms. Each disconnected component
-has an arbitrary gauge and unknown metric scale; do not compare translations
-with metres without an independent alignment used only during evaluation.
-"""
+Позы переводят камеру в систему своей компоненты. У каждой компоненты
+произвольная система координат и неизвестный метрический масштаб; переносы
+нельзя сравнивать с метрами без отдельного оценочного выравнивания."""
 
 from __future__ import annotations
 
@@ -16,7 +15,7 @@ import numpy as np
 
 @dataclass(frozen=True)
 class ColmapOptions:
-    """Bounded runtime and SIFT settings for a small CPU reconstruction."""
+    """Ограничения времени и параметры SIFT для небольшой CPU-реконструкции."""
 
     num_threads: int = 2
     max_image_size: int = 640
@@ -31,7 +30,7 @@ class ColmapOptions:
 
 
 def validate_reconstruction_inputs(images: list[str], ids: list[str]) -> None:
-    """IDs become symlink filenames, so reject duplicates and path traversal."""
+    """Проверить ID перед использованием как имён ссылок: без повторов и обхода каталогов."""
     if (len(images) != len(ids) or not images or
             len(set(ids)) != len(ids) or
             any(not re.fullmatch(r"[A-Za-z0-9_-]+", ident) for ident in ids)):
@@ -39,7 +38,7 @@ def validate_reconstruction_inputs(images: list[str], ids: list[str]) -> None:
 
 
 def image_identity(name: str, directory: Path, images: list[str], ids: list[str]) -> str:
-    """COLMAP resolves symlinks; source basenames such as rgb.png are not IDs."""
+    """Сопоставить путь COLMAP с ID: имя исходного rgb.png не является ID."""
     resolved = (directory / name).resolve()
     mapping = {Path(image).resolve(): ident for image, ident in zip(images, ids)}
     if resolved not in mapping:
@@ -51,12 +50,10 @@ def reconstruct_pycolmap(
     images: list[str], ids: list[str], output: Path, camera: dict,
     options: ColmapOptions = ColmapOptions(),
 ) -> dict:
-    """Extract SIFT, match all pairs and run incremental mapping with fixed K.
+    """Извлечь SIFT, сопоставить пары и запустить инкрементальную SfM с фиксированной K.
 
-    Input RGB images share one calibrated PINHOLE camera. `K` is row-major
-    3×3 with focal lengths in pixels. No depth or ground truth is consumed.
-    The output directory must be new; raw database/models remain inspectable.
-    """
+    Все RGB-кадры имеют общую калибровку PINHOLE; K размера 3×3 в пикселях.
+    Глубина и GT не читаются. Новый выходной каталог сохраняет базу и модели."""
     import pycolmap
 
     validate_reconstruction_inputs(images, ids)

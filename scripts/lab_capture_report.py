@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evaluate an exported simulation capture; GT is never a localizer input."""
+"""Оценить экспортированную запись симуляции; GT не входит в локализатор."""
 from __future__ import annotations
 
 import argparse
@@ -14,12 +14,7 @@ from uirs.research.lab import hash_file, write_json
 
 
 def evaluate_capture(capture: Path, output: Path) -> dict:
-    """Nearest GT within 0.25 s is an evaluation alignment, not interpolation.
-
-    Nonconstant pixels prove the renderer emitted an image, not that the image
-    contains useful localization texture. Trajectory length is sampled GT arc
-    length and includes simulator jitter; it is not commanded travel distance.
-    """
+    """Ближайший GT в пределах 0,25 с служит оценочному совмещению, не интерполяции."""
     import numpy as np
     from PIL import Image
     import matplotlib

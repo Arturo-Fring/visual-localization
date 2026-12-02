@@ -1,4 +1,4 @@
-"""Evaluation failures must distinguish out-of-zone from missing GT timestamps."""
+"""Оценка различает выход из области и отсутствие временной метки GT."""
 import csv
 import json
 from pathlib import Path

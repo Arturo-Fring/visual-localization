@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Register existing verified weight files by SHA256 without copying their bytes."""
+"""Зарегистрировать существующие веса по SHA256 без копирования файлов."""
 from __future__ import annotations
 import argparse
 import json

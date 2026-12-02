@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plot evaluation summaries; RGB scaled reconstruction and metric RGB-D stay separate."""
+"""Изобразить оценки, разделяя RGB-реконструкцию с масштабом и метрический RGB-D."""
 
 from __future__ import annotations
 import argparse, json

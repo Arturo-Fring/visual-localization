@@ -1,4 +1,4 @@
-"""Safe, local, opt-out-by-pause work-time log. Uses monotonic clock for durations."""
+"""Локальный журнал рабочего времени с паузой; длительности по монотонным часам."""
 from __future__ import annotations
 
 import json

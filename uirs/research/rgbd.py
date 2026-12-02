@@ -1,6 +1,6 @@
-"""Small RGB-D geometry functions shared by evaluation and map-authoring scripts.
+"""RGB-D геометрия для оценки и создания карты без зависимости от ROS и моделей.
 
-No ROS or model dependency; callers explicitly supply calibration and transforms.
+Вызывающий код явно передаёт калибровку и преобразования координат.
 """
 
 from __future__ import annotations
@@ -13,12 +13,11 @@ if TYPE_CHECKING:
 def backproject_pixels(
     pixels: np.ndarray, depth: np.ndarray, k: np.ndarray
 ) -> tuple[np.ndarray, np.ndarray]:
-    """Return valid optical points and an input-length mask.
+    """Вернуть оптические 3D-точки и маску длиной по числу входных пикселей.
 
-    Z is sampled at the nearest pixel; X=(u-cx)Z/fx, Y=(v-cy)Z/fy.
-    No world pose is involved. Invalid/out-of-image/zero depth is excluded.
-    Surface discontinuities can still create outliers; the caller must robustly
-    estimate geometry, not assume every match has reliable depth.
+    Z берётся из ближайшего пикселя глубины в метрах; X=(u-cx)Z/fx,
+    Y=(v-cy)Z/fy. Мировая поза не нужна. Некорректная и внекадровая глубина
+    отбрасывается; на разрывах поверхности остаются возможные выбросы.
     """
     import numpy as np
 
@@ -54,14 +53,14 @@ def backproject_pixels(
 def relative_transform(
     world_from_first: np.ndarray, world_from_second: np.ndarray
 ) -> np.ndarray:
-    """T_second_first = inverse(T_world_second) @ T_world_first."""
+    """Вычислить T_second_first = inverse(T_world_second) @ T_world_first."""
     import numpy as np
 
     return np.linalg.inv(world_from_second) @ world_from_first
 
 
 def pose_errors(estimated: np.ndarray, truth: np.ndarray) -> dict[str, float]:
-    """Rotation geodesic angle (degrees), metric translation vector error (metres)."""
+    """Вернуть геодезический угол SO(3) в градусах и ошибку переноса в метрах."""
     import numpy as np
 
     residual = estimated[:3, :3] @ truth[:3, :3].T

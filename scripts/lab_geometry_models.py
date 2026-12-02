@@ -8,8 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from uirs.research.lab import hash_file, write_json
-from uirs.methods.multiview import ColmapOptions, image_identity, reconstruct_pycolmap
-from uirs.methods.neural_multiview import reconstruct_mast3r, reconstruct_mapanything
+from uirs.methods.multiview import ColmapOptions, image_identity
+from uirs.workflows.reconstruction import reconstruct_rgb, validate_rgb_rows
 
 MODEL_ROOT = Path("/home/arthur-u/workbench/model-lab")
 
@@ -29,11 +29,7 @@ def main() -> None:
     a = p.parse_args()
     a.output.mkdir(parents=True, exist_ok=False)
     rows = json.loads(a.rgb.read_text())
-    images = []
-    for row in rows:
-        if hash_file(Path(row["rgb"])) != row["sha256"]:
-            raise ValueError("Image integrity failed")
-        images.append(row["rgb"])
+    validate_rgb_rows(rows)
     write_json(
         a.output / "inputs.json",
         {
@@ -45,17 +41,14 @@ def main() -> None:
         },
     )
     start = time.monotonic()
-    ids = [r["id"] for r in rows]
-    result = (
-        reconstruct_pycolmap(images, ids, a.output, json.loads(a.camera.read_text()),
-                             ColmapOptions(max_num_features=a.max_features,
-                                           max_runtime_seconds=a.max_runtime_s))
-        if a.method == "pycolmap"
-        else (reconstruct_mast3r if a.method == "mast3r" else reconstruct_mapanything)(
-            images, ids, a.output,
-            a.source or MODEL_ROOT / ("mast3r" if a.method == "mast3r" else "map-anything"),
-            a.weights or MODEL_ROOT / "weights" / ("mast3r" if a.method == "mast3r" else "mapanything-v1"),
-        )
+    source = a.source or MODEL_ROOT / ("mast3r" if a.method == "mast3r" else "map-anything")
+    weights = a.weights or MODEL_ROOT / "weights" / ("mast3r" if a.method == "mast3r" else "mapanything-v1")
+    result = reconstruct_rgb(
+        a.method, rows, a.output,
+        camera=json.loads(a.camera.read_text()) if a.camera else None,
+        source=source, weights=weights,
+        colmap_options=ColmapOptions(max_num_features=a.max_features,
+                                     max_runtime_seconds=a.max_runtime_s),
     )
     write_json(
         a.output / "estimates-no-GT.json",

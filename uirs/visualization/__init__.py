@@ -1,1 +1,1 @@
-"""Static, data-backed research figures; no localization decisions here."""
+"""Статические исследовательские рисунки по данным без решений локализации."""

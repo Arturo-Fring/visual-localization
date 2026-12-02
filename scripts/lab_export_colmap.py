@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Re-export existing COLMAP models without rerunning extraction or reconstruction."""
+"""Повторно экспортировать модели COLMAP без запуска извлечения и реконструкции."""
 
 from __future__ import annotations
 import argparse, json, sys

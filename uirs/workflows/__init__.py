@@ -1,1 +1,1 @@
-"""Explicit compositions of reusable methods, not a universal pipeline engine."""
+"""Явные композиции повторно используемых методов без универсального движка."""

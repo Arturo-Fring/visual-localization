@@ -1,4 +1,4 @@
-"""One-command EXP-021 report is generated only from real evaluation files."""
+"""Отчёт EXP-021 одной командой строится только по сохранённой оценке."""
 import importlib.util
 import json
 from pathlib import Path

@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded first_room acquisition; run inside prepared ROS container, dry-run default.
-
-GT here controls a simulation experiment and verifies safety; it is never a
-localizer input. Existing record_session/export_session own the data format.
-"""
+"""Ограниченная съёмка first_room в готовом ROS-контейнере; по умолчанию dry-run."""
 from __future__ import annotations
 import argparse
 import json
@@ -29,13 +25,7 @@ ROS_SCRIPTS = ROOT/'robot/ros1/uirs_youbot_sim/scripts'
 
 
 def validate_config(config: dict) -> dict:
-    """Only the reviewed first_room geometry is authorized by this runner.
-
-    Bound the robot centre by a disk radius D about spawn; inflate collision
-    boxes by footprint circumradius R. The square enclosing D is conservative:
-    distance(spawn, box) > D+R implies every permitted pose has clearance.
-    This is a geometric preflight, not a proof of dynamic traversability.
-    """
+    """Сценарий допускает только проверенную геометрию first_room."""
     if config['scene'] != 'first_room' or config['spawn'] != [0, 0, .15, 0]:
         raise ValueError('Only reviewed first_room origin spawn is supported')
     if not (1024 < config['ros_port'] < 65536 and config['ros_port'] != 11311
@@ -88,7 +78,7 @@ def require_unused_port(port: int) -> None:
 
 
 def cleanup_owned_processes(log_dir: Path) -> None:
-    """ROS starts independent process groups; identify only our unique run marker."""
+    """ROS создаёт отдельные группы процессов; выбирать только свой маркер запуска."""
     marker = ('ROS_LOG_DIR=' + str(log_dir)).encode()
 
     def owned() -> list[int]:

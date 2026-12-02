@@ -1,0 +1,120 @@
+# Карта исследовательских исходников
+
+Актуально для ветки `codex/research-lab-2026-11-29`. Каталоги отражают уже
+используемые границы, а не окончательную архитектуру локализатора. Старые
+импорты из `uirs.research` и `uirs.methods` сохранены для воспроизведения
+экспериментов; новые компоненты добавляются по мере реального использования.
+
+| Назначение | Основные файлы | С чего начать |
+|---|---|---|
+| Модели и признаки | `uirs/models/kornia_features.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/match_pose.py` для SIFT |
+| Математические методы локализации | `uirs/methods/sequence_inference.py`, `uirs/methods/topological_fusion.py` | `uirs/workflows/sequence_localization.py` |
+| Геометрия и позы | `uirs/geometry/pose_edges.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/match_pose.py` |
+| Оптимизация | `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `scripts/lab_average_rotation_graph.py`, `scripts/lab_optimize_poses.py` |
+| Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/place_materials.py` | `examples/library/inspect_map.py` |
+| Графы наблюдений и Keyviews | `uirs/research/geometric_graph.py`, `uirs/research/keyviews.py` | `examples/library/select_keyviews.py` |
+| Датасеты и наблюдения | `uirs/datasets/rgb_images.py`, `uirs/research/sequences.py`, `uirs/recordings.py` | `examples/library/match_pose.py` |
+| Симуляция | `uirs/research/free_camera.py`, `uirs/research/route_control.py`, `scripts/lab_house_camera.py`, `scripts/lab_house_route.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
+| Оценка | `uirs/research/evaluation.py`, `uirs/research/sim3_alignment.py`, `scripts/lab_evaluate_rotation_graph.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
+| Визуализация | `uirs/visualization/place_graphs.py`, `scripts/lab_visualize_geometric_graph.py`, `scripts/lab_sequence_figures.py` | Сохранённые рисунки в `docs/lab_evidence/` |
+| Workflow и CLI | `uirs/workflows/pose_pair_graph.py`, `uirs/workflows/reconstruction.py`, `uirs/workflows/image_descriptors.py`, `uirs/workflows/sequence_localization.py`; `scripts/lab_*.py` | Импортировать функцию Workflow либо запускать соответствующий CLI |
+
+`RgbObservation` хранит только ID, путь и SHA256 RGB. Глубина и GT остаются
+отдельно. `RelativePoseEdge.T_second_first` переводит координаты первой
+камеры во вторую. `translation_scale="unknown"` означает условную длину
+переноса из RGB; такой граф допустим для согласования **вращений**, но
+метрические `pose_map` и PGO его отвергают. Метрический `T_world_camera`
+или `T_component_camera` переводит координаты камеры в указанную систему;
+метры возможны лишь при метрических входах. Узлы графов совместной видимости
+и поз — ID наблюдений, узлы физической карты — ID мест.
+
+## Короткие запускаемые примеры
+
+Из корня репозитория:
+
+```bash
+python3 examples/library/inspect_map.py
+python3 examples/library/select_keyviews.py --budget 4
+.lab/envs/pose-solvers/bin/python examples/library/match_pose.py \
+  --camera .lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/camera.json
+```
+
+Первый пример читает существующий LayeredMap и показывает места, физические
+переходы и наблюдения. Второй строит соседства из сохранённого SfM-графа и
+выбирает Keyviews: плотный пилотный граф полностью покрывается одним видом,
+что не означает достаточности одного вида для локализации. Третий загружает
+два RGB-файла с проверкой SHA256, извлекает SIFT, выполняет matching и
+оценивает относительную позу PoseLib без GT. Файлы `.lab` локальны и не входят
+в Git; при переносе проекта задайте свои пути.
+
+Новый граф общих 3D-точек можно создать без запуска SfM, если уже есть
+треки ориентиров по кадрам:
+
+```python
+from uirs.research.geometric_graph import covisibility_edges
+
+tracks = {"view_a": [1, 2, 3], "view_b": [2, 3, 4], "view_c": [9]}
+edges = covisibility_edges(tracks, min_shared=2)
+# Результат: [{'source': 'view_a', 'target': 'view_b', 'shared_points': 2}]
+```
+
+Тот же `RgbObservation` принимает поле `rgb_sha256` слоя карты или `sha256`
+сценария съёмки. Для LoFTR и DISK в отдельном CPU-окружении:
+
+```python
+from uirs.datasets.rgb_images import RgbObservation
+from uirs.models.kornia_features import match_loftr, extract_disk
+
+first = RgbObservation.from_mapping(first_row).load(resize=(320, 240))
+second = RgbObservation.from_mapping(second_row).load(resize=(320, 240))
+matches = match_loftr(first, second)          # точки N×2 в пикселях
+features = extract_disk(first, max_features=512)  # точки N×2, дескрипторы N×128
+```
+
+`first_row` и `second_row` берутся из
+`configs/scenarios/house-camera-dense-geometry-rgb.json`. Вызов без модели
+использует сохранённые официальные веса Kornia; модели можно передать явно,
+например для контроля версии или теста. Проверочный CLI остаётся в
+`scripts/lab_kornia_candidates.py`.
+
+Для собственного RGB-графа пар импортируйте
+`uirs.workflows.pose_pair_graph.build_pose_pair_graph(rows, camera, pairs)`;
+`rows` — список RGB-записей, `camera` — словарь с K/width/height, `pairs` —
+список пар ID. `uirs.workflows.reconstruction.reconstruct_rgb` проверяет
+SHA256 и выбирает конкретный адаптер без чтения GT/depth. Для PyCOLMAP
+самостоятельная точка входа —
+`uirs.methods.multiview.reconstruct_pycolmap(images, ids, output, camera,
+ColmapOptions(...))`. Для MASt3R и MapAnything — отдельные функции
+`uirs.methods.neural_multiview.reconstruct_mast3r` и
+`reconstruct_mapanything`, пример и ограничения в
+`docs/DENSE_GEOMETRY_2026-12-01.md`. Тяжёлые GPU-вызовы пока не повторять.
+
+Пример самостоятельного CPU-вызова PyCOLMAP (создаёт **новую** реконструкцию;
+для просмотра уже сохранённого результата используйте документы этапа):
+
+```python
+import json
+from pathlib import Path
+from uirs.methods.multiview import ColmapOptions
+from uirs.workflows.reconstruction import reconstruct_rgb
+
+rows = json.loads(Path("configs/scenarios/house-camera-dense-geometry-rgb.json").read_text())
+camera = json.loads(Path(".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/camera.json").read_text())
+output = Path(".lab/results/my-new-pycolmap")
+output.mkdir(parents=True, exist_ok=False)
+result = reconstruct_rgb("pycolmap", rows, output, camera=camera,
+                         colmap_options=ColmapOptions(max_num_features=4096))
+```
+
+Для оптимизации RGB-графа без масштаба сначала преобразуйте его рёбра в
+SO(3)-измерения через `rotation_edges_from_graph`, затем вызовите
+`average_rotations`; готовый CLI и оценка по GT приведены в
+`docs/DENSE_GEOMETRY_2026-12-01.md`. Метрический PGO принимает только рёбра
+с `translation_scale="metric"`.
+
+`FreeCamera.spawn(settings)` работает только внутри уже запущенного Gazebo и
+инициализированного ROS. Камера создаёт собственную виртуальную модель;
+`close()` освобождает подписки и удаляет именно её. `capture` возвращает
+RGB/depth-сообщения и отдельно фактическую позу для оценки. Сценарий
+`scripts/lab_house_camera.py` сохраняет сенсорные файлы в `views/`, а истинные
+позы в `evaluation/`; входы RGB-методов не содержат GT.

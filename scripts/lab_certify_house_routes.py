@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Freeze explicit collision-checked routes and place areas before query collection."""
+"""Зафиксировать проверенные маршруты и области мест до сбора query."""
 
 from __future__ import annotations
 import json, math, sys

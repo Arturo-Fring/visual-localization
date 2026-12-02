@@ -1,8 +1,4 @@
-"""No-GPU/no-ROS tests for EXP-021 SDF map review and visualization data.
-
-Matplotlib is deliberately imported only inside draw functions; running tests
-does not require a graphics backend, actual rosbag, DINOv2 or Gazebo.
-"""
+"""Проверки SDF-карты и визуализаций EXP-021 без GPU и ROS."""
 from __future__ import annotations
 
 import importlib.util

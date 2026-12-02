@@ -1,1 +1,1 @@
-"""Small, dependency-free building blocks for the KUKA-UIRS prototype."""
+"""Небольшие независимые компоненты прототипа КУКА УИРС."""
