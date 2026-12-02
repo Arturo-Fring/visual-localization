@@ -10,6 +10,17 @@ from uirs.research.free_camera import (
 
 
 class CameraControlTests(unittest.TestCase):
+    def test_close_releases_only_owned_virtual_camera_once(self):
+        camera = FreeCamera.__new__(FreeCamera)
+        camera.model_name = "test_cam"
+        events = []
+        camera.subscribers = [NS(unregister=lambda: events.append("unsubscribe"))]
+        camera.delete_model = lambda name: events.append(("delete", name))
+        camera.owns_model = True
+        camera.close()
+        camera.close()
+        self.assertEqual(events, ["unsubscribe", ("delete", "test_cam")])
+
     def test_sdf_uses_nondefault_sensor_settings_consistently(self):
         settings = CameraSettings(
             model_name="test_cam", namespace="/test_cam", width=400,

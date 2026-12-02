@@ -1,9 +1,9 @@
-"""Programmatic control of the *virtual* Gazebo RGB-D camera.
+"""Программное управление виртуальной RGB-D камерой Gazebo.
 
-The experiment runner owns Gazebo launch. `spawn` creates the camera in that
-running simulation. `capture` teleports only the named virtual camera, waits for
-a fresh synchronized RGB/depth pair, and checks the attained ground-truth pose.
-It does not command the robot. Importing this module does not initialize ROS.
+Сценарий эксперимента запускает мир; `spawn` создаёт камеру в этом мире.
+`capture` перемещает только эту камеру, ждёт новую синхронную пару RGB/depth
+и проверяет достигнутую истинную позу. Команды роботу не отправляются.
+Импорт модуля не инициализирует ROS.
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from typing import Callable
 
 @dataclass(frozen=True)
 class CameraSettings:
-    """Gazebo RGB-D sensor settings; distances are metres, FOV radians."""
+    """Параметры RGB-D сенсора: расстояния в метрах, поле зрения в радианах."""
 
     model_name: str = "uirs_survey_camera"
     namespace: str = "/uirs_survey"
@@ -46,7 +46,7 @@ class CameraSettings:
 
     @classmethod
     def from_mapping(cls, config: dict) -> "CameraSettings":
-        """Accept existing survey configs while allowing optional sensor overrides."""
+        """Прочитать прежний конфиг съёмки с необязательными настройками сенсора."""
         return cls(**{name: config[name] for name in cls.__dataclass_fields__
                       if name in config})
 
@@ -56,14 +56,14 @@ class CameraSettings:
 
     @property
     def optical_frame(self) -> str:
-        """Keep the old default frame while making custom camera names unique."""
+        """Сохранить прежнее имя кадра по умолчанию и уникальность других камер."""
         if self.model_name == "uirs_survey_camera":
             return "survey_camera_optical"
         return self.model_name + "_optical"
 
 
 def camera_sdf(settings: CameraSettings) -> str:
-    """Build a static, teleportable Gazebo RGB-D model with matched depth limits."""
+    """Построить SDF перемещаемой RGB-D камеры с согласованными границами глубины."""
     return """<sdf version="1.6"><model name="%s"><static>true</static>
 <link name="camera_link"><gravity>false</gravity>
 <sensor name="rgbd" type="depth"><always_on>true</always_on><update_rate>%s</update_rate>
@@ -84,7 +84,7 @@ def camera_sdf(settings: CameraSettings) -> str:
 
 
 class SynchronizedImages:
-    """Exact simulator timestamps; old pose frames are excluded by a lower bound."""
+    """Синхронизация по времени симулятора с отсечением кадров старой позы."""
 
     def __init__(self) -> None:
         self.condition = threading.Condition()
@@ -114,7 +114,7 @@ class SynchronizedImages:
 
 
 def quaternion_from_rpy(roll: float, pitch: float, yaw: float) -> list[float]:
-    """Return xyzw for the active link-to-world rotation Rz(yaw)Ry(pitch)Rx(roll)."""
+    """Вернуть xyzw для поворота link→world: Rz(yaw)Ry(pitch)Rx(roll)."""
     cr, sr = math.cos(roll / 2), math.sin(roll / 2)
     cp, sp = math.cos(pitch / 2), math.sin(pitch / 2)
     cy, sy = math.cos(yaw / 2), math.sin(yaw / 2)
@@ -125,11 +125,11 @@ def quaternion_from_rpy(roll: float, pitch: float, yaw: float) -> list[float]:
 
 
 class FreeCamera:
-    """One Gazebo camera, independent of the youBot driver.
+    """Одна камера Gazebo, независимая от драйвера youBot.
 
-    `capture` returns ROS RGB/depth messages and the verified actual xyz/rpy
-    in metres/radians. The caller decides how to save pixels and must keep the
-    actual pose in a separate evaluation store, never in localizer inputs.
+    `capture` возвращает ROS-сообщения RGB/depth и проверенную фактическую
+    позу xyz/rpy в метрах и радианах. Вызывающий код отдельно сохраняет
+    пиксели и GT; фактическая поза не входит во вход локализатора.
     """
 
     def __init__(self, model_name: str, synchronized, *, settle_ns: int = 400_000_000):
@@ -148,16 +148,17 @@ class FreeCamera:
         self.settle_ns = settle_ns
         self.subscribers: list[object] = []
         self.camera_info = None
+        self.owns_model = False
 
     @classmethod
     def spawn(cls, settings: CameraSettings, *, timeout_s: float = 30) -> "FreeCamera":
-        """Create and connect to a camera in an already running Gazebo world.
+        """Создать камеру в уже работающем мире Gazebo и подключиться к ней.
 
-        The caller initializes rospy and owns the world process. Only this
-        virtual camera model is spawned; no robot service is contacted.
+        Вызывающий код инициализирует rospy и владеет процессом мира.
+        Создаётся только виртуальная камера; сервисы робота не вызываются.
         """
         import rospy
-        from gazebo_msgs.srv import SpawnModel
+        from gazebo_msgs.srv import SpawnModel, DeleteModel
         from geometry_msgs.msg import Pose
         from sensor_msgs.msg import CameraInfo, Image
 
@@ -172,13 +173,20 @@ class FreeCamera:
         if not response.success:
             raise RuntimeError(response.status_message)
         synchronized = SynchronizedImages()
-        camera = cls(settings.model_name, synchronized)
-        camera.subscribers = [
-            rospy.Subscriber(settings.topic_prefix + "/" + kind, Image,
-                             synchronized.receive, callback_args=kind, queue_size=4)
-            for kind in ("rgb", "depth")
-        ]
+        delete_model = rospy.ServiceProxy("/gazebo/delete_model", DeleteModel)
         try:
+            camera = cls(settings.model_name, synchronized)
+        except BaseException:
+            delete_model(settings.model_name)
+            raise
+        camera.delete_model = delete_model
+        camera.owns_model = True
+        try:
+            for kind in ("rgb", "depth"):
+                camera.subscribers.append(rospy.Subscriber(
+                    settings.topic_prefix + "/" + kind, Image,
+                    synchronized.receive, callback_args=kind, queue_size=4,
+                ))
             camera.camera_info = rospy.wait_for_message(
                 settings.topic_prefix + "/camera_info", CameraInfo, timeout=timeout_s
             )
@@ -188,13 +196,30 @@ class FreeCamera:
         return camera
 
     def close(self) -> None:
-        """Release ROS subscribers; the experiment runner owns Gazebo shutdown."""
-        for subscriber in self.subscribers:
-            subscriber.unregister()
-        self.subscribers = []
+        """Освободить подписки и удалить только созданную этой сессией камеру."""
+        try:
+            for subscriber in self.subscribers:
+                subscriber.unregister()
+        finally:
+            self.subscribers = []
+            if getattr(self, "owns_model", False):
+                self.owns_model = False
+                try:
+                    self.delete_model(self.model_name)
+                except Exception:
+                    # При остановке Gazebo модель исчезает вместе с миром.
+                    pass
+
+    def __enter__(self) -> "FreeCamera":
+        """Разрешить явное владение камерой через контекстный менеджер."""
+        return self
+
+    def __exit__(self, _type: object, _value: object, _traceback: object) -> None:
+        """Освободить камеру при любом исходе съёмки."""
+        self.close()
 
     def capture(self, xyz_rpy: list[float], check: Callable[[], None]) -> tuple[object, object, list[float]]:
-        """Move to one 6-DoF pose and return an exact-timestamp fresh RGB-D pair."""
+        """Переместить камеру в 6-DoF позу и вернуть новую синхронную RGB-D пару."""
         if len(xyz_rpy) != 6 or not all(math.isfinite(v) for v in xyz_rpy):
             raise ValueError("Expected finite xyz/rpy pose in metres/radians")
         request = self.model_state_type(model_name=self.model_name, reference_frame="world")

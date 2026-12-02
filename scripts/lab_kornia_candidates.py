@@ -12,23 +12,18 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-import cv2
 import kornia
 import numpy as np
 import torch
 
 from uirs.models.kornia_features import extract_disk, match_loftr
+from uirs.datasets.rgb_images import RgbObservation
 from uirs.research.lab import hash_file, write_json
 
 
 def load_rgb(row: dict) -> np.ndarray:
-    path = Path(row["rgb"])
-    if hash_file(path) != row["sha256"]:
-        raise ValueError("RGB integrity failed: " + row["id"])
-    image = cv2.imread(str(path))
-    if image is None:
-        raise ValueError("Cannot decode RGB: " + row["id"])
-    return cv2.cvtColor(cv2.resize(image, (320, 240)), cv2.COLOR_BGR2RGB)
+    """Загрузить проверенный RGB-кадр в размере контрольного эксперимента."""
+    return RgbObservation.from_mapping(row).load(resize=(320, 240))
 
 
 def main() -> None:
