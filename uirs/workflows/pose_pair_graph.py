@@ -22,10 +22,18 @@ def build_pose_pair_graph(
     pairs: list[list[str]], *,
     matcher: Callable = sift_ratio_mutual,
     estimator: Callable = estimate_relative_pose,
+    pair_matcher: Callable[[np.ndarray, np.ndarray], tuple[np.ndarray, np.ndarray]] | None = None,
+    feature_extractor: Callable[[np.ndarray], Any] | None = None,
+    matcher_name: str | None = None,
+    estimator_name: str = "PoseLib calibrated relative pose",
+    resize: tuple[int, int] | None = None,
 ) -> dict[str, Any]:
     """Вернуть граф по RGB-кадрам с SHA256, K и парам ID наблюдений.
 
-    `matcher` возвращает два массива N×2 пикселей. `estimator` получает
+    `matcher` получает заранее извлечённые признаки. Без `feature_extractor`
+    используется SIFT. `pair_matcher`
+    получает RGB-кадры и подходит для LoFTR и иных прямых методов.
+    Оба возвращают два массива N×2 пикселей. `estimator` получает
     эти массивы, K размера 3×3 в пикселях и размер кадра; возвращает
     относительную позу с явно неизвестным масштабом переноса.
     """
@@ -33,22 +41,43 @@ def build_pose_pair_graph(
     if len(set(ids)) != len(ids):
         raise ValueError("RGB observation IDs must be unique")
     images = {row["id"]: RgbObservation.from_mapping(row) for row in rows}
-    k = np.asarray(camera["K"], dtype=float).reshape(3, 3)
-    sift = cv2.SIFT_create(nfeatures=4096)
-    features = {}
+    original_size = (int(camera["width"]), int(camera["height"]))
+    if pair_matcher is not None and feature_extractor is not None:
+        raise ValueError("Choose pair_matcher or feature_extractor")
+    if (pair_matcher is not None or feature_extractor is not None) and not matcher_name:
+        raise ValueError("Custom matching requires matcher_name metadata")
+    target_size = resize or original_size
+    if min(*original_size, *target_size) <= 0:
+        raise ValueError("Camera dimensions must be positive")
+    k = np.asarray(camera["K"], dtype=float).reshape(3, 3).copy()
+    # При изменении размера координаты точек и строки K масштабируются одинаково.
+    k[0] *= target_size[0] / original_size[0]
+    k[1] *= target_size[1] / original_size[1]
+    loaded = {}
     for ident, observation in images.items():
-        gray = cv2.cvtColor(observation.load(), cv2.COLOR_RGB2GRAY)
-        features[ident] = sift.detectAndCompute(gray, None)
+        image = observation.load()
+        if (image.shape[1], image.shape[0]) != original_size:
+            raise ValueError("Camera dimensions disagree with RGB image: " + ident)
+        loaded[ident] = (cv2.resize(image, target_size) if resize else image)
+    if pair_matcher is None:
+        if feature_extractor is None:
+            sift = cv2.SIFT_create(nfeatures=4096)
+            feature_extractor = lambda image: sift.detectAndCompute(
+                cv2.cvtColor(image, cv2.COLOR_RGB2GRAY), None)
+        features = {ident: feature_extractor(image) for ident, image in loaded.items()}
     edges = []
     for first, second in pairs:
         if first not in images or second not in images or first == second:
             raise ValueError("Pair references unknown or repeated image")
-        points0, points1 = matcher(features[first], features[second])
+        if pair_matcher is None:
+            points0, points1 = matcher(features[first], features[second])
+        else:
+            points0, points1 = pair_matcher(loaded[first], loaded[second])
         if len(points0) < 8:
             edges.append({"source": first, "target": second,
                           "status": "insufficient_matches", "matches": len(points0)})
             continue
-        result = estimator(points0, points1, k, camera["width"], camera["height"])
+        result = estimator(points0, points1, k, *target_size)
         if result.get("status") == "estimated" and result.get("translation_scale") != "unknown":
             raise ValueError("RGB-only relative pose must declare unknown translation scale")
         edges.append({"source": first, "target": second,
@@ -57,7 +86,8 @@ def build_pose_pair_graph(
         "schema_version": 1,
         "nodes": [{"id": row["id"], "rgb": row["rgb"]} for row in rows],
         "edges": edges,
-        "method": "SIFT ratio+mutual → PoseLib calibrated relative pose",
+        "method": f"{matcher_name or ('SIFT ratio+mutual' if pair_matcher is None else 'custom pair matcher')} → {estimator_name}",
+        "image_size": list(target_size),
         "rgb_only": True,
         "translation_scale": "unknown for each edge",
         "physical_traversability": "not inferred",

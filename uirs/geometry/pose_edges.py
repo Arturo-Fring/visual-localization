@@ -30,14 +30,22 @@ class RelativePoseEdge:
     translation_scale: TranslationScale
 
     @classmethod
-    def from_mapping(cls, row: Mapping[str, Any]) -> "RelativePoseEdge":
-        """Прочитать старые first/second и новые source/target без смены осей."""
+    def from_mapping(
+        cls, row: Mapping[str, Any], *, legacy_metric: bool = False,
+    ) -> "RelativePoseEdge":
+        """Прочитать ребро; старый формат без масштаба разрешить лишь явно.
+
+        В исторических метрических файлах поля translation_scale не было.
+        legacy_metric=True предназначен только для заведомо таких файлов.
+        """
         first = row.get("first", row.get("source"))
         second = row.get("second", row.get("target"))
         if (not isinstance(first, str) or not first or not isinstance(second, str)
                 or not second or first == second):
             raise ValueError("Relative edge needs distinct nonempty endpoints")
-        scale = row.get("translation_scale", "metric")
+        scale = row.get("translation_scale")
+        if scale is None and legacy_metric:
+            scale = "metric"
         if scale not in ("metric", "unknown"):
             raise ValueError("translation_scale must be metric or unknown")
         matrix = np.asarray(row.get("T_second_first"), dtype=float)

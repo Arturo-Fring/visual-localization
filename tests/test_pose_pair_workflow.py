@@ -12,6 +12,36 @@ from uirs.workflows.pose_pair_graph import build_pose_pair_graph
 
 
 class PairGraphWorkflowTests(unittest.TestCase):
+    def test_detector_free_matcher_and_resized_calibration(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "frame.png"
+            cv2.imwrite(str(path), np.zeros((40, 60, 3), dtype=np.uint8))
+            rows = [{"id": name, "rgb": str(path), "sha256": hash_file(path)}
+                    for name in ("a", "b")]
+            observed = {}
+
+            def pair_matcher(first, second):
+                observed["shape"] = first.shape
+                return np.zeros((8, 2)), np.zeros((8, 2))
+
+            def estimator(first, second, k, width, height):
+                observed["camera"] = (k.copy(), width, height)
+                return {"status": "estimated", "translation_scale": "unknown",
+                        "T_second_first": np.eye(4).tolist()}
+
+            graph = build_pose_pair_graph(
+                rows, {"K": [100, 0, 30, 0, 80, 20, 0, 0, 1],
+                       "width": 60, "height": 40}, [["a", "b"]],
+                pair_matcher=pair_matcher, matcher_name="LoFTR Indoor",
+                estimator=estimator, estimator_name="test pose",
+                resize=(30, 20),
+            )
+            self.assertEqual(observed["shape"], (20, 30, 3))
+            np.testing.assert_allclose(observed["camera"][0],
+                                       [[50, 0, 15], [0, 40, 10], [0, 0, 1]])
+            self.assertEqual(observed["camera"][1:], (30, 20))
+            self.assertEqual(graph["method"], "LoFTR Indoor → test pose")
+
     def test_build_keeps_unknown_scale_and_separate_observation_ids(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "frame.png"

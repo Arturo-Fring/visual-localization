@@ -8,7 +8,7 @@ class OptimizationTests(unittest.TestCase):
         def edge(a, b, x):
             t = np.eye(4)
             t[0, 3] = x
-            return {"first": a, "second": b, "T_second_first": t.tolist()}
+            return {"first": a, "second": b, "T_second_first": t.tolist(), "translation_scale": "metric"}
 
         result = optimize_pose_graph(
             ["a", "b", "c", "isolated"],
@@ -29,7 +29,7 @@ class OptimizationTests(unittest.TestCase):
         t = np.eye(4)
         t[0, 3] = -2
         r = optimize_pose_graph(
-            ["a", "b"], [{"first": "a", "second": "b", "T_second_first": t.tolist()}]
+            ["a", "b"], [{"first": "a", "second": "b", "T_second_first": t.tolist(), "translation_scale": "metric"}]
         )
         self.assertAlmostEqual(r["final_squared_residual"], 0)
         self.assertAlmostEqual(r["nodes"]["b"]["T_component_camera"][0][3], 2)

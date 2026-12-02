@@ -37,7 +37,15 @@ def test_relative_pose_contract_checks_rotation_and_direction() -> None:
     reflected = np.diag([-1., 1., 1., 1.])
     with pytest.raises(ValueError, match=r"SE\(3\)"):
         RelativePoseEdge.from_mapping({"first": "a", "second": "b",
-                                            "T_second_first": reflected.tolist()})
+                                            "T_second_first": reflected.tolist(),
+                                            "translation_scale": "metric"})
     with pytest.raises(ValueError, match="distinct"):
         RelativePoseEdge.from_mapping({"first": "a", "second": "a",
                                             "T_second_first": np.eye(4).tolist()})
+
+
+def test_missing_scale_requires_explicit_legacy_compatibility() -> None:
+    row = {"first": "a", "second": "b", "T_second_first": np.eye(4).tolist()}
+    with pytest.raises(ValueError, match="translation_scale"):
+        RelativePoseEdge.from_mapping(row)
+    assert RelativePoseEdge.from_mapping(row, legacy_metric=True).translation_scale == "metric"

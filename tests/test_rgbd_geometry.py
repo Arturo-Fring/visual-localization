@@ -84,8 +84,8 @@ class PoseMapTests(unittest.TestCase):
         graph = integrate_pose_forest(
             ["a", "b", "c", "isolated"],
             [
-                {"first": "a", "second": "b", "T_second_first": first.tolist()},
-                {"first": "b", "second": "c", "T_second_first": second.tolist()},
+                {"first": "a", "second": "b", "T_second_first": first.tolist(), "translation_scale": "metric"},
+                {"first": "b", "second": "c", "T_second_first": second.tolist(), "translation_scale": "metric"},
             ],
         )
         self.assertEqual(graph["components"], 2)
