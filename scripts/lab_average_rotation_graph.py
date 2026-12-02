@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT))
 import numpy as np
 from scipy.spatial.transform import Rotation
 
+from uirs.geometry.pose_edges import rotation_edges_from_graph
 from uirs.methods.rotation_graph import average_rotations
 from uirs.research.lab import hash_file, write_json
 
@@ -27,12 +28,7 @@ def main() -> None:
     names = [node["id"] for node in graph["nodes"]]
     if len(set(names)) != len(names):
         raise ValueError("Повторяющиеся ID наблюдений")
-    indices = {name: index for index, name in enumerate(names)}
-    edges = [
-        (indices[edge["source"]], indices[edge["target"]],
-         np.asarray(edge["T_second_first"], dtype=float)[:3, :3])
-        for edge in graph["edges"] if edge.get("status") == "estimated"
-    ]
+    edges = rotation_edges_from_graph(names, graph["edges"])
     rotations = average_rotations(len(names), edges)
     errors = [float(np.degrees(Rotation.from_matrix(
         matrix.T @ rotations[target].T @ rotations[source]

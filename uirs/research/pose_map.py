@@ -1,27 +1,29 @@
-"""Minimal pose-map baseline from metric relative poses; no global optimization."""
+"""Базовая карта метрических поз без глобальной оптимизации."""
 
 from __future__ import annotations
 
+from uirs.geometry.pose_edges import RelativePoseEdge
+
 
 def integrate_pose_forest(view_ids: list[str], edges: list[dict]) -> dict:
-    """Choose a deterministic spanning forest; each component starts at identity.
+    """Построить детерминированный остов; корень каждой компоненты равен I.
 
-    An edge stores T_j_i mapping camera i to camera j. Thus a known T_c_i
-    gives T_c_j = T_c_i @ inverse(T_j_i). Loop constraints are retained as
-    inputs but not optimized. Components have independent coordinate gauges.
-    This is a pose graph/map, never evidence of a traversable robot graph.
+    Ребро хранит T_j_i: координаты камеры i → камеры j. Из известной
+    T_c_i получаем T_c_j = T_c_i @ inverse(T_j_i). Петли сохраняются во
+    входных данных, но не оптимизируются. Каждая компонента имеет собственную
+    систему координат. Граф поз не доказывает проходимость для робота.
     """
     import numpy as np
     from collections import deque
 
     adjacency = {i: [] for i in view_ids}
-    for edge in edges:
-        a, b = edge["first"], edge["second"]
+    for row in edges:
+        edge = RelativePoseEdge.from_mapping(row)
+        edge.require_metric()
+        a, b = edge.first, edge.second
         if a not in adjacency or b not in adjacency:
             raise ValueError("Unknown pose-map endpoint")
-        transform = np.asarray(edge["T_second_first"], dtype=float)
-        if transform.shape != (4, 4) or not np.isfinite(transform).all():
-            raise ValueError("Invalid relative transform")
+        transform = edge.T_second_first
         adjacency[a].append((b, transform))
         adjacency[b].append((a, np.linalg.inv(transform)))
     nodes = {}

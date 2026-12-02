@@ -13,6 +13,7 @@ from pathlib import Path, PurePosixPath
 from dataclasses import dataclass, field
 from typing import Any
 
+from uirs.geometry.pose_edges import RelativePoseEdge
 from uirs.topology import TopologicalMap
 from uirs.research.lab import hash_file, write_json
 
@@ -73,7 +74,98 @@ def _geometric_graph(value: dict[str, Any], observation_ids: set[str]) -> dict[s
             raise MapLayerError("Geometric edge references unknown observation")
         if "shared_points" in edge and (type(edge["shared_points"]) is not int or edge["shared_points"] <= 0):
             raise MapLayerError("shared_points must be a positive count")
+        if "T_second_first" in edge:
+            try:
+                RelativePoseEdge.from_mapping(edge)
+            except ValueError as exc:
+                raise MapLayerError(str(exc)) from exc
     return value
+
+
+def _read_manifest(manifest: Path) -> tuple[dict[str, Any], dict[str, str],
+                                             dict[str, str], dict[str, str]]:
+    """Проверить структуру манифеста и вернуть пути трёх групп слоёв."""
+    try:
+        info = json.loads(manifest.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise MapLayerError(f"Cannot read map manifest: {exc}") from exc
+    if not isinstance(info, dict) or info.get("schema_version") not in (1, 2):
+        raise MapLayerError("Expected layered map schema_version 1 or 2")
+    version = info["schema_version"]
+    layers = info.get("layers")
+    if not isinstance(layers, dict) or "places" not in layers:
+        raise MapLayerError("Map requires a places layer")
+    allowed = {"places", "physical", "observations", "visual" if version == 1 else "visual_graphs"}
+    if version == 2:
+        allowed.add("geometric_graphs")
+    if set(layers) - allowed:
+        raise MapLayerError("Unknown layer type")
+    visual_names = layers.get("visual_graphs", {}) if version == 2 else {}
+    geometric_names = layers.get("geometric_graphs", {}) if version == 2 else {}
+    for label, names in (("visual_graphs", visual_names), ("geometric_graphs", geometric_names)):
+        if (not isinstance(names, dict) or any(
+                not isinstance(key, str) or not key or not isinstance(value, str)
+                for key, value in names.items())):
+            raise MapLayerError(f"{label} must map names to layer paths")
+    regular = {key: value for key, value in layers.items()
+               if key not in ("visual_graphs", "geometric_graphs")}
+    if any(not isinstance(value, str) for value in regular.values()):
+        raise MapLayerError("Each layer path must be a string")
+    return info, regular, visual_names, geometric_names
+
+
+def _verify_layer_hashes(
+    manifest: Path, info: dict[str, Any], paths: list[str],
+) -> None:
+    """Проверить v2-слои до их разбора; v1 сохраняет прежнюю проверку physical."""
+    if info["schema_version"] == 2:
+        checksums = info.get("layer_sha256")
+        if not isinstance(checksums, dict) or set(checksums) != set(paths):
+            raise MapLayerError("v2 requires a hash for every layer path")
+        for name in paths:
+            # _read_layer проверяет границы каталога до принятия файла.
+            _read_layer(manifest.parent, name)
+            if hash_file(manifest.parent / name) != checksums[name]:
+                raise MapLayerError("Layer hash mismatch: " + name)
+    elif "physical_map_sha256" in info.get("provenance", {}):
+        physical_path = info["layers"].get("physical")
+        if physical_path:
+            _read_layer(manifest.parent, physical_path)
+        if (physical_path and hash_file(manifest.parent / physical_path)
+                != info["provenance"]["physical_map_sha256"]):
+            raise MapLayerError("Physical layer hash mismatch")
+
+
+def _physical_edges(value: dict[str, Any], place_ids: tuple[str, ...]) -> list[dict[str, Any]]:
+    """Проверить идентификаторы мест и метрические длины переходов."""
+    edges = value.get("physical_edges", [])
+    if not isinstance(edges, list):
+        raise MapLayerError("Physical layer requires physical_edges list")
+    for edge in edges:
+        if not isinstance(edge, dict) or edge.get("source") not in place_ids or edge.get("target") not in place_ids:
+            raise MapLayerError("Physical edge references unknown place")
+        distance = edge.get("length_m")
+        if (isinstance(distance, bool) or not isinstance(distance, (int, float))
+                or not math.isfinite(distance) or distance <= 0):
+            raise MapLayerError("Physical edge requires positive finite length_m")
+    return edges
+
+
+def _observations(value: dict[str, Any], place_ids: tuple[str, ...]) -> tuple[list[dict[str, Any]], set[str]]:
+    """Проверить принадлежность и уникальность ID без чтения RGB-файлов."""
+    frames = value.get("frames", [])
+    if not isinstance(frames, list):
+        raise MapLayerError("Observations layer requires frames list")
+    seen: set[str] = set()
+    for row in frames:
+        if not isinstance(row, dict) or not isinstance(row.get("id"), str) or not row["id"] or row["id"] in seen:
+            raise MapLayerError("Observations require unique nonempty IDs")
+        if row.get("place") not in place_ids:
+            raise MapLayerError("Observation references unknown place")
+        if not isinstance(row.get("rgb"), str) or not row["rgb"]:
+            raise MapLayerError("Observation requires RGB path")
+        seen.add(row["id"])
+    return frames, seen
 
 
 @dataclass(frozen=True)
@@ -112,77 +204,18 @@ class LayeredMap:
     @classmethod
     def load(cls, manifest: Path) -> "LayeredMap":
         """Загрузить слои v1/v2 с хешами без чтения пикселей и GT."""
-        try:
-            info = json.loads(manifest.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            raise MapLayerError(f"Cannot read map manifest: {exc}") from exc
-        if not isinstance(info, dict) or info.get("schema_version") not in (1, 2):
-            raise MapLayerError("Expected layered map schema_version 1 or 2")
-        version = info["schema_version"]
-        layers = info.get("layers")
-        if not isinstance(layers, dict) or "places" not in layers:
-            raise MapLayerError("Map requires a places layer")
-        allowed = {"places", "physical", "observations", "visual" if version == 1 else "visual_graphs"}
-        if version == 2:
-            allowed.add("geometric_graphs")
-        if set(layers) - allowed:
-            raise MapLayerError("Unknown layer type")
-        visual_names = layers.get("visual_graphs", {}) if version == 2 else {}
-        geometric_names = layers.get("geometric_graphs", {}) if version == 2 else {}
-        if version == 2 and (not isinstance(visual_names, dict) or
-                             any(not isinstance(key, str) or not key or not isinstance(value, str)
-                                 for key, value in visual_names.items())):
-            raise MapLayerError("visual_graphs must map names to layer paths")
-        if version == 2 and (not isinstance(geometric_names, dict) or
-                             any(not isinstance(key, str) or not key or not isinstance(value, str)
-                                 for key, value in geometric_names.items())):
-            raise MapLayerError("geometric_graphs must map names to layer paths")
-        regular = {key: value for key, value in layers.items()
-                   if key not in ("visual_graphs", "geometric_graphs")}
-        if any(not isinstance(value, str) for value in regular.values()):
-            raise MapLayerError("Each layer path must be a string")
+        info, regular, visual_names, geometric_names = _read_manifest(manifest)
         paths = list(regular.values()) + list(visual_names.values()) + list(geometric_names.values())
-        if version == 2:
-            checksums = info.get("layer_sha256")
-            if not isinstance(checksums, dict) or set(checksums) != set(paths):
-                raise MapLayerError("v2 requires a hash for every layer path")
-            for name in paths:
-                # _read_layer проверяет границы каталога до принятия файла.
-                _read_layer(manifest.parent, name)
-                if hash_file(manifest.parent / name) != checksums[name]:
-                    raise MapLayerError("Layer hash mismatch: " + name)
+        _verify_layer_hashes(manifest, info, paths)
         data = {key: _read_layer(manifest.parent, value) for key, value in regular.items()}
-        if version == 1 and "physical_map_sha256" in info.get("provenance", {}):
-            physical_path = layers.get("physical")
-            if physical_path and hash_file(manifest.parent / physical_path) != info["provenance"]["physical_map_sha256"]:
-                raise MapLayerError("Physical layer hash mismatch")
         places = data["places"].get("areas")
         if not isinstance(places, list):
             raise MapLayerError("Places layer requires areas list")
         # Повторно используем проверку устойчивых ID и рёбер.
         TopologicalMap(places, [])
         ids = tuple(place["id"] for place in places)
-        edges = data.get("physical", {}).get("physical_edges", [])
-        if not isinstance(edges, list):
-            raise MapLayerError("Physical layer requires physical_edges list")
-        for edge in edges:
-            if not isinstance(edge, dict) or edge.get("source") not in ids or edge.get("target") not in ids:
-                raise MapLayerError("Physical edge references unknown place")
-            distance = edge.get("length_m")
-            if isinstance(distance, bool) or not isinstance(distance, (int, float)) or not math.isfinite(distance) or distance <= 0:
-                raise MapLayerError("Physical edge requires positive finite length_m")
-        observations = data.get("observations", {}).get("frames", [])
-        if not isinstance(observations, list):
-            raise MapLayerError("Observations layer requires frames list")
-        seen: set[str] = set()
-        for row in observations:
-            if not isinstance(row, dict) or not isinstance(row.get("id"), str) or not row["id"] or row["id"] in seen:
-                raise MapLayerError("Observations require unique nonempty IDs")
-            if row.get("place") not in ids:
-                raise MapLayerError("Observation references unknown place")
-            if not isinstance(row.get("rgb"), str) or not row["rgb"]:
-                raise MapLayerError("Observation requires RGB path")
-            seen.add(row["id"])
+        edges = _physical_edges(data.get("physical", {}), ids)
+        observations, seen = _observations(data.get("observations", {}), ids)
         graphs = {}
         if "visual" in data:
             graphs["default"] = _visual_matrix(data["visual"], ids)
@@ -190,7 +223,7 @@ class LayeredMap:
             graphs[name] = _visual_matrix(_read_layer(manifest.parent, path), ids)
         geometry = {name: _geometric_graph(_read_layer(manifest.parent, path), seen)
                     for name, path in geometric_names.items()}
-        default_name = info.get("default_visual_graph", "default" if version == 1 else None)
+        default_name = info.get("default_visual_graph", "default" if info["schema_version"] == 1 else None)
         if default_name is not None and default_name not in graphs:
             raise MapLayerError("Default visual graph is not listed")
         visual = graphs.get(default_name)

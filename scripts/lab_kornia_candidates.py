@@ -17,6 +17,7 @@ import kornia
 import numpy as np
 import torch
 
+from uirs.models.kornia_features import extract_disk, match_loftr
 from uirs.research.lab import hash_file, write_json
 
 
@@ -41,32 +42,22 @@ def main() -> None:
     first, second = load_rgb(rows[args.first]), load_rgb(rows[args.second])
     torch.set_num_threads(2)
     args.output.mkdir(parents=True, exist_ok=False)
-    gray = [torch.from_numpy(cv2.cvtColor(im, cv2.COLOR_RGB2GRAY)).float()[None, None] / 255
-            for im in (first, second)]
     start = time.monotonic()
-    loftr = kornia.feature.LoFTR(pretrained="indoor").eval()
-    with torch.inference_mode():
-        match = loftr({"image0": gray[0], "image1": gray[1]})
+    match = match_loftr(first, second)
     loftr_seconds = time.monotonic() - start
-    points0 = match["keypoints0"].cpu().numpy()
-    points1 = match["keypoints1"].cpu().numpy()
     np.savez_compressed(args.output / "loftr-matches.npz",
-                        points0=points0, points1=points1,
-                        confidence=match["confidence"].cpu().numpy())
-    del loftr
+                        points0=match.points0, points1=match.points1,
+                        confidence=match.confidence)
     start = time.monotonic()
-    disk = kornia.feature.DISK.from_pretrained("depth").eval()
-    color = torch.from_numpy(first).permute(2, 0, 1).float()[None] / 255
-    with torch.inference_mode():
-        features = disk(color, n=512)[0]
+    features = extract_disk(first, max_features=512)
     disk_seconds = time.monotonic() - start
     write_json(args.output / "result.json", {
         "first": args.first, "second": args.second, "image_size": [320, 240],
         "rgb_only": True, "kornia": kornia.__version__, "torch": torch.__version__,
-        "loftr_indoor": {"matches": len(points0), "seconds": loftr_seconds,
-                         "mean_confidence": float(match["confidence"].mean())},
+        "loftr_indoor": {"matches": len(match.points0), "seconds": loftr_seconds,
+                         "mean_confidence": float(match.confidence.mean())},
         "disk_depth": {"features": len(features.keypoints), "dimension": 128,
-                       "finite": bool(torch.isfinite(features.descriptors).all()),
+                       "finite": bool(np.isfinite(features.descriptors).all()),
                        "seconds": disk_seconds},
         "input_manifest_sha256": hash_file(args.rgb),
         "scope": "real-image functional check; no pose accuracy or VPR claim",

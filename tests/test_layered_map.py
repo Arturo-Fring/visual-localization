@@ -37,6 +37,30 @@ class LayeredMapTests(unittest.TestCase):
             with self.assertRaisesRegex(MapLayerError, "unknown observation"):
                 LayeredMap.load(root / "map.json")
 
+    def test_v2_geometric_pose_rejects_nonrigid_matrix(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            contents = {
+                "places.json": {"areas": [{"id": "room"}]},
+                "observations.json": {"frames": [
+                    {"id": "a", "rgb": "a.png", "place": "room"},
+                    {"id": "b", "rgb": "b.png", "place": "room"}]},
+                "geometry.json": {"nodes": [{"id": "a"}, {"id": "b"}],
+                    "edges": [{"source": "a", "target": "b", "status": "estimated",
+                               "translation_scale": "unknown",
+                               "T_second_first": [[-1, 0, 0, 0], [0, 1, 0, 0],
+                                                  [0, 0, 1, 0], [0, 0, 0, 1]]}]},
+            }
+            for name, value in contents.items():
+                (root / name).write_text(json.dumps(value))
+            manifest = {"schema_version": 2,
+                        "layers": {"places": "places.json", "observations": "observations.json",
+                                   "geometric_graphs": {"pose": "geometry.json"}},
+                        "layer_sha256": {name: hash_file(root / name) for name in contents}}
+            (root / "map.json").write_text(json.dumps(manifest))
+            with self.assertRaisesRegex(MapLayerError, "SE\\(3\\)"):
+                LayeredMap.load(root / "map.json")
+
     def test_v2_independent_visual_graphs_and_layer_hashes(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
