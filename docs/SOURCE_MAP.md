@@ -121,3 +121,22 @@ RGB/depth-сообщения и отдельно фактическую позу
 RGB-методов не содержат GT. Перенос между link и optical системами вынесен
 в `geometry.camera_frames.world_from_optical`. Новая логика проверена на
 фальшивых ROS-сообщениях; Gazebo после зависания компьютера не перезапускался.
+
+Новые рёбра обязаны явно содержать `translation_scale`. Исторические
+метрические файлы без поля можно прочитать через
+`RelativePoseEdge.from_mapping(row, legacy_metric=True)` только после
+проверки происхождения файла. `build_pose_pair_graph` принимает либо
+`feature_extractor` + `matcher` для SIFT/DISK/XFeat, либо `pair_matcher`
+для прямого LoFTR; при изменении размера кадра масштабирует строки K и
+передаёт оценщику согласованные пиксельные координаты. Имя нестандартного
+matcher задаётся через `matcher_name` и сохраняется в метаданных.
+
+Отбор по реальным SfM-точкам: `examples/library/select_landmark_keyviews.py`.
+`greedy_landmark_cover(tracks, budget, saturation=1)` максимизирует число
+уникальных наблюдаемых ориентиров; `saturation=2` поощряет два разных
+ракурса каждого ориентира. ID точек действуют только внутри одной
+реконструкции. Измерения и ограничения: `docs/LANDMARK_MATCHING_2026-12-02.md`.
+CPU-пример графа LoFTR/OpenCV:
+`examples/library/build_loftr_pose_graph.py`. Относительная глубина
+Depth Anything V2 Small: `uirs/models/depth_anything.py` и
+`scripts/lab_depth_anything_cpu.py`; она не имеет метрического масштаба.

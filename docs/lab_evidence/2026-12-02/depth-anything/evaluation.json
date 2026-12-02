@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "id": "grid_h0_r0_c0",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.976567426454697,
+      "spearman_relative_vs_inverse_depth": 0.976567426454697
+    },
+    {
+      "id": "grid_h0_r1_c1",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9833475768699029,
+      "spearman_relative_vs_inverse_depth": 0.9833475768699029
+    },
+    {
+      "id": "grid_h0_r2_c2",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9845527630301104,
+      "spearman_relative_vs_inverse_depth": 0.9845527630301104
+    },
+    {
+      "id": "grid_h0_r3_c3",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9676853655554145,
+      "spearman_relative_vs_inverse_depth": 0.9676853655554145
+    },
+    {
+      "id": "grid_h1_r0_c0",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9284475428979017,
+      "spearman_relative_vs_inverse_depth": 0.9284475428979017
+    },
+    {
+      "id": "grid_h1_r1_c1",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9660456660018264,
+      "spearman_relative_vs_inverse_depth": 0.9660456660018264
+    },
+    {
+      "id": "grid_h1_r2_c2",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9799841504953658,
+      "spearman_relative_vs_inverse_depth": 0.9799841504953658
+    },
+    {
+      "id": "grid_h1_r3_c3",
+      "sampled_valid_pixels": 5000,
+      "spearman_relative_vs_metric_depth": -0.9565049044361961,
+      "spearman_relative_vs_inverse_depth": 0.9565049044361961
+    }
+  ],
+  "median_inverse_depth_spearman": 0.9721263960050557,
+  "peak_rss_kb": 628540,
+  "torch": "2.14.1+cpu",
+  "opencv": "5.1.0",
+  "protocol": "GT loaded only after predictions-no-GT.json; fixed 5000 sampled valid pixels per frame, seed 42.",
+  "limitation": "Relative model output has no metric scale; rank correlation alone does not establish accuracy near depth discontinuities or usefulness for PnP."
+}
