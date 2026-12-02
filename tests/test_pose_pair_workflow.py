@@ -42,6 +42,12 @@ class PairGraphWorkflowTests(unittest.TestCase):
             self.assertEqual(observed["camera"][1:], (30, 20))
             self.assertEqual(graph["method"], "LoFTR Indoor → test pose")
 
+    def test_custom_model_requires_explicit_metadata(self):
+        with self.assertRaisesRegex(ValueError, "matcher_name"):
+            build_pose_pair_graph([], {"K": np.eye(3).ravel(), "width": 20,
+                                       "height": 20}, [],
+                                  pair_matcher=lambda _a, _b: ([], []))
+
     def test_build_keeps_unknown_scale_and_separate_observation_ids(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "frame.png"
@@ -56,6 +62,7 @@ class PairGraphWorkflowTests(unittest.TestCase):
             graph = build_pose_pair_graph(
                 rows, camera, [["a", "b"]],
                 matcher=lambda _a, _b: (points, points),
+                matcher_name="test matcher", estimator_name="test estimator",
                 estimator=lambda *_args: {"status": "estimated", "inliers": 8,
                                           "T_second_first": transform.tolist(),
                                           "translation_scale": "unknown"},
@@ -64,6 +71,7 @@ class PairGraphWorkflowTests(unittest.TestCase):
             self.assertEqual(graph["edges"][0]["translation_scale"], "unknown")
             self.assertEqual(graph["edges"][0]["source"], "a")
             self.assertTrue(graph["rgb_only"])
+            self.assertEqual(graph["method"], "test matcher → test estimator")
 
 
 if __name__ == "__main__":

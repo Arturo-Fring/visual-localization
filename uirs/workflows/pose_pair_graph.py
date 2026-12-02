@@ -25,7 +25,7 @@ def build_pose_pair_graph(
     pair_matcher: Callable[[np.ndarray, np.ndarray], tuple[np.ndarray, np.ndarray]] | None = None,
     feature_extractor: Callable[[np.ndarray], Any] | None = None,
     matcher_name: str | None = None,
-    estimator_name: str = "PoseLib calibrated relative pose",
+    estimator_name: str | None = None,
     resize: tuple[int, int] | None = None,
 ) -> dict[str, Any]:
     """Вернуть граф по RGB-кадрам с SHA256, K и парам ID наблюдений.
@@ -44,8 +44,11 @@ def build_pose_pair_graph(
     original_size = (int(camera["width"]), int(camera["height"]))
     if pair_matcher is not None and feature_extractor is not None:
         raise ValueError("Choose pair_matcher or feature_extractor")
-    if (pair_matcher is not None or feature_extractor is not None) and not matcher_name:
+    if (pair_matcher is not None or feature_extractor is not None
+            or matcher is not sift_ratio_mutual) and not matcher_name:
         raise ValueError("Custom matching requires matcher_name metadata")
+    if estimator is not estimate_relative_pose and not estimator_name:
+        raise ValueError("Custom estimator requires estimator_name metadata")
     target_size = resize or original_size
     if min(*original_size, *target_size) <= 0:
         raise ValueError("Camera dimensions must be positive")
@@ -86,7 +89,7 @@ def build_pose_pair_graph(
         "schema_version": 1,
         "nodes": [{"id": row["id"], "rgb": row["rgb"]} for row in rows],
         "edges": edges,
-        "method": f"{matcher_name or ('SIFT ratio+mutual' if pair_matcher is None else 'custom pair matcher')} → {estimator_name}",
+        "method": f"{matcher_name or 'SIFT ratio+mutual'} → {estimator_name or 'PoseLib calibrated relative pose'}",
         "image_size": list(target_size),
         "rgb_only": True,
         "translation_scale": "unknown for each edge",
