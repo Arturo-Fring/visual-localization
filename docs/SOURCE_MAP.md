@@ -9,7 +9,7 @@
 |---|---|---|
 | Модели и признаки | `uirs/models/kornia_features.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/match_pose.py` для SIFT |
 | Математические методы локализации | `uirs/methods/sequence_inference.py`, `uirs/methods/topological_fusion.py` | `uirs/workflows/sequence_localization.py` |
-| Геометрия и позы | `uirs/geometry/pose_edges.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/match_pose.py` |
+| Геометрия и позы | `uirs/geometry/pose_edges.py`, `uirs/geometry/camera_frames.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/match_pose.py` |
 | Оптимизация | `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `scripts/lab_average_rotation_graph.py`, `scripts/lab_optimize_poses.py` |
 | Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/place_materials.py` | `examples/library/inspect_map.py` |
 | Графы наблюдений и Keyviews | `uirs/research/geometric_graph.py`, `uirs/research/keyviews.py` | `examples/library/select_keyviews.py` |
@@ -17,7 +17,7 @@
 | Симуляция | `uirs/research/free_camera.py`, `uirs/research/route_control.py`, `scripts/lab_house_camera.py`, `scripts/lab_house_route.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
 | Оценка | `uirs/research/evaluation.py`, `uirs/research/sim3_alignment.py`, `scripts/lab_evaluate_rotation_graph.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
 | Визуализация | `uirs/visualization/place_graphs.py`, `scripts/lab_visualize_geometric_graph.py`, `scripts/lab_sequence_figures.py` | Сохранённые рисунки в `docs/lab_evidence/` |
-| Workflow и CLI | `uirs/workflows/pose_pair_graph.py`, `uirs/workflows/reconstruction.py`, `uirs/workflows/image_descriptors.py`, `uirs/workflows/sequence_localization.py`; `scripts/lab_*.py` | Импортировать функцию Workflow либо запускать соответствующий CLI |
+| Workflow и CLI | `uirs/workflows/pose_pair_graph.py`, `uirs/workflows/reconstruction.py`, `uirs/workflows/camera_capture.py`, `uirs/workflows/image_descriptors.py`, `uirs/workflows/sequence_localization.py`; `scripts/lab_*.py` | Импортировать функцию Workflow либо запускать соответствующий CLI |
 
 `RgbObservation` хранит только ID, путь и SHA256 RGB. Глубина и GT остаются
 отдельно. `RelativePoseEdge.T_second_first` переводит координаты первой
@@ -117,4 +117,7 @@ SO(3)-измерения через `rotation_edges_from_graph`, затем вы
 `close()` освобождает подписки и удаляет именно её. `capture` возвращает
 RGB/depth-сообщения и отдельно фактическую позу для оценки. Сценарий
 `scripts/lab_house_camera.py` сохраняет сенсорные файлы в `views/`, а истинные
-позы в `evaluation/`; входы RGB-методов не содержат GT.
+позы в `evaluation/` через импортируемый `camera_capture.save_view`; входы
+RGB-методов не содержат GT. Перенос между link и optical системами вынесен
+в `geometry.camera_frames.world_from_optical`. Новая логика проверена на
+фальшивых ROS-сообщениях; Gazebo после зависания компьютера не перезапускался.

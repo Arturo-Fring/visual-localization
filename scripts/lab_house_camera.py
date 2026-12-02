@@ -21,6 +21,8 @@ from uirs.research.free_camera import (
     CameraSettings, FreeCamera, SynchronizedImages,
     camera_sdf as render_camera_sdf, quaternion_from_rpy,
 )
+from uirs.geometry.camera_frames import world_from_optical
+from uirs.workflows.camera_capture import save_view
 from lab_simulation import (
     assert_simulation,
     cleanup_owned_processes,
@@ -30,23 +32,6 @@ from lab_simulation import (
 HOUSE = Path.home() / "youbot_sim_ws/src/aws-robomaker-small-house-world"
 HOUSE_COMMIT = "dd44be6205b2e6577bf641300dacc1699cb2ca81"
 MODEL = "uirs_survey_camera"
-
-
-def world_from_optical(pose: list[float]) -> list[list[float]]:
-    """T_world_optical переводит оптические точки в мир: p_w=R_wl R_lo p_o+t.
-
-    Ось +X link направлена вперёд, +Y влево, +Z вверх. Оптическая +Z
-    направлена вперёд, +X вправо, +Y вниз. Столбцы R_lo: (0,-1,0),
-    (0,0,-1), (1,0,0). Перенос задан в метрах."""
-    x, y, z, qw = quaternion_from_rpy(*pose[3:])
-    rotation = [
-        [1 - 2 * (y * y + z * z), 2 * (x * y - z * qw), 2 * (x * z + y * qw)],
-        [2 * (x * y + z * qw), 1 - 2 * (x * x + z * z), 2 * (y * z - x * qw)],
-        [2 * (x * z - y * qw), 2 * (y * z + x * qw), 1 - 2 * (x * x + y * y)],
-    ]
-    return [[-row[1], -row[2], row[0], pose[i]] for i, row in enumerate(rotation)] + [
-        [0, 0, 0, 1]
-    ]
 
 
 def validate_views(config: dict) -> None:
@@ -91,56 +76,6 @@ def remaining_config(capture: Path) -> dict:
     config["views"] = [v for v in config["views"] if v["id"] not in completed]
     config["continuation_of"] = str(capture.resolve())
     return config
-
-
-def save_view(output: Path, view: dict, rgb, depth, pose: list[float],
-              bridge, settings: CameraSettings | None = None) -> dict:
-    import cv2
-    import numpy as np
-
-    destination = output / "views" / view["id"]
-    destination.mkdir(parents=True, exist_ok=False)
-    color = bridge.imgmsg_to_cv2(rgb, desired_encoding="bgr8")
-    if depth.encoding != "32FC1":
-        raise ValueError(
-            "Expected float32 optical-axis depth in metres, got " + depth.encoding
-        )
-    distances = np.asarray(
-        bridge.imgmsg_to_cv2(depth, desired_encoding="passthrough"), dtype=np.float32
-    )
-    if distances.shape != color.shape[:2]:
-        raise ValueError("RGB/depth dimensions differ")
-    if not cv2.imwrite(str(destination / "rgb.png"), color):
-        raise RuntimeError("RGB write failed")
-    np.save(destination / "depth_m.npy", distances, allow_pickle=False)
-    # Старый NumPy в ROS предупреждает при сравнении с NaN; такие лучи остаются недействительными.
-    finite_distances = np.where(np.isfinite(distances), distances, 0)
-    optics = settings or CameraSettings()
-    valid = (finite_distances > optics.near_m) & (finite_distances < optics.far_m)
-    observed = {
-        "id": view["id"],
-        "stamp_ns": rgb.header.stamp.to_nsec(),
-        "rgb": str((destination / "rgb.png").relative_to(output)),
-        "depth": str((destination / "depth_m.npy").relative_to(output)),
-        "depth_encoding": "float32 metres, optical Z; invalid NaN/Inf retained",
-        "width": rgb.width,
-        "height": rgb.height,
-        "valid_depth_fraction": float(valid.mean()),
-        "rgb_std": float(color.std()),
-        "near_depth_fraction": float((valid & (finite_distances < 0.3)).mean()),
-        "sha256": {p.name: hash_file(p) for p in destination.iterdir()},
-    }
-    truth = {
-        "id": view["id"],
-        "stamp_ns": observed["stamp_ns"],
-        "requested_xyz_rpy": view["pose"],
-        "actual_xyz_rpy": pose,
-        "T_world_optical": world_from_optical(pose),
-        "use": "evaluation or explicitly declared map-authoring only; not localizer input",
-    }
-    write_json(output / "evaluation" / (view["id"] + ".json"), truth)
-    write_json(destination / "observation.json", observed)
-    return observed
 
 
 def execute(config: dict, output: Path) -> None:
