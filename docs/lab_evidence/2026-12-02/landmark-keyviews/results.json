@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "reference_ids": [
+    "grid_h0_r0_c0",
+    "grid_h0_r0_c1",
+    "grid_h0_r0_c2",
+    "grid_h0_r1_c0",
+    "grid_h0_r1_c1",
+    "grid_h0_r1_c2",
+    "grid_h0_r2_c0",
+    "grid_h0_r2_c1",
+    "grid_h0_r2_c2",
+    "grid_h0_r3_c0",
+    "grid_h0_r3_c1",
+    "grid_h0_r3_c2",
+    "grid_h1_r0_c0",
+    "grid_h1_r0_c1",
+    "grid_h1_r0_c2",
+    "grid_h1_r1_c0",
+    "grid_h1_r1_c1",
+    "grid_h1_r1_c2",
+    "grid_h1_r2_c0",
+    "grid_h1_r2_c1",
+    "grid_h1_r2_c2",
+    "grid_h1_r3_c0",
+    "grid_h1_r3_c1",
+    "grid_h1_r3_c2"
+  ],
+  "query_ids": [
+    "grid_h0_r0_c3",
+    "grid_h0_r1_c3",
+    "grid_h0_r2_c3",
+    "grid_h0_r3_c3",
+    "grid_h1_r0_c3",
+    "grid_h1_r1_c3",
+    "grid_h1_r2_c3",
+    "grid_h1_r3_c3"
+  ],
+  "limitation": "SfM was reconstructed using all 32 frames; query landmark IDs are oracle evaluation data, not independent localization results.",
+  "results": [
+    {
+      "budget": 4,
+      "method": "unique_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h0_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r2_c1"
+      ],
+      "reference_landmark_coverage": 0.6039755351681957,
+      "reference_landmark_coverage_two_views": 0.21712538226299694,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 67,
+          "best_shared_landmarks": 55,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 114,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 98,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 80,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 81,
+          "best_shared_landmarks": 60,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 82,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 56,
+          "best_shared_landmarks": 45,
+          "best_reference": "grid_h0_r2_c1"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 71,
+          "best_shared_landmarks": 47,
+          "best_reference": "grid_h0_r0_c2"
+        }
+      },
+      "mean_query_coverage": 0.7364728103489218,
+      "mean_best_shared": 64.0
+    },
+    {
+      "budget": 4,
+      "method": "two_view_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c2"
+      ],
+      "reference_landmark_coverage": 0.5795107033639144,
+      "reference_landmark_coverage_two_views": 0.25382262996941896,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 63,
+          "best_shared_landmarks": 55,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 114,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 100,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 79,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 88,
+          "best_shared_landmarks": 65,
+          "best_reference": "grid_h0_r1_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 81,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 49,
+          "best_shared_landmarks": 41,
+          "best_reference": "grid_h0_r1_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 69,
+          "best_shared_landmarks": 50,
+          "best_reference": "grid_h0_r1_c2"
+        }
+      },
+      "mean_query_coverage": 0.7252254495157994,
+      "mean_best_shared": 64.5
+    },
+    {
+      "budget": 4,
+      "method": "uniform_order",
+      "selected": [
+        "grid_h0_r0_c0",
+        "grid_h0_r2_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r2_c0"
+      ],
+      "reference_landmark_coverage": 0.4984709480122324,
+      "reference_landmark_coverage_two_views": 0.18501529051987767,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 44,
+          "best_shared_landmarks": 33,
+          "best_reference": "grid_h1_r2_c0"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 74,
+          "best_shared_landmarks": 57,
+          "best_reference": "grid_h1_r0_c0"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 65,
+          "best_shared_landmarks": 50,
+          "best_reference": "grid_h1_r0_c0"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 55,
+          "best_shared_landmarks": 43,
+          "best_reference": "grid_h1_r2_c0"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 76,
+          "best_shared_landmarks": 56,
+          "best_reference": "grid_h0_r2_c0"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 72,
+          "best_shared_landmarks": 52,
+          "best_reference": "grid_h0_r0_c0"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 42,
+          "best_shared_landmarks": 32,
+          "best_reference": "grid_h0_r2_c0"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 61,
+          "best_shared_landmarks": 43,
+          "best_reference": "grid_h0_r2_c0"
+        }
+      },
+      "mean_query_coverage": 0.5588577333492608,
+      "mean_best_shared": 45.75
+    },
+    {
+      "budget": 8,
+      "method": "unique_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h0_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r2_c1",
+        "grid_h1_r2_c0",
+        "grid_h1_r2_c2",
+        "grid_h0_r0_c0",
+        "grid_h1_r3_c2"
+      ],
+      "reference_landmark_coverage": 0.7996941896024465,
+      "reference_landmark_coverage_two_views": 0.3853211009174312,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 88,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 125,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 106,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 92,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 89,
+          "best_shared_landmarks": 60,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 89,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 60,
+          "best_shared_landmarks": 45,
+          "best_reference": "grid_h0_r2_c1"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 74,
+          "best_shared_landmarks": 47,
+          "best_reference": "grid_h0_r0_c2"
+        }
+      },
+      "mean_query_coverage": 0.8216914565616515,
+      "mean_best_shared": 64.75
+    },
+    {
+      "budget": 8,
+      "method": "two_view_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c2",
+        "grid_h1_r2_c2",
+        "grid_h1_r0_c0",
+        "grid_h0_r2_c1",
+        "grid_h0_r0_c0"
+      ],
+      "reference_landmark_coverage": 0.7752293577981652,
+      "reference_landmark_coverage_two_views": 0.43577981651376146,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 84,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 123,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 109,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 83,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 96,
+          "best_shared_landmarks": 65,
+          "best_reference": "grid_h0_r1_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 89,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 64,
+          "best_shared_landmarks": 45,
+          "best_reference": "grid_h0_r2_c1"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 77,
+          "best_shared_landmarks": 50,
+          "best_reference": "grid_h0_r1_c2"
+        }
+      },
+      "mean_query_coverage": 0.8253027783021856,
+      "mean_best_shared": 65.75
+    },
+    {
+      "budget": 8,
+      "method": "uniform_order",
+      "selected": [
+        "grid_h0_r0_c0",
+        "grid_h0_r1_c0",
+        "grid_h0_r2_c0",
+        "grid_h0_r3_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r1_c0",
+        "grid_h1_r2_c0",
+        "grid_h1_r3_c0"
+      ],
+      "reference_landmark_coverage": 0.6681957186544343,
+      "reference_landmark_coverage_two_views": 0.3302752293577982,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 64,
+          "best_shared_landmarks": 40,
+          "best_reference": "grid_h1_r1_c0"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 87,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r1_c0"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 80,
+          "best_shared_landmarks": 54,
+          "best_reference": "grid_h1_r1_c0"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 76,
+          "best_shared_landmarks": 48,
+          "best_reference": "grid_h1_r1_c0"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 85,
+          "best_shared_landmarks": 56,
+          "best_reference": "grid_h0_r2_c0"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 77,
+          "best_shared_landmarks": 52,
+          "best_reference": "grid_h0_r0_c0"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 55,
+          "best_shared_landmarks": 32,
+          "best_reference": "grid_h0_r2_c0"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 72,
+          "best_shared_landmarks": 43,
+          "best_reference": "grid_h0_r2_c0"
+        }
+      },
+      "mean_query_coverage": 0.6841993497663624,
+      "mean_best_shared": 48.25
+    },
+    {
+      "budget": 12,
+      "method": "unique_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h0_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r2_c1",
+        "grid_h1_r2_c0",
+        "grid_h1_r2_c2",
+        "grid_h0_r0_c0",
+        "grid_h1_r3_c2",
+        "grid_h0_r1_c0",
+        "grid_h0_r3_c2",
+        "grid_h1_r0_c1",
+        "grid_h0_r2_c2"
+      ],
+      "reference_landmark_coverage": 0.9128440366972477,
+      "reference_landmark_coverage_two_views": 0.5122324159021406,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 88,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 127,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 111,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 92,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 98,
+          "best_shared_landmarks": 60,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 72,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 86,
+          "best_shared_landmarks": 47,
+          "best_reference": "grid_h0_r0_c2"
+        }
+      },
+      "mean_query_coverage": 0.8743987599620058,
+      "mean_best_shared": 65.25
+    },
+    {
+      "budget": 12,
+      "method": "two_view_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c2",
+        "grid_h1_r2_c2",
+        "grid_h1_r0_c0",
+        "grid_h0_r2_c1",
+        "grid_h0_r0_c0",
+        "grid_h1_r2_c0",
+        "grid_h1_r1_c0",
+        "grid_h0_r0_c1",
+        "grid_h1_r3_c2"
+      ],
+      "reference_landmark_coverage": 0.8883792048929664,
+      "reference_landmark_coverage_two_views": 0.5840978593272171,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 90,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 125,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 114,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 93,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 98,
+          "best_shared_landmarks": 65,
+          "best_reference": "grid_h0_r1_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 65,
+          "best_shared_landmarks": 45,
+          "best_reference": "grid_h0_r2_c1"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 79,
+          "best_shared_landmarks": 50,
+          "best_reference": "grid_h0_r1_c2"
+        }
+      },
+      "mean_query_coverage": 0.8594552645187055,
+      "mean_best_shared": 65.75
+    },
+    {
+      "budget": 12,
+      "method": "uniform_order",
+      "selected": [
+        "grid_h0_r0_c0",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c1",
+        "grid_h0_r2_c0",
+        "grid_h0_r2_c2",
+        "grid_h0_r3_c1",
+        "grid_h1_r0_c0",
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c1",
+        "grid_h1_r2_c0",
+        "grid_h1_r2_c2",
+        "grid_h1_r3_c1"
+      ],
+      "reference_landmark_coverage": 0.8623853211009175,
+      "reference_landmark_coverage_two_views": 0.5137614678899083,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 80,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 121,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 105,
+          "best_shared_landmarks": 77,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 64,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 99,
+          "best_shared_landmarks": 73,
+          "best_reference": "grid_h0_r1_c1"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 92,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 66,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 84,
+          "best_shared_landmarks": 53,
+          "best_reference": "grid_h0_r3_c1"
+        }
+      },
+      "mean_query_coverage": 0.8420516310073838,
+      "mean_best_shared": 66.0
+    },
+    {
+      "budget": 16,
+      "method": "unique_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h0_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r2_c1",
+        "grid_h1_r2_c0",
+        "grid_h1_r2_c2",
+        "grid_h0_r0_c0",
+        "grid_h1_r3_c2",
+        "grid_h0_r1_c0",
+        "grid_h0_r3_c2",
+        "grid_h1_r0_c1",
+        "grid_h0_r2_c2",
+        "grid_h1_r1_c0",
+        "grid_h0_r1_c2",
+        "grid_h1_r3_c1",
+        "grid_h0_r2_c0"
+      ],
+      "reference_landmark_coverage": 0.9709480122324159,
+      "reference_landmark_coverage_two_views": 0.6467889908256881,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 90,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 127,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 113,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 98,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 105,
+          "best_shared_landmarks": 65,
+          "best_reference": "grid_h0_r1_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 74,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 90,
+          "best_shared_landmarks": 50,
+          "best_reference": "grid_h0_r1_c2"
+        }
+      },
+      "mean_query_coverage": 0.9013505952035155,
+      "mean_best_shared": 66.25
+    },
+    {
+      "budget": 16,
+      "method": "two_view_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c2",
+        "grid_h1_r2_c2",
+        "grid_h1_r0_c0",
+        "grid_h0_r2_c1",
+        "grid_h0_r0_c0",
+        "grid_h1_r2_c0",
+        "grid_h1_r1_c0",
+        "grid_h0_r0_c1",
+        "grid_h1_r3_c2",
+        "grid_h0_r2_c2",
+        "grid_h1_r3_c1",
+        "grid_h0_r3_c1",
+        "grid_h1_r0_c1"
+      ],
+      "reference_landmark_coverage": 0.9541284403669725,
+      "reference_landmark_coverage_two_views": 0.7003058103975535,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 90,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 127,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 115,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 98,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 103,
+          "best_shared_landmarks": 65,
+          "best_reference": "grid_h0_r1_c2"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 92,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 73,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 88,
+          "best_shared_landmarks": 53,
+          "best_reference": "grid_h0_r3_c1"
+        }
+      },
+      "mean_query_coverage": 0.89821461509918,
+      "mean_best_shared": 66.625
+    },
+    {
+      "budget": 16,
+      "method": "uniform_order",
+      "selected": [
+        "grid_h0_r0_c0",
+        "grid_h0_r0_c1",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c0",
+        "grid_h0_r1_c1",
+        "grid_h0_r1_c2",
+        "grid_h0_r2_c0",
+        "grid_h0_r2_c1",
+        "grid_h0_r2_c2",
+        "grid_h0_r3_c0",
+        "grid_h0_r3_c1",
+        "grid_h0_r3_c2",
+        "grid_h1_r0_c0",
+        "grid_h1_r0_c1",
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c0"
+      ],
+      "reference_landmark_coverage": 0.845565749235474,
+      "reference_landmark_coverage_two_views": 0.6146788990825688,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 67,
+          "best_shared_landmarks": 47,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 111,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 104,
+          "best_shared_landmarks": 77,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 79,
+          "best_shared_landmarks": 59,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 105,
+          "best_shared_landmarks": 73,
+          "best_reference": "grid_h0_r1_c1"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 93,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 75,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 88,
+          "best_shared_landmarks": 53,
+          "best_reference": "grid_h0_r3_c1"
+        }
+      },
+      "mean_query_coverage": 0.8284970380070651,
+      "mean_best_shared": 63.625
+    },
+    {
+      "budget": 24,
+      "method": "unique_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h0_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r2_c1",
+        "grid_h1_r2_c0",
+        "grid_h1_r2_c2",
+        "grid_h0_r0_c0",
+        "grid_h1_r3_c2",
+        "grid_h0_r1_c0",
+        "grid_h0_r3_c2",
+        "grid_h1_r0_c1",
+        "grid_h0_r2_c2",
+        "grid_h1_r1_c0",
+        "grid_h0_r1_c2",
+        "grid_h1_r3_c1",
+        "grid_h0_r2_c0",
+        "grid_h0_r3_c0",
+        "grid_h0_r1_c1",
+        "grid_h1_r2_c1",
+        "grid_h1_r0_c0",
+        "grid_h1_r1_c1",
+        "grid_h1_r3_c0",
+        "grid_h0_r0_c1",
+        "grid_h0_r3_c1"
+      ],
+      "reference_landmark_coverage": 1.0,
+      "reference_landmark_coverage_two_views": 0.8761467889908257,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 127,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 115,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 103,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 106,
+          "best_shared_landmarks": 73,
+          "best_reference": "grid_h0_r1_c1"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 95,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 76,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 53,
+          "best_reference": "grid_h0_r3_c1"
+        }
+      },
+      "mean_query_coverage": 0.9202490697743178,
+      "mean_best_shared": 67.625
+    },
+    {
+      "budget": 24,
+      "method": "two_view_landmarks",
+      "selected": [
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c2",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c2",
+        "grid_h1_r2_c2",
+        "grid_h1_r0_c0",
+        "grid_h0_r2_c1",
+        "grid_h0_r0_c0",
+        "grid_h1_r2_c0",
+        "grid_h1_r1_c0",
+        "grid_h0_r0_c1",
+        "grid_h1_r3_c2",
+        "grid_h0_r2_c2",
+        "grid_h1_r3_c1",
+        "grid_h0_r3_c1",
+        "grid_h1_r0_c1",
+        "grid_h0_r1_c0",
+        "grid_h1_r2_c1",
+        "grid_h0_r3_c2",
+        "grid_h1_r1_c1",
+        "grid_h0_r1_c1",
+        "grid_h1_r3_c0",
+        "grid_h0_r2_c0",
+        "grid_h0_r3_c0"
+      ],
+      "reference_landmark_coverage": 1.0,
+      "reference_landmark_coverage_two_views": 0.8761467889908257,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 127,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 115,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 103,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 106,
+          "best_shared_landmarks": 73,
+          "best_reference": "grid_h0_r1_c1"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 95,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 76,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 53,
+          "best_reference": "grid_h0_r3_c1"
+        }
+      },
+      "mean_query_coverage": 0.9202490697743178,
+      "mean_best_shared": 67.625
+    },
+    {
+      "budget": 24,
+      "method": "uniform_order",
+      "selected": [
+        "grid_h0_r0_c0",
+        "grid_h0_r0_c1",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c0",
+        "grid_h0_r1_c1",
+        "grid_h0_r1_c2",
+        "grid_h0_r2_c0",
+        "grid_h0_r2_c1",
+        "grid_h0_r2_c2",
+        "grid_h0_r3_c0",
+        "grid_h0_r3_c1",
+        "grid_h0_r3_c2",
+        "grid_h1_r0_c0",
+        "grid_h1_r0_c1",
+        "grid_h1_r0_c2",
+        "grid_h1_r1_c0",
+        "grid_h1_r1_c1",
+        "grid_h1_r1_c2",
+        "grid_h1_r2_c0",
+        "grid_h1_r2_c1",
+        "grid_h1_r2_c2",
+        "grid_h1_r3_c0",
+        "grid_h1_r3_c1",
+        "grid_h1_r3_c2"
+      ],
+      "reference_landmark_coverage": 1.0,
+      "reference_landmark_coverage_two_views": 0.8761467889908257,
+      "query": {
+        "grid_h1_r2_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 61,
+          "best_reference": "grid_h1_r2_c2"
+        },
+        "grid_h1_r1_c3": {
+          "visible_landmarks": 138,
+          "covered_landmarks": 127,
+          "best_shared_landmarks": 88,
+          "best_reference": "grid_h1_r0_c2"
+        },
+        "grid_h1_r0_c3": {
+          "visible_landmarks": 127,
+          "covered_landmarks": 115,
+          "best_shared_landmarks": 80,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h1_r3_c3": {
+          "visible_landmarks": 114,
+          "covered_landmarks": 103,
+          "best_shared_landmarks": 74,
+          "best_reference": "grid_h1_r1_c2"
+        },
+        "grid_h0_r1_c3": {
+          "visible_landmarks": 116,
+          "covered_landmarks": 106,
+          "best_shared_landmarks": 73,
+          "best_reference": "grid_h0_r1_c1"
+        },
+        "grid_h0_r0_c3": {
+          "visible_landmarks": 106,
+          "covered_landmarks": 95,
+          "best_shared_landmarks": 63,
+          "best_reference": "grid_h0_r0_c2"
+        },
+        "grid_h0_r2_c3": {
+          "visible_landmarks": 82,
+          "covered_landmarks": 76,
+          "best_shared_landmarks": 49,
+          "best_reference": "grid_h0_r2_c2"
+        },
+        "grid_h0_r3_c3": {
+          "visible_landmarks": 96,
+          "covered_landmarks": 91,
+          "best_shared_landmarks": 53,
+          "best_reference": "grid_h0_r3_c1"
+        }
+      },
+      "mean_query_coverage": 0.9202490697743178,
+      "mean_best_shared": 67.625
+    }
+  ]
+}
