@@ -9,15 +9,15 @@
 |---|---|---|
 | Модели и признаки | `uirs/models/kornia_features.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/match_pose.py` для SIFT |
 | Математические методы локализации | `uirs/methods/sequence_inference.py`, `uirs/methods/topological_fusion.py` | `uirs/workflows/sequence_localization.py` |
-| Геометрия и позы | `uirs/geometry/pose_edges.py`, `uirs/geometry/camera_frames.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/match_pose.py` |
-| Оптимизация | `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `scripts/lab_average_rotation_graph.py`, `scripts/lab_optimize_poses.py` |
+| Геометрия и позы | `uirs/geometry/triangulation.py`, `uirs/geometry/tracks.py`, `uirs/geometry/pose_edges.py`, `uirs/geometry/camera_frames.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/evaluate_saved_triangulation.py`, `examples/library/match_pose.py` |
+| Оптимизация | `uirs/geometry/bundle_adjustment.py`, `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `tests/test_triangulation_bundle.py`, `scripts/lab_optimize_poses.py` |
 | Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/place_materials.py` | `examples/library/inspect_map.py` |
-| Графы наблюдений и Keyviews | `uirs/research/geometric_graph.py`, `uirs/research/keyviews.py` | `examples/library/select_keyviews.py` |
+| Графы наблюдений и Keyviews | `uirs/research/geometric_graph.py`, `uirs/research/keyviews.py`, `uirs/research/view_selection.py`, `uirs/research/place_discovery.py` | `examples/library/select_keyviews.py`, `examples/library/discover_places.py` |
 | Датасеты и наблюдения | `uirs/datasets/rgb_images.py`, `uirs/research/sequences.py`, `uirs/recordings.py` | `examples/library/match_pose.py` |
 | Симуляция | `uirs/research/free_camera.py`, `uirs/research/route_control.py`, `scripts/lab_house_camera.py`, `scripts/lab_house_route.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
 | Оценка | `uirs/research/evaluation.py`, `uirs/research/sim3_alignment.py`, `scripts/lab_evaluate_rotation_graph.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
 | Визуализация | `uirs/visualization/place_graphs.py`, `scripts/lab_visualize_geometric_graph.py`, `scripts/lab_sequence_figures.py` | Сохранённые рисунки в `docs/lab_evidence/` |
-| Workflow и CLI | `uirs/workflows/pose_pair_graph.py`, `uirs/workflows/reconstruction.py`, `uirs/workflows/camera_capture.py`, `uirs/workflows/image_descriptors.py`, `uirs/workflows/sequence_localization.py`; `scripts/lab_*.py` | Импортировать функцию Workflow либо запускать соответствующий CLI |
+| Workflow и CLI | `uirs/workflows/map_selection_study.py`, `uirs/workflows/pose_pair_graph.py`, `uirs/workflows/reconstruction.py`, `uirs/workflows/camera_capture.py`, `uirs/workflows/image_descriptors.py`, `uirs/workflows/sequence_localization.py`; `scripts/lab_*.py` | `examples/library/compare_reference_maps.py` либо импортировать функцию Workflow |
 
 `RgbObservation` хранит только ID, путь и SHA256 RGB. Глубина и GT остаются
 отдельно. `RelativePoseEdge.T_second_first` переводит координаты первой
@@ -140,3 +140,22 @@ CPU-пример графа LoFTR/OpenCV:
 `examples/library/build_loftr_pose_graph.py`. Относительная глубина
 Depth Anything V2 Small: `uirs/models/depth_anything.py` и
 `scripts/lab_depth_anything_cpu.py`; она не имеет метрического масштаба.
+
+Новые самостоятельные математические операции: `View(K, T_camera_world)`,
+`project`, `triangulate_two`, `triangulate`, `ray_angle_degrees` и
+`reprojection_errors` из `uirs.geometry.triangulation`; построение треков
+по геометрически проверенным парам — `build_tracks`; малая BA —
+`optimize_bundle`. В `View` хранится переход **из мировой системы в камеру**;
+единица переноса совпадает с единицей исходных поз. Для BA фиксируются две
+камеры, иначе свободный масштаб остаётся даже при метрическом исходнике.
+Пример на сохранённых SfM-треках и ограничения —
+`examples/library/evaluate_saved_triangulation.py` и
+`docs/MULTIVIEW_MAP_SELECTION_2026-12-03.md`.
+
+`select_reference_views` независимо реализует равномерный, случайный,
+farthest-first, facility-location и пространственный/смешанный отбор.
+`freeze_maps` использует только reference/validation, а
+`evaluate_frozen_maps` — заранее зафиксированный выбор на query. Запуск
+`examples/library/compare_reference_maps.py` сохраняет конфигурации до
+чтения query, результаты и рисунки. Пространственные способы при создании
+карты используют GT-позиции **только reference** и помечены отдельно.
