@@ -1,0 +1,20 @@
+{
+  "model": "/home/arthur-u/uirs/research-lab/.lab/queue/house-dense-pycolmap/attempt-1796067611487531036/artifacts/models/0",
+  "scale": "unknown",
+  "ground_truth_used": false,
+  "images_in_model": 32,
+  "tracks_in_model": 686,
+  "evaluated_tracks": 40,
+  "evaluated_observations": 386,
+  "median_min_ray_angle_deg": 1.1514682791694755,
+  "median_colmap_reprojection_px": 0.9004066665315797,
+  "median_dlt_reprojection_px": 0.9030972696431534,
+  "dlt_rms_px": 0.88682632192532,
+  "fixed_pose_ba_rms_px": 0.8855488872170887,
+  "ba_success": true,
+  "limitations": [
+    "Внутренняя ошибка репроекции не измеряет внешнюю точность поз.",
+    "Исходная SfM-модель построена по всем 32 кадрам и не служит независимой query-картой.",
+    "Масштаб сцены неизвестен; метрические ошибки 3D не приводятся."
+  ]
+}
