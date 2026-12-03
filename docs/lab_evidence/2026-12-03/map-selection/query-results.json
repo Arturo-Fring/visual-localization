@@ -10,8 +10,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.0012626409998119925,
-    "query_seconds": 0.00014760599970031762,
+    "selection_seconds": 0.0021635759994751425,
+    "query_seconds": 0.00014446000022871885,
     "mean_similarity": 0.7702893018722534
   },
   {
@@ -25,8 +25,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.004916734999824257,
-    "query_seconds": 8.951800009526778e-05,
+    "selection_seconds": 0.007373049000307219,
+    "query_seconds": 9.07989997358527e-05,
     "mean_similarity": 0.6792815327644348
   },
   {
@@ -40,8 +40,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.0005420030001914711,
-    "query_seconds": 7.461999939550878e-05,
+    "selection_seconds": 0.0010735679998106207,
+    "query_seconds": 9.184099963022163e-05,
     "mean_similarity": 0.7612861394882202
   },
   {
@@ -55,8 +55,8 @@
     "unknown_recall": 0.0,
     "places_covered": 3,
     "map_bytes": 24576,
-    "selection_seconds": 0.000418122000155563,
-    "query_seconds": 7.045100028335582e-05,
+    "selection_seconds": 0.001348431999758759,
+    "query_seconds": 8.172300022124546e-05,
     "mean_similarity": 0.697945237159729
   },
   {
@@ -70,8 +70,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.0004221700000925921,
-    "query_seconds": 7.337699935305864e-05,
+    "selection_seconds": 0.001143939999565191,
+    "query_seconds": 7.928800005174708e-05,
     "mean_similarity": 0.755653977394104
   },
   {
@@ -85,8 +85,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.00043216799986112164,
-    "query_seconds": 6.91599998390302e-05,
+    "selection_seconds": 0.0008113969997793902,
+    "query_seconds": 7.587199979752768e-05,
     "mean_similarity": 0.7280592918395996
   },
   {
@@ -100,8 +100,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.0005178790006539202,
-    "query_seconds": 9.20530001167208e-05,
+    "selection_seconds": 0.0010166709998884471,
+    "query_seconds": 9.998699988500448e-05,
     "mean_similarity": 0.7385592460632324
   },
   {
@@ -115,8 +115,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.005206586999520368,
-    "query_seconds": 7.232500047393842e-05,
+    "selection_seconds": 0.010835684999619843,
+    "query_seconds": 8.241500017902581e-05,
     "mean_similarity": 0.7670309543609619
   },
   {
@@ -130,8 +130,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.0013634899996759486,
-    "query_seconds": 6.87890005792724e-05,
+    "selection_seconds": 0.0033998879998762277,
+    "query_seconds": 7.409899990307167e-05,
     "mean_similarity": 0.7229506969451904
   },
   {
@@ -145,8 +145,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 24576,
-    "selection_seconds": 0.0011258559998168494,
-    "query_seconds": 6.577299973287154e-05,
+    "selection_seconds": 0.0033526399993206724,
+    "query_seconds": 7.178400028351462e-05,
     "mean_similarity": 0.7513605952262878
   },
   {
@@ -160,8 +160,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0005125190000399016,
-    "query_seconds": 8.269499994639773e-05,
+    "selection_seconds": 0.001445242999579932,
+    "query_seconds": 0.00010154000028705923,
     "mean_similarity": 0.8112168312072754
   },
   {
@@ -175,8 +175,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0006858229999124887,
-    "query_seconds": 9.433600007469067e-05,
+    "selection_seconds": 0.0008853760000420152,
+    "query_seconds": 9.965600020223064e-05,
     "mean_similarity": 0.7669188380241394
   },
   {
@@ -190,8 +190,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0005796140003440087,
-    "query_seconds": 7.603199992445298e-05,
+    "selection_seconds": 0.0007595500001116307,
+    "query_seconds": 8.256500041170511e-05,
     "mean_similarity": 0.7938222885131836
   },
   {
@@ -205,8 +205,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0005105049995108857,
-    "query_seconds": 7.858699973439798e-05,
+    "selection_seconds": 0.0006790199995521107,
+    "query_seconds": 8.179299948096741e-05,
     "mean_similarity": 0.7844963669776917
   },
   {
@@ -220,8 +220,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0005250920003163628,
-    "query_seconds": 8.05709996711812e-05,
+    "selection_seconds": 0.000602145999437198,
+    "query_seconds": 8.741400051803794e-05,
     "mean_similarity": 0.7958983182907104
   },
   {
@@ -235,8 +235,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0005193910001253244,
-    "query_seconds": 7.735400049568852e-05,
+    "selection_seconds": 0.0006016850002197316,
+    "query_seconds": 7.85469992479193e-05,
     "mean_similarity": 0.7778956294059753
   },
   {
@@ -250,8 +250,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0007305270000870223,
-    "query_seconds": 7.735400049568852e-05,
+    "selection_seconds": 0.0007313070000236621,
+    "query_seconds": 8.881600024324143e-05,
     "mean_similarity": 0.7904635667800903
   },
   {
@@ -265,8 +265,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.009627024000110396,
-    "query_seconds": 7.398799971269909e-05,
+    "selection_seconds": 0.010296745999767154,
+    "query_seconds": 9.912499990605284e-05,
     "mean_similarity": 0.8086216449737549
   },
   {
@@ -280,8 +280,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0011911470000995905,
-    "query_seconds": 8.114199954434298e-05,
+    "selection_seconds": 0.001439401999959955,
+    "query_seconds": 9.112999941862654e-05,
     "mean_similarity": 0.8015936017036438
   },
   {
@@ -295,8 +295,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 49152,
-    "selection_seconds": 0.0011865289998240769,
-    "query_seconds": 7.695399926888058e-05,
+    "selection_seconds": 0.001289351000195893,
+    "query_seconds": 7.988899960764684e-05,
     "mean_similarity": 0.7970231175422668
   },
   {
@@ -310,8 +310,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0004518850000749808,
-    "query_seconds": 0.0001226089998453972,
+    "selection_seconds": 0.0005072489993835916,
+    "query_seconds": 0.00013572300031228224,
     "mean_similarity": 0.8335757255554199
   },
   {
@@ -325,8 +325,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0005413420003606007,
-    "query_seconds": 0.00011897199965460459,
+    "selection_seconds": 0.0006743609992554411,
+    "query_seconds": 0.00014918899978511035,
     "mean_similarity": 0.8239768147468567
   },
   {
@@ -340,8 +340,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0005342490003386047,
-    "query_seconds": 0.0001199549997181748,
+    "selection_seconds": 0.0007876830004533986,
+    "query_seconds": 0.0001233709999723942,
     "mean_similarity": 0.8271359205245972
   },
   {
@@ -355,8 +355,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0008129500001814449,
-    "query_seconds": 0.00012153800071246224,
+    "selection_seconds": 0.0007296250005310867,
+    "query_seconds": 0.00012038500062772073,
     "mean_similarity": 0.8212658166885376
   },
   {
@@ -370,8 +370,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.000739203000193811,
-    "query_seconds": 0.00011579600050026784,
+    "selection_seconds": 0.0007066219995977008,
+    "query_seconds": 0.00012889099980384344,
     "mean_similarity": 0.827379584312439
   },
   {
@@ -385,8 +385,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0008381180005017086,
-    "query_seconds": 0.00011773999995057238,
+    "selection_seconds": 0.0008558009994885651,
+    "query_seconds": 0.00012448300003597979,
     "mean_similarity": 0.820462167263031
   },
   {
@@ -400,8 +400,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.001766553999914322,
-    "query_seconds": 0.00012827999944420299,
+    "selection_seconds": 0.0017935839996425784,
+    "query_seconds": 0.00011671799984469544,
     "mean_similarity": 0.8306958675384521
   },
   {
@@ -415,8 +415,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.027321935999680136,
-    "query_seconds": 0.00010232100066787098,
+    "selection_seconds": 0.02662740699997812,
+    "query_seconds": 0.00013008299993089167,
     "mean_similarity": 0.8359988331794739
   },
   {
@@ -430,8 +430,8 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0023570079993078252,
-    "query_seconds": 0.00011128799997095484,
+    "selection_seconds": 0.0024726439996811678,
+    "query_seconds": 0.00011739000001398381,
     "mean_similarity": 0.8221343755722046
   },
   {
@@ -445,8 +445,23 @@
     "unknown_recall": 0.0,
     "places_covered": 4,
     "map_bytes": 98304,
-    "selection_seconds": 0.0021977100004733074,
-    "query_seconds": 0.0001159270004791324,
+    "selection_seconds": 0.002395759999672009,
+    "query_seconds": 0.00011815099969680887,
     "mean_similarity": 0.8361911177635193
+  },
+  {
+    "method": "full",
+    "budget": 143,
+    "seed": 0,
+    "threshold": 0.0,
+    "validation_accuracy": 0.9548022598870056,
+    "query_accuracy": 0.74,
+    "known_accuracy": 0.9487179487179487,
+    "unknown_recall": 0.0,
+    "places_covered": 4,
+    "map_bytes": 292864,
+    "selection_seconds": 3.155999365844764e-06,
+    "query_seconds": 0.00019999400046799565,
+    "mean_similarity": 0.8532507419586182
   }
 ]

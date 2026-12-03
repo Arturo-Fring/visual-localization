@@ -52,14 +52,17 @@ def freeze_maps(reference: np.ndarray, validation: np.ndarray,
     if len(reference) != len(reference_labels) or len(validation) != len(validation_labels):
         raise ValueError("Labels and descriptors are misaligned")
     configurations = []
-    for budget in budgets:
-        for method, seeds in (("uniform", (0,)), ("random", (0, 1, 2, 3, 4)),
+    for budget in (*budgets, len(reference)):
+        methods = (("full", (0,)),) if budget == len(reference) else (
+            ("uniform", (0,)), ("random", (0, 1, 2, 3, 4)),
                               ("visual_diversity", (0,)), ("facility", (0,)),
-                              ("spatial_diversity", (0,)), ("combined", (0,))):
+                              ("spatial_diversity", (0,)), ("combined", (0,)))
+        for method, seeds in methods:
             for seed in seeds:
                 start = perf_counter()
-                indices = select_reference_views(reference, budget, method,
-                                                 positions_xy=positions_xy, seed=seed)
+                indices = (list(range(len(reference))) if method == "full" else
+                           select_reference_views(reference, budget, method,
+                                                  positions_xy=positions_xy, seed=seed))
                 elapsed = perf_counter() - start
                 best = None
                 for threshold in np.arange(0.0, 0.96, 0.04):

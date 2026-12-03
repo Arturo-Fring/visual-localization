@@ -1,0 +1,3610 @@
+{
+  "full": [
+    {
+      "id": "house_sequence_query:00000",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9933280348777771
+    },
+    {
+      "id": "house_sequence_query:00001",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9898728728294373
+    },
+    {
+      "id": "house_sequence_query:00002",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9694300293922424
+    },
+    {
+      "id": "house_sequence_query:00003",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9695830941200256
+    },
+    {
+      "id": "house_sequence_query:00004",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9735484719276428
+    },
+    {
+      "id": "house_sequence_query:00005",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9647881984710693
+    },
+    {
+      "id": "house_sequence_query:00006",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9923160672187805
+    },
+    {
+      "id": "house_sequence_query:00007",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9915558099746704
+    },
+    {
+      "id": "house_sequence_query:00008",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.973269522190094
+    },
+    {
+      "id": "house_sequence_query:00009",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9355183839797974
+    },
+    {
+      "id": "house_sequence_query:00010",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9847075939178467
+    },
+    {
+      "id": "house_sequence_query:00011",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9873594045639038
+    },
+    {
+      "id": "house_sequence_query:00012",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9845216274261475
+    },
+    {
+      "id": "house_sequence_query:00013",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9816189408302307
+    },
+    {
+      "id": "house_sequence_query:00014",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9896917939186096
+    },
+    {
+      "id": "house_sequence_query:00015",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9889364242553711
+    },
+    {
+      "id": "house_sequence_query:00016",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9792530536651611
+    },
+    {
+      "id": "house_sequence_query:00017",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9670729637145996
+    },
+    {
+      "id": "house_sequence_query:00018",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9645459055900574
+    },
+    {
+      "id": "house_sequence_query:00019",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9482397437095642
+    },
+    {
+      "id": "house_sequence_query:00020",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9498246312141418
+    },
+    {
+      "id": "house_sequence_query:00021",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.981631875038147
+    },
+    {
+      "id": "house_sequence_query:00022",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9875490665435791
+    },
+    {
+      "id": "house_sequence_query:00023",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9821603894233704
+    },
+    {
+      "id": "house_sequence_query:00024",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9888287782669067
+    },
+    {
+      "id": "house_sequence_query:00025",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9919532537460327
+    },
+    {
+      "id": "house_sequence_query:00026",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9830834865570068
+    },
+    {
+      "id": "house_sequence_query:00027",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9890378713607788
+    },
+    {
+      "id": "house_sequence_query:00028",
+      "truth": "doorway",
+      "prediction": "west",
+      "cosine_score": 0.9846557378768921
+    },
+    {
+      "id": "house_sequence_query:00029",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9910349249839783
+    },
+    {
+      "id": "house_sequence_query:00030",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9734999537467957
+    },
+    {
+      "id": "house_sequence_query:00031",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9849214553833008
+    },
+    {
+      "id": "house_sequence_query:00032",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9887585639953613
+    },
+    {
+      "id": "house_sequence_query:00033",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.981940746307373
+    },
+    {
+      "id": "house_sequence_query:00034",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9853810667991638
+    },
+    {
+      "id": "house_sequence_query:00035",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9791727662086487
+    },
+    {
+      "id": "house_sequence_query:00036",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9722837209701538
+    },
+    {
+      "id": "house_sequence_query:00037",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9924986362457275
+    },
+    {
+      "id": "house_sequence_query:00038",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9831558465957642
+    },
+    {
+      "id": "house_sequence_query:00039",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9429505467414856
+    },
+    {
+      "id": "house_sequence_query:00040",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7148197293281555
+    },
+    {
+      "id": "house_sequence_query:00041",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.48999059200286865
+    },
+    {
+      "id": "house_sequence_query:00042",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.25347900390625
+    },
+    {
+      "id": "house_sequence_query:00043",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.2359871119260788
+    },
+    {
+      "id": "house_sequence_query:00044",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.3156922161579132
+    },
+    {
+      "id": "house_sequence_query:00045",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.37651944160461426
+    },
+    {
+      "id": "house_sequence_query:00046",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.4308781623840332
+    },
+    {
+      "id": "house_sequence_query:00047",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.42755088210105896
+    },
+    {
+      "id": "house_sequence_query:00048",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.6570834517478943
+    },
+    {
+      "id": "house_sequence_query:00049",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7333311438560486
+    },
+    {
+      "id": "house_sequence_query:00050",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8585363626480103
+    },
+    {
+      "id": "house_sequence_query:00051",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8980740904808044
+    },
+    {
+      "id": "house_sequence_query:00052",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9370652437210083
+    },
+    {
+      "id": "house_sequence_query:00053",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9550426006317139
+    },
+    {
+      "id": "house_sequence_query:00054",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9697170853614807
+    },
+    {
+      "id": "house_sequence_query:00055",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9859195947647095
+    },
+    {
+      "id": "house_sequence_query:00056",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9872855544090271
+    },
+    {
+      "id": "house_sequence_query:00057",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9773991703987122
+    },
+    {
+      "id": "house_sequence_query:00058",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.980048418045044
+    },
+    {
+      "id": "house_sequence_query:00059",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9684991240501404
+    },
+    {
+      "id": "house_sequence_query:00060",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9855062365531921
+    },
+    {
+      "id": "house_sequence_query:00061",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9878665804862976
+    },
+    {
+      "id": "house_sequence_query:00062",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9810377955436707
+    },
+    {
+      "id": "house_sequence_query:00063",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9844807386398315
+    },
+    {
+      "id": "house_sequence_query:00064",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9777721762657166
+    },
+    {
+      "id": "house_sequence_query:00065",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9629285335540771
+    },
+    {
+      "id": "house_sequence_query:00066",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9673199653625488
+    },
+    {
+      "id": "house_sequence_query:00067",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9722822308540344
+    },
+    {
+      "id": "house_sequence_query:00068",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9882674217224121
+    },
+    {
+      "id": "house_sequence_query:00069",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9644081592559814
+    },
+    {
+      "id": "house_sequence_query:00070",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9701741337776184
+    },
+    {
+      "id": "house_sequence_query:00071",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9791851043701172
+    },
+    {
+      "id": "house_sequence_query:00072",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9865495562553406
+    },
+    {
+      "id": "house_sequence_query:00073",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9802488088607788
+    },
+    {
+      "id": "house_sequence_query:00074",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9847157001495361
+    },
+    {
+      "id": "house_sequence_query:00075",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9895241260528564
+    },
+    {
+      "id": "house_sequence_query:00076",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9840266704559326
+    },
+    {
+      "id": "house_sequence_query:00077",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9902745485305786
+    },
+    {
+      "id": "house_sequence_query:00078",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9851844906806946
+    },
+    {
+      "id": "house_sequence_query:00079",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9869331121444702
+    },
+    {
+      "id": "house_sequence_query:00080",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.969833493232727
+    },
+    {
+      "id": "house_sequence_query:00081",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9846727848052979
+    },
+    {
+      "id": "house_sequence_query:00082",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9902793765068054
+    },
+    {
+      "id": "house_sequence_query:00083",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.992533266544342
+    },
+    {
+      "id": "house_sequence_query:00084",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9855790138244629
+    },
+    {
+      "id": "house_sequence_query:00085",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9826261401176453
+    },
+    {
+      "id": "house_sequence_query:00086",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.962191641330719
+    },
+    {
+      "id": "house_sequence_query:00087",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9785341620445251
+    },
+    {
+      "id": "house_sequence_query:00088",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9902707934379578
+    },
+    {
+      "id": "house_sequence_query:00089",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9859488606452942
+    },
+    {
+      "id": "house_sequence_query:00090",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9708295464515686
+    },
+    {
+      "id": "house_sequence_query:00091",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9658747315406799
+    },
+    {
+      "id": "house_sequence_query:00092",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.980135440826416
+    },
+    {
+      "id": "house_sequence_query:00093",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9737921357154846
+    },
+    {
+      "id": "house_sequence_query:00094",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.978553295135498
+    },
+    {
+      "id": "house_sequence_query:00095",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9614354968070984
+    },
+    {
+      "id": "house_sequence_query:00096",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9414573311805725
+    },
+    {
+      "id": "house_sequence_query:00097",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9617959260940552
+    },
+    {
+      "id": "house_sequence_query:00098",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9659318923950195
+    },
+    {
+      "id": "house_sequence_query:00099",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9864680171012878
+    },
+    {
+      "id": "house_sequence_query:00100",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9835520386695862
+    },
+    {
+      "id": "house_sequence_query:00101",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9866870641708374
+    },
+    {
+      "id": "house_sequence_query:00102",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9712789058685303
+    },
+    {
+      "id": "house_sequence_query:00103",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9717243909835815
+    },
+    {
+      "id": "house_sequence_query:00104",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9845749139785767
+    },
+    {
+      "id": "house_sequence_query:00105",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.991032600402832
+    },
+    {
+      "id": "house_sequence_query:00106",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9779135584831238
+    },
+    {
+      "id": "house_sequence_query:00107",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9588098526000977
+    },
+    {
+      "id": "house_sequence_query:00108",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9800091981887817
+    },
+    {
+      "id": "house_sequence_query:00109",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9769054651260376
+    },
+    {
+      "id": "house_sequence_query:00110",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9331940412521362
+    },
+    {
+      "id": "house_sequence_query:00111",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.859512448310852
+    },
+    {
+      "id": "house_sequence_query:00112",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8506582975387573
+    },
+    {
+      "id": "house_sequence_query:00113",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7963393330574036
+    },
+    {
+      "id": "house_sequence_query:00114",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.734551727771759
+    },
+    {
+      "id": "house_sequence_query:00115",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7243589758872986
+    },
+    {
+      "id": "house_sequence_query:00116",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6608734726905823
+    },
+    {
+      "id": "house_sequence_query:00117",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6546948552131653
+    },
+    {
+      "id": "house_sequence_query:00118",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6682308912277222
+    },
+    {
+      "id": "house_sequence_query:00119",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6548893451690674
+    },
+    {
+      "id": "house_sequence_query:00120",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5843981504440308
+    },
+    {
+      "id": "house_sequence_query:00121",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.581382155418396
+    },
+    {
+      "id": "house_sequence_query:00122",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5239822864532471
+    },
+    {
+      "id": "house_sequence_query:00123",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5442339181900024
+    },
+    {
+      "id": "house_sequence_query:00124",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5296758413314819
+    },
+    {
+      "id": "house_sequence_query:00125",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5185326337814331
+    },
+    {
+      "id": "house_sequence_query:00126",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5108380913734436
+    },
+    {
+      "id": "house_sequence_query:00127",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.49380162358283997
+    },
+    {
+      "id": "house_sequence_query:00128",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4804597496986389
+    },
+    {
+      "id": "house_sequence_query:00129",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4620369076728821
+    },
+    {
+      "id": "house_sequence_query:00130",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4657383859157562
+    },
+    {
+      "id": "house_sequence_query:00131",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5108643770217896
+    },
+    {
+      "id": "house_sequence_query:00132",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4899682402610779
+    },
+    {
+      "id": "house_sequence_query:00133",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5208914279937744
+    },
+    {
+      "id": "house_sequence_query:00134",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5124291777610779
+    },
+    {
+      "id": "house_sequence_query:00135",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5206877589225769
+    },
+    {
+      "id": "house_sequence_query:00136",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5374780297279358
+    },
+    {
+      "id": "house_sequence_query:00137",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5458248853683472
+    },
+    {
+      "id": "house_sequence_query:00138",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5933219194412231
+    },
+    {
+      "id": "house_sequence_query:00139",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.599006712436676
+    },
+    {
+      "id": "house_sequence_query:00140",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6077475547790527
+    },
+    {
+      "id": "house_sequence_query:00141",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6456813812255859
+    },
+    {
+      "id": "house_sequence_query:00142",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7070461511611938
+    },
+    {
+      "id": "house_sequence_query:00143",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7261034250259399
+    },
+    {
+      "id": "house_sequence_query:00144",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7572203874588013
+    },
+    {
+      "id": "house_sequence_query:00145",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7593055963516235
+    },
+    {
+      "id": "house_sequence_query:00146",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8225374817848206
+    },
+    {
+      "id": "house_sequence_query:00147",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.851450502872467
+    },
+    {
+      "id": "house_sequence_query:00148",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9203708171844482
+    },
+    {
+      "id": "house_sequence_query:00149",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9309738278388977
+    }
+  ],
+  "uniform": [
+    {
+      "id": "house_sequence_query:00000",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9694540500640869
+    },
+    {
+      "id": "house_sequence_query:00001",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.936898946762085
+    },
+    {
+      "id": "house_sequence_query:00002",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9249058961868286
+    },
+    {
+      "id": "house_sequence_query:00003",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8700823187828064
+    },
+    {
+      "id": "house_sequence_query:00004",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9735484719276428
+    },
+    {
+      "id": "house_sequence_query:00005",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9220836758613586
+    },
+    {
+      "id": "house_sequence_query:00006",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8485026359558105
+    },
+    {
+      "id": "house_sequence_query:00007",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8257128000259399
+    },
+    {
+      "id": "house_sequence_query:00008",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.835995614528656
+    },
+    {
+      "id": "house_sequence_query:00009",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8774597644805908
+    },
+    {
+      "id": "house_sequence_query:00010",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9847075939178467
+    },
+    {
+      "id": "house_sequence_query:00011",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9671225547790527
+    },
+    {
+      "id": "house_sequence_query:00012",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9147530794143677
+    },
+    {
+      "id": "house_sequence_query:00013",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8975576758384705
+    },
+    {
+      "id": "house_sequence_query:00014",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.92206871509552
+    },
+    {
+      "id": "house_sequence_query:00015",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9439675211906433
+    },
+    {
+      "id": "house_sequence_query:00016",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9792530536651611
+    },
+    {
+      "id": "house_sequence_query:00017",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8264220952987671
+    },
+    {
+      "id": "house_sequence_query:00018",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7569844722747803
+    },
+    {
+      "id": "house_sequence_query:00019",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.854341983795166
+    },
+    {
+      "id": "house_sequence_query:00020",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9289777874946594
+    },
+    {
+      "id": "house_sequence_query:00021",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.981631875038147
+    },
+    {
+      "id": "house_sequence_query:00022",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9758116006851196
+    },
+    {
+      "id": "house_sequence_query:00023",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9821603894233704
+    },
+    {
+      "id": "house_sequence_query:00024",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.957656979560852
+    },
+    {
+      "id": "house_sequence_query:00025",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9312646985054016
+    },
+    {
+      "id": "house_sequence_query:00026",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9775298237800598
+    },
+    {
+      "id": "house_sequence_query:00027",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9890378713607788
+    },
+    {
+      "id": "house_sequence_query:00028",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9601893424987793
+    },
+    {
+      "id": "house_sequence_query:00029",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.941452145576477
+    },
+    {
+      "id": "house_sequence_query:00030",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.929229736328125
+    },
+    {
+      "id": "house_sequence_query:00031",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9702104330062866
+    },
+    {
+      "id": "house_sequence_query:00032",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9887585639953613
+    },
+    {
+      "id": "house_sequence_query:00033",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9479373097419739
+    },
+    {
+      "id": "house_sequence_query:00034",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9024451375007629
+    },
+    {
+      "id": "house_sequence_query:00035",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8723252415657043
+    },
+    {
+      "id": "house_sequence_query:00036",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9320561289787292
+    },
+    {
+      "id": "house_sequence_query:00037",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.981823742389679
+    },
+    {
+      "id": "house_sequence_query:00038",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9831558465957642
+    },
+    {
+      "id": "house_sequence_query:00039",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9429505467414856
+    },
+    {
+      "id": "house_sequence_query:00040",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7104473114013672
+    },
+    {
+      "id": "house_sequence_query:00041",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.48999059200286865
+    },
+    {
+      "id": "house_sequence_query:00042",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.25347900390625
+    },
+    {
+      "id": "house_sequence_query:00043",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.21723078191280365
+    },
+    {
+      "id": "house_sequence_query:00044",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.309795081615448
+    },
+    {
+      "id": "house_sequence_query:00045",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.32614666223526
+    },
+    {
+      "id": "house_sequence_query:00046",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.3736973702907562
+    },
+    {
+      "id": "house_sequence_query:00047",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.4034369885921478
+    },
+    {
+      "id": "house_sequence_query:00048",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.6570834517478943
+    },
+    {
+      "id": "house_sequence_query:00049",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7333311438560486
+    },
+    {
+      "id": "house_sequence_query:00050",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8585363626480103
+    },
+    {
+      "id": "house_sequence_query:00051",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8980740904808044
+    },
+    {
+      "id": "house_sequence_query:00052",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9370652437210083
+    },
+    {
+      "id": "house_sequence_query:00053",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8783766031265259
+    },
+    {
+      "id": "house_sequence_query:00054",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8730002641677856
+    },
+    {
+      "id": "house_sequence_query:00055",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9239057302474976
+    },
+    {
+      "id": "house_sequence_query:00056",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9421457648277283
+    },
+    {
+      "id": "house_sequence_query:00057",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9716514348983765
+    },
+    {
+      "id": "house_sequence_query:00058",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.980048418045044
+    },
+    {
+      "id": "house_sequence_query:00059",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9430684447288513
+    },
+    {
+      "id": "house_sequence_query:00060",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9076405167579651
+    },
+    {
+      "id": "house_sequence_query:00061",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8784223198890686
+    },
+    {
+      "id": "house_sequence_query:00062",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9211799502372742
+    },
+    {
+      "id": "house_sequence_query:00063",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9844807386398315
+    },
+    {
+      "id": "house_sequence_query:00064",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9337166547775269
+    },
+    {
+      "id": "house_sequence_query:00065",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8922573924064636
+    },
+    {
+      "id": "house_sequence_query:00066",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9127755761146545
+    },
+    {
+      "id": "house_sequence_query:00067",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9257068037986755
+    },
+    {
+      "id": "house_sequence_query:00068",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9447205066680908
+    },
+    {
+      "id": "house_sequence_query:00069",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9644081592559814
+    },
+    {
+      "id": "house_sequence_query:00070",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9161563515663147
+    },
+    {
+      "id": "house_sequence_query:00071",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8907187581062317
+    },
+    {
+      "id": "house_sequence_query:00072",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9218958616256714
+    },
+    {
+      "id": "house_sequence_query:00073",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9507185220718384
+    },
+    {
+      "id": "house_sequence_query:00074",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9847157001495361
+    },
+    {
+      "id": "house_sequence_query:00075",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9646771550178528
+    },
+    {
+      "id": "house_sequence_query:00076",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9438961148262024
+    },
+    {
+      "id": "house_sequence_query:00077",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.90848308801651
+    },
+    {
+      "id": "house_sequence_query:00078",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9461450576782227
+    },
+    {
+      "id": "house_sequence_query:00079",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9612327814102173
+    },
+    {
+      "id": "house_sequence_query:00080",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.969833493232727
+    },
+    {
+      "id": "house_sequence_query:00081",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9386516213417053
+    },
+    {
+      "id": "house_sequence_query:00082",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.8941732048988342
+    },
+    {
+      "id": "house_sequence_query:00083",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.8468480706214905
+    },
+    {
+      "id": "house_sequence_query:00084",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8989381790161133
+    },
+    {
+      "id": "house_sequence_query:00085",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9698191285133362
+    },
+    {
+      "id": "house_sequence_query:00086",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9501659870147705
+    },
+    {
+      "id": "house_sequence_query:00087",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8854551911354065
+    },
+    {
+      "id": "house_sequence_query:00088",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9112522602081299
+    },
+    {
+      "id": "house_sequence_query:00089",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9542442560195923
+    },
+    {
+      "id": "house_sequence_query:00090",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9641636610031128
+    },
+    {
+      "id": "house_sequence_query:00091",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9652417898178101
+    },
+    {
+      "id": "house_sequence_query:00092",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8991017937660217
+    },
+    {
+      "id": "house_sequence_query:00093",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8537603616714478
+    },
+    {
+      "id": "house_sequence_query:00094",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8201403021812439
+    },
+    {
+      "id": "house_sequence_query:00095",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8909258842468262
+    },
+    {
+      "id": "house_sequence_query:00096",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9377830624580383
+    },
+    {
+      "id": "house_sequence_query:00097",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9617959260940552
+    },
+    {
+      "id": "house_sequence_query:00098",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9242466688156128
+    },
+    {
+      "id": "house_sequence_query:00099",
+      "truth": "living",
+      "prediction": "kitchen",
+      "cosine_score": 0.88974529504776
+    },
+    {
+      "id": "house_sequence_query:00100",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9266054034233093
+    },
+    {
+      "id": "house_sequence_query:00101",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9573195576667786
+    },
+    {
+      "id": "house_sequence_query:00102",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9712789058685303
+    },
+    {
+      "id": "house_sequence_query:00103",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8896009922027588
+    },
+    {
+      "id": "house_sequence_query:00104",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8231372833251953
+    },
+    {
+      "id": "house_sequence_query:00105",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9065635204315186
+    },
+    {
+      "id": "house_sequence_query:00106",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9507998824119568
+    },
+    {
+      "id": "house_sequence_query:00107",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9575141668319702
+    },
+    {
+      "id": "house_sequence_query:00108",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9289615750312805
+    },
+    {
+      "id": "house_sequence_query:00109",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8870548009872437
+    },
+    {
+      "id": "house_sequence_query:00110",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8809571862220764
+    },
+    {
+      "id": "house_sequence_query:00111",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8205493092536926
+    },
+    {
+      "id": "house_sequence_query:00112",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.804433286190033
+    },
+    {
+      "id": "house_sequence_query:00113",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7829625010490417
+    },
+    {
+      "id": "house_sequence_query:00114",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.700608491897583
+    },
+    {
+      "id": "house_sequence_query:00115",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6898384094238281
+    },
+    {
+      "id": "house_sequence_query:00116",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5924762487411499
+    },
+    {
+      "id": "house_sequence_query:00117",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5935336947441101
+    },
+    {
+      "id": "house_sequence_query:00118",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6155035495758057
+    },
+    {
+      "id": "house_sequence_query:00119",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5998043417930603
+    },
+    {
+      "id": "house_sequence_query:00120",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5562095642089844
+    },
+    {
+      "id": "house_sequence_query:00121",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5648165345191956
+    },
+    {
+      "id": "house_sequence_query:00122",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5239822864532471
+    },
+    {
+      "id": "house_sequence_query:00123",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5442339181900024
+    },
+    {
+      "id": "house_sequence_query:00124",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5296758413314819
+    },
+    {
+      "id": "house_sequence_query:00125",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5185326337814331
+    },
+    {
+      "id": "house_sequence_query:00126",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5108380913734436
+    },
+    {
+      "id": "house_sequence_query:00127",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.49380162358283997
+    },
+    {
+      "id": "house_sequence_query:00128",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4804597496986389
+    },
+    {
+      "id": "house_sequence_query:00129",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4620369076728821
+    },
+    {
+      "id": "house_sequence_query:00130",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4657383859157562
+    },
+    {
+      "id": "house_sequence_query:00131",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5108643770217896
+    },
+    {
+      "id": "house_sequence_query:00132",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4899682402610779
+    },
+    {
+      "id": "house_sequence_query:00133",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5208914279937744
+    },
+    {
+      "id": "house_sequence_query:00134",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5124291777610779
+    },
+    {
+      "id": "house_sequence_query:00135",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5206877589225769
+    },
+    {
+      "id": "house_sequence_query:00136",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5374780297279358
+    },
+    {
+      "id": "house_sequence_query:00137",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5343347191810608
+    },
+    {
+      "id": "house_sequence_query:00138",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5747465491294861
+    },
+    {
+      "id": "house_sequence_query:00139",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5545917749404907
+    },
+    {
+      "id": "house_sequence_query:00140",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5594178438186646
+    },
+    {
+      "id": "house_sequence_query:00141",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5950067639350891
+    },
+    {
+      "id": "house_sequence_query:00142",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6496236324310303
+    },
+    {
+      "id": "house_sequence_query:00143",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6722555756568909
+    },
+    {
+      "id": "house_sequence_query:00144",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.708060085773468
+    },
+    {
+      "id": "house_sequence_query:00145",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7438535690307617
+    },
+    {
+      "id": "house_sequence_query:00146",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.777661144733429
+    },
+    {
+      "id": "house_sequence_query:00147",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8083973526954651
+    },
+    {
+      "id": "house_sequence_query:00148",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8580074906349182
+    },
+    {
+      "id": "house_sequence_query:00149",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8552389740943909
+    }
+  ],
+  "facility": [
+    {
+      "id": "house_sequence_query:00000",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9933280348777771
+    },
+    {
+      "id": "house_sequence_query:00001",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.961209774017334
+    },
+    {
+      "id": "house_sequence_query:00002",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9325372576713562
+    },
+    {
+      "id": "house_sequence_query:00003",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8744148015975952
+    },
+    {
+      "id": "house_sequence_query:00004",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8011218905448914
+    },
+    {
+      "id": "house_sequence_query:00005",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.935426652431488
+    },
+    {
+      "id": "house_sequence_query:00006",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9923160672187805
+    },
+    {
+      "id": "house_sequence_query:00007",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9579561948776245
+    },
+    {
+      "id": "house_sequence_query:00008",
+      "truth": "doorway",
+      "prediction": "living",
+      "cosine_score": 0.9315405488014221
+    },
+    {
+      "id": "house_sequence_query:00009",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.860511839389801
+    },
+    {
+      "id": "house_sequence_query:00010",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9493505358695984
+    },
+    {
+      "id": "house_sequence_query:00011",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9873594045639038
+    },
+    {
+      "id": "house_sequence_query:00012",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9548021554946899
+    },
+    {
+      "id": "house_sequence_query:00013",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9441056847572327
+    },
+    {
+      "id": "house_sequence_query:00014",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9734281897544861
+    },
+    {
+      "id": "house_sequence_query:00015",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9889364242553711
+    },
+    {
+      "id": "house_sequence_query:00016",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9335945844650269
+    },
+    {
+      "id": "house_sequence_query:00017",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7726572751998901
+    },
+    {
+      "id": "house_sequence_query:00018",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7670713067054749
+    },
+    {
+      "id": "house_sequence_query:00019",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.854341983795166
+    },
+    {
+      "id": "house_sequence_query:00020",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9289777874946594
+    },
+    {
+      "id": "house_sequence_query:00021",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.981631875038147
+    },
+    {
+      "id": "house_sequence_query:00022",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9758116006851196
+    },
+    {
+      "id": "house_sequence_query:00023",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9821603894233704
+    },
+    {
+      "id": "house_sequence_query:00024",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.957656979560852
+    },
+    {
+      "id": "house_sequence_query:00025",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9574181437492371
+    },
+    {
+      "id": "house_sequence_query:00026",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9830834865570068
+    },
+    {
+      "id": "house_sequence_query:00027",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9621913433074951
+    },
+    {
+      "id": "house_sequence_query:00028",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9214642643928528
+    },
+    {
+      "id": "house_sequence_query:00029",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.9073736071586609
+    },
+    {
+      "id": "house_sequence_query:00030",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.8815996646881104
+    },
+    {
+      "id": "house_sequence_query:00031",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9103893637657166
+    },
+    {
+      "id": "house_sequence_query:00032",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9337498545646667
+    },
+    {
+      "id": "house_sequence_query:00033",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9619974493980408
+    },
+    {
+      "id": "house_sequence_query:00034",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9853810667991638
+    },
+    {
+      "id": "house_sequence_query:00035",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9489792585372925
+    },
+    {
+      "id": "house_sequence_query:00036",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.885990560054779
+    },
+    {
+      "id": "house_sequence_query:00037",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8472744226455688
+    },
+    {
+      "id": "house_sequence_query:00038",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8495776653289795
+    },
+    {
+      "id": "house_sequence_query:00039",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8314403295516968
+    },
+    {
+      "id": "house_sequence_query:00040",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.6872661709785461
+    },
+    {
+      "id": "house_sequence_query:00041",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.48702332377433777
+    },
+    {
+      "id": "house_sequence_query:00042",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.22504819929599762
+    },
+    {
+      "id": "house_sequence_query:00043",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.20964285731315613
+    },
+    {
+      "id": "house_sequence_query:00044",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.31212007999420166
+    },
+    {
+      "id": "house_sequence_query:00045",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.36470839381217957
+    },
+    {
+      "id": "house_sequence_query:00046",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.39738428592681885
+    },
+    {
+      "id": "house_sequence_query:00047",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.40206584334373474
+    },
+    {
+      "id": "house_sequence_query:00048",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.5211181044578552
+    },
+    {
+      "id": "house_sequence_query:00049",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.6534134745597839
+    },
+    {
+      "id": "house_sequence_query:00050",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7577204704284668
+    },
+    {
+      "id": "house_sequence_query:00051",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7919264435768127
+    },
+    {
+      "id": "house_sequence_query:00052",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8020156621932983
+    },
+    {
+      "id": "house_sequence_query:00053",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9117380976676941
+    },
+    {
+      "id": "house_sequence_query:00054",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9560379385948181
+    },
+    {
+      "id": "house_sequence_query:00055",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9859195947647095
+    },
+    {
+      "id": "house_sequence_query:00056",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9625115990638733
+    },
+    {
+      "id": "house_sequence_query:00057",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9434186816215515
+    },
+    {
+      "id": "house_sequence_query:00058",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9269822835922241
+    },
+    {
+      "id": "house_sequence_query:00059",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.879642903804779
+    },
+    {
+      "id": "house_sequence_query:00060",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.9149507880210876
+    },
+    {
+      "id": "house_sequence_query:00061",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9878665804862976
+    },
+    {
+      "id": "house_sequence_query:00062",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9113560318946838
+    },
+    {
+      "id": "house_sequence_query:00063",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8913489580154419
+    },
+    {
+      "id": "house_sequence_query:00064",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.925920307636261
+    },
+    {
+      "id": "house_sequence_query:00065",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9627314209938049
+    },
+    {
+      "id": "house_sequence_query:00066",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9591878056526184
+    },
+    {
+      "id": "house_sequence_query:00067",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9395293593406677
+    },
+    {
+      "id": "house_sequence_query:00068",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9232546091079712
+    },
+    {
+      "id": "house_sequence_query:00069",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9612728953361511
+    },
+    {
+      "id": "house_sequence_query:00070",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9517298340797424
+    },
+    {
+      "id": "house_sequence_query:00071",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9235795736312866
+    },
+    {
+      "id": "house_sequence_query:00072",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9495096802711487
+    },
+    {
+      "id": "house_sequence_query:00073",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9802488088607788
+    },
+    {
+      "id": "house_sequence_query:00074",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9547997713088989
+    },
+    {
+      "id": "house_sequence_query:00075",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9483343958854675
+    },
+    {
+      "id": "house_sequence_query:00076",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9355658292770386
+    },
+    {
+      "id": "house_sequence_query:00077",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9180416464805603
+    },
+    {
+      "id": "house_sequence_query:00078",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9292755126953125
+    },
+    {
+      "id": "house_sequence_query:00079",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9474285244941711
+    },
+    {
+      "id": "house_sequence_query:00080",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9646813273429871
+    },
+    {
+      "id": "house_sequence_query:00081",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9616925120353699
+    },
+    {
+      "id": "house_sequence_query:00082",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.9217158555984497
+    },
+    {
+      "id": "house_sequence_query:00083",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.8748928308486938
+    },
+    {
+      "id": "house_sequence_query:00084",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9263086318969727
+    },
+    {
+      "id": "house_sequence_query:00085",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9826261401176453
+    },
+    {
+      "id": "house_sequence_query:00086",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9163227081298828
+    },
+    {
+      "id": "house_sequence_query:00087",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8854551911354065
+    },
+    {
+      "id": "house_sequence_query:00088",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9112522602081299
+    },
+    {
+      "id": "house_sequence_query:00089",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9542442560195923
+    },
+    {
+      "id": "house_sequence_query:00090",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9641636610031128
+    },
+    {
+      "id": "house_sequence_query:00091",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9652417898178101
+    },
+    {
+      "id": "house_sequence_query:00092",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8991017937660217
+    },
+    {
+      "id": "house_sequence_query:00093",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8537603616714478
+    },
+    {
+      "id": "house_sequence_query:00094",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8441922664642334
+    },
+    {
+      "id": "house_sequence_query:00095",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8766070604324341
+    },
+    {
+      "id": "house_sequence_query:00096",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9142919182777405
+    },
+    {
+      "id": "house_sequence_query:00097",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9576416015625
+    },
+    {
+      "id": "house_sequence_query:00098",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9470834136009216
+    },
+    {
+      "id": "house_sequence_query:00099",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.913203239440918
+    },
+    {
+      "id": "house_sequence_query:00100",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8982412219047546
+    },
+    {
+      "id": "house_sequence_query:00101",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9191948771476746
+    },
+    {
+      "id": "house_sequence_query:00102",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.967397928237915
+    },
+    {
+      "id": "house_sequence_query:00103",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9455128908157349
+    },
+    {
+      "id": "house_sequence_query:00104",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8633156418800354
+    },
+    {
+      "id": "house_sequence_query:00105",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9065635204315186
+    },
+    {
+      "id": "house_sequence_query:00106",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9507998824119568
+    },
+    {
+      "id": "house_sequence_query:00107",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9575141668319702
+    },
+    {
+      "id": "house_sequence_query:00108",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9289615750312805
+    },
+    {
+      "id": "house_sequence_query:00109",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8870548009872437
+    },
+    {
+      "id": "house_sequence_query:00110",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8809571862220764
+    },
+    {
+      "id": "house_sequence_query:00111",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8205493092536926
+    },
+    {
+      "id": "house_sequence_query:00112",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.804433286190033
+    },
+    {
+      "id": "house_sequence_query:00113",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7829625010490417
+    },
+    {
+      "id": "house_sequence_query:00114",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.700608491897583
+    },
+    {
+      "id": "house_sequence_query:00115",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6898384094238281
+    },
+    {
+      "id": "house_sequence_query:00116",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6193570494651794
+    },
+    {
+      "id": "house_sequence_query:00117",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6094493865966797
+    },
+    {
+      "id": "house_sequence_query:00118",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6528962850570679
+    },
+    {
+      "id": "house_sequence_query:00119",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6477882862091064
+    },
+    {
+      "id": "house_sequence_query:00120",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5706608295440674
+    },
+    {
+      "id": "house_sequence_query:00121",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.581382155418396
+    },
+    {
+      "id": "house_sequence_query:00122",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5014203190803528
+    },
+    {
+      "id": "house_sequence_query:00123",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5259737372398376
+    },
+    {
+      "id": "house_sequence_query:00124",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.49634405970573425
+    },
+    {
+      "id": "house_sequence_query:00125",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4846799373626709
+    },
+    {
+      "id": "house_sequence_query:00126",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4897266626358032
+    },
+    {
+      "id": "house_sequence_query:00127",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4742770493030548
+    },
+    {
+      "id": "house_sequence_query:00128",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4738773703575134
+    },
+    {
+      "id": "house_sequence_query:00129",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.44052982330322266
+    },
+    {
+      "id": "house_sequence_query:00130",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.44321346282958984
+    },
+    {
+      "id": "house_sequence_query:00131",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5089242458343506
+    },
+    {
+      "id": "house_sequence_query:00132",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.46135175228118896
+    },
+    {
+      "id": "house_sequence_query:00133",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.49431678652763367
+    },
+    {
+      "id": "house_sequence_query:00134",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.48279324173927307
+    },
+    {
+      "id": "house_sequence_query:00135",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.501983106136322
+    },
+    {
+      "id": "house_sequence_query:00136",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5336515307426453
+    },
+    {
+      "id": "house_sequence_query:00137",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5458248853683472
+    },
+    {
+      "id": "house_sequence_query:00138",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5933219194412231
+    },
+    {
+      "id": "house_sequence_query:00139",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5928505659103394
+    },
+    {
+      "id": "house_sequence_query:00140",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5866943001747131
+    },
+    {
+      "id": "house_sequence_query:00141",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5950067639350891
+    },
+    {
+      "id": "house_sequence_query:00142",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6569918990135193
+    },
+    {
+      "id": "house_sequence_query:00143",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6722555756568909
+    },
+    {
+      "id": "house_sequence_query:00144",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7203683257102966
+    },
+    {
+      "id": "house_sequence_query:00145",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7438535690307617
+    },
+    {
+      "id": "house_sequence_query:00146",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.777661144733429
+    },
+    {
+      "id": "house_sequence_query:00147",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8083973526954651
+    },
+    {
+      "id": "house_sequence_query:00148",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8580074906349182
+    },
+    {
+      "id": "house_sequence_query:00149",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8552389740943909
+    }
+  ],
+  "visual_diversity": [
+    {
+      "id": "house_sequence_query:00000",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9454729557037354
+    },
+    {
+      "id": "house_sequence_query:00001",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9694305062294006
+    },
+    {
+      "id": "house_sequence_query:00002",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9677457809448242
+    },
+    {
+      "id": "house_sequence_query:00003",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9288792014122009
+    },
+    {
+      "id": "house_sequence_query:00004",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.801060140132904
+    },
+    {
+      "id": "house_sequence_query:00005",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.8929004669189453
+    },
+    {
+      "id": "house_sequence_query:00006",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.9438789486885071
+    },
+    {
+      "id": "house_sequence_query:00007",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.957709789276123
+    },
+    {
+      "id": "house_sequence_query:00008",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.973269522190094
+    },
+    {
+      "id": "house_sequence_query:00009",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8780508041381836
+    },
+    {
+      "id": "house_sequence_query:00010",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8080295324325562
+    },
+    {
+      "id": "house_sequence_query:00011",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7891189455986023
+    },
+    {
+      "id": "house_sequence_query:00012",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.845169186592102
+    },
+    {
+      "id": "house_sequence_query:00013",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8975576758384705
+    },
+    {
+      "id": "house_sequence_query:00014",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.92206871509552
+    },
+    {
+      "id": "house_sequence_query:00015",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9439675211906433
+    },
+    {
+      "id": "house_sequence_query:00016",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9792530536651611
+    },
+    {
+      "id": "house_sequence_query:00017",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8264220952987671
+    },
+    {
+      "id": "house_sequence_query:00018",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.932097315788269
+    },
+    {
+      "id": "house_sequence_query:00019",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9482397437095642
+    },
+    {
+      "id": "house_sequence_query:00020",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8037689924240112
+    },
+    {
+      "id": "house_sequence_query:00021",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7997641563415527
+    },
+    {
+      "id": "house_sequence_query:00022",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7871304154396057
+    },
+    {
+      "id": "house_sequence_query:00023",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.7925345301628113
+    },
+    {
+      "id": "house_sequence_query:00024",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8365552425384521
+    },
+    {
+      "id": "house_sequence_query:00025",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8170503377914429
+    },
+    {
+      "id": "house_sequence_query:00026",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8215091824531555
+    },
+    {
+      "id": "house_sequence_query:00027",
+      "truth": "doorway",
+      "prediction": "west",
+      "cosine_score": 0.8130180835723877
+    },
+    {
+      "id": "house_sequence_query:00028",
+      "truth": "doorway",
+      "prediction": "west",
+      "cosine_score": 0.8360387086868286
+    },
+    {
+      "id": "house_sequence_query:00029",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8671454191207886
+    },
+    {
+      "id": "house_sequence_query:00030",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8974094390869141
+    },
+    {
+      "id": "house_sequence_query:00031",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9296603798866272
+    },
+    {
+      "id": "house_sequence_query:00032",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9492204189300537
+    },
+    {
+      "id": "house_sequence_query:00033",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.981940746307373
+    },
+    {
+      "id": "house_sequence_query:00034",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9408401250839233
+    },
+    {
+      "id": "house_sequence_query:00035",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.894404947757721
+    },
+    {
+      "id": "house_sequence_query:00036",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8386819362640381
+    },
+    {
+      "id": "house_sequence_query:00037",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8102855682373047
+    },
+    {
+      "id": "house_sequence_query:00038",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.81737220287323
+    },
+    {
+      "id": "house_sequence_query:00039",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7894055843353271
+    },
+    {
+      "id": "house_sequence_query:00040",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.6580942273139954
+    },
+    {
+      "id": "house_sequence_query:00041",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.4513702988624573
+    },
+    {
+      "id": "house_sequence_query:00042",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.21400703489780426
+    },
+    {
+      "id": "house_sequence_query:00043",
+      "truth": "west",
+      "prediction": "living",
+      "cosine_score": 0.21819448471069336
+    },
+    {
+      "id": "house_sequence_query:00044",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.30679625272750854
+    },
+    {
+      "id": "house_sequence_query:00045",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.37651944160461426
+    },
+    {
+      "id": "house_sequence_query:00046",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.4308781623840332
+    },
+    {
+      "id": "house_sequence_query:00047",
+      "truth": "west",
+      "prediction": "kitchen",
+      "cosine_score": 0.42755088210105896
+    },
+    {
+      "id": "house_sequence_query:00048",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.6570834517478943
+    },
+    {
+      "id": "house_sequence_query:00049",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.7333311438560486
+    },
+    {
+      "id": "house_sequence_query:00050",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8585363626480103
+    },
+    {
+      "id": "house_sequence_query:00051",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8980740904808044
+    },
+    {
+      "id": "house_sequence_query:00052",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.9370652437210083
+    },
+    {
+      "id": "house_sequence_query:00053",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8783766031265259
+    },
+    {
+      "id": "house_sequence_query:00054",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8342363834381104
+    },
+    {
+      "id": "house_sequence_query:00055",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8253766298294067
+    },
+    {
+      "id": "house_sequence_query:00056",
+      "truth": "west",
+      "prediction": "west",
+      "cosine_score": 0.8036177754402161
+    },
+    {
+      "id": "house_sequence_query:00057",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.7853168845176697
+    },
+    {
+      "id": "house_sequence_query:00058",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.8196709752082825
+    },
+    {
+      "id": "house_sequence_query:00059",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.879642903804779
+    },
+    {
+      "id": "house_sequence_query:00060",
+      "truth": "west",
+      "prediction": "doorway",
+      "cosine_score": 0.9149507880210876
+    },
+    {
+      "id": "house_sequence_query:00061",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9878665804862976
+    },
+    {
+      "id": "house_sequence_query:00062",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9113560318946838
+    },
+    {
+      "id": "house_sequence_query:00063",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8669625520706177
+    },
+    {
+      "id": "house_sequence_query:00064",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8815822005271912
+    },
+    {
+      "id": "house_sequence_query:00065",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.930243968963623
+    },
+    {
+      "id": "house_sequence_query:00066",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9504069089889526
+    },
+    {
+      "id": "house_sequence_query:00067",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9644824862480164
+    },
+    {
+      "id": "house_sequence_query:00068",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9882674217224121
+    },
+    {
+      "id": "house_sequence_query:00069",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9075937867164612
+    },
+    {
+      "id": "house_sequence_query:00070",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8592562079429626
+    },
+    {
+      "id": "house_sequence_query:00071",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8823661208152771
+    },
+    {
+      "id": "house_sequence_query:00072",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8810385465621948
+    },
+    {
+      "id": "house_sequence_query:00073",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8963874578475952
+    },
+    {
+      "id": "house_sequence_query:00074",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8895495533943176
+    },
+    {
+      "id": "house_sequence_query:00075",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.8666726350784302
+    },
+    {
+      "id": "house_sequence_query:00076",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9025849103927612
+    },
+    {
+      "id": "house_sequence_query:00077",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9556885361671448
+    },
+    {
+      "id": "house_sequence_query:00078",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9851844906806946
+    },
+    {
+      "id": "house_sequence_query:00079",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9613715410232544
+    },
+    {
+      "id": "house_sequence_query:00080",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.942658543586731
+    },
+    {
+      "id": "house_sequence_query:00081",
+      "truth": "doorway",
+      "prediction": "doorway",
+      "cosine_score": 0.9157137274742126
+    },
+    {
+      "id": "house_sequence_query:00082",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.8721789121627808
+    },
+    {
+      "id": "house_sequence_query:00083",
+      "truth": "living",
+      "prediction": "doorway",
+      "cosine_score": 0.8361570239067078
+    },
+    {
+      "id": "house_sequence_query:00084",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8452841639518738
+    },
+    {
+      "id": "house_sequence_query:00085",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9131324291229248
+    },
+    {
+      "id": "house_sequence_query:00086",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.962191641330719
+    },
+    {
+      "id": "house_sequence_query:00087",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8736229538917542
+    },
+    {
+      "id": "house_sequence_query:00088",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8466300368309021
+    },
+    {
+      "id": "house_sequence_query:00089",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8578011989593506
+    },
+    {
+      "id": "house_sequence_query:00090",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.876293420791626
+    },
+    {
+      "id": "house_sequence_query:00091",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8753054738044739
+    },
+    {
+      "id": "house_sequence_query:00092",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.980135440826416
+    },
+    {
+      "id": "house_sequence_query:00093",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9396905899047852
+    },
+    {
+      "id": "house_sequence_query:00094",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.886963963508606
+    },
+    {
+      "id": "house_sequence_query:00095",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8542917370796204
+    },
+    {
+      "id": "house_sequence_query:00096",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.8923875689506531
+    },
+    {
+      "id": "house_sequence_query:00097",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9464395046234131
+    },
+    {
+      "id": "house_sequence_query:00098",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9659318923950195
+    },
+    {
+      "id": "house_sequence_query:00099",
+      "truth": "living",
+      "prediction": "living",
+      "cosine_score": 0.9383907318115234
+    },
+    {
+      "id": "house_sequence_query:00100",
+      "truth": "kitchen",
+      "prediction": "living",
+      "cosine_score": 0.8928082585334778
+    },
+    {
+      "id": "house_sequence_query:00101",
+      "truth": "kitchen",
+      "prediction": "living",
+      "cosine_score": 0.8946998119354248
+    },
+    {
+      "id": "house_sequence_query:00102",
+      "truth": "kitchen",
+      "prediction": "living",
+      "cosine_score": 0.8559103608131409
+    },
+    {
+      "id": "house_sequence_query:00103",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9080283641815186
+    },
+    {
+      "id": "house_sequence_query:00104",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9845749139785767
+    },
+    {
+      "id": "house_sequence_query:00105",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9299498796463013
+    },
+    {
+      "id": "house_sequence_query:00106",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8767038583755493
+    },
+    {
+      "id": "house_sequence_query:00107",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9063680768013
+    },
+    {
+      "id": "house_sequence_query:00108",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9442140460014343
+    },
+    {
+      "id": "house_sequence_query:00109",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9769054651260376
+    },
+    {
+      "id": "house_sequence_query:00110",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9291166663169861
+    },
+    {
+      "id": "house_sequence_query:00111",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.859512448310852
+    },
+    {
+      "id": "house_sequence_query:00112",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8444085121154785
+    },
+    {
+      "id": "house_sequence_query:00113",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.7792778015136719
+    },
+    {
+      "id": "house_sequence_query:00114",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6975099444389343
+    },
+    {
+      "id": "house_sequence_query:00115",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6780760288238525
+    },
+    {
+      "id": "house_sequence_query:00116",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6530730128288269
+    },
+    {
+      "id": "house_sequence_query:00117",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6297593712806702
+    },
+    {
+      "id": "house_sequence_query:00118",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6303266286849976
+    },
+    {
+      "id": "house_sequence_query:00119",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6303669810295105
+    },
+    {
+      "id": "house_sequence_query:00120",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5691449642181396
+    },
+    {
+      "id": "house_sequence_query:00121",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5593938231468201
+    },
+    {
+      "id": "house_sequence_query:00122",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4982920289039612
+    },
+    {
+      "id": "house_sequence_query:00123",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5188125371932983
+    },
+    {
+      "id": "house_sequence_query:00124",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.49486374855041504
+    },
+    {
+      "id": "house_sequence_query:00125",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4657764434814453
+    },
+    {
+      "id": "house_sequence_query:00126",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4637223780155182
+    },
+    {
+      "id": "house_sequence_query:00127",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.43915459513664246
+    },
+    {
+      "id": "house_sequence_query:00128",
+      "truth": "unknown",
+      "prediction": "west",
+      "cosine_score": 0.4464545249938965
+    },
+    {
+      "id": "house_sequence_query:00129",
+      "truth": "unknown",
+      "prediction": "west",
+      "cosine_score": 0.4367392659187317
+    },
+    {
+      "id": "house_sequence_query:00130",
+      "truth": "unknown",
+      "prediction": "west",
+      "cosine_score": 0.45641353726387024
+    },
+    {
+      "id": "house_sequence_query:00131",
+      "truth": "unknown",
+      "prediction": "west",
+      "cosine_score": 0.48406413197517395
+    },
+    {
+      "id": "house_sequence_query:00132",
+      "truth": "unknown",
+      "prediction": "west",
+      "cosine_score": 0.4668939709663391
+    },
+    {
+      "id": "house_sequence_query:00133",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.4669535458087921
+    },
+    {
+      "id": "house_sequence_query:00134",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.46417927742004395
+    },
+    {
+      "id": "house_sequence_query:00135",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.49095073342323303
+    },
+    {
+      "id": "house_sequence_query:00136",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5092547535896301
+    },
+    {
+      "id": "house_sequence_query:00137",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5244348645210266
+    },
+    {
+      "id": "house_sequence_query:00138",
+      "truth": "unknown",
+      "prediction": "living",
+      "cosine_score": 0.5738629698753357
+    },
+    {
+      "id": "house_sequence_query:00139",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.5971301794052124
+    },
+    {
+      "id": "house_sequence_query:00140",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.575081467628479
+    },
+    {
+      "id": "house_sequence_query:00141",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6208391785621643
+    },
+    {
+      "id": "house_sequence_query:00142",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6687361598014832
+    },
+    {
+      "id": "house_sequence_query:00143",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.6991086602210999
+    },
+    {
+      "id": "house_sequence_query:00144",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.731278121471405
+    },
+    {
+      "id": "house_sequence_query:00145",
+      "truth": "unknown",
+      "prediction": "kitchen",
+      "cosine_score": 0.751465916633606
+    },
+    {
+      "id": "house_sequence_query:00146",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8217253684997559
+    },
+    {
+      "id": "house_sequence_query:00147",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.8490666151046753
+    },
+    {
+      "id": "house_sequence_query:00148",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9203708171844482
+    },
+    {
+      "id": "house_sequence_query:00149",
+      "truth": "kitchen",
+      "prediction": "kitchen",
+      "cosine_score": 0.9309738278388977
+    }
+  ]
+}

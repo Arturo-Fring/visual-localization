@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from uirs.workflows.map_selection_study import freeze_maps, evaluate_frozen_maps
+from uirs.workflows.map_selection_study import freeze_maps, evaluate_frozen_maps, predict_places
 
 
 def load_split(name: str, features: Path, dataset: Path):
@@ -50,13 +50,28 @@ def run(output: Path) -> list[dict]:
     reports = evaluate_frozen_maps(frozen, ref, query, ref_labels,
                                    [row["place"] for row in query_rows])
     (output / "query-results.json").write_text(json.dumps(reports, ensure_ascii=False, indent=2) + "\n")
+    inspected = [next(item for item in frozen if item.method == "full")]
+    inspected.extend(next(item for item in frozen if item.method == method and item.budget == 24)
+                     for method in ("uniform", "facility", "visual_diversity"))
+    predictions = {}
+    for item in inspected:
+        predicted, confidence = predict_places(query, ref, ref_labels,
+                                               item.indices, item.threshold)
+        predictions[item.method] = [
+            {"id": row["id"], "truth": row["place"], "prediction": place,
+             "cosine_score": float(score)}
+            for row, place, score in zip(query_rows, predicted, confidence)]
+    (output / "query-diagnostics.json").write_text(json.dumps(predictions, ensure_ascii=False,
+                                                                indent=2) + "\n")
     figure, axis = plt.subplots(figsize=(9, 5))
-    for method in dict.fromkeys(row["method"] for row in reports):
+    for method in dict.fromkeys(row["method"] for row in reports if row["method"] != "full"):
         rows = [row for row in reports if row["method"] == method]
         budgets = sorted(set(row["budget"] for row in rows))
         mean = [np.mean([row["query_accuracy"] for row in rows if row["budget"] == budget])
                 for budget in budgets]
         axis.plot(budgets, mean, marker="o", label=method)
+    full_accuracy = next(row["query_accuracy"] for row in reports if row["method"] == "full")
+    axis.axhline(full_accuracy, linestyle="--", color="black", label="full (143)")
     axis.set(xlabel="Число эталонов", ylabel="Точность на независимом query",
              title="Small House: сокращение визуальной карты (EigenPlaces)", ylim=(0, 1))
     axis.grid(alpha=.3)

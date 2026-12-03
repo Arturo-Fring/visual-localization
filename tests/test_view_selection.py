@@ -29,7 +29,8 @@ def test_validation_freeze_is_independent_of_query():
     labels = ["a", "b", "c", "d"]
     frozen = freeze_maps(reference, validation, labels, labels,
                          np.array([[0, 0], [1, 0], [0, 1], [1, 1]]), (2,))
-    assert len(frozen) == 10
+    assert len(frozen) == 11
+    assert frozen[-1].method == "full" and frozen[-1].indices == list(range(4))
     first = evaluate_frozen_maps(frozen, reference, validation, labels, labels)
     changed = evaluate_frozen_maps(frozen, reference, -validation, labels, labels)
     assert any(a["query_accuracy"] != b["query_accuracy"] for a, b in zip(first, changed))
