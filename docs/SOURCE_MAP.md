@@ -195,7 +195,10 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 Проверка постобработки MoGe против официальных функций:
 `examples/library/check_moge_author_projection.py`. Новые веса и
 первый CPU-forward Metric3D V2 ONNX: `docs/NEW_MODEL_ACQUISITION_2026-12-04.md`;
-`examples/library/metric3d_onnx_cpu_probe.py`. Скрипт
+`examples/library/metric3d_onnx_cpu_probe.py`.
+`examples/library/metric3d_onnx.py` использует импортируемый CPU-адаптер
+`uirs/models/metric3d_onnx.py`; сохраняет depth, normals и confidence в NPZ.
+Предобработка и метрический масштаб этой ONNX-конверсии ещё не валидированы.
 `scripts/lab_register_download.py` создаёт центральную жёсткую ссылку
 по SHA256, не копируя вес второй раз.
 `examples/library/boq_cpu_descriptors.py` загружает авторский BoQ ResNet50
