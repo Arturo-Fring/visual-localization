@@ -1,0 +1,73 @@
+{
+  "model": "lpiccinelli/unidepth-v2-vits14",
+  "source_commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+  "input_size": [
+    224,
+    168
+  ],
+  "resolution_level": 0,
+  "shapes": {
+    "confidence": [
+      1,
+      1,
+      168,
+      224
+    ],
+    "intrinsics": [
+      1,
+      3,
+      3
+    ],
+    "radius": [
+      1,
+      1,
+      168,
+      224
+    ],
+    "depth": [
+      1,
+      1,
+      168,
+      224
+    ],
+    "points": [
+      1,
+      3,
+      168,
+      224
+    ],
+    "rays": [
+      1,
+      3,
+      168,
+      224
+    ],
+    "depth_features": [
+      1,
+      256,
+      28,
+      37
+    ]
+  },
+  "depth_range_m": [
+    1.2611918449401855,
+    10.266871452331543
+  ],
+  "load_seconds": 2.6613058660000206,
+  "forward_seconds": 1.4508128550000947,
+  "peak_rss_kib": 839136,
+  "evaluation_only": {
+    "valid_pixels": 24162,
+    "median_abs_depth_error_m": 0.25885093212127686,
+    "mean_abs_relative_depth_error": 0.09492712467908859,
+    "estimated_focal_px": [
+      293.5426330566406,
+      289.7870788574219
+    ],
+    "reference_focal_px": [
+      205.01462483179463,
+      205.01462483179463
+    ]
+  },
+  "limitations": "Один кадр одной сцены; K и глубина оценены после inference без настройки модели."
+}

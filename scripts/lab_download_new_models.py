@@ -9,6 +9,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -45,8 +46,17 @@ def run(config: dict) -> None:
             command = ["hf", "download", model["repo"], *model["files"],
                        "--local-dir", str(directory), "--max-workers", "1"]
             print(f"Загрузка {model['id']}: {' '.join(command)}", flush=True)
-            subprocess.run(command, check=True,
-                           env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
+            for attempt in range(1, 6):
+                result = subprocess.run(command, check=False,
+                                        env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
+                if result.returncode == 0:
+                    break
+                if attempt == 5:
+                    raise RuntimeError(f"Не удалось загрузить {model['id']} за пять попыток")
+                delay_s = min(20 * attempt, 60)
+                print(f"Повтор {model['id']} через {delay_s} с после кода {result.returncode}",
+                      flush=True)
+                time.sleep(delay_s)
         if path.stat().st_size != model["bytes"]:
             raise ValueError(f"Неверный размер: {model['id']}")
         register(ROOT, path, f"https://huggingface.co/{model['repo']}", model["sha256"])

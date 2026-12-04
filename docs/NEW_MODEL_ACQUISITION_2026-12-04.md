@@ -13,14 +13,14 @@
 сверка с опубликованным SHA256 и регистрация. `--status` показывает
 частично скачанные байты. Повторный запуск возобновляет HF-загрузку.
 Очередь Pi3X→VGGT запущена как пользовательский
-`uirs-new-model-downloads.service` через `systemd-run`: ограничение RAM
+`uirs-new-model-downloads-retry.service` через `systemd-run`: ограничение RAM
 сервиса 3 ГиБ (включает файловый кэш), CPU 100%, время 4 часа.
-На момент последней проверки сервис активен и Pi3X продолжает загрузку;
-VGGT ещё не начат. Состояние и журнал:
+Pi3X скачан и зарегистрирован. VGGT докачивается после временного сбоя DNS;
+скрипт повторяет сетевые запросы с паузой. Состояние и журнал:
 
 ```bash
-systemctl --user status uirs-new-model-downloads.service
-journalctl --user -u uirs-new-model-downloads.service -f
+systemctl --user status uirs-new-model-downloads-retry.service
+journalctl --user -u uirs-new-model-downloads-retry.service -f
 python3 scripts/lab_download_new_models.py --status
 ```
 
@@ -31,11 +31,11 @@ python3 scripts/lab_download_new_models.py --status
 | Кандидат | Источник | Объём | Текущий статус |
 |---|---|---:|---|
 | Depth Anything 3 Small | `depth-anything/DA3-SMALL` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF; inference впереди |
-| UniDepth V2 ViT-S/14 | `lpiccinelli/unidepth-v2-vits14` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF |
+| UniDepth V2 ViT-S/14 | `lpiccinelli/unidepth-v2-vits14` | 137 МБ | SHA256 совпал с HF; CPU inference проверен на кадре Small House |
 | Metric3D V2 Small ONNX FP16 | `onnx-community/metric3d-vit-small` | 76 МБ | SHA256 совпал с HF; CPU forward проверен |
 | Pi3 | `yyfz233/Pi3` | 3,8 ГБ | Скачан, SHA256 совпал с опубликованным HF |
-| Pi3X | `yyfz233/Pi3X` | 5,4 ГБ | В очереди после Pi3 |
-| VGGT-1B | `facebook/VGGT-1B` | 5,0 ГБ | В очереди после Pi3X |
+| Pi3X | `yyfz233/Pi3X` | 5,4 ГБ | Скачан, SHA256 совпал с HF, зарегистрирован |
+| VGGT-1B | `facebook/VGGT-1B` | 5,0 ГБ | Частично скачан, продолжается загрузка |
 | MUSIQ SPAQ | Google Research `gresearch/musiq/spaq_ckpt.npz` | 163 МБ | Скачан, зарегистрирован SHA256 |
 | BoQ ResNet50 | Авторский релиз `amaralibey/Bag-of-Queries/v1.0` | 96 МБ | Скачан; CPU-дескрипторы проверены на 8 видах |
 | SelaVPR | Официальный Google Drive из README | 1,85 ГБ | Скачан, SHA256 записан, ZIP-целостность проверена; inference впереди |

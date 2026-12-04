@@ -305,12 +305,12 @@
     },
     {
       "id": "unidepth-v2-vits14",
-      "status": "downloaded_verified",
+      "status": "cpu_inference_checked",
       "source": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14",
       "weights_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
-      "environment": "not installed",
+      "environment": ".lab/envs/unidepth-v2-cpu",
       "weights_license": "not stated in exact HF model card",
-      "notes": "CPU inference pending"
+      "notes": "One 224x168 Small House RGB inference: depth, pointmap, rays, confidence, intrinsics, and depth features saved; predicted focal differs from GT; independent comparison pending"
     },
     {
       "id": "metric3d-v2-small-onnx-fp16",
@@ -355,6 +355,15 @@
       "source": "https://huggingface.co/yyfz233/Pi3",
       "weights_sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d",
       "weights_license": "BSD-2-Clause per exact HF model card",
+      "environment": "not installed",
+      "checks": "SHA256 equals HF file pointer; inference not run"
+    },
+    {
+      "id": "pi3x",
+      "status": "downloaded_verified",
+      "source": "https://huggingface.co/yyfz233/Pi3X",
+      "weights_sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+      "weights_license": "CC-BY-NC-4.0 per exact HF model card",
       "environment": "not installed",
       "checks": "SHA256 equals HF file pointer; inference not run"
     }
