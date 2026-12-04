@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -44,7 +45,8 @@ def run(config: dict) -> None:
             command = ["hf", "download", model["repo"], *model["files"],
                        "--local-dir", str(directory), "--max-workers", "1"]
             print(f"Загрузка {model['id']}: {' '.join(command)}", flush=True)
-            subprocess.run(command, check=True)
+            subprocess.run(command, check=True,
+                           env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
         if path.stat().st_size != model["bytes"]:
             raise ValueError(f"Неверный размер: {model['id']}")
         register(ROOT, path, f"https://huggingface.co/{model['repo']}", model["sha256"])

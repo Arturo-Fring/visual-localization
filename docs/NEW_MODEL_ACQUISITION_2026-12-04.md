@@ -45,6 +45,8 @@ ONNX на одном сохранённом RGB 224×224 в отдельном C
 `predicted_normal` 1×3×224×224 и `normal_confidence` 1×224×224.
 Время загрузки 0,46 с, forward 0,35 с, пик RSS 316 224 КиБ.
 Сохранён `lab_evidence/2026-12-04/metric3d-onnx-probe.json`.
+Диагностические PNG сырых выходов: `metric3d-depth.png`,
+`metric3d-normals.png`, `metric3d-confidence.png` в том же каталоге.
 **Это не оценка качества:** официальный preprocessing и пересчёт
 канонической глубины в метры ещё не сверены.
 
@@ -78,3 +80,9 @@ prlimit --as=3221225472 --cpu=90 -- .lab/envs/moge2-onnx/bin/python examples/lib
 [MUSIQ](https://github.com/google-research/google-research/blob/master/musiq/README.md),
 [BoQ](https://github.com/amaralibey/Bag-of-Queries/releases/tag/v1.0),
 [SelaVPR](https://github.com/Lu-Feng/SelaVPR).
+
+![Сырая глубина Metric3D V2 ONNX](lab_evidence/2026-12-04/metric3d-depth.png)
+
+![Нормали Metric3D V2 ONNX](lab_evidence/2026-12-04/metric3d-normals.png)
+
+![Сходство BoQ между восемью видами](lab_evidence/2026-12-04/boq-similarity.png)

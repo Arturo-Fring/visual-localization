@@ -4,9 +4,9 @@
   "provider": [
     "CPUExecutionProvider"
   ],
-  "load_seconds": 0.4619521889999305,
-  "run_seconds": 0.3497240709999687,
-  "peak_rss_kib": 316224,
+  "load_seconds": 0.44943689199999426,
+  "run_seconds": 0.33566701899985674,
+  "peak_rss_kib": 314844,
   "outputs": [
     {
       "name": "predicted_depth",

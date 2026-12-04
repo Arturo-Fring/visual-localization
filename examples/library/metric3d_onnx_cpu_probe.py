@@ -40,6 +40,16 @@ def run() -> dict:
     started = perf_counter()
     outputs = session.run(None, {"pixel_values": input_tensor})
     run_seconds = perf_counter() - started
+    depth = outputs[0][0].astype(np.float32)
+    normals = np.transpose(outputs[1][0].astype(np.float32), (1, 2, 0))
+    confidence = outputs[2][0].astype(np.float32)
+    evidence = ROOT / "docs/lab_evidence/2026-12-04"
+    for label, values in (("depth", depth), ("confidence", confidence)):
+        low, high = np.percentile(values[np.isfinite(values)], [2, 98])
+        scaled = np.clip((values - low) * 255 / max(high - low, 1e-6), 0, 255)
+        Image.fromarray(scaled.astype(np.uint8)).save(evidence / f"metric3d-{label}.png")
+    Image.fromarray(np.clip((normals + 1) * 127.5, 0, 255).astype(np.uint8)).save(
+        evidence / "metric3d-normals.png")
     report = {"model": "onnx-community/metric3d-vit-small",
               "input": "224x224 RGB scaled to [0,1]; official processor parity not checked",
               "provider": session.get_providers(), "load_seconds": load_seconds,
