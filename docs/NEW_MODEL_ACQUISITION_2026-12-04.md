@@ -9,15 +9,15 @@
 
 | Кандидат | Источник | Объём | Текущий статус |
 |---|---|---:|---|
-| Depth Anything 3 Small | `depth-anything/DA3-SMALL` | 137 МБ | Скачан, SHA256 записан, inference впереди |
+| Depth Anything 3 Small | `depth-anything/DA3-SMALL` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF; inference впереди |
 | UniDepth V2 ViT-S/14 | `lpiccinelli/unidepth-v2-vits14` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF |
-| Metric3D V2 Small ONNX FP16 | `onnx-community/metric3d-vit-small` | 76 МБ | Скачан; CPU forward проверен |
+| Metric3D V2 Small ONNX FP16 | `onnx-community/metric3d-vit-small` | 76 МБ | SHA256 совпал с HF; CPU forward проверен |
 | Pi3 | `yyfz233/Pi3` | 3,8 ГБ | В последовательной очереди загрузки |
 | Pi3X | `yyfz233/Pi3X` | 5,4 ГБ | В очереди после Pi3 |
 | VGGT-1B | `facebook/VGGT-1B` | 5,0 ГБ | В очереди после Pi3X |
 | MUSIQ SPAQ | Google Research `gresearch/musiq/spaq_ckpt.npz` | 163 МБ | Скачан, зарегистрирован SHA256 |
-| BoQ ResNet50 | Авторский релиз `amaralibey/Bag-of-Queries/v1.0` | 96 МБ | Скачан, зарегистрирован SHA256 |
-| SelaVPR | Официальный Google Drive из README | 1,85 ГБ | Загрузка идёт через отдельный `gdown` |
+| BoQ ResNet50 | Авторский релиз `amaralibey/Bag-of-Queries/v1.0` | 96 МБ | Скачан; CPU-дескрипторы проверены на 8 видах |
+| SelaVPR | Официальный Google Drive из README | 1,85 ГБ | Скачан, SHA256 записан, ZIP-целостность проверена; inference впереди |
 
 Первая **функциональная** проверка новой модели выполнена для Metric3D
 ONNX на одном сохранённом RGB 224×224 в отдельном CPU-процессе с пределом
@@ -27,6 +27,22 @@ ONNX на одном сохранённом RGB 224×224 в отдельном C
 Сохранён `lab_evidence/2026-12-04/metric3d-onnx-probe.json`.
 **Это не оценка качества:** официальный preprocessing и пересчёт
 канонической глубины в метры ещё не сверены.
+
+BoQ ResNet50 16384 проверен на тех же восьми RGB с преобразованием
+из авторского README (384×384, ImageNet-нормализация). Одна модель
+переиспользуется между кадрами, веса загружаются локально через
+`torch.load(weights_only=True)` без повторного сетевого запроса.
+Дескрипторы имеют размер 8×16384 и единичную L2-норму; время на кадр
+до 0,52 с, пик RSS **573 292 КиБ**. Сохранены сырые дескрипторы в
+`.lab/results/boq-resnet50-cpu-2026-12-04/` и компактные
+`lab_evidence/2026-12-04/boq-cpu.json`, `boq-similarity.png`.
+Эти кадры не являются независимым query-набором, поэтому точность VPR
+не заявляется. Запуск:
+
+```bash
+OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 prlimit --as=3221225472 --cpu=90 -- \
+  .lab/envs/local-matching/bin/python examples/library/boq_cpu_descriptors.py
+```
 
 Для повторения проверки:
 

@@ -43,7 +43,8 @@ def register(root: Path, source: Path, upstream: str,
               "central_path": str(canonical), "alias": str(source.relative_to(root)),
               "existing_paths": [str(source), str(canonical)],
               "source": upstream, "status": "official_download_verified",
-              "integrity": "local SHA256; upstream SHA256 checked when supplied"}
+              "integrity": ("local SHA256 matches upstream file pointer" if expected_sha256
+                            else "local SHA256 recorded; upstream hash not yet checked")}
     rows = [row for row in rows if row["sha256"] != digest] + [record]
     registry.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n")
     return record

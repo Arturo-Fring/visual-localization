@@ -332,12 +332,22 @@
     },
     {
       "id": "boq-resnet50",
-      "status": "downloaded_verified",
+      "status": "cpu_descriptors_checked",
       "source": "https://github.com/amaralibey/Bag-of-Queries/releases/download/v1.0/resnet50_16384.pth",
       "weights_sha256": "4691d1545db847da2c0ba911f34e6c520a5da63f8b94c6415fe87d0d8800ebaa",
-      "environment": "not installed",
+      "environment": ".lab/envs/local-matching (read-only imports)",
       "weights_license": "check exact model card before redistribution",
-      "notes": "Inference pending"
+      "notes": "8 same-scene RGB descriptors; independent VPR localization not evaluated",
+      "checks": "examples/library/boq_cpu_descriptors.py; docs/lab_evidence/2026-12-04/boq-cpu.json"
+    },
+    {
+      "id": "selavpr-msls",
+      "status": "downloaded_verified",
+      "source": "https://drive.google.com/file/d/1vy05l0JTEgr6n8iSoz_P_yjWfEzFPAkV/view",
+      "weights_sha256": "2305f6432645e6269b4cf63173074f2a604ece7258c8dc9c6e6548150c3cff5c",
+      "environment": "not installed",
+      "weights_license": "verify exact checkpoint terms",
+      "checks": "ZIP integrity and local SHA256; inference pending"
     }
   ],
   "waves": [

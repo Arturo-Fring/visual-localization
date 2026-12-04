@@ -198,3 +198,5 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `examples/library/metric3d_onnx_cpu_probe.py`. Скрипт
 `scripts/lab_register_download.py` создаёт центральную жёсткую ссылку
 по SHA256, не копируя вес второй раз.
+`examples/library/boq_cpu_descriptors.py` загружает авторский BoQ ResNet50
+из локального файла, сохраняет восемь дескрипторов и матрицу сходства.
