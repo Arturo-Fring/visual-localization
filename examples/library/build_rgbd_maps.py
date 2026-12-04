@@ -12,14 +12,24 @@ import json
 from pathlib import Path
 import sys
 import time
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from uirs.research.resources import require_memory_headroom
+
+if __name__ == "__main__":
+    try:
+        require_memory_headroom()
+    except RuntimeError as error:
+        raise SystemExit(str(error)) from error
+
+import gc
 import numpy as np
 import open3d as o3d
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
 from uirs.maps.rgbd_surfaces import RgbdView, merge_clouds, integrate_persistent_tsdf, render_cloud, render_mesh_depth
 from uirs.maps.occupancy import build_occupancy, OccupancyGrid
 
@@ -60,21 +70,26 @@ def run(output: Path, compact: Path) -> dict:
     cloud = merge_clouds(selected, voxel_m=.08)
     cloud_seconds = time.perf_counter() - started
     o3d.io.write_point_cloud(str(output / "cloud.ply"), cloud)
+    del cloud
     reloaded_cloud = o3d.io.read_point_cloud(str(output / "cloud.ply"))
 
     started = time.perf_counter()
     occupancy = build_occupancy(selected, voxel_m=.2, stride=8)
     occupancy_seconds = time.perf_counter() - started
     occupancy.save(output / "occupancy.npz")
+    del occupancy
     reloaded_occupancy = OccupancyGrid.load(output / "occupancy.npz")
 
     started = time.perf_counter()
     tsdf = integrate_persistent_tsdf(selected, voxel_m=.12)
     tsdf_seconds = time.perf_counter() - started
     tsdf.save(str(output / "tsdf.npz"))
+    del tsdf
+    gc.collect()
     reloaded_tsdf = o3d.t.geometry.VoxelBlockGrid.load(str(output / "tsdf.npz"))
     mesh = reloaded_tsdf.extract_triangle_mesh(weight_threshold=1.0).to_legacy()
     o3d.io.write_triangle_mesh(str(output / "mesh.ply"), mesh)
+    del mesh
     reloaded_mesh = o3d.io.read_triangle_mesh(str(output / "mesh.ply"))
 
     predicted_rgb, predicted_depth = render_cloud(reloaded_cloud, heldout.K,
@@ -104,6 +119,7 @@ def run(output: Path, compact: Path) -> dict:
         "bytes": {name: (output / name).stat().st_size for name in
                   ("cloud.ply", "occupancy.npz", "tsdf.npz", "mesh.ply")},
     }
+    del reloaded_tsdf
     (compact / "spatial-results.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     figure, axes = plt.subplots(1, 4, figsize=(15, 3.5))
     points = np.asarray(reloaded_cloud.points)
