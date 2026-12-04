@@ -8,6 +8,7 @@
       "files": ["config.json", "model.safetensors"],
       "weight": "model.safetensors",
       "bytes": 3834909248,
+      "license": "bsd-2-clause",
       "sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d"
     },
     {
@@ -16,6 +17,7 @@
       "files": ["config.json", "model.safetensors"],
       "weight": "model.safetensors",
       "bytes": 5440325620,
+      "license": "cc-by-nc-4.0",
       "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a"
     },
     {
@@ -24,6 +26,7 @@
       "files": ["model.pt"],
       "weight": "model.pt",
       "bytes": 5026874952,
+      "license": "cc-by-nc-4.0",
       "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
     }
   ]

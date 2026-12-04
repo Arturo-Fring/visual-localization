@@ -18,12 +18,26 @@
 | Depth Anything 3 Small | `depth-anything/DA3-SMALL` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF; inference впереди |
 | UniDepth V2 ViT-S/14 | `lpiccinelli/unidepth-v2-vits14` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF |
 | Metric3D V2 Small ONNX FP16 | `onnx-community/metric3d-vit-small` | 76 МБ | SHA256 совпал с HF; CPU forward проверен |
-| Pi3 | `yyfz233/Pi3` | 3,8 ГБ | В последовательной очереди загрузки |
+| Pi3 | `yyfz233/Pi3` | 3,8 ГБ | Скачан, SHA256 совпал с опубликованным HF |
 | Pi3X | `yyfz233/Pi3X` | 5,4 ГБ | В очереди после Pi3 |
 | VGGT-1B | `facebook/VGGT-1B` | 5,0 ГБ | В очереди после Pi3X |
 | MUSIQ SPAQ | Google Research `gresearch/musiq/spaq_ckpt.npz` | 163 МБ | Скачан, зарегистрирован SHA256 |
 | BoQ ResNet50 | Авторский релиз `amaralibey/Bag-of-Queries/v1.0` | 96 МБ | Скачан; CPU-дескрипторы проверены на 8 видах |
 | SelaVPR | Официальный Google Drive из README | 1,85 ГБ | Скачан, SHA256 записан, ZIP-целостность проверена; inference впереди |
+
+HF-ревизии первой тройки: DA3 Small
+`e08cab65ca0ec38e7826075418411ab90cab4da3`, UniDepth V2 Small
+`038c238f06c87b6c2f5b3749fd51fbf442b1f218`, Metric3D ONNX
+`ee63b95d92d2f629b3e019e88f57eea7c1e97d4b`. Их SHA256 совпали
+с опубликованными файловыми указателями HF. Архив MUSIQ содержит 498
+массивов, safetensors DA3 — 437 тензоров, UniDepth — 352; ZIP-проверки
+MUSIQ, BoQ и SelaVPR прошли. Это проверка целостности и структуры,
+не корректности предсказаний.
+
+Лицензии, указанные в карточках **конкретных HF-весов**: DA3 Small —
+Apache-2.0, Metric3D ONNX — CC0-1.0, Pi3 — BSD-2-Clause, Pi3X и
+VGGT-1B — CC-BY-NC-4.0. У UniDepth V2 Small поле лицензии в карточке
+отсутствует; условия этого веса оставлены неподтверждёнными.
 
 Первая **функциональная** проверка новой модели выполнена для Metric3D
 ONNX на одном сохранённом RGB 224×224 в отдельном CPU-процессе с пределом

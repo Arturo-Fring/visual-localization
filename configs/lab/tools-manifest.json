@@ -300,7 +300,7 @@
       "source": "https://huggingface.co/depth-anything/DA3-SMALL",
       "weights_sha256": "364492e38a3a06d221ac75da7f6621ada3f2361cd24fde11ba79091e9f40efcf",
       "environment": "not installed",
-      "weights_license": "check exact model card before redistribution",
+      "weights_license": "Apache-2.0 per HF model card",
       "notes": "CPU inference pending; official source requires numpy<2 and xformers"
     },
     {
@@ -309,7 +309,7 @@
       "source": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14",
       "weights_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
       "environment": "not installed",
-      "weights_license": "check exact model card before redistribution",
+      "weights_license": "not stated in exact HF model card",
       "notes": "CPU inference pending"
     },
     {
@@ -318,7 +318,7 @@
       "source": "https://huggingface.co/onnx-community/metric3d-vit-small",
       "weights_sha256": "4afcc0893dbb3c0c63e270f8bb24bfa63ccf2dc68ab9c0c3601fdae4f0aafd9b",
       "environment": ".lab/envs/moge2-onnx (ONNX Runtime only)",
-      "weights_license": "check exact model card before redistribution",
+      "weights_license": "CC0-1.0 per ONNX HF model card",
       "notes": "One 224x224 CPU forward; preprocessing and metric quality pending"
     },
     {
@@ -348,6 +348,15 @@
       "environment": "not installed",
       "weights_license": "verify exact checkpoint terms",
       "checks": "ZIP integrity and local SHA256; inference pending"
+    },
+    {
+      "id": "pi3",
+      "status": "downloaded_verified",
+      "source": "https://huggingface.co/yyfz233/Pi3",
+      "weights_sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d",
+      "weights_license": "BSD-2-Clause per exact HF model card",
+      "environment": "not installed",
+      "checks": "SHA256 equals HF file pointer; inference not run"
     }
   ],
   "waves": [

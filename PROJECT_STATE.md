@@ -366,7 +366,8 @@ OOM в 10:40 остановил Python с примерно 10,3 ГиБ анон�
 
 Скачаны и зарегистрированы по SHA256 DA3 Small, UniDepth V2 Small,
 Metric3D V2 Small ONNX, MUSIQ SPAQ, BoQ ResNet50 и SelaVPR MSLS.
-Pi3, Pi3X и VGGT стоят в последовательной очереди загрузки. На CPU
+Pi3 скачан и сверен по SHA256; Pi3X и VGGT стоят в последовательной
+очереди загрузки. На CPU
 практически проверены новые Metric3D V2 ONNX (один forward, выходы depth,
 normal, confidence) и BoQ ResNet50 (восемь дескрипторов 16384).
 Независимая точность этих моделей ещё не измерена. Детали:
