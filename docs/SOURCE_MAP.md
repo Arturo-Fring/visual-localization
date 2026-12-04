@@ -7,14 +7,14 @@
 
 | Назначение | Основные файлы | С чего начать |
 |---|---|---|
-| Модели и признаки | `uirs/models/kornia_features.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/match_pose.py` для SIFT |
+| Модели и признаки | `uirs/models/kornia_features.py`, `uirs/models/moge2_onnx.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/moge2_onnx_cpu.py` для raw pointmap и нормалей |
 | Математические методы локализации | `uirs/methods/sequence_inference.py`, `uirs/methods/topological_fusion.py` | `uirs/workflows/sequence_localization.py` |
 | Геометрия и позы | `uirs/geometry/triangulation.py`, `uirs/geometry/tracks.py`, `uirs/geometry/pose_edges.py`, `uirs/geometry/camera_frames.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/evaluate_saved_triangulation.py`, `examples/library/match_pose.py` |
 | Оптимизация | `uirs/geometry/bundle_adjustment.py`, `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `tests/test_triangulation_bundle.py`, `scripts/lab_optimize_poses.py` |
-| Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/place_materials.py` | `examples/library/inspect_map.py` |
+| Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/maps/rgbd_surfaces.py`, `uirs/maps/occupancy.py`, `uirs/place_materials.py` | `examples/library/build_rgbd_maps.py`, `examples/library/inspect_map.py` |
 | Графы наблюдений и Keyviews | `uirs/research/geometric_graph.py`, `uirs/research/keyviews.py`, `uirs/research/view_selection.py`, `uirs/research/place_discovery.py` | `examples/library/select_keyviews.py`, `examples/library/discover_places.py` |
 | Датасеты и наблюдения | `uirs/datasets/rgb_images.py`, `uirs/research/sequences.py`, `uirs/recordings.py` | `examples/library/match_pose.py` |
-| Симуляция | `uirs/research/free_camera.py`, `uirs/research/route_control.py`, `scripts/lab_house_camera.py`, `scripts/lab_house_route.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
+| Симуляция и планирование съёмки | `uirs/research/free_camera.py`, `uirs/research/route_control.py`, `uirs/research/view_planning.py`, `scripts/lab_house_camera.py`, `scripts/lab_house_route.py` | `examples/library/replay_camera_planning.py` |
 | Оценка | `uirs/research/evaluation.py`, `uirs/research/sim3_alignment.py`, `scripts/lab_evaluate_rotation_graph.py` | `docs/DENSE_GEOMETRY_2026-12-01.md` |
 | Визуализация | `uirs/visualization/place_graphs.py`, `scripts/lab_visualize_geometric_graph.py`, `scripts/lab_sequence_figures.py` | Сохранённые рисунки в `docs/lab_evidence/` |
 | Workflow и CLI | `uirs/workflows/map_selection_study.py`, `uirs/workflows/pose_pair_graph.py`, `uirs/workflows/reconstruction.py`, `uirs/workflows/camera_capture.py`, `uirs/workflows/image_descriptors.py`, `uirs/workflows/sequence_localization.py`; `scripts/lab_*.py` | `examples/library/compare_reference_maps.py` либо импортировать функцию Workflow |
@@ -159,3 +159,26 @@ farthest-first, facility-location и пространственный/смеша
 `examples/library/compare_reference_maps.py` сохраняет конфигурации до
 чтения query, результаты и рисунки. Пространственные способы при создании
 карты используют GT-позиции **только reference** и помечены отдельно.
+
+## Пространственная карта, планирование и CPU-модель
+
+`uirs.maps.rgbd_surfaces` создаёт облако RGB-D, интегрирует TSDF через
+Open3D, извлекает mesh и вычисляет виртуальную глубину; `uirs.maps.occupancy`
+хранит отдельно свободные и занятые воксели. Входные позы в пилоте
+`examples/library/build_rgbd_maps.py` — GT симулятора, то есть это проверка
+представления, а не реконструкция из RGB. Числа и ограничения:
+`docs/SPATIAL_REPRESENTATIONS_2026-12-04.md`.
+
+`uirs.research.view_planning` выбирает следующую позу из конечного набора
+методами uniform, Poisson, геометрического NBV и Fisher proxy. В
+`examples/library/replay_camera_planning.py` будущая глубина открывается
+только после выбора кадра; позиции кандидатов известны заранее и отмечены
+как oracle. Сравнение при бюджете восемь кадров:
+`docs/VIEW_PLANNING_REPLAY_2026-12-04.md`.
+
+`uirs.models.moge2_onnx` принимает нормированный RGB 1×3×H×W и возвращает
+четыре **сырых** выхода официального ONNX MoGe-2. Скрипт
+`examples/library/moge2_onnx_cpu.py` ограничивает память, переиспользует
+одну CPU-сессию и сохраняет pointmap и нормали. Pointmap нельзя считать
+метрическим без авторского postprocessing. Команды, SHA и результаты:
+`docs/MOGE2_ONNX_CPU_2026-12-04.md`.

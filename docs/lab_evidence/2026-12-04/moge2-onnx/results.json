@@ -1,0 +1,345 @@
+{
+  "model": "Ruicheng/moge-2-vits-normal-onnx",
+  "model_sha256": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0",
+  "onnxruntime": [
+    "CPUExecutionProvider"
+  ],
+  "input_size": [
+    224,
+    168
+  ],
+  "num_tokens": 256,
+  "load_seconds": 0.3644839549997414,
+  "peak_rss_kib": 471884,
+  "results": [
+    {
+      "view_id": "grid_h0_r0_c0",
+      "seconds": 0.731266314000095,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9996978044509888,
+        1.0
+      ],
+      "affine_z_range": [
+        0.440456748008728,
+        4.183116912841797
+      ]
+    },
+    {
+      "view_id": "grid_h0_r1_c1",
+      "seconds": 0.6449620700000196,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9734582304954529,
+        1.0
+      ],
+      "affine_z_range": [
+        0.22681930661201477,
+        4.1867876052856445
+      ]
+    },
+    {
+      "view_id": "grid_h0_r2_c2",
+      "seconds": 0.6454081389997555,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9966009855270386,
+        1.0
+      ],
+      "affine_z_range": [
+        0.34793469309806824,
+        4.696619510650635
+      ]
+    },
+    {
+      "view_id": "grid_h0_r3_c3",
+      "seconds": 0.6576943569998548,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9991354942321777,
+        1.0000001192092896
+      ],
+      "affine_z_range": [
+        0.4149983525276184,
+        4.698118686676025
+      ]
+    },
+    {
+      "view_id": "grid_h1_r0_c0",
+      "seconds": 0.6732281969998439,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9998956322669983,
+        1.0
+      ],
+      "affine_z_range": [
+        0.17718878388404846,
+        3.1179919242858887
+      ]
+    },
+    {
+      "view_id": "grid_h1_r1_c1",
+      "seconds": 0.7491125060000741,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.8388431072235107,
+        1.0
+      ],
+      "affine_z_range": [
+        0.24035866558551788,
+        3.549985647201538
+      ]
+    },
+    {
+      "view_id": "grid_h1_r2_c2",
+      "seconds": 0.6457022629997482,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9791514873504639,
+        1.0
+      ],
+      "affine_z_range": [
+        0.502705991268158,
+        3.433070182800293
+      ]
+    },
+    {
+      "view_id": "grid_h1_r3_c3",
+      "seconds": 0.6151185949997853,
+      "points_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "normal_shape": [
+        1,
+        168,
+        224,
+        3
+      ],
+      "mask_shape": [
+        1,
+        168,
+        224
+      ],
+      "metric_scale_shape": [
+        1
+      ],
+      "mask_range": [
+        0.9989974498748779,
+        1.0
+      ],
+      "affine_z_range": [
+        0.39161816239356995,
+        4.0793256759643555
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "view_id": "grid_h0_r0_c0",
+      "valid_depth_pixels": 24162,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.8942817387472695,
+      "normal_pixels": 19879,
+      "median_abs_normal_angle_deg": 6.54855549320505
+    },
+    {
+      "view_id": "grid_h0_r1_c1",
+      "valid_depth_pixels": 25248,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9610854033074161,
+      "normal_pixels": 21132,
+      "median_abs_normal_angle_deg": 5.479545371938299
+    },
+    {
+      "view_id": "grid_h0_r2_c2",
+      "valid_depth_pixels": 26349,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9764468155058724,
+      "normal_pixels": 22428,
+      "median_abs_normal_angle_deg": 5.326779484167007
+    },
+    {
+      "view_id": "grid_h0_r3_c3",
+      "valid_depth_pixels": 28042,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9756056933282277,
+      "normal_pixels": 24199,
+      "median_abs_normal_angle_deg": 3.782866249103827
+    },
+    {
+      "view_id": "grid_h1_r0_c0",
+      "valid_depth_pixels": 20012,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9304561666262464,
+      "normal_pixels": 16374,
+      "median_abs_normal_angle_deg": 5.030372104784071
+    },
+    {
+      "view_id": "grid_h1_r1_c1",
+      "valid_depth_pixels": 21340,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9509174980046999,
+      "normal_pixels": 17891,
+      "median_abs_normal_angle_deg": 4.712851272398249
+    },
+    {
+      "view_id": "grid_h1_r2_c2",
+      "valid_depth_pixels": 22803,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9777858451594337,
+      "normal_pixels": 19484,
+      "median_abs_normal_angle_deg": 4.579364015151721
+    },
+    {
+      "view_id": "grid_h1_r3_c3",
+      "valid_depth_pixels": 24914,
+      "sampled_rank_pixels": 5000,
+      "spearman_raw_z_vs_depth": 0.9353859545034381,
+      "normal_pixels": 21563,
+      "median_abs_normal_angle_deg": 6.573230312063851
+    }
+  ],
+  "median_spearman_raw_z_vs_depth": 0.956001450656058,
+  "median_normal_angle_deg": 5.178575794475539,
+  "limitations": [
+    "Это raw ONNX forward без авторского восстановления focal/shift и перепроекции.",
+    "Pointmap не объявляется метрическим; метрическая ошибка глубины не оценивалась.",
+    "Вход уменьшен с сохранением пропорций; токенов меньше настройки автора."
+  ]
+}

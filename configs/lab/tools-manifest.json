@@ -31,15 +31,15 @@
     {
       "id": "open3d",
       "version": "0.19.0",
-      "status": "smoke_passed",
+      "status": "experimented_cpu",
       "environment": ".lab/envs/cpu-geometry",
       "source": "https://pypi.org/project/open3d/0.19.0/",
       "code_license": "MIT",
       "license_evidence": "installed wheel METADATA; docs/lab_evidence/2026-11-29/cpu-packages.json",
       "weights_license": "not_applicable",
       "role": "Independent point-cloud/mesh processing",
-      "checks": "scripts/lab_smoke.py",
-      "limitations": "CPU only; synthetic checks do not measure Gazebo localization accuracy"
+      "checks": "tests/test_rgbd_representations.py; examples/library/build_rgbd_maps.py; docs/SPATIAL_REPRESENTATIONS_2026-12-04.md",
+      "limitations": "8-view Small House oracle-pose pilot; not RGB-only reconstruction or traversability"
     },
     {
       "id": "evo",
@@ -280,6 +280,19 @@
       "checks": "real Small House image: 347 finite 128-D features",
       "weights_registry": "docs/lab_evidence/2026-12-01/dense-geometry/new-model-assets.json",
       "limitations": "Single image extraction, no matching benchmark yet"
+    },
+    {
+      "id": "moge-2-vits-normal-onnx",
+      "version": "official ONNX file revision e50ffda",
+      "status": "experimented_cpu_raw_outputs",
+      "environment": ".lab/envs/moge2-onnx",
+      "source": "https://huggingface.co/Ruicheng/moge-2-vits-normal-onnx",
+      "code_license": "MIT (MoGe repository)",
+      "weights_license": "not explicitly established for this ONNX file; verify before redistribution",
+      "weights_sha256": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0",
+      "role": "CPU affine pointmap, normal, mask and scale predictions",
+      "checks": "examples/library/moge2_onnx_cpu.py; docs/MOGE2_ONNX_CPU_2026-12-04.md",
+      "limitations": "Raw forward omits author focal/shift recovery and reprojection; pointmap not declared metric"
     }
   ],
   "waves": [
@@ -335,7 +348,7 @@
     },
     {
       "id": "alternative-representations",
-      "status": "open_not_excluded",
+      "status": "open3d_spatial_map_and_hidden_replay_cpu_pilots_completed_other_candidates_open",
       "disk_reservation_bytes": 40000000000,
       "candidates": [
         "occupancy/TSDF",
