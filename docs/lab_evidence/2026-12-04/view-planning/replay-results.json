@@ -1,0 +1,326 @@
+{
+  "mode": "oracle_candidate_poses_hidden_depth",
+  "voxel_m": 0.15,
+  "depth_stride": 8,
+  "candidate_count": 32,
+  "max_rss_kib": 71660,
+  "summaries": [
+    {
+      "policy": "uniform",
+      "seed": 0,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1424,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.6559189313680331,
+      "travel_distance_m": 2.7852268732533543,
+      "cpu_seconds": 0.012871586000073876,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h0_r1_c0",
+        "grid_h0_r2_c0",
+        "grid_h0_r3_c1",
+        "grid_h1_r0_c1",
+        "grid_h1_r1_c2",
+        "grid_h1_r2_c2"
+      ]
+    },
+    {
+      "policy": "random",
+      "seed": 0,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1423,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.6554583141409489,
+      "travel_distance_m": 4.163517757899362,
+      "cpu_seconds": 0.009000155000194354,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r2_c3",
+        "grid_h1_r1_c0",
+        "grid_h0_r3_c3",
+        "grid_h0_r2_c0",
+        "grid_h0_r2_c2",
+        "grid_h0_r0_c2"
+      ]
+    },
+    {
+      "policy": "random",
+      "seed": 1,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1452,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.6688162137263933,
+      "travel_distance_m": 4.051450706223298,
+      "cpu_seconds": 0.008664168999985122,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h0_r3_c3",
+        "grid_h1_r0_c1",
+        "grid_h1_r2_c1",
+        "grid_h1_r3_c2",
+        "grid_h0_r0_c1",
+        "grid_h0_r1_c1"
+      ]
+    },
+    {
+      "policy": "random",
+      "seed": 2,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1411,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.6499309074159374,
+      "travel_distance_m": 3.655949947905209,
+      "cpu_seconds": 0.00804275000018606,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r2_c3",
+        "grid_h0_r2_c0",
+        "grid_h0_r1_c0",
+        "grid_h0_r2_c3",
+        "grid_h0_r3_c2",
+        "grid_h1_r2_c2"
+      ]
+    },
+    {
+      "policy": "random",
+      "seed": 3,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1656,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.7627821280515892,
+      "travel_distance_m": 3.2410183908275556,
+      "cpu_seconds": 0.008408211000187293,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r2_c2",
+        "grid_h0_r0_c3",
+        "grid_h0_r1_c3",
+        "grid_h0_r2_c1",
+        "grid_h0_r1_c2",
+        "grid_h1_r2_c3"
+      ]
+    },
+    {
+      "policy": "random",
+      "seed": 4,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1515,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.6978350990327038,
+      "travel_distance_m": 3.3754845853755073,
+      "cpu_seconds": 0.00854364400038321,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r1_c3",
+        "grid_h1_r3_c2",
+        "grid_h1_r2_c3",
+        "grid_h0_r3_c2",
+        "grid_h1_r3_c1",
+        "grid_h1_r3_c3"
+      ]
+    },
+    {
+      "policy": "poisson",
+      "seed": 0,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1645,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.7577153385536619,
+      "travel_distance_m": 4.872000751441272,
+      "cpu_seconds": 0.009399561000009271,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h0_r0_c3",
+        "grid_h0_r3_c1",
+        "grid_h1_r3_c3",
+        "grid_h1_r3_c0",
+        "grid_h1_r0_c3",
+        "grid_h0_r3_c3"
+      ]
+    },
+    {
+      "policy": "poisson",
+      "seed": 1,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1627,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.7494242284661446,
+      "travel_distance_m": 4.487448409512101,
+      "cpu_seconds": 0.008883998999863252,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r1_c3",
+        "grid_h0_r3_c0",
+        "grid_h0_r3_c3",
+        "grid_h0_r0_c3",
+        "grid_h1_r3_c1",
+        "grid_h1_r3_c3"
+      ]
+    },
+    {
+      "policy": "poisson",
+      "seed": 2,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1577,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.72639336711193,
+      "travel_distance_m": 4.950318983196968,
+      "cpu_seconds": 0.009537387000364106,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r3_c0",
+        "grid_h0_r0_c3",
+        "grid_h0_r3_c2",
+        "grid_h1_r2_c3",
+        "grid_h0_r2_c0",
+        "grid_h1_r0_c3"
+      ]
+    },
+    {
+      "policy": "poisson",
+      "seed": 3,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1613,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.7429755872869646,
+      "travel_distance_m": 4.797202713193409,
+      "cpu_seconds": 0.009621894999781944,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h1_r3_c0",
+        "grid_h1_r3_c3",
+        "grid_h0_r0_c3",
+        "grid_h0_r3_c2",
+        "grid_h1_r0_c3",
+        "grid_h0_r2_c0"
+      ]
+    },
+    {
+      "policy": "poisson",
+      "seed": 4,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1635,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.753109166282819,
+      "travel_distance_m": 4.829698388847269,
+      "cpu_seconds": 0.009734836000006908,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h0_r3_c0",
+        "grid_h1_r3_c2",
+        "grid_h0_r0_c3",
+        "grid_h0_r3_c3",
+        "grid_h1_r0_c3",
+        "grid_h1_r2_c0"
+      ]
+    },
+    {
+      "policy": "nbv",
+      "seed": 0,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1286,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.5923537540304007,
+      "travel_distance_m": 2.6703687317178617,
+      "cpu_seconds": 0.07064969400016707,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h0_r2_c0",
+        "grid_h0_r1_c0",
+        "grid_h0_r3_c1",
+        "grid_h0_r2_c1",
+        "grid_h0_r3_c0",
+        "grid_h0_r3_c2"
+      ]
+    },
+    {
+      "policy": "fisher",
+      "seed": 0,
+      "budget": 8,
+      "initial_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0"
+      ],
+      "covered_cells": 1398,
+      "full_pool_cells": 2171,
+      "coverage_fraction": 0.6439428834638415,
+      "travel_distance_m": 2.52298440207766,
+      "cpu_seconds": 0.09818006899968168,
+      "selected_ids": [
+        "grid_h0_r0_c0",
+        "grid_h1_r0_c0",
+        "grid_h0_r1_c1",
+        "grid_h0_r2_c2",
+        "grid_h0_r3_c3",
+        "grid_h0_r2_c3",
+        "grid_h0_r1_c2",
+        "grid_h0_r3_c2"
+      ]
+    }
+  ],
+  "limitations": [
+    "Позы кандидатов доступны политике только в оракульном режиме.",
+    "NBV оценивает неизвестные пиксели известной карты, а не истинный ожидаемый выигрыш.",
+    "Fisher оценивает перенос по уже видимым точкам, а не различимость мест."
+  ]
+}
