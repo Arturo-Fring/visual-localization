@@ -1,0 +1,44 @@
+{
+  "model": "onnx-community/metric3d-vit-small",
+  "input": "224x224 RGB scaled to [0,1]; official processor parity not checked",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "load_seconds": 0.4619521889999305,
+  "run_seconds": 0.3497240709999687,
+  "peak_rss_kib": 316224,
+  "outputs": [
+    {
+      "name": "predicted_depth",
+      "shape": [
+        1,
+        224,
+        224
+      ],
+      "min": 0.9765625,
+      "max": 2.34375
+    },
+    {
+      "name": "predicted_normal",
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "min": -1.0,
+      "max": 0.99560546875
+    },
+    {
+      "name": "normal_confidence",
+      "shape": [
+        1,
+        224,
+        224
+      ],
+      "min": 1.171875,
+      "max": 5.9375
+    }
+  ],
+  "limitations": "Функциональный forward; preprocessing и метрический масштаб не валидированы."
+}

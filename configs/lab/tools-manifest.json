@@ -293,6 +293,51 @@
       "role": "CPU affine pointmap, normal, mask and scale predictions",
       "checks": "examples/library/moge2_onnx_cpu.py; docs/MOGE2_ONNX_CPU_2026-12-04.md",
       "limitations": "Raw forward omits author focal/shift recovery and reprojection; pointmap not declared metric"
+    },
+    {
+      "id": "depth-anything-3-small",
+      "status": "downloaded_verified",
+      "source": "https://huggingface.co/depth-anything/DA3-SMALL",
+      "weights_sha256": "364492e38a3a06d221ac75da7f6621ada3f2361cd24fde11ba79091e9f40efcf",
+      "environment": "not installed",
+      "weights_license": "check exact model card before redistribution",
+      "notes": "CPU inference pending; official source requires numpy<2 and xformers"
+    },
+    {
+      "id": "unidepth-v2-vits14",
+      "status": "downloaded_verified",
+      "source": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14",
+      "weights_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
+      "environment": "not installed",
+      "weights_license": "check exact model card before redistribution",
+      "notes": "CPU inference pending"
+    },
+    {
+      "id": "metric3d-v2-small-onnx-fp16",
+      "status": "cpu_forward_checked",
+      "source": "https://huggingface.co/onnx-community/metric3d-vit-small",
+      "weights_sha256": "4afcc0893dbb3c0c63e270f8bb24bfa63ccf2dc68ab9c0c3601fdae4f0aafd9b",
+      "environment": ".lab/envs/moge2-onnx (ONNX Runtime only)",
+      "weights_license": "check exact model card before redistribution",
+      "notes": "One 224x224 CPU forward; preprocessing and metric quality pending"
+    },
+    {
+      "id": "musiq-spaq",
+      "status": "downloaded_verified",
+      "source": "https://storage.googleapis.com/gresearch/musiq/spaq_ckpt.npz",
+      "weights_sha256": "416581bd53dfa656dc4b6d5ee8747b06ddd60021946164152bad9f0e1161d077",
+      "environment": "not installed",
+      "weights_license": "check exact model card before redistribution",
+      "notes": "Inference pending"
+    },
+    {
+      "id": "boq-resnet50",
+      "status": "downloaded_verified",
+      "source": "https://github.com/amaralibey/Bag-of-Queries/releases/download/v1.0/resnet50_16384.pth",
+      "weights_sha256": "4691d1545db847da2c0ba911f34e6c520a5da63f8b94c6415fe87d0d8800ebaa",
+      "environment": "not installed",
+      "weights_license": "check exact model card before redistribution",
+      "notes": "Inference pending"
     }
   ],
   "waves": [

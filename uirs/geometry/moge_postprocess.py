@@ -30,8 +30,9 @@ def recover_focal_shift(points: np.ndarray, mask: np.ndarray,
     height, width = points.shape[:2]
     if points.shape != (height, width, 3) or mask.shape != (height, width):
         raise ValueError("Invalid pointmap or mask shape")
-    xs = np.minimum((np.arange(64) + .5) * width // 64, width - 1).astype(int)
-    ys = np.minimum((np.arange(64) + .5) * height // 64, height - 1).astype(int)
+    # F.interpolate(..., mode="nearest") берёт floor(i·input/output).
+    xs = np.minimum(np.arange(64) * width // 64, width - 1).astype(int)
+    ys = np.minimum(np.arange(64) * height // 64, height - 1).astype(int)
     xx, yy = np.meshgrid(xs, ys)
     uv = np.stack(((2 * xx + 1 - width) / np.hypot(width, height),
                    (2 * yy + 1 - height) / np.hypot(width, height)), axis=-1)

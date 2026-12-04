@@ -1,0 +1,64 @@
+{
+  "official_source_commit": "74fbce054ebed49800de42d0ad0e83495065719a",
+  "results": [
+    {
+      "view_id": "grid_h0_r0_c0",
+      "focal_ours": 1.884452606913189,
+      "focal_author_solver": 1.88445246219635,
+      "shift_ours": 0.10114097439125327,
+      "shift_author_solver": 0.10114097595214844
+    },
+    {
+      "view_id": "grid_h0_r1_c1",
+      "focal_ours": 1.9486648339027675,
+      "focal_author_solver": 1.948664665222168,
+      "shift_ours": 0.08793705068053423,
+      "shift_author_solver": 0.08793704956769943
+    },
+    {
+      "view_id": "grid_h0_r2_c2",
+      "focal_ours": 1.9208513216640446,
+      "focal_author_solver": 1.920851469039917,
+      "shift_ours": 0.0955121472085261,
+      "shift_author_solver": 0.09551214426755905
+    },
+    {
+      "view_id": "grid_h0_r3_c3",
+      "focal_ours": 2.223521112774529,
+      "focal_author_solver": 2.2235209941864014,
+      "shift_ours": 0.15277984727465072,
+      "shift_author_solver": 0.15277984738349915
+    },
+    {
+      "view_id": "grid_h1_r0_c0",
+      "focal_ours": 1.8741942665838651,
+      "focal_author_solver": 1.8741941452026367,
+      "shift_ours": 0.07999231456915996,
+      "shift_author_solver": 0.07999232411384583
+    },
+    {
+      "view_id": "grid_h1_r1_c1",
+      "focal_ours": 1.9809581775675105,
+      "focal_author_solver": 1.980958342552185,
+      "shift_ours": 0.10174806982665598,
+      "shift_author_solver": 0.10174807161092758
+    },
+    {
+      "view_id": "grid_h1_r2_c2",
+      "focal_ours": 2.056393957345035,
+      "focal_author_solver": 2.056394100189209,
+      "shift_ours": 0.15258017252191428,
+      "shift_author_solver": 0.1525801718235016
+    },
+    {
+      "view_id": "grid_h1_r3_c3",
+      "focal_ours": 2.1822669636256427,
+      "focal_author_solver": 2.182267189025879,
+      "shift_ours": 0.146902606492417,
+      "shift_author_solver": 0.14690260589122772
+    }
+  ],
+  "max_abs_focal_difference": 2.2540023625339245e-07,
+  "max_abs_shift_difference": 9.544685861118118e-09,
+  "scope": "Сравнен авторский scipy solver на тех же 64×64 отсчётах; полный PyTorch infer не вызван."
+}

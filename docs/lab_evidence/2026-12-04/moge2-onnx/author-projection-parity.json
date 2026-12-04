@@ -1,0 +1,70 @@
+{
+  "source_commit": "74fbce054ebed49800de42d0ad0e83495065719a",
+  "comparisons": [
+    {
+      "view_id": "grid_h0_r0_c0",
+      "abs_focal_difference": 1.447168389567821e-07,
+      "abs_shift_difference": 1.560895163121856e-09,
+      "max_intrinsics_difference": 2.2455847514812888e-07,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 1.8315330363449789e-06
+    },
+    {
+      "view_id": "grid_h0_r1_c1",
+      "abs_focal_difference": 1.6868059948826897e-07,
+      "abs_shift_difference": 1.1128347965350116e-09,
+      "max_intrinsics_difference": 2.2463466420319378e-07,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 1.583928387560718e-06
+    },
+    {
+      "view_id": "grid_h0_r2_c2",
+      "abs_focal_difference": 2.8166582843880406e-08,
+      "abs_shift_difference": 2.94096705322211e-09,
+      "max_intrinsics_difference": 3.6039373707552613e-09,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 1.02672836010953e-06
+    },
+    {
+      "view_id": "grid_h0_r3_c3",
+      "abs_focal_difference": 1.1858812776210925e-07,
+      "abs_shift_difference": 1.0884843026914837e-10,
+      "max_intrinsics_difference": 1.6352454701440422e-07,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 1.0063016575578843e-06
+    },
+    {
+      "view_id": "grid_h1_r0_c0",
+      "abs_focal_difference": 1.2138122840177346e-07,
+      "abs_shift_difference": 2.0941052641942903e-09,
+      "max_intrinsics_difference": 1.9507255721862293e-07,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 2.0356990813041875e-06
+    },
+    {
+      "view_id": "grid_h1_r1_c1",
+      "abs_focal_difference": 1.9264319406353536e-07,
+      "abs_shift_difference": 1.7842716054650154e-09,
+      "max_intrinsics_difference": 1.6053599494192383e-07,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 1.7243749255158036e-06
+    },
+    {
+      "view_id": "grid_h1_r2_c2",
+      "abs_focal_difference": 1.428441738227093e-07,
+      "abs_shift_difference": 6.984126887932263e-10,
+      "max_intrinsics_difference": 3.9563951670373854e-08,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 1.0512550923102992e-06
+    },
+    {
+      "view_id": "grid_h1_r3_c3",
+      "abs_focal_difference": 1.301834284817005e-08,
+      "abs_shift_difference": 6.011892650370498e-10,
+      "max_intrinsics_difference": 9.754343133216992e-08,
+      "max_depth_difference_m": 0.0,
+      "max_point_difference_m": 9.769427138373032e-07
+    }
+  ],
+  "scope": "Официальные функции focal/shift и utils3d-перепроекции; raw forward ONNX не сравнивался с PyTorch."
+}

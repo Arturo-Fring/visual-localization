@@ -191,3 +191,10 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 виды по радиусу и бюджету числа кадров; для каждой группы можно отдельно
 вызывать `integrate_persistent_tsdf`. Проверка GPU на хосте описана в
 `docs/GPU_MINIMAL_HOST_CHECK.md`.
+
+Проверка постобработки MoGe против официальных функций:
+`examples/library/check_moge_author_projection.py`. Новые веса и
+первый CPU-forward Metric3D V2 ONNX: `docs/NEW_MODEL_ACQUISITION_2026-12-04.md`;
+`examples/library/metric3d_onnx_cpu_probe.py`. Скрипт
+`scripts/lab_register_download.py` создаёт центральную жёсткую ссылку
+по SHA256, не копируя вес второй раз.

@@ -28,3 +28,38 @@ PYTHONPATH=.lab/envs/test-tools/lib/python3.12/site-packages .lab/envs/cpu-geome
 оригинальный стек MoGe. Поэтому совпадение реализации с авторской до
 машинной точности **не доказано**. Перед использованием depth в TSDF нужно
 проверить этот паритет, влияние токенов/разрешения и калибровку камеры.
+
+## Прямая проверка авторского solver
+
+Исходник MoGe зафиксирован в `.lab/sources/MoGe` на коммите
+`74fbce054ebed49800de42d0ad0e83495065719a`. Исправлен выбор nearest
+отсчётов 64×64: PyTorch берёт `floor(i·input/output)`. Пример
+`examples/library/check_moge_author_solver.py` выполняет **неизменённую**
+функцию `solve_optimal_focal_shift` из официального исходника на тех же
+отсчётах, что наш solver. Для восьми raw-карт максимальная разница f
+составила **2,26·10⁻⁷**, сдвига Z — **9,55·10⁻⁹**. Числа сохранены в
+`lab_evidence/2026-12-04/moge2-onnx/author-solver-parity.json`.
+
+Это подтверждает именно шаг оптимизации focal/shift при одинаковом
+downsampling. Полный `infer()` и точность метрического масштаба пока не
+подтверждены. Повторная оценка глубины после исправления дала медиану
+медианных ошибок **0,877 м**; отрицательный вывод сохраняется.
+
+Дополнительно `examples/library/check_moge_author_projection.py` напрямую
+вызывает **официальные** `recover_focal_shift` и `utils3d_moge.pt` на тех же
+восьми raw-картах. Максимальные разницы: f **1,93·10⁻⁷**, shift
+**2,95·10⁻⁹**, нормализованной K **2,25·10⁻⁷**, глубины **0 м**,
+XYZ **2,04·10⁻⁶ м**. Результат:
+`lab_evidence/2026-12-04/moge2-onnx/author-projection-parity.json`.
+Вызов использует CPU PyTorch из `.lab/envs/local-matching`, SciPy из
+`.lab/envs/cpu-geometry` и исходники в `.lab/sources/` без установки
+в работающие окружения:
+
+```bash
+PYTHONPATH=.lab/envs/cpu-geometry/lib/python3.12/site-packages:.lab/sources/utils3d-moge:.lab/sources/MoGe \
+  .lab/envs/local-matching/bin/python examples/library/check_moge_author_projection.py
+```
+
+Таким образом, паритет **постобработки сохранённого raw forward** подтверждён
+до погрешности float32. Отдельно остаются проверка ONNX raw forward против
+PyTorch `forward()` и исследование причины ошибки метрической глубины.

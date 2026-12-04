@@ -1,0 +1,44 @@
+# Новые модели: фактическая загрузка и первая проверка
+
+Перед загрузкой: 791 ГБ свободного места на системном разделе,
+9,1 ГиБ доступной RAM, 4,0 ГиБ свободного swap. Новые веса не входят
+в Git. Каталоги `.lab/downloads/` содержат файлы источников, а
+`.lab/weights/<sha256>` — жёсткие ссылки на те же inode, без второй копии.
+Скрипт `scripts/lab_register_download.py` проверяет SHA256 и обновляет
+локальный `.lab/weights/registry.json`.
+
+| Кандидат | Источник | Объём | Текущий статус |
+|---|---|---:|---|
+| Depth Anything 3 Small | `depth-anything/DA3-SMALL` | 137 МБ | Скачан, SHA256 записан, inference впереди |
+| UniDepth V2 ViT-S/14 | `lpiccinelli/unidepth-v2-vits14` | 137 МБ | Скачан, SHA256 совпал с опубликованным HF |
+| Metric3D V2 Small ONNX FP16 | `onnx-community/metric3d-vit-small` | 76 МБ | Скачан; CPU forward проверен |
+| Pi3 | `yyfz233/Pi3` | 3,8 ГБ | В последовательной очереди загрузки |
+| Pi3X | `yyfz233/Pi3X` | 5,4 ГБ | В очереди после Pi3 |
+| VGGT-1B | `facebook/VGGT-1B` | 5,0 ГБ | В очереди после Pi3X |
+| MUSIQ SPAQ | Google Research `gresearch/musiq/spaq_ckpt.npz` | 163 МБ | Скачан, зарегистрирован SHA256 |
+| BoQ ResNet50 | Авторский релиз `amaralibey/Bag-of-Queries/v1.0` | 96 МБ | Скачан, зарегистрирован SHA256 |
+| SelaVPR | Официальный Google Drive из README | 1,85 ГБ | Загрузка идёт через отдельный `gdown` |
+
+Первая **функциональная** проверка новой модели выполнена для Metric3D
+ONNX на одном сохранённом RGB 224×224 в отдельном CPU-процессе с пределом
+адресного пространства 3 ГиБ. Получены `predicted_depth` 1×224×224,
+`predicted_normal` 1×3×224×224 и `normal_confidence` 1×224×224.
+Время загрузки 0,46 с, forward 0,35 с, пик RSS 316 224 КиБ.
+Сохранён `lab_evidence/2026-12-04/metric3d-onnx-probe.json`.
+**Это не оценка качества:** официальный preprocessing и пересчёт
+канонической глубины в метры ещё не сверены.
+
+Для повторения проверки:
+
+```bash
+prlimit --as=3221225472 --cpu=90 -- .lab/envs/moge2-onnx/bin/python examples/library/metric3d_onnx_cpu_probe.py
+```
+
+Публичные источники: [DA3 Small](https://huggingface.co/depth-anything/DA3-SMALL),
+[UniDepth V2 Small](https://huggingface.co/lpiccinelli/unidepth-v2-vits14),
+[Metric3D ONNX](https://huggingface.co/onnx-community/metric3d-vit-small),
+[Pi3/Pi3X](https://github.com/yyfz/Pi3),
+[VGGT](https://github.com/facebookresearch/vggt),
+[MUSIQ](https://github.com/google-research/google-research/blob/master/musiq/README.md),
+[BoQ](https://github.com/amaralibey/Bag-of-Queries/releases/tag/v1.0),
+[SelaVPR](https://github.com/Lu-Feng/SelaVPR).
