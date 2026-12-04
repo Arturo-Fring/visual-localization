@@ -1,0 +1,38 @@
+{
+  "mode": "oracle_gt_poses",
+  "input_views": [
+    "grid_h0_r0_c0",
+    "grid_h0_r0_c2",
+    "grid_h0_r1_c0",
+    "grid_h0_r1_c2",
+    "grid_h0_r2_c0",
+    "grid_h0_r2_c2",
+    "grid_h0_r3_c0",
+    "grid_h0_r3_c2"
+  ],
+  "heldout_view": "grid_h0_r1_c1",
+  "depth_unit": "metre",
+  "cloud_points": 6383,
+  "occupancy_occupied": 830,
+  "occupancy_free": 3491,
+  "tsdf_active_blocks": 47,
+  "mesh_vertices": 2090,
+  "mesh_triangles": 3471,
+  "heldout_rendered_pixel_fraction": 0.044116666666666665,
+  "heldout_joint_valid_fraction": 0.042366666666666664,
+  "heldout_depth_mae_m": 0.6621431112289429,
+  "heldout_mesh_rendered_pixel_fraction": 0.5654333333333333,
+  "heldout_mesh_joint_valid_fraction": 0.5612666666666667,
+  "heldout_mesh_depth_mae_m": 0.15664927661418915,
+  "seconds": {
+    "cloud": 0.07232987700035665,
+    "occupancy": 0.6260455520000505,
+    "tsdf": 0.1745079249999435
+  },
+  "bytes": {
+    "cloud.ply": 172548,
+    "occupancy.npz": 9542,
+    "tsdf.npz": 3852751,
+    "mesh.ply": 152035
+  }
+}
