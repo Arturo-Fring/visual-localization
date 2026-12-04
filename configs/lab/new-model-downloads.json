@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "system_reserve_bytes": 30000000000,
+  "models": [
+    {
+      "id": "pi3",
+      "repo": "yyfz233/Pi3",
+      "files": ["config.json", "model.safetensors"],
+      "weight": "model.safetensors",
+      "bytes": 3834909248,
+      "sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d"
+    },
+    {
+      "id": "pi3x",
+      "repo": "yyfz233/Pi3X",
+      "files": ["config.json", "model.safetensors"],
+      "weight": "model.safetensors",
+      "bytes": 5440325620,
+      "sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a"
+    },
+    {
+      "id": "vggt-1b",
+      "repo": "facebook/VGGT-1B",
+      "files": ["model.pt"],
+      "weight": "model.pt",
+      "bytes": 5026874952,
+      "sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0"
+    }
+  ]
+}
