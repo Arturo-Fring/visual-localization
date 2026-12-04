@@ -11,7 +11,7 @@
 | Математические методы локализации | `uirs/methods/sequence_inference.py`, `uirs/methods/topological_fusion.py` | `uirs/workflows/sequence_localization.py` |
 | Геометрия и позы | `uirs/geometry/triangulation.py`, `uirs/geometry/tracks.py`, `uirs/geometry/pose_edges.py`, `uirs/geometry/camera_frames.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/evaluate_saved_triangulation.py`, `examples/library/match_pose.py` |
 | Оптимизация | `uirs/geometry/bundle_adjustment.py`, `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `tests/test_triangulation_bundle.py`, `scripts/lab_optimize_poses.py` |
-| Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/maps/rgbd_surfaces.py`, `uirs/maps/occupancy.py`, `uirs/place_materials.py` | `examples/library/build_rgbd_maps.py`, `examples/library/inspect_map.py` |
+| Карты и маршруты | `uirs/topology.py`, `uirs/research/layered_map.py`, `uirs/maps/rgbd_surfaces.py`, `uirs/maps/occupancy.py`, `uirs/maps/local_submaps.py`, `uirs/place_materials.py` | `examples/library/build_rgbd_maps.py`, `examples/library/inspect_map.py` |
 | Графы наблюдений и Keyviews | `uirs/research/geometric_graph.py`, `uirs/research/keyviews.py`, `uirs/research/view_selection.py`, `uirs/research/place_discovery.py` | `examples/library/select_keyviews.py`, `examples/library/discover_places.py` |
 | Датасеты и наблюдения | `uirs/datasets/rgb_images.py`, `uirs/research/sequences.py`, `uirs/recordings.py` | `examples/library/match_pose.py` |
 | Симуляция и планирование съёмки | `uirs/research/free_camera.py`, `uirs/research/route_control.py`, `uirs/research/view_planning.py`, `scripts/lab_house_camera.py`, `scripts/lab_house_route.py` | `examples/library/replay_camera_planning.py` |
@@ -182,3 +182,12 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 одну CPU-сессию и сохраняет pointmap и нормали. Pointmap нельзя считать
 метрическим без авторского postprocessing. Команды, SHA и результаты:
 `docs/MOGE2_ONNX_CPU_2026-12-04.md`.
+
+`uirs.geometry.moge_postprocess` восстанавливает фокус, сдвиг Z,
+метрическую глубину и точки из сохранённого raw pointmap; пример
+`examples/library/evaluate_moge_geometry.py` оценивает восемь кадров без
+повторного inference. Ошибка и ограничения: `docs/MOGE2_POSTPROCESS_2026-12-04.md`.
+`uirs.maps.local_submaps.group_by_distance` разбивает метрические RGB-D
+виды по радиусу и бюджету числа кадров; для каждой группы можно отдельно
+вызывать `integrate_persistent_tsdf`. Проверка GPU на хосте описана в
+`docs/GPU_MINIMAL_HOST_CHECK.md`.
