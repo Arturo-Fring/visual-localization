@@ -1,0 +1,63 @@
+{
+  "model": "MoGe-2 ViT-S Normal ONNX",
+  "views": [
+    {
+      "view_id": "grid_h0_r0_c0",
+      "focal_diagonal": 1.8851175081566918,
+      "shift": 0.10109876923831886,
+      "valid_pixels": 24162,
+      "median_abs_depth_error_m": 0.14565956592559814
+    },
+    {
+      "view_id": "grid_h0_r1_c1",
+      "focal_diagonal": 1.9486827953052306,
+      "shift": 0.08795649712062804,
+      "valid_pixels": 25248,
+      "median_abs_depth_error_m": 0.7366994619369507
+    },
+    {
+      "view_id": "grid_h0_r2_c2",
+      "focal_diagonal": 1.920785538007205,
+      "shift": 0.09544433351856715,
+      "valid_pixels": 26349,
+      "median_abs_depth_error_m": 0.6439919471740723
+    },
+    {
+      "view_id": "grid_h0_r3_c3",
+      "focal_diagonal": 2.2234742659127416,
+      "shift": 0.15235552077756817,
+      "valid_pixels": 28042,
+      "median_abs_depth_error_m": 0.3829845190048218
+    },
+    {
+      "view_id": "grid_h1_r0_c0",
+      "focal_diagonal": 1.8729080666479851,
+      "shift": 0.08037457616779425,
+      "valid_pixels": 20012,
+      "median_abs_depth_error_m": 1.2362995147705078
+    },
+    {
+      "view_id": "grid_h1_r1_c1",
+      "focal_diagonal": 1.9796858014402987,
+      "shift": 0.10164320206720125,
+      "valid_pixels": 21340,
+      "median_abs_depth_error_m": 2.0941007137298584
+    },
+    {
+      "view_id": "grid_h1_r2_c2",
+      "focal_diagonal": 2.056099632057496,
+      "shift": 0.15190914111020043,
+      "valid_pixels": 22803,
+      "median_abs_depth_error_m": 1.4812593460083008
+    },
+    {
+      "view_id": "grid_h1_r3_c3",
+      "focal_diagonal": 2.180659887482904,
+      "shift": 0.14594771868232945,
+      "valid_pixels": 24914,
+      "median_abs_depth_error_m": 1.0142982006072998
+    }
+  ],
+  "median_of_view_medians_m": 0.8754988312721252,
+  "limitations": "Одна сцена; авторский PyTorch infer ещё не запущен для численного паритета."
+}
