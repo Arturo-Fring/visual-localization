@@ -115,6 +115,9 @@ def replay_plan(
     reveal: Callable[[str], np.ndarray], K: np.ndarray, width: int, height: int,
     policy: Policy, *, voxel_m: float = 0.15, seed: int = 0,
     poisson_radius_m: float = 0.6,
+    max_distance_m: float | None = None, max_time_s: float | None = None,
+    travel_speed_m_s: float = 0.3, capture_time_s: float = 2.0,
+    decision_time_s: float = 0.0,
 ) -> list[dict]:
     """Выбрать виды последовательно и раскрыть наблюдение только после выбора.
 
@@ -123,20 +126,38 @@ def replay_plan(
     симулятора, опыт должен быть помечен как oracle. Начальные виды входят
     в бюджет. Возвращаются порядок, прогнозный score и фактический прирост
     уникальных клеток; окончательное покрытие полного пула считает оценщик.
+    Дополнительные ограничения обрывают маршрут до исчерпания `budget`.
+    Время шага = расстояние по прямой / скорость + съёмка + решение.
+    Это оптимистичная стоимость перемещения камеры, а не проверенный
+    путь робота по физическому графу. Начальный вид также стоит время.
     """
     if (budget < len(initial) or budget > len(poses) or not initial
             or len(initial) != len(set(initial)) or set(initial) - poses.keys()
-            or voxel_m <= 0 or poisson_radius_m <= 0):
+            or voxel_m <= 0 or poisson_radius_m <= 0
+            or travel_speed_m_s <= 0 or capture_time_s < 0 or decision_time_s < 0
+            or max_distance_m is not None and max_distance_m < 0
+            or max_time_s is not None and max_time_s < 0):
         raise ValueError("Invalid replay plan")
     rng = np.random.default_rng(seed)
     selected: list[str] = []
     observations: list[np.ndarray] = []
     covered: set[tuple[int, int, int]] = set()
     result = []
+    distance_total = 0.0
+    time_total = 0.0
     order = list(poses)
     uniform = [order[i] for i in np.linspace(0, len(order) - 1, budget, dtype=int)]
     for step in range(budget):
-        remaining = {name: pose for name, pose in poses.items() if name not in selected}
+        distances = {name: (float(np.linalg.norm(pose.center_world -
+                         poses[selected[-1]].center_world)) if selected else 0.0)
+                     for name, pose in poses.items() if name not in selected}
+        times = {name: distance / travel_speed_m_s + capture_time_s + decision_time_s
+                 for name, distance in distances.items()}
+        remaining = {name: poses[name] for name in distances
+                     if (max_distance_m is None or distance_total + distances[name] <= max_distance_m)
+                     and (max_time_s is None or time_total + times[name] <= max_time_s)}
+        if not remaining or step < len(initial) and initial[step] not in remaining:
+            break
         if step < len(initial):
             chosen, score = initial[step], None
         elif policy == "uniform":
@@ -162,12 +183,15 @@ def replay_plan(
         points = np.asarray(reveal(chosen), dtype=float)
         cells = surface_cells(points, voxel_m)
         new = len(cells - covered)
-        distance = (float(np.linalg.norm(poses[chosen].center_world -
-                                         poses[selected[-1]].center_world)) if selected else 0.0)
+        distance = distances[chosen]
+        distance_total += distance
+        time_total += times[chosen]
         covered.update(cells)
         observations.append(points)
         selected.append(chosen)
         result.append({"step": step, "view_id": chosen, "predicted_score": score,
                        "new_surface_cells": new, "covered_surface_cells": len(covered),
-                       "travel_distance_m": distance})
+                       "travel_distance_m": distance,
+                       "cumulative_distance_m": distance_total,
+                       "cumulative_time_s": time_total})
     return result

@@ -48,3 +48,23 @@ def test_adaptive_scores_need_known_map():
     poses, _, k = scene()
     scores = candidate_scores(np.empty((0, 3)), poses, k, 40, 30, "nbv")
     assert set(scores.values()) == {0.0}
+
+
+def test_replay_respects_distance_and_time_before_reveal():
+    """Ни один недоступный по бюджету кадр не раскрывает глубину."""
+    poses, points, k = scene()
+    opened = []
+
+    def reveal(view_id):
+        """Отметить чтение наблюдения только после решения."""
+        opened.append(view_id)
+        return points
+
+    rows = replay_plan(poses, ["0"], 4, reveal, k, 40, 30, "uniform",
+                       max_distance_m=.5, max_time_s=5,
+                       travel_speed_m_s=.5, capture_time_s=1,
+                       decision_time_s=.5)
+    assert opened == [row["view_id"] for row in rows]
+    assert len(rows) == 2
+    assert rows[-1]["cumulative_distance_m"] == pytest.approx(.5)
+    assert rows[-1]["cumulative_time_s"] == pytest.approx(4.)
