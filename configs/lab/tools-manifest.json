@@ -326,9 +326,18 @@
       "status": "downloaded_verified",
       "source": "https://storage.googleapis.com/gresearch/musiq/spaq_ckpt.npz",
       "weights_sha256": "416581bd53dfa656dc4b6d5ee8747b06ddd60021946164152bad9f0e1161d077",
-      "environment": "not installed",
+      "environment": "legacy JAX/Flax not installed; alternative SavedModel has separate entry",
       "weights_license": "check exact model card before redistribution",
-      "notes": "Inference pending"
+      "notes": "Original JAX NPZ retained; separate official Kaggle TensorFlow2 SPAQ SavedModel ran on four Small House RGB frames, scores 58.06-68.63, peak RSS 4.3 GiB; localization utility not tested"
+    },
+    {
+      "id": "musiq-spaq-tensorflow2",
+      "status": "cpu_inference_checked",
+      "source": "https://www.kaggle.com/models/google/musiq/tensorFlow2/spaq/1",
+      "weights_sha256": "d273b8cfaf9dd601fc3988468e7a42091c4dc3af7077e082a31d9fbff868157a",
+      "environment": ".lab/envs/musiq-tf-cpu",
+      "weights_license": "Apache-2.0 per Google Kaggle model card",
+      "checks": "KaggleHub download complete, local SHA256 recorded without upstream hash; four Small House scores; docs/lab_evidence/2026-12-06/musiq-spaq-cpu.json"
     },
     {
       "id": "boq-resnet50",
@@ -342,39 +351,39 @@
     },
     {
       "id": "selavpr-msls",
-      "status": "downloaded_verified",
+      "status": "environment_import_checked",
       "source": "https://drive.google.com/file/d/1vy05l0JTEgr6n8iSoz_P_yjWfEzFPAkV/view",
       "weights_sha256": "2305f6432645e6269b4cf63173074f2a604ece7258c8dc9c6e6548150c3cff5c",
-      "environment": "not installed",
+      "environment": ".lab/envs/selavpr-cuda (PyTorch 2.10.0+cu128)",
       "weights_license": "verify exact checkpoint terms",
-      "checks": "ZIP integrity and local SHA256; inference pending"
+      "checks": "ZIP integrity, local SHA256, author source import and file-only CLI; CUDA inference pending on host"
     },
     {
       "id": "pi3",
-      "status": "downloaded_verified",
+      "status": "environment_import_checked",
       "source": "https://huggingface.co/yyfz233/Pi3",
       "weights_sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d",
       "weights_license": "BSD-2-Clause per exact HF model card",
-      "environment": "not installed",
-      "checks": "SHA256 equals HF file pointer; inference not run"
+      "environment": ".lab/envs/pi3-cuda (PyTorch 2.10.0+cu128)",
+      "checks": "SHA256 equals HF file pointer; author source import and file-only CLI; CUDA inference pending on host"
     },
     {
       "id": "pi3x",
-      "status": "downloaded_verified",
+      "status": "environment_import_checked",
       "source": "https://huggingface.co/yyfz233/Pi3X",
       "weights_sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
       "weights_license": "CC-BY-NC-4.0 per exact HF model card",
-      "environment": "not installed",
-      "checks": "SHA256 equals HF file pointer; inference not run"
+      "environment": ".lab/envs/pi3-cuda (PyTorch 2.10.0+cu128)",
+      "checks": "SHA256 equals HF file pointer; author source import and file-only CLI; CUDA inference pending on host"
     },
     {
       "id": "vggt-1b",
-      "status": "downloaded_verified",
+      "status": "environment_import_checked",
       "source": "https://huggingface.co/facebook/VGGT-1B",
       "weights_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
       "weights_license": "CC-BY-NC-4.0 per exact HF model card",
-      "environment": "not installed",
-      "checks": "Local SHA256 equals HF file pointer; central hardlink inode verified; inference not run"
+      "environment": ".lab/envs/vggt-cuda (PyTorch 2.10.0+cu128)",
+      "checks": "Local SHA256 equals HF file pointer, central hardlink inode, author source import and file-only CLI; CUDA inference pending on host"
     }
   ],
   "waves": [

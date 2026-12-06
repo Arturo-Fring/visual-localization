@@ -214,6 +214,12 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
 или двух RGB и сохраняют глубину, уверенность и оценки камер; см.
 `docs/DA3_SMALL_CPU_2026-12-06.md`.
+`uirs/models/musiq_spaq.py` и `examples/library/musiq_spaq_cpu.py`
+оценивают качество PNG/JPEG через официальный CPU SavedModel;
+см. `docs/MUSIQ_SPAQ_CPU_2026-12-06.md`.
+`uirs/models/pi3_local.py`, `vggt_local.py`, `selavpr_local.py` и
+одноимённые CUDA-примеры в `examples/library/` подготовлены для
+одиночных хостовых запусков после предварительной проверки памяти.
 `uirs.models.unidepth_v2` и `examples/library/unidepth_v2_cpu.py` дают
 самостоятельный CPU-вызов UniDepth V2 Small с глубиной, pointmap, лучами,
 confidence, K и depth features; результат в
