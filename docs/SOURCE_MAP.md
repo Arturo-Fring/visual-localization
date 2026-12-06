@@ -7,7 +7,7 @@
 
 | Назначение | Основные файлы | С чего начать |
 |---|---|---|
-| Модели и признаки | `uirs/models/kornia_features.py`, `uirs/models/moge2_onnx.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/moge2_onnx_cpu.py` для raw pointmap и нормалей |
+| Модели и признаки | `uirs/models/kornia_features.py`, `uirs/models/moge2_onnx.py`, `uirs/models/maniqa_local.py`, `uirs/methods/local_features.py`, `uirs/methods/vpr.py`, `uirs/methods/neural_multiview.py` | Пример LoFTR/DISK ниже; `examples/library/moge2_onnx_cpu.py` для pointmap и нормалей; `examples/library/maniqa_cpu.py` для качества и ViT-токенов |
 | Математические методы локализации | `uirs/methods/sequence_inference.py`, `uirs/methods/topological_fusion.py` | `uirs/workflows/sequence_localization.py` |
 | Геометрия и позы | `uirs/geometry/triangulation.py`, `uirs/geometry/tracks.py`, `uirs/geometry/pose_edges.py`, `uirs/geometry/camera_frames.py`, `uirs/research/rgbd.py`, `uirs/methods/camera_pose.py`, `uirs/methods/poselib_pose.py`, `uirs/methods/multiview.py` | `examples/library/evaluate_saved_triangulation.py`, `examples/library/match_pose.py` |
 | Оптимизация | `uirs/geometry/bundle_adjustment.py`, `uirs/methods/rotation_graph.py`, `uirs/research/pose_map.py`, `uirs/research/pose_optimization.py` | `tests/test_triangulation_bundle.py`, `scripts/lab_optimize_poses.py` |
