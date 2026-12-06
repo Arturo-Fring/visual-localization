@@ -173,6 +173,9 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `examples/library/evaluate_virtual_views.py` сравнивают проекцию
 сохранённых облака и mesh на 24 отложенных видах; см.
 `docs/VIRTUAL_VIEW_EVALUATION_2026-12-06.md`.
+`uirs/maps/surfels.py` хранит ориентированные поверхностные диски;
+`examples/library/build_surfel_map.py` строит карту и сравнивает радиусы
+по 24 отложенным видам. Числа: `docs/SURFEL_MAP_2026-12-06.md`.
 
 `uirs.research.view_planning` выбирает следующую позу из конечного набора
 методами uniform, Poisson, геометрического NBV и Fisher proxy. В

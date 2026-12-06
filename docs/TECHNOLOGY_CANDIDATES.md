@@ -336,6 +336,7 @@ SG2Loc, ImLoc, ON3R, COVER, GPVK-VL, UniPR-3D, GlobalSplat, CoLoR, VGGT-SLAM 2.0
 |---|---|---|
 | Open3D: RGB-D cloud, TSDF, mesh | Экспериментально исследован на CPU | 8 кадров Small House с oracle-позами; [числа и пример](SPATIAL_REPRESENTATIONS_2026-12-04.md) |
 | Occupancy 3D | Экспериментально исследован на CPU | Свободные/занятые ячейки из тех же RGB-D; это не подтверждение проходимости |
+| Surfel-диски | Экспериментально исследованы на CPU | [6383 диска; три радиуса и 24 query](SURFEL_MAP_2026-12-06.md); риск ложной окклюзии при большом радиусе |
 | Локальные подкарты | Реализована и синтетически проверена группировка RGB-D | `uirs/maps/local_submaps.py`; сравнение границ, перекрытия и слияния ещё не проведено |
 | Uniform, дискретный Poisson, NBV и Fisher proxy | Экспериментально исследованы в hidden replay | Бюджет 8 из 32; [покрытие и длина маршрута](VIEW_PLANNING_REPLAY_2026-12-04.md). Позиции кандидатов oracle |
 | MoGe-2 ViT-S Normal ONNX | Установлен, функционально проверен и экспериментально исследован на CPU | 8 raw pointmap/normal/mask; [контракт и метрики](MOGE2_ONNX_CPU_2026-12-04.md). Метрический postprocessing не выполнен |
