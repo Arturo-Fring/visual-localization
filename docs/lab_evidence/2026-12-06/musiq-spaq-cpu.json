@@ -1,0 +1,27 @@
+{
+  "model": "google/musiq TensorFlow2 spaq/1",
+  "peak_rss_kib": 4514756,
+  "images": [
+    {
+      "image": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c0/rgb.png",
+      "score": 58.05591583251953,
+      "seconds": 6.384377068003232
+    },
+    {
+      "image": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c1/rgb.png",
+      "score": 64.34133911132812,
+      "seconds": 1.3583611869980814
+    },
+    {
+      "image": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c2/rgb.png",
+      "score": 67.58113861083984,
+      "seconds": 1.3347704529951443
+    },
+    {
+      "image": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r3_c3/rgb.png",
+      "score": 68.63302612304688,
+      "seconds": 1.3456868389985175
+    }
+  ],
+  "limitation": "Качество изображения не является полезностью для локализации"
+}
