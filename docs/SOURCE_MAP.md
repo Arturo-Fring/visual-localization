@@ -242,6 +242,10 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `examples/library/check_loop_house_dataset.py` задают и проверяют
 следующий четырёхсессионный набор для Gazebo; ограничения —
 `docs/LOOP_HOUSE_DATASET_DESIGN_2026-12-07.md`.
+`examples/library/compare_saved_geometry_graphs.py` и
+`compare_saved_depth_sources.py` сопоставляют сенсорную Z с сохранёнными
+MoGe-2, DA3 и UniDepth без нового инференса; отрицательный результат
+графа и ограничения шкалы — `docs/GEOMETRY_SOURCE_GRAPHS_2026-12-07.md`.
 `uirs/models/depth_anything_3.py` и
 `examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
 или двух RGB и сохраняют глубину, уверенность и оценки камер; см.

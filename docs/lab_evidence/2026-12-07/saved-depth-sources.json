@@ -1,0 +1,228 @@
+{
+  "grid_size_hw": [
+    168,
+    224
+  ],
+  "sensor_K_rescaled": [
+    [
+      205.01462483179463,
+      0.0,
+      112.06
+    ],
+    [
+      0.0,
+      205.01462483179463,
+      84.06
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "sources": [
+    {
+      "model": "UniDepth V2 Small",
+      "view": "grid_h0_r0_c0",
+      "estimated_K": [
+        [
+          293.5426330566406,
+          0.0,
+          112.61591339111328
+        ],
+        [
+          0.0,
+          289.7870788574219,
+          85.25629425048828
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "pointmap_z_max_difference": 0.0,
+      "valid_pixels": 24162,
+      "metric_input": true,
+      "spearman": 0.9802589107341231,
+      "oracle_scale_only_for_evaluation": null,
+      "median_abs_depth_m": 0.25885093212127686,
+      "oracle_scaled_median_abs_m": null
+    },
+    {
+      "model": "MoGe-2 postprocessed",
+      "view": "grid_h0_r0_c0",
+      "estimated_K": [
+        [
+          263.8233649678465,
+          0.0,
+          112.0
+        ],
+        [
+          0.0,
+          263.8233649678465,
+          84.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "valid_pixels": 24162,
+      "metric_input": true,
+      "spearman": 0.9268600878180449,
+      "oracle_scale_only_for_evaluation": null,
+      "median_abs_depth_m": 0.1455671787261963,
+      "oracle_scaled_median_abs_m": null
+    },
+    {
+      "model": "MoGe-2 postprocessed",
+      "view": "grid_h0_r1_c1",
+      "estimated_K": [
+        [
+          272.8130767463874,
+          0.0,
+          112.0
+        ],
+        [
+          0.0,
+          272.8130767463874,
+          84.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "valid_pixels": 25248,
+      "metric_input": true,
+      "spearman": 0.962869327714626,
+      "oracle_scale_only_for_evaluation": null,
+      "median_abs_depth_m": 0.736648678779602,
+      "oracle_scaled_median_abs_m": null
+    },
+    {
+      "model": "MoGe-2 postprocessed",
+      "view": "grid_h0_r2_c2",
+      "estimated_K": [
+        [
+          268.91918503296625,
+          0.0,
+          112.0
+        ],
+        [
+          0.0,
+          268.91918503296625,
+          84.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "valid_pixels": 26349,
+      "metric_input": true,
+      "spearman": 0.9801954206649308,
+      "oracle_scale_only_for_evaluation": null,
+      "median_abs_depth_m": 0.6441435813903809,
+      "oracle_scaled_median_abs_m": null
+    },
+    {
+      "model": "DA3 Small, two-view",
+      "view": "grid_h0_r1_c1",
+      "estimated_K": [
+        [
+          274.9969787597656,
+          0.0,
+          112.0
+        ],
+        [
+          0.0,
+          256.7264404296875,
+          84.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "estimated_extrinsic_3x4": [
+        [
+          0.9999997615814209,
+          -0.00026764714857563376,
+          -0.0006114551797509193,
+          0.0002414068439975381
+        ],
+        [
+          0.00026783699286170304,
+          0.9999999403953552,
+          0.0003103810304310173,
+          5.558069096878171e-05
+        ],
+        [
+          0.0006113720592111349,
+          -0.0003105447394773364,
+          0.9999997615814209,
+          0.00032667527557350695
+        ]
+      ],
+      "valid_pixels": 25248,
+      "metric_input": false,
+      "spearman": 0.9669583254286577,
+      "oracle_scale_only_for_evaluation": 3.547375502608874,
+      "median_abs_depth_m": null,
+      "oracle_scaled_median_abs_m": 0.18136493791916108
+    },
+    {
+      "model": "DA3 Small, two-view",
+      "view": "grid_h0_r2_c2",
+      "estimated_K": [
+        [
+          275.9752502441406,
+          0.0,
+          112.0
+        ],
+        [
+          0.0,
+          253.4995880126953,
+          84.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "estimated_extrinsic_3x4": [
+        [
+          0.9996252059936523,
+          0.0012917097192257643,
+          0.027346577495336533,
+          0.020135436207056046
+        ],
+        [
+          -0.000924009014852345,
+          0.9999090433120728,
+          -0.013454318046569824,
+          0.009000474587082863
+        ],
+        [
+          -0.027361471205949783,
+          0.013424006290733814,
+          0.9995354413986206,
+          -0.048199210315942764
+        ]
+      ],
+      "valid_pixels": 26349,
+      "metric_input": false,
+      "spearman": 0.9697857003259671,
+      "oracle_scale_only_for_evaluation": 3.4955254440815735,
+      "median_abs_depth_m": null,
+      "oracle_scaled_median_abs_m": 0.27526217502906025
+    }
+  ]
+}
