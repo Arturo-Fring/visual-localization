@@ -205,6 +205,10 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 из локального файла, сохраняет восемь дескрипторов и матрицу сходства.
 `uirs/models/boq_resnet50.py` и `examples/library/boq_resnet50.py`
 позволяют независимо получать дескриптор своего RGB-файла.
+`uirs/models/depth_anything_3.py` и
+`examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
+или двух RGB и сохраняют глубину, уверенность и оценки камер; см.
+`docs/DA3_SMALL_CPU_2026-12-06.md`.
 `uirs.models.unidepth_v2` и `examples/library/unidepth_v2_cpu.py` дают
 самостоятельный CPU-вызов UniDepth V2 Small с глубиной, pointmap, лучами,
 confidence, K и depth features; результат в

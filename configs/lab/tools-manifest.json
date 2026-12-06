@@ -296,12 +296,12 @@
     },
     {
       "id": "depth-anything-3-small",
-      "status": "downloaded_verified",
+      "status": "cpu_inference_checked",
       "source": "https://huggingface.co/depth-anything/DA3-SMALL",
       "weights_sha256": "364492e38a3a06d221ac75da7f6621ada3f2361cd24fde11ba79091e9f40efcf",
-      "environment": "not installed",
+      "environment": ".lab/envs/da3-small-cpu",
       "weights_license": "Apache-2.0 per HF model card",
-      "notes": "CPU inference pending; official source requires numpy<2 and xformers"
+      "notes": "CPU inference on two Small House frames at 224px; depth, confidence, estimated cameras saved; is_metric=0; accuracy and coordinate conventions not validated"
     },
     {
       "id": "unidepth-v2-vits14",
@@ -366,6 +366,15 @@
       "weights_license": "CC-BY-NC-4.0 per exact HF model card",
       "environment": "not installed",
       "checks": "SHA256 equals HF file pointer; inference not run"
+    },
+    {
+      "id": "vggt-1b",
+      "status": "downloaded_verified",
+      "source": "https://huggingface.co/facebook/VGGT-1B",
+      "weights_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+      "weights_license": "CC-BY-NC-4.0 per exact HF model card",
+      "environment": "not installed",
+      "checks": "Local SHA256 equals HF file pointer; central hardlink inode verified; inference not run"
     }
   ],
   "waves": [

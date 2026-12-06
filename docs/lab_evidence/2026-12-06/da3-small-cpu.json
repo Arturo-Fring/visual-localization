@@ -1,0 +1,58 @@
+{
+  "model": "Depth Anything 3 Small",
+  "frames": 2,
+  "output": ".lab/results/da3-small-two-frames.npz",
+  "is_metric": 0,
+  "arrays": {
+    "depth": {
+      "shape": [
+        2,
+        168,
+        224
+      ],
+      "finite": true
+    },
+    "conf": {
+      "shape": [
+        2,
+        168,
+        224
+      ],
+      "finite": true
+    },
+    "extrinsics": {
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "finite": true
+    },
+    "intrinsics": {
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "finite": true
+    },
+    "processed_images": {
+      "shape": [
+        2,
+        168,
+        224,
+        3
+      ],
+      "finite": true
+    },
+    "is_metric": {
+      "shape": [],
+      "finite": true
+    }
+  },
+  "depth_range": [
+    0.13586030900478363,
+    2.4455833435058594
+  ],
+  "limitations": "Неметрический масштаб; оценка точности и координатных соглашений не выполнена. Авторский OutputProcessor возвращает пустой AddictDict для отсутствующего is_metric."
+}
