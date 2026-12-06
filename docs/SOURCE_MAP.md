@@ -245,3 +245,13 @@ FP32/FP16/INT8/PCA для глобальных дескрипторов.
 `examples/library/compare_descriptor_codecs.py` показывает reference-only
 обучение, сериализацию карты и проверку на независимом query;
 см. `docs/DESCRIPTOR_CODECS_C3_2026-12-06.md`.
+
+`uirs/research/view_selection.py:select_pair_distinguishable` отбирает
+эталоны по размеченному development-проходу; автономный сценарий
+`examples/library/compare_place_distinguishability.py` сравнивает его
+с uniform, facility и random на независимом query. Результат C7 —
+`docs/PLACE_DISTINGUISHABILITY_C7_2026-12-06.md`.
+`examples/library/quality_vs_retrieval_utility.py` измеряет связь
+простых признаков качества reference-кадров с правильными top-1
+попаданиями независимых query; ограничения в
+`docs/QUALITY_VS_RETRIEVAL_2026-12-06.md`.

@@ -1,0 +1,1385 @@
+{
+  "reference_count": 143,
+  "query_count": 150,
+  "quality": [
+    {
+      "brightness": 178.09734049479167,
+      "contrast": 46.95105130013011,
+      "laplacian_variance": 1015.2370897038776,
+      "sift_keypoints": 438.0
+    },
+    {
+      "brightness": 182.37837239583334,
+      "contrast": 43.25922346805636,
+      "laplacian_variance": 874.6368942319128,
+      "sift_keypoints": 451.0
+    },
+    {
+      "brightness": 182.45458333333335,
+      "contrast": 43.96577912651371,
+      "laplacian_variance": 964.8460253859521,
+      "sift_keypoints": 410.0
+    },
+    {
+      "brightness": 182.5249609375,
+      "contrast": 44.443585517127964,
+      "laplacian_variance": 899.9488343504166,
+      "sift_keypoints": 436.0
+    },
+    {
+      "brightness": 182.52633463541667,
+      "contrast": 45.363443236467695,
+      "laplacian_variance": 955.0725386301253,
+      "sift_keypoints": 441.0
+    },
+    {
+      "brightness": 182.49056966145832,
+      "contrast": 46.19893290925811,
+      "laplacian_variance": 976.047346855153,
+      "sift_keypoints": 433.0
+    },
+    {
+      "brightness": 182.63359375,
+      "contrast": 46.89032184703251,
+      "laplacian_variance": 967.9778185607485,
+      "sift_keypoints": 442.0
+    },
+    {
+      "brightness": 182.26676106770833,
+      "contrast": 47.49133837547866,
+      "laplacian_variance": 985.1445829869483,
+      "sift_keypoints": 458.0
+    },
+    {
+      "brightness": 181.2944140625,
+      "contrast": 48.253208146210014,
+      "laplacian_variance": 930.7691066222719,
+      "sift_keypoints": 523.0
+    },
+    {
+      "brightness": 180.03420572916667,
+      "contrast": 49.278746256091566,
+      "laplacian_variance": 902.4817316924625,
+      "sift_keypoints": 503.0
+    },
+    {
+      "brightness": 178.35091145833334,
+      "contrast": 50.762182694182655,
+      "laplacian_variance": 1053.0162434824201,
+      "sift_keypoints": 476.0
+    },
+    {
+      "brightness": 175.43644205729166,
+      "contrast": 52.148585323796986,
+      "laplacian_variance": 1162.4573527085938,
+      "sift_keypoints": 593.0
+    },
+    {
+      "brightness": 174.61495768229167,
+      "contrast": 52.98773026058752,
+      "laplacian_variance": 1140.744267024729,
+      "sift_keypoints": 766.0
+    },
+    {
+      "brightness": 176.67043619791667,
+      "contrast": 53.40082800829205,
+      "laplacian_variance": 1085.1438103205257,
+      "sift_keypoints": 777.0
+    },
+    {
+      "brightness": 179.01826171875,
+      "contrast": 53.83829834172459,
+      "laplacian_variance": 1059.8248351511531,
+      "sift_keypoints": 763.0
+    },
+    {
+      "brightness": 180.76451497395834,
+      "contrast": 53.900698680878754,
+      "laplacian_variance": 1082.5732685868577,
+      "sift_keypoints": 730.0
+    },
+    {
+      "brightness": 182.13174153645832,
+      "contrast": 53.31945890764487,
+      "laplacian_variance": 1108.4694884584112,
+      "sift_keypoints": 763.0
+    },
+    {
+      "brightness": 182.739423828125,
+      "contrast": 52.986007394556,
+      "laplacian_variance": 1115.8291448643047,
+      "sift_keypoints": 739.0
+    },
+    {
+      "brightness": 185.29138020833332,
+      "contrast": 52.74432970779126,
+      "laplacian_variance": 1086.0940733455973,
+      "sift_keypoints": 721.0
+    },
+    {
+      "brightness": 188.46641276041666,
+      "contrast": 52.82389939371907,
+      "laplacian_variance": 1124.5761267572934,
+      "sift_keypoints": 672.0
+    },
+    {
+      "brightness": 190.99305338541666,
+      "contrast": 52.70021035818196,
+      "laplacian_variance": 1060.4458036393487,
+      "sift_keypoints": 611.0
+    },
+    {
+      "brightness": 192.105458984375,
+      "contrast": 52.73214221956161,
+      "laplacian_variance": 1090.1986327480315,
+      "sift_keypoints": 585.0
+    },
+    {
+      "brightness": 193.37644856770834,
+      "contrast": 52.176714972332206,
+      "laplacian_variance": 1078.3877731240166,
+      "sift_keypoints": 549.0
+    },
+    {
+      "brightness": 194.62394856770834,
+      "contrast": 51.48906723086608,
+      "laplacian_variance": 1069.8576364474823,
+      "sift_keypoints": 522.0
+    },
+    {
+      "brightness": 195.02292317708333,
+      "contrast": 51.25038009815182,
+      "laplacian_variance": 1061.7675364618829,
+      "sift_keypoints": 545.0
+    },
+    {
+      "brightness": 195.710654296875,
+      "contrast": 50.73181587223437,
+      "laplacian_variance": 1052.665341469277,
+      "sift_keypoints": 442.0
+    },
+    {
+      "brightness": 196.63599609375,
+      "contrast": 50.41104958664387,
+      "laplacian_variance": 1028.8665205808852,
+      "sift_keypoints": 472.0
+    },
+    {
+      "brightness": 197.12594401041667,
+      "contrast": 51.021205164005,
+      "laplacian_variance": 1084.0965460530492,
+      "sift_keypoints": 488.0
+    },
+    {
+      "brightness": 197.431015625,
+      "contrast": 51.500451810920296,
+      "laplacian_variance": 1060.7397202639158,
+      "sift_keypoints": 497.0
+    },
+    {
+      "brightness": 197.61224934895833,
+      "contrast": 52.106756378035165,
+      "laplacian_variance": 1089.9143192125848,
+      "sift_keypoints": 518.0
+    },
+    {
+      "brightness": 197.80026692708333,
+      "contrast": 52.739260939645334,
+      "laplacian_variance": 1078.604662019475,
+      "sift_keypoints": 517.0
+    },
+    {
+      "brightness": 197.6359375,
+      "contrast": 53.790824166261636,
+      "laplacian_variance": 1235.3288676096172,
+      "sift_keypoints": 508.0
+    },
+    {
+      "brightness": 197.361884765625,
+      "contrast": 54.56111180665096,
+      "laplacian_variance": 1112.5269477902623,
+      "sift_keypoints": 522.0
+    },
+    {
+      "brightness": 197.07446940104165,
+      "contrast": 55.606109484395695,
+      "laplacian_variance": 1148.281617616399,
+      "sift_keypoints": 517.0
+    },
+    {
+      "brightness": 196.13709309895833,
+      "contrast": 55.44414229173893,
+      "laplacian_variance": 1171.686813460021,
+      "sift_keypoints": 517.0
+    },
+    {
+      "brightness": 195.26033854166667,
+      "contrast": 54.62980036964309,
+      "laplacian_variance": 1188.7882413803104,
+      "sift_keypoints": 629.0
+    },
+    {
+      "brightness": 193.787197265625,
+      "contrast": 54.13335769067013,
+      "laplacian_variance": 1105.022630173365,
+      "sift_keypoints": 614.0
+    },
+    {
+      "brightness": 195.60330078125,
+      "contrast": 52.910476606034834,
+      "laplacian_variance": 1078.560123368062,
+      "sift_keypoints": 598.0
+    },
+    {
+      "brightness": 198.21462890625,
+      "contrast": 50.91564461660354,
+      "laplacian_variance": 1191.1223432371353,
+      "sift_keypoints": 592.0
+    },
+    {
+      "brightness": 200.723818359375,
+      "contrast": 49.29410385505813,
+      "laplacian_variance": 1119.5097429197522,
+      "sift_keypoints": 577.0
+    },
+    {
+      "brightness": 202.03094075520832,
+      "contrast": 49.28004948958258,
+      "laplacian_variance": 1202.1394954297277,
+      "sift_keypoints": 538.0
+    },
+    {
+      "brightness": 203.31400390625,
+      "contrast": 49.22993697452404,
+      "laplacian_variance": 1098.861411987262,
+      "sift_keypoints": 552.0
+    },
+    {
+      "brightness": 204.11205078125,
+      "contrast": 49.21590226510386,
+      "laplacian_variance": 1101.319325438934,
+      "sift_keypoints": 514.0
+    },
+    {
+      "brightness": 204.71515299479168,
+      "contrast": 49.21673598600293,
+      "laplacian_variance": 1082.9350453016493,
+      "sift_keypoints": 512.0
+    },
+    {
+      "brightness": 207.55373372395835,
+      "contrast": 48.63652541942537,
+      "laplacian_variance": 1065.915200119008,
+      "sift_keypoints": 375.0
+    },
+    {
+      "brightness": 207.324541015625,
+      "contrast": 48.94512008924948,
+      "laplacian_variance": 1040.4111417294712,
+      "sift_keypoints": 402.0
+    },
+    {
+      "brightness": 207.0681640625,
+      "contrast": 49.49100950303332,
+      "laplacian_variance": 1081.1592610653242,
+      "sift_keypoints": 370.0
+    },
+    {
+      "brightness": 206.16237955729167,
+      "contrast": 50.13059926321196,
+      "laplacian_variance": 1085.5668001212969,
+      "sift_keypoints": 394.0
+    },
+    {
+      "brightness": 205.71310546875,
+      "contrast": 50.9642257609527,
+      "laplacian_variance": 1118.9948631435393,
+      "sift_keypoints": 413.0
+    },
+    {
+      "brightness": 205.82796875,
+      "contrast": 51.498851072227225,
+      "laplacian_variance": 1136.1450197079866,
+      "sift_keypoints": 352.0
+    },
+    {
+      "brightness": 204.74671875,
+      "contrast": 52.89343006140255,
+      "laplacian_variance": 1157.110048501926,
+      "sift_keypoints": 373.0
+    },
+    {
+      "brightness": 205.59062825520834,
+      "contrast": 54.17551262359936,
+      "laplacian_variance": 1200.8865500610245,
+      "sift_keypoints": 372.0
+    },
+    {
+      "brightness": 205.05677083333333,
+      "contrast": 55.233598501044334,
+      "laplacian_variance": 1193.695014965651,
+      "sift_keypoints": 383.0
+    },
+    {
+      "brightness": 204.65834635416667,
+      "contrast": 56.370371940249974,
+      "laplacian_variance": 1170.2912271601251,
+      "sift_keypoints": 376.0
+    },
+    {
+      "brightness": 204.105322265625,
+      "contrast": 57.926812528347554,
+      "laplacian_variance": 1203.0330918677016,
+      "sift_keypoints": 382.0
+    },
+    {
+      "brightness": 203.559453125,
+      "contrast": 59.66787243133593,
+      "laplacian_variance": 1169.2732680500876,
+      "sift_keypoints": 372.0
+    },
+    {
+      "brightness": 202.99726236979166,
+      "contrast": 61.43370428195142,
+      "laplacian_variance": 1195.2547850765543,
+      "sift_keypoints": 382.0
+    },
+    {
+      "brightness": 202.29501953125,
+      "contrast": 63.49731166337816,
+      "laplacian_variance": 1192.8419083847043,
+      "sift_keypoints": 353.0
+    },
+    {
+      "brightness": 201.350576171875,
+      "contrast": 65.47159080446653,
+      "laplacian_variance": 1182.5702595567063,
+      "sift_keypoints": 367.0
+    },
+    {
+      "brightness": 201.60782877604166,
+      "contrast": 65.9595561001119,
+      "laplacian_variance": 1217.9194726409487,
+      "sift_keypoints": 343.0
+    },
+    {
+      "brightness": 201.92444986979166,
+      "contrast": 66.4267402592864,
+      "laplacian_variance": 1244.9115154513886,
+      "sift_keypoints": 377.0
+    },
+    {
+      "brightness": 201.43076497395833,
+      "contrast": 67.3599853167721,
+      "laplacian_variance": 1201.0341470972696,
+      "sift_keypoints": 387.0
+    },
+    {
+      "brightness": 199.96874348958335,
+      "contrast": 69.03584784264964,
+      "laplacian_variance": 1235.8856944688162,
+      "sift_keypoints": 378.0
+    },
+    {
+      "brightness": 199.01936848958334,
+      "contrast": 70.10579242382208,
+      "laplacian_variance": 1277.9354154861348,
+      "sift_keypoints": 386.0
+    },
+    {
+      "brightness": 199.23263346354167,
+      "contrast": 70.11828292086594,
+      "laplacian_variance": 1256.5679318096481,
+      "sift_keypoints": 390.0
+    },
+    {
+      "brightness": 188.93736979166667,
+      "contrast": 78.95294532094947,
+      "laplacian_variance": 1366.4860286024307,
+      "sift_keypoints": 372.0
+    },
+    {
+      "brightness": 195.40310546875,
+      "contrast": 73.44021116088967,
+      "laplacian_variance": 869.4629221547337,
+      "sift_keypoints": 382.0
+    },
+    {
+      "brightness": 197.47635416666665,
+      "contrast": 66.5466976116019,
+      "laplacian_variance": 664.6304946083919,
+      "sift_keypoints": 379.0
+    },
+    {
+      "brightness": 199.87182291666667,
+      "contrast": 68.56095459599783,
+      "laplacian_variance": 808.4675808494462,
+      "sift_keypoints": 362.0
+    },
+    {
+      "brightness": 201.18583984375,
+      "contrast": 59.60042799290867,
+      "laplacian_variance": 833.1934950762326,
+      "sift_keypoints": 395.0
+    },
+    {
+      "brightness": 193.78708658854165,
+      "contrast": 61.523035705632346,
+      "laplacian_variance": 1087.515998365519,
+      "sift_keypoints": 406.0
+    },
+    {
+      "brightness": 189.14150716145832,
+      "contrast": 64.73048822062559,
+      "laplacian_variance": 1299.310305630832,
+      "sift_keypoints": 385.0
+    },
+    {
+      "brightness": 193.46643229166668,
+      "contrast": 63.652088511743834,
+      "laplacian_variance": 1380.338173831134,
+      "sift_keypoints": 385.0
+    },
+    {
+      "brightness": 197.17801432291665,
+      "contrast": 62.91403281019667,
+      "laplacian_variance": 1644.8364660803481,
+      "sift_keypoints": 439.0
+    },
+    {
+      "brightness": 198.82617513020833,
+      "contrast": 58.97148617254798,
+      "laplacian_variance": 1474.653161172644,
+      "sift_keypoints": 473.0
+    },
+    {
+      "brightness": 205.61316731770833,
+      "contrast": 52.704551466088155,
+      "laplacian_variance": 1201.2925148050947,
+      "sift_keypoints": 400.0
+    },
+    {
+      "brightness": 205.14266927083332,
+      "contrast": 54.75010949056778,
+      "laplacian_variance": 1173.592542317698,
+      "sift_keypoints": 464.0
+    },
+    {
+      "brightness": 204.70631510416666,
+      "contrast": 55.595717530900785,
+      "laplacian_variance": 1251.739973205725,
+      "sift_keypoints": 468.0
+    },
+    {
+      "brightness": 204.04602213541668,
+      "contrast": 56.123896708110294,
+      "laplacian_variance": 1309.7801647613421,
+      "sift_keypoints": 469.0
+    },
+    {
+      "brightness": 202.42625,
+      "contrast": 56.747032982736194,
+      "laplacian_variance": 1304.7307871932028,
+      "sift_keypoints": 499.0
+    },
+    {
+      "brightness": 199.87342447916666,
+      "contrast": 57.218324748028586,
+      "laplacian_variance": 1393.0188966247133,
+      "sift_keypoints": 562.0
+    },
+    {
+      "brightness": 197.481025390625,
+      "contrast": 57.303253849000136,
+      "laplacian_variance": 1232.806698839813,
+      "sift_keypoints": 696.0
+    },
+    {
+      "brightness": 197.01973307291667,
+      "contrast": 57.071423418577,
+      "laplacian_variance": 1219.5540339057816,
+      "sift_keypoints": 659.0
+    },
+    {
+      "brightness": 195.709423828125,
+      "contrast": 56.75920523262618,
+      "laplacian_variance": 1291.550412711578,
+      "sift_keypoints": 716.0
+    },
+    {
+      "brightness": 193.183564453125,
+      "contrast": 56.85430786643838,
+      "laplacian_variance": 1275.809588580831,
+      "sift_keypoints": 742.0
+    },
+    {
+      "brightness": 194.177939453125,
+      "contrast": 56.40672478723523,
+      "laplacian_variance": 1254.1613966060638,
+      "sift_keypoints": 788.0
+    },
+    {
+      "brightness": 195.647060546875,
+      "contrast": 55.48723542465018,
+      "laplacian_variance": 1212.466739499877,
+      "sift_keypoints": 729.0
+    },
+    {
+      "brightness": 196.52702799479167,
+      "contrast": 54.87917041107975,
+      "laplacian_variance": 1208.794995040798,
+      "sift_keypoints": 652.0
+    },
+    {
+      "brightness": 195.67890625,
+      "contrast": 55.692650380061764,
+      "laplacian_variance": 1247.4244561574194,
+      "sift_keypoints": 654.0
+    },
+    {
+      "brightness": 194.70003580729167,
+      "contrast": 56.600025754086914,
+      "laplacian_variance": 1274.601335500071,
+      "sift_keypoints": 596.0
+    },
+    {
+      "brightness": 193.74293619791666,
+      "contrast": 57.198931680488215,
+      "laplacian_variance": 1258.6948549267981,
+      "sift_keypoints": 618.0
+    },
+    {
+      "brightness": 192.65509765625,
+      "contrast": 58.51248854570086,
+      "laplacian_variance": 1362.071569752491,
+      "sift_keypoints": 580.0
+    },
+    {
+      "brightness": 192.2196875,
+      "contrast": 59.484438280600706,
+      "laplacian_variance": 1309.8179826298924,
+      "sift_keypoints": 584.0
+    },
+    {
+      "brightness": 191.36997395833333,
+      "contrast": 60.652385412688595,
+      "laplacian_variance": 1359.9222749463295,
+      "sift_keypoints": 587.0
+    },
+    {
+      "brightness": 190.65390299479168,
+      "contrast": 61.62891837030075,
+      "laplacian_variance": 1370.2227994720035,
+      "sift_keypoints": 549.0
+    },
+    {
+      "brightness": 188.73400390625,
+      "contrast": 62.25251517663921,
+      "laplacian_variance": 1412.7480810512543,
+      "sift_keypoints": 548.0
+    },
+    {
+      "brightness": 186.49650390625,
+      "contrast": 62.993698176188595,
+      "laplacian_variance": 1344.1823738794958,
+      "sift_keypoints": 533.0
+    },
+    {
+      "brightness": 185.03853190104167,
+      "contrast": 63.618836342377634,
+      "laplacian_variance": 1425.4262664201108,
+      "sift_keypoints": 487.0
+    },
+    {
+      "brightness": 184.896357421875,
+      "contrast": 64.08454933362741,
+      "laplacian_variance": 1448.0859574218748,
+      "sift_keypoints": 538.0
+    },
+    {
+      "brightness": 183.49298177083332,
+      "contrast": 64.38063382681453,
+      "laplacian_variance": 1462.5780418955064,
+      "sift_keypoints": 559.0
+    },
+    {
+      "brightness": 182.97658203125,
+      "contrast": 64.36461110374427,
+      "laplacian_variance": 1456.3996784230444,
+      "sift_keypoints": 518.0
+    },
+    {
+      "brightness": 181.07724609375,
+      "contrast": 64.61780371134954,
+      "laplacian_variance": 1539.5834140357022,
+      "sift_keypoints": 564.0
+    },
+    {
+      "brightness": 177.86262369791666,
+      "contrast": 65.0764665516297,
+      "laplacian_variance": 1547.9816568995154,
+      "sift_keypoints": 606.0
+    },
+    {
+      "brightness": 179.4001171875,
+      "contrast": 63.96973947888708,
+      "laplacian_variance": 1491.487286897617,
+      "sift_keypoints": 492.0
+    },
+    {
+      "brightness": 184.22002278645834,
+      "contrast": 61.57937362452678,
+      "laplacian_variance": 1277.3379405592177,
+      "sift_keypoints": 501.0
+    },
+    {
+      "brightness": 185.334501953125,
+      "contrast": 61.25654221846959,
+      "laplacian_variance": 1251.6390809864897,
+      "sift_keypoints": 375.0
+    },
+    {
+      "brightness": 183.43870768229166,
+      "contrast": 62.41582279084398,
+      "laplacian_variance": 1282.6600060947733,
+      "sift_keypoints": 374.0
+    },
+    {
+      "brightness": 184.68947916666667,
+      "contrast": 62.12712025841638,
+      "laplacian_variance": 1175.965983561155,
+      "sift_keypoints": 368.0
+    },
+    {
+      "brightness": 183.07190755208333,
+      "contrast": 63.53639258069769,
+      "laplacian_variance": 1182.0302278644142,
+      "sift_keypoints": 374.0
+    },
+    {
+      "brightness": 180.634267578125,
+      "contrast": 65.17806618841352,
+      "laplacian_variance": 1173.4043634269606,
+      "sift_keypoints": 352.0
+    },
+    {
+      "brightness": 181.5046875,
+      "contrast": 66.06110071370678,
+      "laplacian_variance": 1068.5520084696348,
+      "sift_keypoints": 334.0
+    },
+    {
+      "brightness": 180.762041015625,
+      "contrast": 67.24491354971181,
+      "laplacian_variance": 989.3373504791152,
+      "sift_keypoints": 288.0
+    },
+    {
+      "brightness": 177.729697265625,
+      "contrast": 69.69888107437832,
+      "laplacian_variance": 1000.8425209790443,
+      "sift_keypoints": 282.0
+    },
+    {
+      "brightness": 177.56569986979167,
+      "contrast": 71.33181121771707,
+      "laplacian_variance": 1026.2176476128473,
+      "sift_keypoints": 296.0
+    },
+    {
+      "brightness": 180.82527018229166,
+      "contrast": 72.38998742946208,
+      "laplacian_variance": 923.9390005849094,
+      "sift_keypoints": 304.0
+    },
+    {
+      "brightness": 178.36268880208334,
+      "contrast": 75.12146830168852,
+      "laplacian_variance": 923.1880402848877,
+      "sift_keypoints": 289.0
+    },
+    {
+      "brightness": 176.4533984375,
+      "contrast": 76.53770259250092,
+      "laplacian_variance": 881.2867180336847,
+      "sift_keypoints": 290.0
+    },
+    {
+      "brightness": 174.04759440104166,
+      "contrast": 76.14595678973397,
+      "laplacian_variance": 911.712158200741,
+      "sift_keypoints": 322.0
+    },
+    {
+      "brightness": 176.592607421875,
+      "contrast": 70.32534284125755,
+      "laplacian_variance": 724.8777201198579,
+      "sift_keypoints": 280.0
+    },
+    {
+      "brightness": 173.30432942708333,
+      "contrast": 65.29085532099981,
+      "laplacian_variance": 635.7278807334793,
+      "sift_keypoints": 346.0
+    },
+    {
+      "brightness": 165.06855143229166,
+      "contrast": 59.57767288204259,
+      "laplacian_variance": 702.0580955702038,
+      "sift_keypoints": 357.0
+    },
+    {
+      "brightness": 178.11107096354166,
+      "contrast": 49.50040420801312,
+      "laplacian_variance": 692.3065652967665,
+      "sift_keypoints": 408.0
+    },
+    {
+      "brightness": 185.40760416666666,
+      "contrast": 42.44938205944502,
+      "laplacian_variance": 636.0417418131406,
+      "sift_keypoints": 413.0
+    },
+    {
+      "brightness": 185.35744466145835,
+      "contrast": 42.12928812072175,
+      "laplacian_variance": 589.8760511906835,
+      "sift_keypoints": 376.0
+    },
+    {
+      "brightness": 185.40688802083332,
+      "contrast": 41.94413123743896,
+      "laplacian_variance": 562.1151118458641,
+      "sift_keypoints": 379.0
+    },
+    {
+      "brightness": 185.20004231770832,
+      "contrast": 42.37702166850569,
+      "laplacian_variance": 594.4694661234113,
+      "sift_keypoints": 399.0
+    },
+    {
+      "brightness": 185.13533854166667,
+      "contrast": 43.27749281092855,
+      "laplacian_variance": 593.4530738011571,
+      "sift_keypoints": 403.0
+    },
+    {
+      "brightness": 184.74440104166666,
+      "contrast": 44.37365052121303,
+      "laplacian_variance": 644.0596021035088,
+      "sift_keypoints": 415.0
+    },
+    {
+      "brightness": 184.11059895833333,
+      "contrast": 45.24184456497379,
+      "laplacian_variance": 669.2781169153743,
+      "sift_keypoints": 352.0
+    },
+    {
+      "brightness": 185.92722330729165,
+      "contrast": 45.37573009095692,
+      "laplacian_variance": 632.9097655605316,
+      "sift_keypoints": 363.0
+    },
+    {
+      "brightness": 187.673935546875,
+      "contrast": 45.80763780551631,
+      "laplacian_variance": 683.4946679364416,
+      "sift_keypoints": 393.0
+    },
+    {
+      "brightness": 189.538125,
+      "contrast": 46.34378341620509,
+      "laplacian_variance": 728.1092803629134,
+      "sift_keypoints": 439.0
+    },
+    {
+      "brightness": 191.37098958333334,
+      "contrast": 47.17241636196915,
+      "laplacian_variance": 770.0302951456601,
+      "sift_keypoints": 429.0
+    },
+    {
+      "brightness": 193.535439453125,
+      "contrast": 48.112750137733705,
+      "laplacian_variance": 779.3729668089125,
+      "sift_keypoints": 497.0
+    },
+    {
+      "brightness": 195.59010091145834,
+      "contrast": 49.2602492407748,
+      "laplacian_variance": 800.2392769927554,
+      "sift_keypoints": 510.0
+    },
+    {
+      "brightness": 197.61100911458334,
+      "contrast": 50.83937693647493,
+      "laplacian_variance": 823.1255487797102,
+      "sift_keypoints": 579.0
+    },
+    {
+      "brightness": 199.538779296875,
+      "contrast": 52.8764088176134,
+      "laplacian_variance": 892.7651357281045,
+      "sift_keypoints": 532.0
+    },
+    {
+      "brightness": 200.90669596354167,
+      "contrast": 54.92541707480385,
+      "laplacian_variance": 865.7660521244367,
+      "sift_keypoints": 547.0
+    },
+    {
+      "brightness": 201.983125,
+      "contrast": 57.19979627936661,
+      "laplacian_variance": 901.9599004215557,
+      "sift_keypoints": 544.0
+    },
+    {
+      "brightness": 203.34637369791668,
+      "contrast": 58.75422734570303,
+      "laplacian_variance": 927.4362573547256,
+      "sift_keypoints": 541.0
+    },
+    {
+      "brightness": 205.48726236979167,
+      "contrast": 58.27964023016052,
+      "laplacian_variance": 883.7098728362087,
+      "sift_keypoints": 560.0
+    },
+    {
+      "brightness": 206.3775,
+      "contrast": 58.340006019401045,
+      "laplacian_variance": 922.6972013852334,
+      "sift_keypoints": 578.0
+    },
+    {
+      "brightness": 206.7748046875,
+      "contrast": 58.27861530540151,
+      "laplacian_variance": 892.3459023310238,
+      "sift_keypoints": 582.0
+    }
+  ],
+  "reference_ids": [
+    "house_sequence_reference:00000",
+    "house_sequence_reference:00001",
+    "house_sequence_reference:00002",
+    "house_sequence_reference:00003",
+    "house_sequence_reference:00004",
+    "house_sequence_reference:00005",
+    "house_sequence_reference:00006",
+    "house_sequence_reference:00007",
+    "house_sequence_reference:00008",
+    "house_sequence_reference:00009",
+    "house_sequence_reference:00010",
+    "house_sequence_reference:00011",
+    "house_sequence_reference:00012",
+    "house_sequence_reference:00013",
+    "house_sequence_reference:00014",
+    "house_sequence_reference:00015",
+    "house_sequence_reference:00016",
+    "house_sequence_reference:00017",
+    "house_sequence_reference:00018",
+    "house_sequence_reference:00019",
+    "house_sequence_reference:00020",
+    "house_sequence_reference:00021",
+    "house_sequence_reference:00022",
+    "house_sequence_reference:00023",
+    "house_sequence_reference:00024",
+    "house_sequence_reference:00025",
+    "house_sequence_reference:00026",
+    "house_sequence_reference:00027",
+    "house_sequence_reference:00028",
+    "house_sequence_reference:00029",
+    "house_sequence_reference:00030",
+    "house_sequence_reference:00031",
+    "house_sequence_reference:00032",
+    "house_sequence_reference:00033",
+    "house_sequence_reference:00034",
+    "house_sequence_reference:00035",
+    "house_sequence_reference:00036",
+    "house_sequence_reference:00037",
+    "house_sequence_reference:00038",
+    "house_sequence_reference:00039",
+    "house_sequence_reference:00040",
+    "house_sequence_reference:00041",
+    "house_sequence_reference:00042",
+    "house_sequence_reference:00043",
+    "house_sequence_reference:00044",
+    "house_sequence_reference:00045",
+    "house_sequence_reference:00046",
+    "house_sequence_reference:00047",
+    "house_sequence_reference:00048",
+    "house_sequence_reference:00049",
+    "house_sequence_reference:00050",
+    "house_sequence_reference:00051",
+    "house_sequence_reference:00052",
+    "house_sequence_reference:00053",
+    "house_sequence_reference:00054",
+    "house_sequence_reference:00055",
+    "house_sequence_reference:00056",
+    "house_sequence_reference:00057",
+    "house_sequence_reference:00058",
+    "house_sequence_reference:00059",
+    "house_sequence_reference:00060",
+    "house_sequence_reference:00061",
+    "house_sequence_reference:00062",
+    "house_sequence_reference:00063",
+    "house_sequence_reference:00064",
+    "house_sequence_reference:00065",
+    "house_sequence_reference:00066",
+    "house_sequence_reference:00067",
+    "house_sequence_reference:00068",
+    "house_sequence_reference:00069",
+    "house_sequence_reference:00070",
+    "house_sequence_reference:00071",
+    "house_sequence_reference:00072",
+    "house_sequence_reference:00073",
+    "house_sequence_reference:00074",
+    "house_sequence_reference:00075",
+    "house_sequence_reference:00076",
+    "house_sequence_reference:00077",
+    "house_sequence_reference:00078",
+    "house_sequence_reference:00079",
+    "house_sequence_reference:00080",
+    "house_sequence_reference:00081",
+    "house_sequence_reference:00082",
+    "house_sequence_reference:00083",
+    "house_sequence_reference:00084",
+    "house_sequence_reference:00085",
+    "house_sequence_reference:00086",
+    "house_sequence_reference:00087",
+    "house_sequence_reference:00088",
+    "house_sequence_reference:00089",
+    "house_sequence_reference:00090",
+    "house_sequence_reference:00091",
+    "house_sequence_reference:00092",
+    "house_sequence_reference:00093",
+    "house_sequence_reference:00094",
+    "house_sequence_reference:00095",
+    "house_sequence_reference:00096",
+    "house_sequence_reference:00097",
+    "house_sequence_reference:00098",
+    "house_sequence_reference:00099",
+    "house_sequence_reference:00100",
+    "house_sequence_reference:00101",
+    "house_sequence_reference:00102",
+    "house_sequence_reference:00103",
+    "house_sequence_reference:00104",
+    "house_sequence_reference:00105",
+    "house_sequence_reference:00106",
+    "house_sequence_reference:00107",
+    "house_sequence_reference:00108",
+    "house_sequence_reference:00109",
+    "house_sequence_reference:00110",
+    "house_sequence_reference:00111",
+    "house_sequence_reference:00112",
+    "house_sequence_reference:00113",
+    "house_sequence_reference:00114",
+    "house_sequence_reference:00115",
+    "house_sequence_reference:00116",
+    "house_sequence_reference:00117",
+    "house_sequence_reference:00118",
+    "house_sequence_reference:00119",
+    "house_sequence_reference:00120",
+    "house_sequence_reference:00121",
+    "house_sequence_reference:00122",
+    "house_sequence_reference:00123",
+    "house_sequence_reference:00124",
+    "house_sequence_reference:00125",
+    "house_sequence_reference:00126",
+    "house_sequence_reference:00127",
+    "house_sequence_reference:00128",
+    "house_sequence_reference:00129",
+    "house_sequence_reference:00130",
+    "house_sequence_reference:00131",
+    "house_sequence_reference:00132",
+    "house_sequence_reference:00133",
+    "house_sequence_reference:00134",
+    "house_sequence_reference:00135",
+    "house_sequence_reference:00136",
+    "house_sequence_reference:00137",
+    "house_sequence_reference:00138",
+    "house_sequence_reference:00139",
+    "house_sequence_reference:00140",
+    "house_sequence_reference:00141",
+    "house_sequence_reference:00142"
+  ],
+  "models": {
+    "cosplace": {
+      "correct_top1_hits": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        2,
+        2,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "used_reference_count": 93,
+      "total_correct_known_queries": 112,
+      "spearman": {
+        "brightness": {
+          "overall": -0.05728589056126106,
+          "by_place": {
+            "doorway": 0.0010724026312520936,
+            "kitchen": 0.375350609175201,
+            "living": 0.25058803530139256,
+            "west": 0.12417914107537287
+          }
+        },
+        "contrast": {
+          "overall": -0.21159149305938965,
+          "by_place": {
+            "doorway": -0.07649805436264934,
+            "kitchen": 0.4359854941819338,
+            "living": -0.31580079192846144,
+            "west": 0.15177450575878906
+          }
+        },
+        "laplacian_variance": {
+          "overall": -0.3603896920645398,
+          "by_place": {
+            "doorway": -0.09276282760330609,
+            "kitchen": -0.15572140922183647,
+            "living": -0.3476588271331607,
+            "west": -0.06504621675376675
+          }
+        },
+        "sift_keypoints": {
+          "overall": -0.15301362645399244,
+          "by_place": {
+            "doorway": 0.013629711006650433,
+            "kitchen": -0.5636072897113474,
+            "living": -0.3247196985565534,
+            "west": 0.28975132917587004
+          }
+        }
+      }
+    },
+    "eigenplaces": {
+      "correct_top1_hits": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "used_reference_count": 92,
+      "total_correct_known_queries": 111,
+      "spearman": {
+        "brightness": {
+          "overall": -0.06808912920821043,
+          "by_place": {
+            "doorway": -0.06925933660169771,
+            "kitchen": 0.34767293560306517,
+            "living": 0.26277533735956615,
+            "west": 0.14300899400357206
+          }
+        },
+        "contrast": {
+          "overall": -0.19235861736580268,
+          "by_place": {
+            "doorway": 0.009562256795331167,
+            "kitchen": 0.3915076524457496,
+            "living": -0.3239256599672438,
+            "west": 0.15806257231973753
+          }
+        },
+        "laplacian_variance": {
+          "overall": -0.34200018171184393,
+          "by_place": {
+            "doorway": -0.0538882322204177,
+            "kitchen": -0.11701041350748813,
+            "living": -0.36390856321072546,
+            "west": 0.04652924206814785
+          }
+        },
+        "sift_keypoints": {
+          "overall": -0.15638736739480977,
+          "by_place": {
+            "doorway": -0.0016534403516264462,
+            "kitchen": -0.5683226312587576,
+            "living": -0.29627865811663134,
+            "west": 0.2860179880071441
+          }
+        }
+      }
+    }
+  }
+}
