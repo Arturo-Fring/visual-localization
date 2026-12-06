@@ -1,0 +1,43 @@
+{
+  "limap_version": "2.0.0",
+  "camera": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/camera.json",
+  "coordinate_frame": "independent camera optical frames, metres",
+  "views": [
+    {
+      "view": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c0",
+      "detected": 136,
+      "rejected_short": 68,
+      "rejected_depth": 22,
+      "accepted": 46,
+      "median_3d_length_m": 0.39902686601019255,
+      "max_3d_length_m": 4.645320793983055
+    },
+    {
+      "view": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c1",
+      "detected": 117,
+      "rejected_short": 60,
+      "rejected_depth": 16,
+      "accepted": 41,
+      "median_3d_length_m": 0.4950317833765146,
+      "max_3d_length_m": 4.800265482796873
+    },
+    {
+      "view": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c0",
+      "detected": 112,
+      "rejected_short": 58,
+      "rejected_depth": 15,
+      "accepted": 39,
+      "median_3d_length_m": 0.42671564855858396,
+      "max_3d_length_m": 4.219765253995117
+    },
+    {
+      "view": ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r2_c3",
+      "detected": 77,
+      "rejected_short": 39,
+      "rejected_depth": 10,
+      "accepted": 28,
+      "median_3d_length_m": 0.35517579587499315,
+      "max_3d_length_m": 5.138604190892534
+    }
+  ]
+}

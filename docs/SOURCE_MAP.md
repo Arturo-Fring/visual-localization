@@ -228,6 +228,9 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `uirs/models/r2d2_local.py` и `examples/library/r2d2_pair_cpu.py`
 извлекают локальные признаки R2D2 и плотные confidence, проверяют
 соответствия и сохраняют пары; результаты — в `docs/R2D2_CPU_2026-12-07.md`.
+`uirs/geometry/rgbd_lines.py` и `examples/library/limap_rgbd_lines.py`
+поднимают LSD-сегменты по RGB-D глубине, создают LIMAP Line2d/Line3d и
+сохраняют численные 2D/3D отрезки; см. `docs/LIMAP_RGBD_LINES_2026-12-07.md`.
 `uirs/models/depth_anything_3.py` и
 `examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
 или двух RGB и сохраняют глубину, уверенность и оценки камер; см.
