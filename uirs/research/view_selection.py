@@ -10,6 +10,63 @@ SelectionMethod = Literal["uniform", "random", "visual_diversity", "facility",
                           "spatial_diversity", "combined"]
 
 
+def select_pair_distinguishable(
+    reference: np.ndarray, reference_places: list[str],
+    development: np.ndarray, development_places: list[str], budget: int,
+) -> list[int]:
+    """Выбрать эталоны по различимости мест на отдельном development-наборе.
+
+    Строки N×D и M×D нормируются. Для каждого development-кадра оценка
+    места — максимальный cosine по его выбранным эталонам. Margin равен
+    оценке истинного места минус максимум конкурирующих мест. Жадный
+    шаг минимизирует средний по местам softplus(-margin/0.05), сохраняя
+    одно исходное медоидное изображение на место. Порядок и бюджет
+    фиксируются до обращения к независимому query; метки development
+    являются обучающим сигналом, а не Ground Truth геометрии.
+    """
+    ref = np.asarray(reference, dtype=float)
+    dev = np.asarray(development, dtype=float)
+    labels = np.asarray(reference_places)
+    truth = np.asarray(development_places)
+    if (ref.ndim != 2 or dev.ndim != 2 or ref.shape[1] != dev.shape[1]
+            or len(labels) != len(ref) or len(truth) != len(dev)
+            or not np.isfinite(ref).all() or not np.isfinite(dev).all()
+            or np.any(np.linalg.norm(ref, axis=1) < 1e-12)
+            or np.any(np.linalg.norm(dev, axis=1) < 1e-12)):
+        raise ValueError("Несогласованные дескрипторы или метки")
+    places = sorted(set(labels))
+    if set(truth) - set(places) or not 2 <= len(places) <= budget <= len(ref):
+        raise ValueError("Недопустимые метки development или бюджет")
+    unit_ref = ref / np.linalg.norm(ref, axis=1, keepdims=True)
+    unit_dev = dev / np.linalg.norm(dev, axis=1, keepdims=True)
+    similarity = unit_dev @ unit_ref.T
+    selected = []
+    for place in places:
+        indices = np.flatnonzero(labels == place)
+        within = unit_ref[indices] @ unit_ref[indices].T
+        selected.append(int(indices[np.argmax(within.mean(axis=0))]))
+
+    def loss(chosen: list[int]) -> float:
+        """Усреднить гладкий штраф ошибки попарного различения мест."""
+        scores = np.stack([similarity[:, [i for i in chosen if labels[i] == place]].max(axis=1)
+                           for place in places], axis=1)
+        penalties = []
+        for place_index, place in enumerate(places):
+            rows = truth == place
+            if not rows.any():
+                continue
+            rival = np.max(np.delete(scores[rows], place_index, axis=1), axis=1)
+            margin = scores[rows, place_index] - rival
+            penalties.append(np.logaddexp(0, -margin / .05).mean())
+        return float(np.mean(penalties))
+
+    while len(selected) < budget:
+        remaining = (i for i in range(len(ref)) if i not in selected)
+        best = min(remaining, key=lambda i: (loss([*selected, i]), i))
+        selected.append(best)
+    return selected
+
+
 def select_reference_views(
     descriptors: np.ndarray, budget: int, method: SelectionMethod, *,
     positions_xy: np.ndarray | None = None, weights: np.ndarray | None = None,

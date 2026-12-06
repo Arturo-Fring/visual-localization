@@ -1,0 +1,1041 @@
+[
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "pair_margin",
+    "indices": [
+      10,
+      79,
+      94,
+      136,
+      5,
+      121,
+      38,
+      64,
+      21,
+      84,
+      8,
+      118
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9458915054667788,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "facility",
+    "indices": [
+      10,
+      125,
+      91,
+      53,
+      110,
+      22,
+      78,
+      136,
+      41,
+      68,
+      61,
+      72
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.704425087108014,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 0.7142857142857143,
+        "living": 0.64,
+        "west": 0.4634146341463415
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.20202020202020202
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.21794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.30434782608695654
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.2087912087912088
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "uniform",
+    "indices": [
+      0,
+      12,
+      25,
+      38,
+      51,
+      64,
+      77,
+      90,
+      103,
+      116,
+      129,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.732722275621771,
+      "recall_by_place": {
+        "doorway": 0.9482758620689655,
+        "kitchen": 0.39285714285714285,
+        "living": 0.98,
+        "west": 0.6097560975609756
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.16161616161616163
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.21794871794871795
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "random_0",
+    "indices": [
+      2,
+      5,
+      10,
+      24,
+      36,
+      41,
+      68,
+      84,
+      92,
+      112,
+      114,
+      130
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.6932506307821699,
+      "recall_by_place": {
+        "doorway": 0.9827586206896551,
+        "kitchen": 0.5,
+        "living": 0.9,
+        "west": 0.3902439024390244
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.16279069767441862
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.25252525252525254
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.1794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.34782608695652173
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.17582417582417584
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "random_1",
+    "indices": [
+      4,
+      19,
+      34,
+      43,
+      60,
+      62,
+      68,
+      101,
+      113,
+      123,
+      128,
+      131
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.7989318755256518,
+      "recall_by_place": {
+        "doorway": 0.8620689655172413,
+        "kitchen": 0.5,
+        "living": 0.98,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.16279069767441862
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.1794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.21739130434782608
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "random_2",
+    "indices": [
+      12,
+      14,
+      34,
+      40,
+      46,
+      56,
+      62,
+      84,
+      104,
+      110,
+      111,
+      115
+    ],
+    "missing_places": [
+      "west"
+    ],
+    "validation": {
+      "macro_recall_known": 0.586551724137931,
+      "recall_by_place": {
+        "doorway": 0.5862068965517241,
+        "kitchen": 1.0,
+        "living": 0.76,
+        "west": 0.0
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.13953488372093023
+        },
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.23148148148148148
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.41414141414141414
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.15384615384615385
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.5942028985507246
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.45054945054945056
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "pair_margin",
+    "indices": [
+      10,
+      79,
+      94,
+      136,
+      5,
+      121,
+      38,
+      64,
+      21,
+      84,
+      8,
+      118,
+      0,
+      37,
+      13,
+      3,
+      26,
+      36,
+      7,
+      137,
+      11,
+      16,
+      122,
+      95
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9569890664423886,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.96,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "facility",
+    "indices": [
+      10,
+      125,
+      91,
+      53,
+      110,
+      22,
+      78,
+      136,
+      41,
+      68,
+      61,
+      72,
+      4,
+      99,
+      116,
+      106,
+      84,
+      16,
+      47,
+      67,
+      70,
+      31,
+      132,
+      74
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9000756938603868,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.84,
+        "west": 0.8292682926829268
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "uniform",
+    "indices": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      37,
+      43,
+      49,
+      55,
+      61,
+      67,
+      74,
+      80,
+      86,
+      92,
+      98,
+      104,
+      111,
+      117,
+      123,
+      129,
+      135,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9319091673675357,
+      "recall_by_place": {
+        "doorway": 0.9827586206896551,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8048780487804879
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "random_0",
+    "indices": [
+      0,
+      2,
+      5,
+      9,
+      22,
+      33,
+      38,
+      62,
+      66,
+      74,
+      77,
+      80,
+      84,
+      85,
+      95,
+      98,
+      102,
+      104,
+      115,
+      119,
+      129,
+      130,
+      137,
+      139
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8677081581160639,
+      "recall_by_place": {
+        "doorway": 0.8103448275862069,
+        "kitchen": 1.0,
+        "living": 0.88,
+        "west": 0.7804878048780488
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.1111111111111111
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "random_1",
+    "indices": [
+      3,
+      4,
+      11,
+      18,
+      31,
+      34,
+      36,
+      40,
+      55,
+      56,
+      61,
+      75,
+      76,
+      87,
+      92,
+      103,
+      106,
+      110,
+      112,
+      116,
+      118,
+      120,
+      121,
+      134
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8972708158116063,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.78,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.14102564102564102
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "random_2",
+    "indices": [
+      7,
+      11,
+      13,
+      21,
+      24,
+      27,
+      31,
+      36,
+      37,
+      42,
+      51,
+      56,
+      75,
+      77,
+      79,
+      91,
+      95,
+      100,
+      101,
+      105,
+      117,
+      131,
+      139,
+      141
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8333545596539709,
+      "recall_by_place": {
+        "doorway": 0.6896551724137931,
+        "kitchen": 0.7857142857142857,
+        "living": 0.98,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.13953488372093023
+        },
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.14814814814814814
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.16161616161616163
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "pair_margin",
+    "indices": [
+      10,
+      79,
+      94,
+      136,
+      5,
+      121,
+      38,
+      64,
+      21,
+      84,
+      8,
+      118,
+      0,
+      37,
+      13,
+      3,
+      26,
+      36,
+      7,
+      137,
+      11,
+      16,
+      122,
+      95,
+      141,
+      117,
+      6,
+      25,
+      83,
+      2,
+      19,
+      82,
+      80,
+      24,
+      12,
+      14,
+      138,
+      18,
+      1,
+      23,
+      81,
+      139,
+      15,
+      78,
+      140,
+      142,
+      4,
+      65
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9519890664423886,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "facility",
+    "indices": [
+      10,
+      125,
+      91,
+      53,
+      110,
+      22,
+      78,
+      136,
+      41,
+      68,
+      61,
+      72,
+      4,
+      99,
+      116,
+      106,
+      84,
+      16,
+      47,
+      67,
+      70,
+      31,
+      132,
+      74,
+      36,
+      119,
+      141,
+      71,
+      69,
+      58,
+      65,
+      88,
+      66,
+      102,
+      73,
+      112,
+      7,
+      63,
+      50,
+      0,
+      118,
+      81,
+      95,
+      129,
+      34,
+      27,
+      45,
+      108
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9180082302054547,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 0.8928571428571429,
+        "living": 0.96,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "uniform",
+    "indices": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96,
+      99,
+      102,
+      105,
+      108,
+      111,
+      114,
+      117,
+      120,
+      123,
+      126,
+      129,
+      132,
+      135,
+      138,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9372708158116063,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "random_0",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      10,
+      11,
+      17,
+      18,
+      22,
+      26,
+      30,
+      32,
+      39,
+      47,
+      50,
+      54,
+      57,
+      61,
+      63,
+      64,
+      66,
+      67,
+      68,
+      70,
+      74,
+      79,
+      80,
+      81,
+      85,
+      91,
+      92,
+      94,
+      95,
+      97,
+      103,
+      106,
+      107,
+      111,
+      112,
+      122,
+      125,
+      130,
+      135,
+      137,
+      139,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9175988225399496,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.9,
+        "west": 0.8048780487804879
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "random_1",
+    "indices": [
+      2,
+      3,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      25,
+      27,
+      28,
+      29,
+      32,
+      35,
+      37,
+      38,
+      39,
+      45,
+      49,
+      52,
+      55,
+      57,
+      62,
+      64,
+      67,
+      68,
+      69,
+      72,
+      74,
+      83,
+      88,
+      90,
+      92,
+      94,
+      96,
+      97,
+      98,
+      100,
+      102,
+      106,
+      110,
+      114,
+      119,
+      125,
+      127,
+      129,
+      131,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8965303976931395,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 0.8214285714285714,
+        "living": 0.98,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    }
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "random_2",
+    "indices": [
+      5,
+      6,
+      9,
+      10,
+      17,
+      20,
+      22,
+      25,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      41,
+      45,
+      46,
+      47,
+      50,
+      52,
+      62,
+      63,
+      65,
+      71,
+      75,
+      77,
+      80,
+      82,
+      86,
+      89,
+      96,
+      107,
+      110,
+      112,
+      117,
+      119,
+      121,
+      122,
+      124,
+      125,
+      126,
+      128,
+      130,
+      132,
+      134,
+      137,
+      139,
+      141
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8894629340382074,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 0.7142857142857143,
+        "living": 1.0,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.10256410256410256
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    }
+  }
+]

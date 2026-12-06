@@ -1,0 +1,3845 @@
+[
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "pair_margin",
+    "indices": [
+      10,
+      79,
+      94,
+      136,
+      5,
+      121,
+      38,
+      64,
+      21,
+      84,
+      8,
+      118
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9458915054667788,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9513793498168499,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.90625
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6598898768424988
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00136",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00008",
+      "house_sequence_reference:00118"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "facility",
+    "indices": [
+      10,
+      125,
+      91,
+      53,
+      110,
+      22,
+      78,
+      136,
+      41,
+      68,
+      61,
+      72
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.704425087108014,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 0.7142857142857143,
+        "living": 0.64,
+        "west": 0.4634146341463415
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.20202020202020202
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.21794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.30434782608695654
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.2087912087912088
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.7518028846153846,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.5384615384615384,
+        "west": 0.46875
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.21621621621621623
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.13953488372093023
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.3469387755102041
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.2413793103448276
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6598212718963623
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00053",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00136",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00072"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "uniform",
+    "indices": [
+      0,
+      12,
+      25,
+      38,
+      51,
+      64,
+      77,
+      90,
+      103,
+      116,
+      129,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.732722275621771,
+      "recall_by_place": {
+        "doorway": 0.9482758620689655,
+        "kitchen": 0.39285714285714285,
+        "living": 0.98,
+        "west": 0.6097560975609756
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.16161616161616163
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.21794871794871795
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8414740896358543,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 0.7647058823529411,
+        "living": 1.0,
+        "west": 0.625
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.14864864864864866
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6557547450065613
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00051",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00090",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00142"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "random_0",
+    "indices": [
+      2,
+      5,
+      10,
+      24,
+      36,
+      41,
+      68,
+      84,
+      92,
+      112,
+      114,
+      130
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.6932506307821699,
+      "recall_by_place": {
+        "doorway": 0.9827586206896551,
+        "kitchen": 0.5,
+        "living": 0.9,
+        "west": 0.3902439024390244
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.16279069767441862
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.25252525252525254
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.1794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.34782608695652173
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.17582417582417584
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.5552884615384616,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 0.0,
+        "living": 0.8461538461538461,
+        "west": 0.375
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.288135593220339
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.2702702702702703
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.3953488372093023
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.5510204081632653
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.20689655172413793
+        }
+      ],
+      "unknown_mean_top_cosine": 0.538284420967102
+    },
+    "reference_ids": [
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00114",
+      "house_sequence_reference:00130"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "random_1",
+    "indices": [
+      4,
+      19,
+      34,
+      43,
+      60,
+      62,
+      68,
+      101,
+      113,
+      123,
+      128,
+      131
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.7989318755256518,
+      "recall_by_place": {
+        "doorway": 0.8620689655172413,
+        "kitchen": 0.5,
+        "living": 0.98,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.16279069767441862
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.1794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.21739130434782608
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9311755952380952,
+      "recall_by_place": {
+        "doorway": 0.8809523809523809,
+        "kitchen": 1.0,
+        "living": 1.0,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6642534136772156
+    },
+    "reference_ids": [
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00019",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00060",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00101",
+      "house_sequence_reference:00113",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00131"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 12,
+    "method": "random_2",
+    "indices": [
+      12,
+      14,
+      34,
+      40,
+      46,
+      56,
+      62,
+      84,
+      104,
+      110,
+      111,
+      115
+    ],
+    "missing_places": [
+      "west"
+    ],
+    "validation": {
+      "macro_recall_known": 0.586551724137931,
+      "recall_by_place": {
+        "doorway": 0.5862068965517241,
+        "kitchen": 1.0,
+        "living": 0.76,
+        "west": 0.0
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.13953488372093023
+        },
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.23148148148148148
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.41414141414141414
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.15384615384615385
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.5942028985507246
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.45054945054945056
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.6236263736263736,
+      "recall_by_place": {
+        "doorway": 0.5714285714285714,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.0
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.15254237288135594
+        },
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.25
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.43243243243243246
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.6530612244897959
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.5517241379310345
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6718169577193983
+    },
+    "reference_ids": [
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00040",
+      "house_sequence_reference:00046",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00104",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00115"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "pair_margin",
+    "indices": [
+      10,
+      79,
+      94,
+      136,
+      5,
+      121,
+      38,
+      64,
+      21,
+      84,
+      8,
+      118,
+      0,
+      37,
+      13,
+      3,
+      26,
+      36,
+      7,
+      137,
+      11,
+      16,
+      122,
+      95
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9569890664423886,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.96,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9531822344322345,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.875
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6598898768424988
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00136",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00008",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00013",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00026",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00016",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00095"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "facility",
+    "indices": [
+      10,
+      125,
+      91,
+      53,
+      110,
+      22,
+      78,
+      136,
+      41,
+      68,
+      61,
+      72,
+      4,
+      99,
+      116,
+      106,
+      84,
+      16,
+      47,
+      67,
+      70,
+      31,
+      132,
+      74
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9000756938603868,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.84,
+        "west": 0.8292682926829268
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8716231684981685,
+      "recall_by_place": {
+        "doorway": 0.9047619047619048,
+        "kitchen": 1.0,
+        "living": 0.7692307692307693,
+        "west": 0.8125
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.10810810810810811
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6598212718963623
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00053",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00136",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00016",
+      "house_sequence_reference:00047",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00070",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00074"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "uniform",
+    "indices": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      37,
+      43,
+      49,
+      55,
+      61,
+      67,
+      74,
+      80,
+      86,
+      92,
+      98,
+      104,
+      111,
+      117,
+      123,
+      129,
+      135,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9319091673675357,
+      "recall_by_place": {
+        "doorway": 0.9827586206896551,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8048780487804879
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9279418498168499,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.8125
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6683365106582642
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00049",
+      "house_sequence_reference:00055",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00086",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00104",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00135",
+      "house_sequence_reference:00142"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "random_0",
+    "indices": [
+      0,
+      2,
+      5,
+      9,
+      22,
+      33,
+      38,
+      62,
+      66,
+      74,
+      77,
+      80,
+      84,
+      85,
+      95,
+      98,
+      102,
+      104,
+      115,
+      119,
+      129,
+      130,
+      137,
+      139
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8677081581160639,
+      "recall_by_place": {
+        "doorway": 0.8103448275862069,
+        "kitchen": 1.0,
+        "living": 0.88,
+        "west": 0.7804878048780488
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.1111111111111111
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8807520604395604,
+      "recall_by_place": {
+        "doorway": 0.8571428571428571,
+        "kitchen": 1.0,
+        "living": 0.8846153846153846,
+        "west": 0.78125
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6474213004112244
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00033",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00085",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00104",
+      "house_sequence_reference:00115",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00130",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00139"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "random_1",
+    "indices": [
+      3,
+      4,
+      11,
+      18,
+      31,
+      34,
+      36,
+      40,
+      55,
+      56,
+      61,
+      75,
+      76,
+      87,
+      92,
+      103,
+      106,
+      110,
+      112,
+      116,
+      118,
+      120,
+      121,
+      134
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8972708158116063,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.78,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.14102564102564102
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8932005494505495,
+      "recall_by_place": {
+        "doorway": 0.9285714285714286,
+        "kitchen": 1.0,
+        "living": 0.7692307692307693,
+        "west": 0.875
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.13953488372093023
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6722154021263123
+    },
+    "reference_ids": [
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00040",
+      "house_sequence_reference:00055",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00076",
+      "house_sequence_reference:00087",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00120",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00134"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 24,
+    "method": "random_2",
+    "indices": [
+      7,
+      11,
+      13,
+      21,
+      24,
+      27,
+      31,
+      36,
+      37,
+      42,
+      51,
+      56,
+      75,
+      77,
+      79,
+      91,
+      95,
+      100,
+      101,
+      105,
+      117,
+      131,
+      139,
+      141
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8333545596539709,
+      "recall_by_place": {
+        "doorway": 0.6896551724137931,
+        "kitchen": 0.7857142857142857,
+        "living": 0.98,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.13953488372093023
+        },
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.14814814814814814
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.16161616161616163
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8721382783882784,
+      "recall_by_place": {
+        "doorway": 0.6904761904761905,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.875
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.15254237288135594
+        },
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.19117647058823528
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.14864864864864866
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6724472045898438
+    },
+    "reference_ids": [
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00013",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00042",
+      "house_sequence_reference:00051",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00100",
+      "house_sequence_reference:00101",
+      "house_sequence_reference:00105",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00131",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00141"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "pair_margin",
+    "indices": [
+      10,
+      79,
+      94,
+      136,
+      5,
+      121,
+      38,
+      64,
+      21,
+      84,
+      8,
+      118,
+      0,
+      37,
+      13,
+      3,
+      26,
+      36,
+      7,
+      137,
+      11,
+      16,
+      122,
+      95,
+      141,
+      117,
+      6,
+      25,
+      83,
+      2,
+      19,
+      82,
+      80,
+      24,
+      12,
+      14,
+      138,
+      18,
+      1,
+      23,
+      81,
+      139,
+      15,
+      78,
+      140,
+      142,
+      4,
+      65
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9519890664423886,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9531822344322345,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.875
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6602884531021118
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00136",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00008",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00013",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00026",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00016",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00141",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00083",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00019",
+      "house_sequence_reference:00082",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00138",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00001",
+      "house_sequence_reference:00023",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00140",
+      "house_sequence_reference:00142",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00065"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "facility",
+    "indices": [
+      10,
+      125,
+      91,
+      53,
+      110,
+      22,
+      78,
+      136,
+      41,
+      68,
+      61,
+      72,
+      4,
+      99,
+      116,
+      106,
+      84,
+      16,
+      47,
+      67,
+      70,
+      31,
+      132,
+      74,
+      36,
+      119,
+      141,
+      71,
+      69,
+      58,
+      65,
+      88,
+      66,
+      102,
+      73,
+      112,
+      7,
+      63,
+      50,
+      0,
+      118,
+      81,
+      95,
+      129,
+      34,
+      27,
+      45,
+      108
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9180082302054547,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 0.8928571428571429,
+        "living": 0.96,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9357543498168499,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6735488176345825
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00053",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00136",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00016",
+      "house_sequence_reference:00047",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00070",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00141",
+      "house_sequence_reference:00071",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00058",
+      "house_sequence_reference:00065",
+      "house_sequence_reference:00088",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00073",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00108"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "uniform",
+    "indices": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96,
+      99,
+      102,
+      105,
+      108,
+      111,
+      114,
+      117,
+      120,
+      123,
+      126,
+      129,
+      132,
+      135,
+      138,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9372708158116063,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9334649725274725,
+      "recall_by_place": {
+        "doorway": 0.9285714285714286,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.10204081632653061
+        }
+      ],
+      "unknown_mean_top_cosine": 0.6720189452171326
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00033",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00039",
+      "house_sequence_reference:00042",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00048",
+      "house_sequence_reference:00051",
+      "house_sequence_reference:00054",
+      "house_sequence_reference:00057",
+      "house_sequence_reference:00060",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00087",
+      "house_sequence_reference:00090",
+      "house_sequence_reference:00093",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00105",
+      "house_sequence_reference:00108",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00114",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00120",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00126",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00135",
+      "house_sequence_reference:00138",
+      "house_sequence_reference:00142"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "random_0",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      10,
+      11,
+      17,
+      18,
+      22,
+      26,
+      30,
+      32,
+      39,
+      47,
+      50,
+      54,
+      57,
+      61,
+      63,
+      64,
+      66,
+      67,
+      68,
+      70,
+      74,
+      79,
+      80,
+      81,
+      85,
+      91,
+      92,
+      94,
+      95,
+      97,
+      103,
+      106,
+      107,
+      111,
+      112,
+      122,
+      125,
+      130,
+      135,
+      137,
+      139,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9175988225399496,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.9,
+        "west": 0.8048780487804879
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9183264652014652,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.8846153846153846,
+        "west": 0.8125
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6728073358535767
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00001",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00017",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00026",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00032",
+      "house_sequence_reference:00039",
+      "house_sequence_reference:00047",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00054",
+      "house_sequence_reference:00057",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00070",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00085",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00107",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00130",
+      "house_sequence_reference:00135",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00140"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "random_1",
+    "indices": [
+      2,
+      3,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      25,
+      27,
+      28,
+      29,
+      32,
+      35,
+      37,
+      38,
+      39,
+      45,
+      49,
+      52,
+      55,
+      57,
+      62,
+      64,
+      67,
+      68,
+      69,
+      72,
+      74,
+      83,
+      88,
+      90,
+      92,
+      94,
+      96,
+      97,
+      98,
+      100,
+      102,
+      106,
+      110,
+      114,
+      119,
+      125,
+      127,
+      129,
+      131,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8965303976931395,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 0.8214285714285714,
+        "living": 0.98,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9187590901745314,
+      "recall_by_place": {
+        "doorway": 0.9285714285714286,
+        "kitchen": 0.9411764705882353,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6717764735221863
+    },
+    "reference_ids": [
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00008",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00016",
+      "house_sequence_reference:00017",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00028",
+      "house_sequence_reference:00029",
+      "house_sequence_reference:00032",
+      "house_sequence_reference:00035",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00039",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00049",
+      "house_sequence_reference:00052",
+      "house_sequence_reference:00055",
+      "house_sequence_reference:00057",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00083",
+      "house_sequence_reference:00088",
+      "house_sequence_reference:00090",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00100",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00114",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00127",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00131",
+      "house_sequence_reference:00140"
+    ]
+  },
+  {
+    "model": "cosplace",
+    "budget": 48,
+    "method": "random_2",
+    "indices": [
+      5,
+      6,
+      9,
+      10,
+      17,
+      20,
+      22,
+      25,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      41,
+      45,
+      46,
+      47,
+      50,
+      52,
+      62,
+      63,
+      65,
+      71,
+      75,
+      77,
+      80,
+      82,
+      86,
+      89,
+      96,
+      107,
+      110,
+      112,
+      117,
+      119,
+      121,
+      122,
+      124,
+      125,
+      126,
+      128,
+      130,
+      132,
+      134,
+      137,
+      139,
+      141
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8894629340382074,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 0.7142857142857143,
+        "living": 1.0,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.10256410256410256
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8961615896358543,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 0.7647058823529411,
+        "living": 1.0,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.6564064621925354
+    },
+    "reference_ids": [
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00017",
+      "house_sequence_reference:00020",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00029",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00035",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00046",
+      "house_sequence_reference:00047",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00052",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00065",
+      "house_sequence_reference:00071",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00082",
+      "house_sequence_reference:00086",
+      "house_sequence_reference:00089",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00107",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00124",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00126",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00130",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00134",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00141"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 12,
+    "method": "pair_margin",
+    "indices": [
+      23,
+      79,
+      94,
+      137,
+      121,
+      2,
+      64,
+      38,
+      83,
+      0,
+      97,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9673969722455845,
+      "recall_by_place": {
+        "doorway": 0.9827586206896551,
+        "kitchen": 1.0,
+        "living": 0.96,
+        "west": 0.926829268292683
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9513221153846154,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5432720184326172
+    },
+    "reference_ids": [
+      "house_sequence_reference:00023",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00083",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00140"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 12,
+    "method": "facility",
+    "indices": [
+      10,
+      128,
+      91,
+      56,
+      112,
+      31,
+      43,
+      78,
+      69,
+      137,
+      3,
+      61
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.7736672473867596,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 0.6785714285714286,
+        "living": 0.66,
+        "west": 0.7560975609756098
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.10185185185185185
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.10101010101010101
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.19230769230769232
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8046875,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.5,
+        "west": 0.71875
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.11764705882352941
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.12162162162162163
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.11627906976744186
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.10204081632653061
+        }
+      ],
+      "unknown_mean_top_cosine": 0.5618492960929871
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00061"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 12,
+    "method": "uniform",
+    "indices": [
+      0,
+      12,
+      25,
+      38,
+      51,
+      64,
+      77,
+      90,
+      103,
+      116,
+      129,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.7527484080259522,
+      "recall_by_place": {
+        "doorway": 0.9482758620689655,
+        "kitchen": 0.42857142857142855,
+        "living": 1.0,
+        "west": 0.6341463414634146
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.13131313131313133
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.20512820512820512
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8492865896358543,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 0.7647058823529411,
+        "living": 1.0,
+        "west": 0.65625
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.557090699672699
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00051",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00090",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00142"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 12,
+    "method": "random_0",
+    "indices": [
+      2,
+      5,
+      10,
+      24,
+      36,
+      41,
+      68,
+      84,
+      92,
+      112,
+      114,
+      130
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.6846299411269975,
+      "recall_by_place": {
+        "doorway": 0.9482758620689655,
+        "kitchen": 0.5,
+        "living": 0.9,
+        "west": 0.3902439024390244
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.16279069767441862
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.25252525252525254
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.1794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.2898550724637681
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.5589514652014652,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 0.0,
+        "living": 0.8846153846153846,
+        "west": 0.375
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.288135593220339
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.2702702702702703
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.3953488372093023
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.4897959183673469
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.1206896551724138
+        }
+      ],
+      "unknown_mean_top_cosine": 0.42341724038124084
+    },
+    "reference_ids": [
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00114",
+      "house_sequence_reference:00130"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 12,
+    "method": "random_1",
+    "indices": [
+      4,
+      19,
+      34,
+      43,
+      60,
+      62,
+      68,
+      101,
+      113,
+      123,
+      128,
+      131
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.7925063078216988,
+      "recall_by_place": {
+        "doorway": 0.8275862068965517,
+        "kitchen": 0.5,
+        "living": 0.94,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "kitchen"
+          ],
+          "error": 0.16279069767441862
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.19230769230769232
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.2608695652173913
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9000400641025641,
+      "recall_by_place": {
+        "doorway": 0.8333333333333334,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5441280007362366
+    },
+    "reference_ids": [
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00019",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00060",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00101",
+      "house_sequence_reference:00113",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00131"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 12,
+    "method": "random_2",
+    "indices": [
+      12,
+      14,
+      34,
+      40,
+      46,
+      56,
+      62,
+      84,
+      104,
+      110,
+      111,
+      115
+    ],
+    "missing_places": [
+      "west"
+    ],
+    "validation": {
+      "macro_recall_known": 0.6146551724137931,
+      "recall_by_place": {
+        "doorway": 0.7586206896551724,
+        "kitchen": 1.0,
+        "living": 0.7,
+        "west": 0.0
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.17592592592592593
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.41414141414141414
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.1794871794871795
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.5942028985507246
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.45054945054945056
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.6616300366300366,
+      "recall_by_place": {
+        "doorway": 0.7619047619047619,
+        "kitchen": 1.0,
+        "living": 0.8846153846153846,
+        "west": 0.0
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.14705882352941177
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.43243243243243246
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.6530612244897959
+        },
+        {
+          "places": [
+            "living",
+            "west"
+          ],
+          "error": 0.5517241379310345
+        }
+      ],
+      "unknown_mean_top_cosine": 0.565429403926387
+    },
+    "reference_ids": [
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00040",
+      "house_sequence_reference:00046",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00104",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00115"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 24,
+    "method": "pair_margin",
+    "indices": [
+      23,
+      79,
+      94,
+      137,
+      121,
+      2,
+      64,
+      38,
+      83,
+      0,
+      97,
+      140,
+      15,
+      3,
+      122,
+      14,
+      118,
+      99,
+      119,
+      98,
+      142,
+      20,
+      95,
+      81
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9717073170731707,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.96,
+        "west": 0.926829268292683
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9513221153846154,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5436779260635376
+    },
+    "reference_ids": [
+      "house_sequence_reference:00023",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00083",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00140",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00142",
+      "house_sequence_reference:00020",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00081"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 24,
+    "method": "facility",
+    "indices": [
+      10,
+      128,
+      91,
+      56,
+      112,
+      31,
+      43,
+      78,
+      69,
+      137,
+      3,
+      61,
+      99,
+      19,
+      106,
+      82,
+      72,
+      50,
+      66,
+      116,
+      23,
+      123,
+      36,
+      15
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9075465577315871,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 0.9285714285714286,
+        "living": 0.98,
+        "west": 0.7560975609756098
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.10101010101010101
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9045043498168499,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.71875
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.12162162162162163
+        },
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.10204081632653061
+        }
+      ],
+      "unknown_mean_top_cosine": 0.5719749927520752
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00019",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00082",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00023",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00015"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 24,
+    "method": "uniform",
+    "indices": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      37,
+      43,
+      49,
+      55,
+      61,
+      67,
+      74,
+      80,
+      86,
+      92,
+      98,
+      104,
+      111,
+      117,
+      123,
+      129,
+      135,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9484146341463414,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.8536585365853658
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9242788461538461,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.8846153846153846,
+        "west": 0.8125
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5730080008506775
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00049",
+      "house_sequence_reference:00055",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00086",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00104",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00135",
+      "house_sequence_reference:00142"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 24,
+    "method": "random_0",
+    "indices": [
+      0,
+      2,
+      5,
+      9,
+      22,
+      33,
+      38,
+      62,
+      66,
+      74,
+      77,
+      80,
+      84,
+      85,
+      95,
+      98,
+      102,
+      104,
+      115,
+      119,
+      129,
+      130,
+      137,
+      139
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8697771236333052,
+      "recall_by_place": {
+        "doorway": 0.7586206896551724,
+        "kitchen": 1.0,
+        "living": 0.94,
+        "west": 0.7804878048780488
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.13131313131313133
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8821256868131868,
+      "recall_by_place": {
+        "doorway": 0.7857142857142857,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.78125
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.538078248500824
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00033",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00085",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00104",
+      "house_sequence_reference:00115",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00130",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00139"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 24,
+    "method": "random_1",
+    "indices": [
+      3,
+      4,
+      11,
+      18,
+      31,
+      34,
+      36,
+      40,
+      55,
+      56,
+      61,
+      75,
+      76,
+      87,
+      92,
+      103,
+      106,
+      110,
+      112,
+      116,
+      118,
+      120,
+      121,
+      134
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8864550042052144,
+      "recall_by_place": {
+        "doorway": 0.896551724137931,
+        "kitchen": 1.0,
+        "living": 0.82,
+        "west": 0.8292682926829268
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.10101010101010101
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.11538461538461539
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8890510531135531,
+      "recall_by_place": {
+        "doorway": 0.9047619047619048,
+        "kitchen": 1.0,
+        "living": 0.8076923076923077,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.11627906976744186
+        }
+      ],
+      "unknown_mean_top_cosine": 0.564539909362793
+    },
+    "reference_ids": [
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00040",
+      "house_sequence_reference:00055",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00076",
+      "house_sequence_reference:00087",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00120",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00134"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 24,
+    "method": "random_2",
+    "indices": [
+      7,
+      11,
+      13,
+      21,
+      24,
+      27,
+      31,
+      36,
+      37,
+      42,
+      51,
+      56,
+      75,
+      77,
+      79,
+      91,
+      95,
+      100,
+      101,
+      105,
+      117,
+      131,
+      139,
+      141
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8276925387480476,
+      "recall_by_place": {
+        "doorway": 0.6896551724137931,
+        "kitchen": 0.7142857142857143,
+        "living": 0.98,
+        "west": 0.926829268292683
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.1111111111111111
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.1717171717171717
+        },
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.10256410256410256
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8643257783882784,
+      "recall_by_place": {
+        "doorway": 0.6904761904761905,
+        "kitchen": 1.0,
+        "living": 0.9230769230769231,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "doorway",
+            "living"
+          ],
+          "error": 0.14705882352941177
+        },
+        {
+          "places": [
+            "doorway",
+            "west"
+          ],
+          "error": 0.17567567567567569
+        }
+      ],
+      "unknown_mean_top_cosine": 0.5624460577964783
+    },
+    "reference_ids": [
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00013",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00042",
+      "house_sequence_reference:00051",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00100",
+      "house_sequence_reference:00101",
+      "house_sequence_reference:00105",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00131",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00141"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 48,
+    "method": "pair_margin",
+    "indices": [
+      23,
+      79,
+      94,
+      137,
+      121,
+      2,
+      64,
+      38,
+      83,
+      0,
+      97,
+      140,
+      15,
+      3,
+      122,
+      14,
+      118,
+      99,
+      119,
+      98,
+      142,
+      20,
+      95,
+      81,
+      138,
+      80,
+      139,
+      21,
+      141,
+      78,
+      1,
+      96,
+      65,
+      73,
+      77,
+      75,
+      74,
+      76,
+      25,
+      4,
+      24,
+      19,
+      100,
+      66,
+      18,
+      26,
+      37,
+      27
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9717073170731707,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.96,
+        "west": 0.926829268292683
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9513221153846154,
+      "recall_by_place": {
+        "doorway": 1.0,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5446889996528625
+    },
+    "reference_ids": [
+      "house_sequence_reference:00023",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00083",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00140",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00142",
+      "house_sequence_reference:00020",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00138",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00141",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00001",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00065",
+      "house_sequence_reference:00073",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00076",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00019",
+      "house_sequence_reference:00100",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00026",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00027"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 48,
+    "method": "facility",
+    "indices": [
+      10,
+      128,
+      91,
+      56,
+      112,
+      31,
+      43,
+      78,
+      69,
+      137,
+      3,
+      61,
+      99,
+      19,
+      106,
+      82,
+      72,
+      50,
+      66,
+      116,
+      23,
+      123,
+      36,
+      15,
+      141,
+      119,
+      45,
+      132,
+      71,
+      70,
+      65,
+      8,
+      68,
+      103,
+      88,
+      63,
+      53,
+      67,
+      0,
+      75,
+      73,
+      34,
+      59,
+      40,
+      12,
+      118,
+      27,
+      85
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9251033281268773,
+      "recall_by_place": {
+        "doorway": 0.9137931034482759,
+        "kitchen": 0.9285714285714286,
+        "living": 0.98,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9394173534798534,
+      "recall_by_place": {
+        "doorway": 0.9523809523809523,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "west"
+          ],
+          "error": 0.10204081632653061
+        }
+      ],
+      "unknown_mean_top_cosine": 0.5852740406990051
+    },
+    "reference_ids": [
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00056",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00043",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00019",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00082",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00116",
+      "house_sequence_reference:00023",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00141",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00071",
+      "house_sequence_reference:00070",
+      "house_sequence_reference:00065",
+      "house_sequence_reference:00008",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00088",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00053",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00073",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00059",
+      "house_sequence_reference:00040",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00118",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00085"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 48,
+    "method": "uniform",
+    "indices": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96,
+      99,
+      102,
+      105,
+      108,
+      111,
+      114,
+      117,
+      120,
+      123,
+      126,
+      129,
+      132,
+      135,
+      138,
+      142
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9383683767872161,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 1.0,
+        "living": 0.92,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9334649725274725,
+      "recall_by_place": {
+        "doorway": 0.9285714285714286,
+        "kitchen": 1.0,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5690041780471802
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00012",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00021",
+      "house_sequence_reference:00024",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00033",
+      "house_sequence_reference:00036",
+      "house_sequence_reference:00039",
+      "house_sequence_reference:00042",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00048",
+      "house_sequence_reference:00051",
+      "house_sequence_reference:00054",
+      "house_sequence_reference:00057",
+      "house_sequence_reference:00060",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00078",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00084",
+      "house_sequence_reference:00087",
+      "house_sequence_reference:00090",
+      "house_sequence_reference:00093",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00099",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00105",
+      "house_sequence_reference:00108",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00114",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00120",
+      "house_sequence_reference:00123",
+      "house_sequence_reference:00126",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00135",
+      "house_sequence_reference:00138",
+      "house_sequence_reference:00142"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 48,
+    "method": "random_0",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      10,
+      11,
+      17,
+      18,
+      22,
+      26,
+      30,
+      32,
+      39,
+      47,
+      50,
+      54,
+      57,
+      61,
+      63,
+      64,
+      66,
+      67,
+      68,
+      70,
+      74,
+      79,
+      80,
+      81,
+      85,
+      91,
+      92,
+      94,
+      95,
+      97,
+      103,
+      106,
+      107,
+      111,
+      112,
+      122,
+      125,
+      130,
+      135,
+      137,
+      139,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.9175988225399496,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 1.0,
+        "living": 0.9,
+        "west": 0.8048780487804879
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9008985805860806,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 1.0,
+        "living": 0.8461538461538461,
+        "west": 0.78125
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5748664140701294
+    },
+    "reference_ids": [
+      "house_sequence_reference:00000",
+      "house_sequence_reference:00001",
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00004",
+      "house_sequence_reference:00007",
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00011",
+      "house_sequence_reference:00017",
+      "house_sequence_reference:00018",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00026",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00032",
+      "house_sequence_reference:00039",
+      "house_sequence_reference:00047",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00054",
+      "house_sequence_reference:00057",
+      "house_sequence_reference:00061",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00066",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00070",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00079",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00081",
+      "house_sequence_reference:00085",
+      "house_sequence_reference:00091",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00095",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00103",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00107",
+      "house_sequence_reference:00111",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00130",
+      "house_sequence_reference:00135",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00140"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 48,
+    "method": "random_1",
+    "indices": [
+      2,
+      3,
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      25,
+      27,
+      28,
+      29,
+      32,
+      35,
+      37,
+      38,
+      39,
+      45,
+      49,
+      52,
+      55,
+      57,
+      62,
+      64,
+      67,
+      68,
+      69,
+      72,
+      74,
+      83,
+      88,
+      90,
+      92,
+      94,
+      96,
+      97,
+      98,
+      100,
+      102,
+      106,
+      110,
+      114,
+      119,
+      125,
+      127,
+      129,
+      131,
+      140
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.908725519644359,
+      "recall_by_place": {
+        "doorway": 0.9310344827586207,
+        "kitchen": 0.8214285714285714,
+        "living": 0.98,
+        "west": 0.9024390243902439
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.9187590901745314,
+      "recall_by_place": {
+        "doorway": 0.9285714285714286,
+        "kitchen": 0.9411764705882353,
+        "living": 0.9615384615384616,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5832964777946472
+    },
+    "reference_ids": [
+      "house_sequence_reference:00002",
+      "house_sequence_reference:00003",
+      "house_sequence_reference:00008",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00014",
+      "house_sequence_reference:00015",
+      "house_sequence_reference:00016",
+      "house_sequence_reference:00017",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00028",
+      "house_sequence_reference:00029",
+      "house_sequence_reference:00032",
+      "house_sequence_reference:00035",
+      "house_sequence_reference:00037",
+      "house_sequence_reference:00038",
+      "house_sequence_reference:00039",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00049",
+      "house_sequence_reference:00052",
+      "house_sequence_reference:00055",
+      "house_sequence_reference:00057",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00064",
+      "house_sequence_reference:00067",
+      "house_sequence_reference:00068",
+      "house_sequence_reference:00069",
+      "house_sequence_reference:00072",
+      "house_sequence_reference:00074",
+      "house_sequence_reference:00083",
+      "house_sequence_reference:00088",
+      "house_sequence_reference:00090",
+      "house_sequence_reference:00092",
+      "house_sequence_reference:00094",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00097",
+      "house_sequence_reference:00098",
+      "house_sequence_reference:00100",
+      "house_sequence_reference:00102",
+      "house_sequence_reference:00106",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00114",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00127",
+      "house_sequence_reference:00129",
+      "house_sequence_reference:00131",
+      "house_sequence_reference:00140"
+    ]
+  },
+  {
+    "model": "eigenplaces",
+    "budget": 48,
+    "method": "random_2",
+    "indices": [
+      5,
+      6,
+      9,
+      10,
+      17,
+      20,
+      22,
+      25,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      41,
+      45,
+      46,
+      47,
+      50,
+      52,
+      62,
+      63,
+      65,
+      71,
+      75,
+      77,
+      80,
+      82,
+      86,
+      89,
+      96,
+      107,
+      110,
+      112,
+      117,
+      119,
+      121,
+      122,
+      124,
+      125,
+      126,
+      128,
+      130,
+      132,
+      134,
+      137,
+      139,
+      141
+    ],
+    "missing_places": [],
+    "validation": {
+      "macro_recall_known": 0.8894629340382074,
+      "recall_by_place": {
+        "doorway": 0.9655172413793104,
+        "kitchen": 0.7142857142857143,
+        "living": 1.0,
+        "west": 0.8780487804878049
+      },
+      "unresolved_pairs_above_10pct": [
+        {
+          "places": [
+            "kitchen",
+            "living"
+          ],
+          "error": 0.10256410256410256
+        }
+      ],
+      "unknown_mean_top_cosine": null
+    },
+    "query": {
+      "macro_recall_known": 0.8961615896358543,
+      "recall_by_place": {
+        "doorway": 0.9761904761904762,
+        "kitchen": 0.7647058823529411,
+        "living": 1.0,
+        "west": 0.84375
+      },
+      "unresolved_pairs_above_10pct": [],
+      "unknown_mean_top_cosine": 0.5729990005493164
+    },
+    "reference_ids": [
+      "house_sequence_reference:00005",
+      "house_sequence_reference:00006",
+      "house_sequence_reference:00009",
+      "house_sequence_reference:00010",
+      "house_sequence_reference:00017",
+      "house_sequence_reference:00020",
+      "house_sequence_reference:00022",
+      "house_sequence_reference:00025",
+      "house_sequence_reference:00027",
+      "house_sequence_reference:00029",
+      "house_sequence_reference:00030",
+      "house_sequence_reference:00031",
+      "house_sequence_reference:00034",
+      "house_sequence_reference:00035",
+      "house_sequence_reference:00041",
+      "house_sequence_reference:00045",
+      "house_sequence_reference:00046",
+      "house_sequence_reference:00047",
+      "house_sequence_reference:00050",
+      "house_sequence_reference:00052",
+      "house_sequence_reference:00062",
+      "house_sequence_reference:00063",
+      "house_sequence_reference:00065",
+      "house_sequence_reference:00071",
+      "house_sequence_reference:00075",
+      "house_sequence_reference:00077",
+      "house_sequence_reference:00080",
+      "house_sequence_reference:00082",
+      "house_sequence_reference:00086",
+      "house_sequence_reference:00089",
+      "house_sequence_reference:00096",
+      "house_sequence_reference:00107",
+      "house_sequence_reference:00110",
+      "house_sequence_reference:00112",
+      "house_sequence_reference:00117",
+      "house_sequence_reference:00119",
+      "house_sequence_reference:00121",
+      "house_sequence_reference:00122",
+      "house_sequence_reference:00124",
+      "house_sequence_reference:00125",
+      "house_sequence_reference:00126",
+      "house_sequence_reference:00128",
+      "house_sequence_reference:00130",
+      "house_sequence_reference:00132",
+      "house_sequence_reference:00134",
+      "house_sequence_reference:00137",
+      "house_sequence_reference:00139",
+      "house_sequence_reference:00141"
+    ]
+  }
+]
