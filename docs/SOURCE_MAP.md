@@ -225,6 +225,9 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `uirs/models/mixvpr_local.py` и `examples/library/mixvpr_cpu.py`
 дают 512D-дескриптор и карту признаков ResNet50 для собственных RGB;
 восьмикадровый CPU-опыт описан в `docs/MIXVPR_CPU_2026-12-06.md`.
+`uirs/models/r2d2_local.py` и `examples/library/r2d2_pair_cpu.py`
+извлекают локальные признаки R2D2 и плотные confidence, проверяют
+соответствия и сохраняют пары; результаты — в `docs/R2D2_CPU_2026-12-07.md`.
 `uirs/models/depth_anything_3.py` и
 `examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
 или двух RGB и сохраняют глубину, уверенность и оценки камер; см.
