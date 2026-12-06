@@ -169,6 +169,11 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 представления, а не реконструкция из RGB. Числа и ограничения:
 `docs/SPATIAL_REPRESENTATIONS_2026-12-04.md`.
 
+`uirs/maps/render_evaluation.py` и
+`examples/library/evaluate_virtual_views.py` сравнивают проекцию
+сохранённых облака и mesh на 24 отложенных видах; см.
+`docs/VIRTUAL_VIEW_EVALUATION_2026-12-06.md`.
+
 `uirs.research.view_planning` выбирает следующую позу из конечного набора
 методами uniform, Poisson, геометрического NBV и Fisher proxy. В
 `examples/library/replay_camera_planning.py` будущая глубина открывается

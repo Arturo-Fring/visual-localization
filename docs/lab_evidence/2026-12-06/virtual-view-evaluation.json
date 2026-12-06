@@ -1,0 +1,712 @@
+{
+  "reference_count": 8,
+  "query_count": 24,
+  "pose_mode": "oracle_gt_evaluation_only",
+  "representation": {
+    "cloud_bytes": 172548,
+    "mesh_bytes": 152035
+  },
+  "mean_coverage": {
+    "cloud": 0.060447485858887456,
+    "mesh": 0.7703545050360212
+  },
+  "views": [
+    {
+      "id": "grid_h0_r0_c1",
+      "cloud": {
+        "measured_pixels": 81328,
+        "rendered_pixels": 4983,
+        "joint_pixels": 4657,
+        "coverage_of_measured": 0.05726195160338383,
+        "mae_m": 0.22918130457401276,
+        "false_front_fraction": 0.0002828054298642534,
+        "behind_fraction": 0.004733916978162503,
+        "agree_fraction": 0.052245229195357075,
+        "hole_fraction": 0.9427380483966161
+      },
+      "mesh": {
+        "measured_pixels": 81328,
+        "rendered_pixels": 70250,
+        "joint_pixels": 69713,
+        "coverage_of_measured": 0.857183257918552,
+        "mae_m": 0.15775197744369507,
+        "false_front_fraction": 0.07191865040330514,
+        "behind_fraction": 0.028010033444816052,
+        "agree_fraction": 0.7572545740704308,
+        "hole_fraction": 0.14281674208144796
+      },
+      "seconds": {
+        "cloud": 0.0033330320002278313,
+        "mesh": 0.018166303001635242
+      }
+    },
+    {
+      "id": "grid_h0_r0_c3",
+      "cloud": {
+        "measured_pixels": 76610,
+        "rendered_pixels": 4752,
+        "joint_pixels": 4647,
+        "coverage_of_measured": 0.060657877561676024,
+        "mae_m": 0.20461682975292206,
+        "false_front_fraction": 0.000313275029369534,
+        "behind_fraction": 0.004894922333898969,
+        "agree_fraction": 0.05544968019840752,
+        "hole_fraction": 0.9393421224383239
+      },
+      "mesh": {
+        "measured_pixels": 76610,
+        "rendered_pixels": 67535,
+        "joint_pixels": 67264,
+        "coverage_of_measured": 0.878005482313014,
+        "mae_m": 0.29321518540382385,
+        "false_front_fraction": 0.14414567288865685,
+        "behind_fraction": 0.015363529565330897,
+        "agree_fraction": 0.7184962798590262,
+        "hole_fraction": 0.12199451768698603
+      },
+      "seconds": {
+        "cloud": 0.0007773050019750372,
+        "mesh": 0.004641172003175598
+      }
+    },
+    {
+      "id": "grid_h0_r1_c1",
+      "cloud": {
+        "measured_pixels": 80432,
+        "rendered_pixels": 5294,
+        "joint_pixels": 5084,
+        "coverage_of_measured": 0.06320867316490948,
+        "mae_m": 0.6621431112289429,
+        "false_front_fraction": 0.00034812015118360854,
+        "behind_fraction": 0.010008454346528745,
+        "agree_fraction": 0.05285209866719714,
+        "hole_fraction": 0.9367913268350905
+      },
+      "mesh": {
+        "measured_pixels": 80432,
+        "rendered_pixels": 67852,
+        "joint_pixels": 67352,
+        "coverage_of_measured": 0.8373781579470857,
+        "mae_m": 0.15664927661418915,
+        "false_front_fraction": 0.05663168888004774,
+        "behind_fraction": 0.04012084742391088,
+        "agree_fraction": 0.7406256216431271,
+        "hole_fraction": 0.16262184205291427
+      },
+      "seconds": {
+        "cloud": 0.0007460570050170645,
+        "mesh": 0.004547195996565279
+      }
+    },
+    {
+      "id": "grid_h0_r1_c3",
+      "cloud": {
+        "measured_pixels": 80767,
+        "rendered_pixels": 5024,
+        "joint_pixels": 4991,
+        "coverage_of_measured": 0.06179504005348719,
+        "mae_m": 0.15700925886631012,
+        "false_front_fraction": 0.0002600071811507175,
+        "behind_fraction": 0.003887726422920252,
+        "agree_fraction": 0.05764730644941622,
+        "hole_fraction": 0.9382049599465128
+      },
+      "mesh": {
+        "measured_pixels": 80767,
+        "rendered_pixels": 69427,
+        "joint_pixels": 69050,
+        "coverage_of_measured": 0.8549283742122401,
+        "mae_m": 0.1982155442237854,
+        "false_front_fraction": 0.10162566394690901,
+        "behind_fraction": 0.011539366325355653,
+        "agree_fraction": 0.7417633439399755,
+        "hole_fraction": 0.14507162578775984
+      },
+      "seconds": {
+        "cloud": 0.000724856996384915,
+        "mesh": 0.004662683000788093
+      }
+    },
+    {
+      "id": "grid_h0_r2_c1",
+      "cloud": {
+        "measured_pixels": 90407,
+        "rendered_pixels": 4772,
+        "joint_pixels": 4643,
+        "coverage_of_measured": 0.051356642737841095,
+        "mae_m": 1.3278694152832031,
+        "false_front_fraction": 0.0002544050792527127,
+        "behind_fraction": 0.014866105500680257,
+        "agree_fraction": 0.03623613215790813,
+        "hole_fraction": 0.9486433572621589
+      },
+      "mesh": {
+        "measured_pixels": 90407,
+        "rendered_pixels": 78856,
+        "joint_pixels": 78539,
+        "coverage_of_measured": 0.8687269791056003,
+        "mae_m": 0.09806206077337265,
+        "false_front_fraction": 0.022454013516652473,
+        "behind_fraction": 0.04389040671629409,
+        "agree_fraction": 0.8023825588726536,
+        "hole_fraction": 0.13127302089439977
+      },
+      "seconds": {
+        "cloud": 0.0007188669987954199,
+        "mesh": 0.005267966000246815
+      }
+    },
+    {
+      "id": "grid_h0_r2_c3",
+      "cloud": {
+        "measured_pixels": 86111,
+        "rendered_pixels": 4516,
+        "joint_pixels": 4475,
+        "coverage_of_measured": 0.05196780899072128,
+        "mae_m": 0.9906024932861328,
+        "false_front_fraction": 0.00017419377315325567,
+        "behind_fraction": 0.0112413048274901,
+        "agree_fraction": 0.04055231039007792,
+        "hole_fraction": 0.9480321910092787
+      },
+      "mesh": {
+        "measured_pixels": 86111,
+        "rendered_pixels": 75074,
+        "joint_pixels": 74501,
+        "coverage_of_measured": 0.8651740195793801,
+        "mae_m": 0.1622999906539917,
+        "false_front_fraction": 0.04109811754595812,
+        "behind_fraction": 0.056612976274808095,
+        "agree_fraction": 0.7674629257586139,
+        "hole_fraction": 0.13482598042061988
+      },
+      "seconds": {
+        "cloud": 0.0007111520026228391,
+        "mesh": 0.005193848002818413
+      }
+    },
+    {
+      "id": "grid_h0_r3_c1",
+      "cloud": {
+        "measured_pixels": 91001,
+        "rendered_pixels": 5083,
+        "joint_pixels": 4922,
+        "coverage_of_measured": 0.054087317721783275,
+        "mae_m": 1.6237393617630005,
+        "false_front_fraction": 0.0003076889264953132,
+        "behind_fraction": 0.019428357930132634,
+        "agree_fraction": 0.034351270865155326,
+        "hole_fraction": 0.9459126822782167
+      },
+      "mesh": {
+        "measured_pixels": 91001,
+        "rendered_pixels": 81425,
+        "joint_pixels": 81291,
+        "coverage_of_measured": 0.8932978758475182,
+        "mae_m": 0.10761438310146332,
+        "false_front_fraction": 0.024823903034032594,
+        "behind_fraction": 0.048955505983450734,
+        "agree_fraction": 0.8195184668300348,
+        "hole_fraction": 0.10670212415248184
+      },
+      "seconds": {
+        "cloud": 0.0007522789965150878,
+        "mesh": 0.005151568999281153
+      }
+    },
+    {
+      "id": "grid_h0_r3_c3",
+      "cloud": {
+        "measured_pixels": 89442,
+        "rendered_pixels": 4847,
+        "joint_pixels": 4822,
+        "coverage_of_measured": 0.053912032378524634,
+        "mae_m": 1.565091609954834,
+        "false_front_fraction": 0.00023478902529013216,
+        "behind_fraction": 0.018626596006350485,
+        "agree_fraction": 0.03505064734688401,
+        "hole_fraction": 0.9460879676214754
+      },
+      "mesh": {
+        "measured_pixels": 89442,
+        "rendered_pixels": 78561,
+        "joint_pixels": 78435,
+        "coverage_of_measured": 0.8769370094586436,
+        "mae_m": 0.155874103307724,
+        "false_front_fraction": 0.024596945506585272,
+        "behind_fraction": 0.07291876299724961,
+        "agree_fraction": 0.7794213009548087,
+        "hole_fraction": 0.12306299054135642
+      },
+      "seconds": {
+        "cloud": 0.0007989160003489815,
+        "mesh": 0.0048885260039241984
+      }
+    },
+    {
+      "id": "grid_h1_r0_c0",
+      "cloud": {
+        "measured_pixels": 63647,
+        "rendered_pixels": 5297,
+        "joint_pixels": 4689,
+        "coverage_of_measured": 0.07367197197039924,
+        "mae_m": 0.2809693515300751,
+        "false_front_fraction": 0.0004085031501877543,
+        "behind_fraction": 0.009379860794695744,
+        "agree_fraction": 0.06388360802551574,
+        "hole_fraction": 0.9263280280296008
+      },
+      "mesh": {
+        "measured_pixels": 63647,
+        "rendered_pixels": 49368,
+        "joint_pixels": 47840,
+        "coverage_of_measured": 0.751645796345468,
+        "mae_m": 0.07145045697689056,
+        "false_front_fraction": 0.04655364746178139,
+        "behind_fraction": 0.023866010966738415,
+        "agree_fraction": 0.6812261379169482,
+        "hole_fraction": 0.24835420365453204
+      },
+      "seconds": {
+        "cloud": 0.0008009000011952594,
+        "mesh": 0.004453672001545783
+      }
+    },
+    {
+      "id": "grid_h1_r0_c1",
+      "cloud": {
+        "measured_pixels": 69581,
+        "rendered_pixels": 4837,
+        "joint_pixels": 4441,
+        "coverage_of_measured": 0.06382489472700881,
+        "mae_m": 0.2620934545993805,
+        "false_front_fraction": 0.0003449217458789037,
+        "behind_fraction": 0.007818226239921818,
+        "agree_fraction": 0.055661746741208086,
+        "hole_fraction": 0.9361751052729912
+      },
+      "mesh": {
+        "measured_pixels": 69581,
+        "rendered_pixels": 51972,
+        "joint_pixels": 50893,
+        "coverage_of_measured": 0.731420933875627,
+        "mae_m": 0.0778549462556839,
+        "false_front_fraction": 0.04494042914013883,
+        "behind_fraction": 0.02269297653094954,
+        "agree_fraction": 0.6637875282045386,
+        "hole_fraction": 0.26857906612437304
+      },
+      "seconds": {
+        "cloud": 0.0007430420009768568,
+        "mesh": 0.004206698999041691
+      }
+    },
+    {
+      "id": "grid_h1_r0_c2",
+      "cloud": {
+        "measured_pixels": 63156,
+        "rendered_pixels": 4998,
+        "joint_pixels": 4876,
+        "coverage_of_measured": 0.07720564950281841,
+        "mae_m": 0.21281059086322784,
+        "false_front_fraction": 0.0004750142504275128,
+        "behind_fraction": 0.00875609601621382,
+        "agree_fraction": 0.06797453923617708,
+        "hole_fraction": 0.9227943504971816
+      },
+      "mesh": {
+        "measured_pixels": 63156,
+        "rendered_pixels": 52655,
+        "joint_pixels": 51758,
+        "coverage_of_measured": 0.8195262524542403,
+        "mae_m": 0.06100740283727646,
+        "false_front_fraction": 0.03790613718411552,
+        "behind_fraction": 0.018493888149977832,
+        "agree_fraction": 0.7631262271201469,
+        "hole_fraction": 0.1804737475457597
+      },
+      "seconds": {
+        "cloud": 0.0007671769999433309,
+        "mesh": 0.004553398001007736
+      }
+    },
+    {
+      "id": "grid_h1_r0_c3",
+      "cloud": {
+        "measured_pixels": 64020,
+        "rendered_pixels": 4551,
+        "joint_pixels": 4435,
+        "coverage_of_measured": 0.06927522649172134,
+        "mae_m": 0.19806192815303802,
+        "false_front_fraction": 0.0003280224929709466,
+        "behind_fraction": 0.007341455795064043,
+        "agree_fraction": 0.06160574820368635,
+        "hole_fraction": 0.9307247735082786
+      },
+      "mesh": {
+        "measured_pixels": 64020,
+        "rendered_pixels": 48428,
+        "joint_pixels": 46762,
+        "coverage_of_measured": 0.7304279912527335,
+        "mae_m": 0.08945544064044952,
+        "false_front_fraction": 0.04542330521711965,
+        "behind_fraction": 0.022274289284598563,
+        "agree_fraction": 0.6627303967510153,
+        "hole_fraction": 0.2695720087472665
+      },
+      "seconds": {
+        "cloud": 0.0007172030018409714,
+        "mesh": 0.005400023997935932
+      }
+    },
+    {
+      "id": "grid_h1_r1_c0",
+      "cloud": {
+        "measured_pixels": 77620,
+        "rendered_pixels": 4853,
+        "joint_pixels": 4432,
+        "coverage_of_measured": 0.05709868590569441,
+        "mae_m": 1.0690319538116455,
+        "false_front_fraction": 0.00033496521515073436,
+        "behind_fraction": 0.015047668126771451,
+        "agree_fraction": 0.04171605256377223,
+        "hole_fraction": 0.9429013140943056
+      },
+      "mesh": {
+        "measured_pixels": 77620,
+        "rendered_pixels": 58094,
+        "joint_pixels": 57385,
+        "coverage_of_measured": 0.739306879670188,
+        "mae_m": 0.16181910037994385,
+        "false_front_fraction": 0.024619943313578974,
+        "behind_fraction": 0.04399639268229838,
+        "agree_fraction": 0.6706905436743107,
+        "hole_fraction": 0.2606931203298119
+      },
+      "seconds": {
+        "cloud": 0.0007450550037901849,
+        "mesh": 0.004718627002148423
+      }
+    },
+    {
+      "id": "grid_h1_r1_c1",
+      "cloud": {
+        "measured_pixels": 67838,
+        "rendered_pixels": 5099,
+        "joint_pixels": 4836,
+        "coverage_of_measured": 0.07128747899407412,
+        "mae_m": 0.7341012954711914,
+        "false_front_fraction": 0.0005011940210501489,
+        "behind_fraction": 0.014505144609216073,
+        "agree_fraction": 0.056281140363807894,
+        "hole_fraction": 0.9287125210059258
+      },
+      "mesh": {
+        "measured_pixels": 67838,
+        "rendered_pixels": 52430,
+        "joint_pixels": 51473,
+        "coverage_of_measured": 0.7587635248680681,
+        "mae_m": 0.1495300829410553,
+        "false_front_fraction": 0.03434653144255432,
+        "behind_fraction": 0.03924054364810283,
+        "agree_fraction": 0.6851764497774109,
+        "hole_fraction": 0.24123647513193194
+      },
+      "seconds": {
+        "cloud": 0.000729687002603896,
+        "mesh": 0.00483513499784749
+      }
+    },
+    {
+      "id": "grid_h1_r1_c2",
+      "cloud": {
+        "measured_pixels": 72907,
+        "rendered_pixels": 4610,
+        "joint_pixels": 4420,
+        "coverage_of_measured": 0.06062518002386602,
+        "mae_m": 0.42968201637268066,
+        "false_front_fraction": 0.00031547039378934807,
+        "behind_fraction": 0.008476552320079005,
+        "agree_fraction": 0.05183315730999767,
+        "hole_fraction": 0.9393748199761339
+      },
+      "mesh": {
+        "measured_pixels": 72907,
+        "rendered_pixels": 52225,
+        "joint_pixels": 51116,
+        "coverage_of_measured": 0.7011123760407094,
+        "mae_m": 0.07080652564764023,
+        "false_front_fraction": 0.031368730025923434,
+        "behind_fraction": 0.021657728338842636,
+        "agree_fraction": 0.6480859176759434,
+        "hole_fraction": 0.2988876239592906
+      },
+      "seconds": {
+        "cloud": 0.0007061729993438348,
+        "mesh": 0.00515205899864668
+      }
+    },
+    {
+      "id": "grid_h1_r1_c3",
+      "cloud": {
+        "measured_pixels": 65355,
+        "rendered_pixels": 4807,
+        "joint_pixels": 4752,
+        "coverage_of_measured": 0.07271058067477622,
+        "mae_m": 0.1751197725534439,
+        "false_front_fraction": 0.0006120419248718537,
+        "behind_fraction": 0.006916073751051947,
+        "agree_fraction": 0.06518246499885243,
+        "hole_fraction": 0.9272894193252238
+      },
+      "mesh": {
+        "measured_pixels": 65355,
+        "rendered_pixels": 52836,
+        "joint_pixels": 52083,
+        "coverage_of_measured": 0.7969244893275189,
+        "mae_m": 0.16621944308280945,
+        "false_front_fraction": 0.053400657945069235,
+        "behind_fraction": 0.01912631015224543,
+        "agree_fraction": 0.7243975212302043,
+        "hole_fraction": 0.20307551067248106
+      },
+      "seconds": {
+        "cloud": 0.0007463980000466108,
+        "mesh": 0.005155947001185268
+      }
+    },
+    {
+      "id": "grid_h1_r2_c0",
+      "cloud": {
+        "measured_pixels": 75741,
+        "rendered_pixels": 5168,
+        "joint_pixels": 4666,
+        "coverage_of_measured": 0.06160467910378791,
+        "mae_m": 1.422071933746338,
+        "false_front_fraction": 0.0003432751085937603,
+        "behind_fraction": 0.020979390290595583,
+        "agree_fraction": 0.040282013704598565,
+        "hole_fraction": 0.9383953208962121
+      },
+      "mesh": {
+        "measured_pixels": 75741,
+        "rendered_pixels": 59362,
+        "joint_pixels": 58282,
+        "coverage_of_measured": 0.76949076457929,
+        "mae_m": 0.23168525099754333,
+        "false_front_fraction": 0.01886692808386475,
+        "behind_fraction": 0.0670046606197436,
+        "agree_fraction": 0.6836191758756816,
+        "hole_fraction": 0.23050923542071006
+      },
+      "seconds": {
+        "cloud": 0.0007396860019071028,
+        "mesh": 0.00519070200243732
+      }
+    },
+    {
+      "id": "grid_h1_r2_c1",
+      "cloud": {
+        "measured_pixels": 82164,
+        "rendered_pixels": 4618,
+        "joint_pixels": 4445,
+        "coverage_of_measured": 0.054099118835499733,
+        "mae_m": 1.4179106950759888,
+        "false_front_fraction": 0.0002799279489800886,
+        "behind_fraction": 0.017051263327004528,
+        "agree_fraction": 0.036767927559515114,
+        "hole_fraction": 0.9459008811645002
+      },
+      "mesh": {
+        "measured_pixels": 82164,
+        "rendered_pixels": 57598,
+        "joint_pixels": 57098,
+        "coverage_of_measured": 0.6949272187332651,
+        "mae_m": 0.2490917444229126,
+        "false_front_fraction": 0.01489703519789689,
+        "behind_fraction": 0.06294727617934862,
+        "agree_fraction": 0.6170829073560197,
+        "hole_fraction": 0.3050727812667348
+      },
+      "seconds": {
+        "cloud": 0.0007101699957274832,
+        "mesh": 0.004877454004599713
+      }
+    },
+    {
+      "id": "grid_h1_r2_c2",
+      "cloud": {
+        "measured_pixels": 72703,
+        "rendered_pixels": 4890,
+        "joint_pixels": 4789,
+        "coverage_of_measured": 0.06587073435759185,
+        "mae_m": 1.1298893690109253,
+        "false_front_fraction": 0.0003438647648652738,
+        "behind_fraction": 0.017977249907156514,
+        "agree_fraction": 0.04754961968557006,
+        "hole_fraction": 0.9341292656424082
+      },
+      "mesh": {
+        "measured_pixels": 72703,
+        "rendered_pixels": 55879,
+        "joint_pixels": 55154,
+        "coverage_of_measured": 0.7586206896551724,
+        "mae_m": 0.2958700656890869,
+        "false_front_fraction": 0.02299767547418951,
+        "behind_fraction": 0.0751138192371704,
+        "agree_fraction": 0.6605091949438125,
+        "hole_fraction": 0.2413793103448276
+      },
+      "seconds": {
+        "cloud": 0.0007111320010153577,
+        "mesh": 0.004392417002236471
+      }
+    },
+    {
+      "id": "grid_h1_r2_c3",
+      "cloud": {
+        "measured_pixels": 77332,
+        "rendered_pixels": 4331,
+        "joint_pixels": 4282,
+        "coverage_of_measured": 0.05537164433869549,
+        "mae_m": 1.0659130811691284,
+        "false_front_fraction": 0.00031035017845135263,
+        "behind_fraction": 0.013073501267263228,
+        "agree_fraction": 0.041987792892980914,
+        "hole_fraction": 0.9446283556613045
+      },
+      "mesh": {
+        "measured_pixels": 77332,
+        "rendered_pixels": 54000,
+        "joint_pixels": 53010,
+        "coverage_of_measured": 0.685485956654425,
+        "mae_m": 0.24209918081760406,
+        "false_front_fraction": 0.02056069932240211,
+        "behind_fraction": 0.05251383644545596,
+        "agree_fraction": 0.612411420886567,
+        "hole_fraction": 0.3145140433455749
+      },
+      "seconds": {
+        "cloud": 0.0006901719971210696,
+        "mesh": 0.004270687997632194
+      }
+    },
+    {
+      "id": "grid_h1_r3_c0",
+      "cloud": {
+        "measured_pixels": 89489,
+        "rendered_pixels": 4606,
+        "joint_pixels": 4369,
+        "coverage_of_measured": 0.04882164288348289,
+        "mae_m": 1.9265276193618774,
+        "false_front_fraction": 0.000178792924270022,
+        "behind_fraction": 0.02012537853814435,
+        "agree_fraction": 0.028517471421068512,
+        "hole_fraction": 0.9511783571165171
+      },
+      "mesh": {
+        "measured_pixels": 89489,
+        "rendered_pixels": 49518,
+        "joint_pixels": 49186,
+        "coverage_of_measured": 0.5496317983215814,
+        "mae_m": 0.3128056228160858,
+        "false_front_fraction": 0.01353238945568729,
+        "behind_fraction": 0.057336655901842684,
+        "agree_fraction": 0.47876275296405146,
+        "hole_fraction": 0.45036820167841857
+      },
+      "seconds": {
+        "cloud": 0.0007011130001046695,
+        "mesh": 0.004029567004181445
+      }
+    },
+    {
+      "id": "grid_h1_r3_c1",
+      "cloud": {
+        "measured_pixels": 81726,
+        "rendered_pixels": 4952,
+        "joint_pixels": 4708,
+        "coverage_of_measured": 0.05760712625113183,
+        "mae_m": 1.7578264474868774,
+        "false_front_fraction": 0.0002814281868683161,
+        "behind_fraction": 0.022991459266328954,
+        "agree_fraction": 0.03433423879793456,
+        "hole_fraction": 0.9423928737488682
+      },
+      "mesh": {
+        "measured_pixels": 81726,
+        "rendered_pixels": 59666,
+        "joint_pixels": 59340,
+        "coverage_of_measured": 0.7260847221202554,
+        "mae_m": 0.29996946454048157,
+        "false_front_fraction": 0.01896581259329956,
+        "behind_fraction": 0.07329368866700928,
+        "agree_fraction": 0.6338252208599466,
+        "hole_fraction": 0.2739152778797445
+      },
+      "seconds": {
+        "cloud": 0.0007125539996195585,
+        "mesh": 0.004448560997843742
+      }
+    },
+    {
+      "id": "grid_h1_r3_c2",
+      "cloud": {
+        "measured_pixels": 87540,
+        "rendered_pixels": 4335,
+        "joint_pixels": 4289,
+        "coverage_of_measured": 0.04899474525931003,
+        "mae_m": 1.872620701789856,
+        "false_front_fraction": 0.00014850354123829105,
+        "behind_fraction": 0.019088416723783412,
+        "agree_fraction": 0.029757824994288324,
+        "hole_fraction": 0.95100525474069
+      },
+      "mesh": {
+        "measured_pixels": 87540,
+        "rendered_pixels": 54188,
+        "joint_pixels": 53931,
+        "coverage_of_measured": 0.6160726525017135,
+        "mae_m": 0.35012689232826233,
+        "false_front_fraction": 0.012645647703906785,
+        "behind_fraction": 0.07366917980351839,
+        "agree_fraction": 0.5297578249942884,
+        "hole_fraction": 0.3839273474982865
+      },
+      "seconds": {
+        "cloud": 0.0006823879957664758,
+        "mesh": 0.005198997001571115
+      }
+    },
+    {
+      "id": "grid_h1_r3_c3",
+      "cloud": {
+        "measured_pixels": 79592,
+        "rendered_pixels": 4701,
+        "joint_pixels": 4650,
+        "coverage_of_measured": 0.05842295708111368,
+        "mae_m": 1.6217836141586304,
+        "false_front_fraction": 0.0003015378429992964,
+        "behind_fraction": 0.020982008242034375,
+        "agree_fraction": 0.03713941099608001,
+        "hole_fraction": 0.9415770429188863
+      },
+      "mesh": {
+        "measured_pixels": 79592,
+        "rendered_pixels": 58188,
+        "joint_pixels": 57898,
+        "coverage_of_measured": 0.7274349180822193,
+        "mae_m": 0.39902976155281067,
+        "false_front_fraction": 0.01885867926424766,
+        "behind_fraction": 0.09752236405668911,
+        "agree_fraction": 0.6110538747612826,
+        "hole_fraction": 0.27256508191778067
+      },
+      "seconds": {
+        "cloud": 0.0007168629963416606,
+        "mesh": 0.005157709994819015
+      }
+    }
+  ],
+  "peak_rss_kib": 343404
+}
