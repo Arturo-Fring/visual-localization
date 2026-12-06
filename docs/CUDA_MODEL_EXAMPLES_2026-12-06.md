@@ -1,6 +1,6 @@
 # Pi3, Pi3X, VGGT и SelaVPR: подготовка отдельных хостовых запусков
 
-Официальные исходники находятся в игнорируемых Git каталогах `.lab/sources/Pi3` (`a65e87ee9fb84ee4fd7a15ff8d8a26d16119da99`), `.lab/sources/VGGT` (`a288dd0f14786c93483e45524328726ab7b1b4ce`) и `.lab/sources/SelaVPR` (`1790145001a46ca288a73aadec394907f83ef5be`). Для каждого проекта создано отдельное окружение `.lab/envs/{pi3,vggt,selavpr}-cuda` с PyTorch 2.10.0+cu128. Воспроизведение установки: `bash scripts/lab_install_cuda_model_envs.sh`. Веса уже зарегистрированы централизованно, без копий в Git.
+Официальные исходники находятся в игнорируемых Git каталогах `.lab/sources/Pi3` (`a65e87ee9fb84ee4fd7a15ff8d8a26d16119da99`), `.lab/sources/VGGT` (`a288dd0f14786c93483e45524328726ab7b1b4ce`) и `.lab/sources/SelaVPR` (`1790145001a46ca288a73aadec394907f83ef5be`). Воспроизведение исходников: `bash scripts/lab_acquire_cuda_sources.sh`; существующая отличающаяся ревизия не перезаписывается. Для каждого проекта создано отдельное окружение `.lab/envs/{pi3,vggt,selavpr}-cuda` с PyTorch 2.10.0+cu128. Воспроизведение установки: `bash scripts/lab_install_cuda_model_envs.sh`. Веса уже зарегистрированы централизованно, без копий в Git.
 
 Проверены импорты авторских классов, структура checkpoint и запуск `--check-only` на сохранённом RGB. Это **не подтверждает inference**. `nvidia-smi` внутри sandbox не имеет доступа к драйверу; CUDA-запуск остановлен до чтения весов. На хосте сначала закрыть прочие тяжёлые процессы и проверить:
 
