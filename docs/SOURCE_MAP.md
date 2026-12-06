@@ -234,6 +234,9 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `uirs/maps/overlap.py` и `examples/library/evaluate_bidirectional_overlap.py`
 сравнивают направленное покрытие пар RGB-D видов по измеренной глубине;
 результат — `docs/BIDIRECTIONAL_OVERLAP_2026-12-07.md`.
+`uirs/methods/subsequence_dtw.py` и `examples/library/compare_causal_dtw.py`
+сравнивают прошлое окно маршрута с reference без будущих кадров;
+результат C2 — `docs/CAUSAL_DTW_C2_2026-12-07.md`.
 `uirs/models/depth_anything_3.py` и
 `examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
 или двух RGB и сохраняют глубину, уверенность и оценки камер; см.
