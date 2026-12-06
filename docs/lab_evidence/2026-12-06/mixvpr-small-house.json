@@ -1,0 +1,65 @@
+{
+  "images": [
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c0/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r0_c3/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c0/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r1_c3/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c0/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h0_r2_c3/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r0_c0/rgb.png",
+    ".lab/queue/house-camera-dense-geometry/attempt-1796067457959691478/capture/views/grid_h1_r2_c3/rgb.png"
+  ],
+  "output": "docs/lab_evidence/2026-12-06/mixvpr-small-house.npz",
+  "descriptor_shape": [
+    8,
+    512
+  ],
+  "feature_map_shape": [
+    8,
+    1024,
+    20,
+    20
+  ],
+  "load_seconds": 2.2653792280034395,
+  "inference_seconds": [
+    0.1398961529994267,
+    0.15231369499815628,
+    0.18662423099885928,
+    0.14853200200013816,
+    0.1565676739992341,
+    0.18221612400520826,
+    0.2344892820037785,
+    0.19921029900433496
+  ],
+  "peak_rss_kib": 458576,
+  "off_diagonal_similarity": [
+    0.7284098267555237,
+    0.6293433904647827,
+    0.6623313426971436,
+    0.7203181982040405,
+    0.5696862936019897,
+    0.7658177018165588,
+    0.44319313764572144,
+    0.608892560005188,
+    0.7229878902435303,
+    0.5967938899993896,
+    0.6466742753982544,
+    0.6398177146911621,
+    0.4401848614215851,
+    0.5645873546600342,
+    0.773669421672821,
+    0.7333000898361206,
+    0.5401372909545898,
+    0.5991407632827759,
+    0.5766258239746094,
+    0.5726485252380371,
+    0.5939091444015503,
+    0.4218372702598572,
+    0.7171822190284729,
+    0.6143029928207397,
+    0.5804414749145508,
+    0.5460089445114136,
+    0.7085791230201721,
+    0.47668540477752686
+  ]
+}

@@ -222,6 +222,9 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 из локального файла, сохраняет восемь дескрипторов и матрицу сходства.
 `uirs/models/boq_resnet50.py` и `examples/library/boq_resnet50.py`
 позволяют независимо получать дескриптор своего RGB-файла.
+`uirs/models/mixvpr_local.py` и `examples/library/mixvpr_cpu.py`
+дают 512D-дескриптор и карту признаков ResNet50 для собственных RGB;
+восьмикадровый CPU-опыт описан в `docs/MIXVPR_CPU_2026-12-06.md`.
 `uirs/models/depth_anything_3.py` и
 `examples/library/depth_anything_3_cpu.py` запускают DA3 Small на одном
 или двух RGB и сохраняют глубину, уверенность и оценки камер; см.
