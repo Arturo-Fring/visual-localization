@@ -1,0 +1,33 @@
+{
+  "nodes": 12,
+  "edges": 15,
+  "independent_cycles": 4,
+  "degree_one_branches": [
+    "S",
+    "Ucal",
+    "Utest"
+  ],
+  "routes": {
+    "reference": {
+      "waypoint_count": 15,
+      "length_m": 50.0,
+      "minimum_travel_seconds": 357.1428571428571
+    },
+    "development": {
+      "waypoint_count": 11,
+      "length_m": 34.0,
+      "minimum_travel_seconds": 309.09090909090907
+    },
+    "calibration": {
+      "waypoint_count": 16,
+      "length_m": 51.0,
+      "minimum_travel_seconds": 318.75
+    },
+    "test": {
+      "waypoint_count": 16,
+      "length_m": 51.0,
+      "minimum_travel_seconds": 283.33333333333337
+    }
+  },
+  "status": "design_pending_collision_and_gazebo_validation"
+}

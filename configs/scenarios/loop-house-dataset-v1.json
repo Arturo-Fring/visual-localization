@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "scene_id": "loop_house_v1",
+  "status": "design_pending_collision_and_gazebo_validation",
+  "units": "metres, radians, seconds",
+  "geometry": {
+    "floor_bounds_xy": [-8.5, -7.5, 8.5, 5.5],
+    "corridor_width_m": 1.8,
+    "wall_height_m": 2.4,
+    "wall_thickness_m": 0.15,
+    "grid_resolution_m": 0.25,
+    "smooth_wall_edge": ["E1", "E2"],
+    "repeated_visual_pairs": [["W1", "E1"], ["W2", "E2"]],
+    "visual_assets": [
+      {"kind": "identical_door_panel", "at": ["W1", "E1"], "count_per_place": 2},
+      {"kind": "low_texture_wall", "at": ["E1", "E2"]},
+      {"kind": "distinct_unknown_marker", "at": ["Ucal", "Utest"]}
+    ]
+  },
+  "robot": {"name": "virtual_youbot", "footprint_radius_m": 0.6,
+            "max_linear_speed_mps": 0.18, "physical_robot_control": false},
+  "camera": {"rgbd_width": 400, "rgbd_height": 300, "horizontal_fov_rad": 1.0,
+             "height_m": [0.75, 1.1], "relative_yaw_rad": [-1.57, 0.0, 1.57],
+             "record_hz": 2.0, "save_ground_truth_separately": true},
+  "nodes": {
+    "W0": [-4.0, -3.0], "C0": [0.0, -3.0], "E0": [4.0, -3.0],
+    "W1": [-4.0, 0.0], "C1": [0.0, 0.0], "E1": [4.0, 0.0],
+    "W2": [-4.0, 3.0], "C2": [0.0, 3.0], "E2": [4.0, 3.0],
+    "S": [0.0, -6.0], "Ucal": [-7.0, 0.0], "Utest": [7.0, 0.0]
+  },
+  "undirected_physical_edges": [
+    ["W0", "C0"], ["C0", "E0"], ["W1", "C1"], ["C1", "E1"],
+    ["W2", "C2"], ["C2", "E2"], ["W0", "W1"], ["W1", "W2"],
+    ["C0", "C1"], ["C1", "C2"], ["E0", "E1"], ["E1", "E2"],
+    ["C0", "S"], ["W1", "Ucal"], ["E1", "Utest"]
+  ],
+  "known_places": ["W0", "C0", "E0", "W1", "C1", "E1", "W2", "C2", "E2", "S"],
+  "sessions": [
+    {"role": "reference", "seed": 101, "speed_mps": 0.14,
+     "lighting": "day_uniform", "route": ["W0", "C0", "E0", "E1", "C1", "W1", "W2", "C2", "E2", "E1", "C1", "C0", "S", "C0", "W0"],
+     "camera_yaw_schedule_rad": [0.0, -1.57, 1.57], "camera_height_m": 0.75},
+    {"role": "development", "seed": 202, "speed_mps": 0.11,
+     "lighting": "day_side", "route": ["E2", "C2", "W2", "W1", "C1", "C0", "S", "C0", "E0", "E1", "E2"],
+     "camera_yaw_schedule_rad": [1.57, 0.0, -1.57], "camera_height_m": 1.1},
+    {"role": "calibration", "seed": 303, "speed_mps": 0.16,
+     "lighting": "evening_mixed", "route": ["Ucal", "W1", "W0", "C0", "S", "C0", "C1", "E1", "E0", "C0", "W0", "W1", "C1", "C2", "E2", "E1"],
+     "camera_yaw_schedule_rad": [-1.57, 0.0, 1.57], "camera_height_m": 0.75},
+    {"role": "test", "seed": 404, "speed_mps": 0.18,
+     "lighting": "night_spot", "route": ["Utest", "E1", "E0", "C0", "S", "C0", "C1", "W1", "W2", "C2", "E2", "E1", "C1", "C0", "W0", "W1"],
+     "camera_yaw_schedule_rad": [0.0, 1.57, -1.57], "camera_height_m": 1.1}
+  ],
+  "sequential_survey": {
+    "candidate_source": "collision_certified_waypoints_and_yaw_choices",
+    "decision_interval_s": 5.0,
+    "max_frames": 80,
+    "max_route_distance_m": 55.0,
+    "max_elapsed_s": 420.0,
+    "observation_cost": {"capture_seconds": 1.0, "turn_seconds_per_rad": 1.5},
+    "policies": ["uniform", "frontier", "coverage_gain", "place_disambiguation"],
+    "hidden_replay_rule": "candidate RGB and depth unavailable until capture action committed",
+    "objectives": ["geometry_surface_coverage", "metric_pose_observability", "topological_place_discrimination"]
+  }
+}
