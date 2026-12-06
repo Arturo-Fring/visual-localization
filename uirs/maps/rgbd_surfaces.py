@@ -32,8 +32,8 @@ def open3d_rgbd(view: RgbdView, depth_trunc_m: float = 8.0) -> o3d.geometry.RGBD
     depth = np.where(np.isfinite(view.depth_m) & (view.depth_m > 0),
                      view.depth_m, 0).astype(np.float32)
     return o3d.geometry.RGBDImage.create_from_color_and_depth(
-        o3d.geometry.Image(np.asarray(view.rgb, dtype=np.uint8)),
-        o3d.geometry.Image(depth), depth_scale=1.0,
+        o3d.geometry.Image(np.ascontiguousarray(view.rgb, dtype=np.uint8)),
+        o3d.geometry.Image(np.ascontiguousarray(depth)), depth_scale=1.0,
         depth_trunc=depth_trunc_m, convert_rgb_to_intensity=False)
 
 

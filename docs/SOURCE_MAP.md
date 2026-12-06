@@ -176,6 +176,10 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 `uirs/maps/surfels.py` хранит ориентированные поверхностные диски;
 `examples/library/build_surfel_map.py` строит карту и сравнивает радиусы
 по 24 отложенным видам. Числа: `docs/SURFEL_MAP_2026-12-06.md`.
+`uirs/maps/local_submaps.py` сохраняет и загружает группы RGB-D без
+дублирования общих видов; `examples/library/persist_local_submaps.py`
+показывает слияние и перекрытие. Числа:
+`docs/LOCAL_SUBMAP_STORAGE_2026-12-06.md`.
 
 `uirs/research/occupancy_information.py` оценивает первый неизвестный
 воксель на луче. `examples/library/evaluate_next_view_proxies.py`

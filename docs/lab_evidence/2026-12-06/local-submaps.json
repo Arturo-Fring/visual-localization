@@ -1,0 +1,62 @@
+{
+  "mode": "oracle_gt_poses_rgbd",
+  "input_views": 8,
+  "submap_count": 3,
+  "groups": [
+    {
+      "name": "submap_000",
+      "views": [
+        "grid_h0_r0_c0",
+        "grid_h0_r0_c2",
+        "grid_h0_r1_c0"
+      ],
+      "cloud_points": 3543,
+      "surface_cells": 1281
+    },
+    {
+      "name": "submap_001",
+      "views": [
+        "grid_h0_r1_c2",
+        "grid_h0_r2_c0",
+        "grid_h0_r2_c2"
+      ],
+      "cloud_points": 3093,
+      "surface_cells": 1140
+    },
+    {
+      "name": "submap_002",
+      "views": [
+        "grid_h0_r3_c0",
+        "grid_h0_r3_c2"
+      ],
+      "cloud_points": 1893,
+      "surface_cells": 728
+    }
+  ],
+  "merged_unique_views": 8,
+  "merged_cloud_points": 4240,
+  "union_surface_cells": 1526,
+  "overlaps": [
+    {
+      "a": "submap_000",
+      "b": "submap_001",
+      "intersection_cells": 981,
+      "jaccard": 0.68125
+    },
+    {
+      "a": "submap_000",
+      "b": "submap_002",
+      "intersection_cells": 568,
+      "jaccard": 0.3941707147814018
+    },
+    {
+      "a": "submap_001",
+      "b": "submap_002",
+      "intersection_cells": 590,
+      "jaccard": 0.4616588419405321
+    }
+  ],
+  "stored_view_files": 8,
+  "bytes": 2339715,
+  "peak_rss_kib": 350448
+}
