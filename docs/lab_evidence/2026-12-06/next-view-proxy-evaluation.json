@@ -1,0 +1,58 @@
+{
+  "mode": "oracle_candidate_poses_hidden_query_depth",
+  "reference_count": 8,
+  "candidate_count": 24,
+  "known_surface_cells": 1234,
+  "mean_random_new_cells": 121.0,
+  "best_actual_new_cells": 252,
+  "policies": {
+    "nbv": {
+      "spearman": -0.44594310126896414,
+      "spearman_pvalue": 0.028952365837757205,
+      "selected": "grid_h0_r1_c1",
+      "maximum_score_ties": 1,
+      "selected_new_cells": 110
+    },
+    "fisher": {
+      "spearman": -0.4598652273573611,
+      "spearman_pvalue": 0.02376139261047363,
+      "selected": "grid_h0_r3_c3",
+      "maximum_score_ties": 1,
+      "selected_new_cells": 87
+    },
+    "frontier_bits_proxy": {
+      "spearman": 0.14873925388872405,
+      "spearman_pvalue": 0.48790479916960033,
+      "selected": "grid_h0_r1_c1",
+      "maximum_score_ties": 1,
+      "selected_new_cells": 110
+    }
+  },
+  "actual_gain": {
+    "grid_h0_r0_c1": 127,
+    "grid_h0_r0_c3": 222,
+    "grid_h0_r1_c1": 110,
+    "grid_h0_r1_c3": 230,
+    "grid_h0_r2_c1": 83,
+    "grid_h0_r2_c3": 96,
+    "grid_h0_r3_c1": 81,
+    "grid_h0_r3_c3": 87,
+    "grid_h1_r0_c0": 133,
+    "grid_h1_r0_c1": 124,
+    "grid_h1_r0_c2": 134,
+    "grid_h1_r0_c3": 252,
+    "grid_h1_r1_c0": 85,
+    "grid_h1_r1_c1": 76,
+    "grid_h1_r1_c2": 100,
+    "grid_h1_r1_c3": 218,
+    "grid_h1_r2_c0": 85,
+    "grid_h1_r2_c1": 81,
+    "grid_h1_r2_c2": 110,
+    "grid_h1_r2_c3": 129,
+    "grid_h1_r3_c0": 80,
+    "grid_h1_r3_c1": 67,
+    "grid_h1_r3_c2": 92,
+    "grid_h1_r3_c3": 102
+  },
+  "limitations": "Одношаговая oracle-проверка; позы кандидатов известны, глубина query не использована при выборе"
+}
