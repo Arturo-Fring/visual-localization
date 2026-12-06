@@ -236,3 +236,9 @@ Open3D, извлекает mesh и вычисляет виртуальную г�
 самостоятельный CPU-вызов UniDepth V2 Small с глубиной, pointmap, лучами,
 confidence, K и depth features; результат в
 `docs/UNIDEPTH_V2_CPU_2026-12-04.md`.
+
+`uirs/research/descriptor_codecs.py` содержит независимые кодеки
+FP32/FP16/INT8/PCA для глобальных дескрипторов.
+`examples/library/compare_descriptor_codecs.py` показывает reference-only
+обучение, сериализацию карты и проверку на независимом query;
+см. `docs/DESCRIPTOR_CODECS_C3_2026-12-06.md`.

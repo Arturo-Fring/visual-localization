@@ -1,0 +1,278 @@
+[
+  {
+    "model": "cosplace",
+    "kind": "fp32",
+    "map_bytes": 299070,
+    "reference_shape": [
+      143,
+      512
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.7478400468826294,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 2.5500406579036886e-06,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.7575757575757576,
+    "coverage": 0.7666666666666667,
+    "accepted_error": 0.0782608695652174,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "cosplace",
+    "kind": "fp16",
+    "map_bytes": 152638,
+    "reference_shape": [
+      143,
+      512
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.7478550672531128,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.1906216560552517e-06,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.7575757575757576,
+    "coverage": 0.7666666666666667,
+    "accepted_error": 0.0782608695652174,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "cosplace",
+    "kind": "int8",
+    "map_bytes": 81598,
+    "reference_shape": [
+      143,
+      512
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.7514623999595642,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 2.98407766482948e-06,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.7575757575757576,
+    "coverage": 0.7666666666666667,
+    "accepted_error": 0.0782608695652174,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "cosplace",
+    "kind": "pca32",
+    "map_bytes": 83199,
+    "reference_shape": [
+      143,
+      32
+    ],
+    "validation_top1_accuracy": 0.943502824858757,
+    "threshold": 0.8133212924003601,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.2701433762364714e-07,
+    "known_macro_recall": 0.921875,
+    "unknown_recall": 0.6666666666666666,
+    "coverage": 0.7866666666666666,
+    "accepted_error": 0.09322033898305085,
+    "known_recall_by_place": {
+      "doorway": 1.0,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "cosplace",
+    "kind": "pca64",
+    "map_bytes": 157887,
+    "reference_shape": [
+      143,
+      64
+    ],
+    "validation_top1_accuracy": 0.9491525423728814,
+    "threshold": 0.788960874080658,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.674093435013978e-07,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.8787878787878788,
+    "coverage": 0.74,
+    "accepted_error": 0.04504504504504504,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "cosplace",
+    "kind": "pca128",
+    "map_bytes": 307264,
+    "reference_shape": [
+      143,
+      128
+    ],
+    "validation_top1_accuracy": 0.9491525423728814,
+    "threshold": 0.7364754676818848,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 5.111786667839623e-07,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.8787878787878788,
+    "coverage": 0.74,
+    "accepted_error": 0.04504504504504504,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "eigenplaces",
+    "kind": "fp32",
+    "map_bytes": 299070,
+    "reference_shape": [
+      143,
+      512
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.7912926077842712,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.363176345980416e-06,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.9696969696969697,
+    "coverage": 0.72,
+    "accepted_error": 0.018518518518518517,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "eigenplaces",
+    "kind": "fp16",
+    "map_bytes": 152638,
+    "reference_shape": [
+      143,
+      512
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.791282594203949,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.1567710126788976e-06,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.9696969696969697,
+    "coverage": 0.72,
+    "accepted_error": 0.018518518518518517,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "eigenplaces",
+    "kind": "int8",
+    "map_bytes": 81598,
+    "reference_shape": [
+      143,
+      512
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.7931002974510193,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 1.6074023442342877e-06,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.9696969696969697,
+    "coverage": 0.72,
+    "accepted_error": 0.018518518518518517,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "eigenplaces",
+    "kind": "pca32",
+    "map_bytes": 83199,
+    "reference_shape": [
+      143,
+      32
+    ],
+    "validation_top1_accuracy": 0.9548022598870056,
+    "threshold": 0.8773686289787292,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.292730010192224e-07,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.8484848484848485,
+    "coverage": 0.7466666666666667,
+    "accepted_error": 0.05357142857142857,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "eigenplaces",
+    "kind": "pca64",
+    "map_bytes": 157887,
+    "reference_shape": [
+      143,
+      64
+    ],
+    "validation_top1_accuracy": 0.9491525423728814,
+    "threshold": 0.8175964951515198,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 3.6706364820323264e-07,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.8787878787878788,
+    "coverage": 0.74,
+    "accepted_error": 0.04504504504504504,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  },
+  {
+    "model": "eigenplaces",
+    "kind": "pca128",
+    "map_bytes": 307264,
+    "reference_shape": [
+      143,
+      128
+    ],
+    "validation_top1_accuracy": 0.9491525423728814,
+    "threshold": 0.7639769911766052,
+    "repeatable_after_reload": true,
+    "p95_search_seconds_per_query": 5.922786731389351e-07,
+    "known_macro_recall": 0.9159226190476191,
+    "unknown_recall": 0.9696969696969697,
+    "coverage": 0.72,
+    "accepted_error": 0.018518518518518517,
+    "known_recall_by_place": {
+      "doorway": 0.9761904761904762,
+      "kitchen": 1.0,
+      "living": 1.0,
+      "west": 0.6875
+    }
+  }
+]
