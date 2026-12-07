@@ -1,0 +1,784 @@
+{
+  "scene_id": "loop_house_v1",
+  "session_role": "calibration",
+  "session_seed": 303,
+  "lighting": "evening_mixed",
+  "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world",
+  "world_sha256": "f7f20e6c81aeb29e6d433f16d328514fd8f8aa67fbc76778bdf8377acdbf5cab",
+  "model_name": "uirs_loop_calibration_camera",
+  "namespace": "/uirs_loop_calibration",
+  "width": 400,
+  "height": 300,
+  "horizontal_fov": 1.0,
+  "near_m": 0.08,
+  "far_m": 15.0,
+  "update_hz": 5.0,
+  "capture_mode": "oracle_free_camera_static; robot route is separate",
+  "views": [
+    {
+      "id": "calibration_000",
+      "pose": [
+        -6.55,
+        -0.04569081293749554,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "Ucal",
+      "route_edge": [
+        "Ucal",
+        "W1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_001",
+      "pose": [
+        -5.5,
+        -0.013308508661656157,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "Ucal",
+        "W1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_002",
+      "pose": [
+        -4.45,
+        0.04923123838293457,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "Ucal",
+        "W1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_003",
+      "pose": [
+        -4.036172275868292,
+        -0.44999999999999996,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "W1",
+        "W0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_004",
+      "pose": [
+        -3.9494752749882083,
+        -1.5,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W1",
+        "W0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_005",
+      "pose": [
+        -4.062778709754386,
+        -2.55,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "W0",
+      "route_edge": [
+        "W1",
+        "W0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_006",
+      "pose": [
+        -3.4,
+        -3.0101756072920636,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "W0",
+      "route_edge": [
+        "W0",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_007",
+      "pose": [
+        -2.0,
+        -2.945786845352604,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W0",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_008",
+      "pose": [
+        -0.6000000000000001,
+        -3.0482136383856075,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "W0",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_009",
+      "pose": [
+        -0.03157478118124701,
+        -3.45,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_010",
+      "pose": [
+        -0.025095317251303283,
+        -4.5,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_011",
+      "pose": [
+        -0.04610109546422878,
+        -5.55,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "S",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_012",
+      "pose": [
+        -0.06733588165551914,
+        -5.55,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "S",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_013",
+      "pose": [
+        -0.009138003046736148,
+        -4.5,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_014",
+      "pose": [
+        -0.05531245276066939,
+        -3.45,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_015",
+      "pose": [
+        -0.005521837296678628,
+        -2.55,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "C1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_016",
+      "pose": [
+        0.04024661053394814,
+        -1.5,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "C1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_017",
+      "pose": [
+        0.03772113207606068,
+        -0.4500000000000002,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C0",
+        "C1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_018",
+      "pose": [
+        0.6,
+        0.07144588525493843,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C1",
+        "E1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_019",
+      "pose": [
+        2.0,
+        -0.04648713168839661,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C1",
+        "E1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_020",
+      "pose": [
+        3.4,
+        -0.07843854661026178,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "C1",
+        "E1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_021",
+      "pose": [
+        4.020149527268514,
+        -0.44999999999999996,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "E1",
+        "E0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_022",
+      "pose": [
+        3.974276754972101,
+        -1.5,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E1",
+        "E0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_023",
+      "pose": [
+        3.9940712789413895,
+        -2.55,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "E0",
+      "route_edge": [
+        "E1",
+        "E0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_024",
+      "pose": [
+        3.4,
+        -2.9410754589831636,
+        0.75,
+        0.0,
+        0.05,
+        1.571592653589793
+      ],
+      "planned_place": "E0",
+      "route_edge": [
+        "E0",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_025",
+      "pose": [
+        2.0,
+        -2.998002419758233,
+        0.75,
+        0.0,
+        0.05,
+        3.141592653589793
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E0",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_026",
+      "pose": [
+        0.6000000000000001,
+        -2.944176062984816,
+        0.75,
+        0.0,
+        0.05,
+        -1.571592653589793
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "E0",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_027",
+      "pose": [
+        -0.6,
+        -3.02088483077866,
+        0.75,
+        0.0,
+        0.05,
+        1.571592653589793
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "W0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_028",
+      "pose": [
+        -2.0,
+        -2.9211145631938873,
+        0.75,
+        0.0,
+        0.05,
+        3.141592653589793
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "W0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_029",
+      "pose": [
+        -3.4,
+        -3.0135926194568703,
+        0.75,
+        0.0,
+        0.05,
+        -1.571592653589793
+      ],
+      "planned_place": "W0",
+      "route_edge": [
+        "C0",
+        "W0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_030",
+      "pose": [
+        -4.012828392434888,
+        -2.55,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "W0",
+      "route_edge": [
+        "W0",
+        "W1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_031",
+      "pose": [
+        -4.014649242011239,
+        -1.5,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W0",
+        "W1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_032",
+      "pose": [
+        -4.0287569956791,
+        -0.4500000000000002,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "W0",
+        "W1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_033",
+      "pose": [
+        -3.4,
+        -0.02031352567421639,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "W1",
+        "C1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_034",
+      "pose": [
+        -2.0,
+        0.03433861509048412,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W1",
+        "C1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_035",
+      "pose": [
+        -0.6000000000000001,
+        0.048101351494065456,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "W1",
+        "C1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_036",
+      "pose": [
+        -0.06314033223624842,
+        0.44999999999999996,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C1",
+        "C2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_037",
+      "pose": [
+        -0.010928758258269639,
+        1.5,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C1",
+        "C2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_038",
+      "pose": [
+        -0.07167768635984025,
+        2.55,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "C2",
+      "route_edge": [
+        "C1",
+        "C2"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_039",
+      "pose": [
+        0.6,
+        3.052278936842475,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "C2",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_040",
+      "pose": [
+        2.0,
+        3.0114166015278814,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_041",
+      "pose": [
+        3.4,
+        2.923892278110279,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "E2",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "calibration_042",
+      "pose": [
+        4.039617280390487,
+        2.55,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "E2",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "calibration_043",
+      "pose": [
+        3.9736560450041876,
+        1.5,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "calibration_044",
+      "pose": [
+        4.043176179750837,
+        0.4500000000000002,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.85
+    }
+  ]
+}

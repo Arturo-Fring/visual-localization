@@ -85,7 +85,8 @@ def execute(config: dict, output: Path) -> None:
 
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "config.json", config)
-    world = HOUSE / "worlds/small_house.world"
+    world = Path(config["world_path"]).resolve() if "world_path" in config else (
+        HOUSE / "worlds/small_house.world")
     master = "http://127.0.0.1:11381"
     os.environ.update(
         ROS_MASTER_URI=master,
@@ -126,17 +127,23 @@ def execute(config: dict, output: Path) -> None:
     try:
         for port in (11381, 11382):
             require_unused_port(port)
-        commit = subprocess.check_output(
-            ["git", "-C", str(HOUSE), "rev-parse", "HEAD"], text=True
-        ).strip()
-        if commit != HOUSE_COMMIT:
-            raise RuntimeError("AWS assets differ from pinned commit")
+        if "world_path" in config:
+            if not world.is_file() or hash_file(world) != config["world_sha256"]:
+                raise RuntimeError("Configured SDF world missing or changed")
+            commit = None
+        else:
+            commit = subprocess.check_output(
+                ["git", "-C", str(HOUSE), "rev-parse", "HEAD"], text=True
+            ).strip()
+            if commit != HOUSE_COMMIT:
+                raise RuntimeError("AWS assets differ from pinned commit")
         sdf = render_camera_sdf(settings)
         (output / "camera.sdf").write_text(sdf)
         write_json(
             output / "provenance.json",
             {
                 "house_commit": commit,
+                "scene_id": config.get("scene_id", "aws_small_house"),
                 "world_sha256": hash_file(world),
                 "runner_sha256": hash_file(Path(__file__)),
                 "camera_sdf_sha256": hash_file(output / "camera.sdf"),

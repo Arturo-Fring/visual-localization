@@ -94,7 +94,12 @@ def execute(config: dict, output: Path) -> None:
     try:
         for port in (11391, 11392):
             require_unused_port(port)
-        launch = ROOT / "robot/ros1/uirs_youbot_sim/launch/small_house_mecanum.launch"
+        loop_world = config.get("world_path")
+        if loop_world and (not Path(loop_world).is_file()
+                           or hash_file(Path(loop_world)) != config["world_sha256"]):
+            raise RuntimeError("Configured route world missing or changed")
+        launch = ROOT / "robot/ros1/uirs_youbot_sim/launch" / (
+            "first_room_mecanum.launch" if loop_world else "small_house_mecanum.launch")
         start(
             [
                 "roslaunch",
@@ -105,7 +110,7 @@ def execute(config: dict, output: Path) -> None:
                 "spawn_x:=" + str(spawn[0]),
                 "spawn_y:=" + str(spawn[1]),
                 "spawn_yaw:=" + str(spawn[2]),
-            ],
+            ] + (["world_name:=" + str(loop_world)] if loop_world else []),
             "gazebo.log",
         )
         ready = time.monotonic() + 90

@@ -1,0 +1,158 @@
+{
+  "scene_id": "loop_house_v1",
+  "config_sha256": "6623dcad0c1ab8b32befa0992e0680953a128dc82cb35941ad9701ee14d12cfb",
+  "world_variants": {
+    "reference": {
+      "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_reference.world",
+      "sha256": "33faf4ca291ebd634942b2b8dfa7c537ed51c83b2e8412aebbec71340fdad5e6",
+      "lighting": "day_uniform",
+      "camera_config": "configs/scenarios/loop-house-camera-reference.json",
+      "planned_views": 42,
+      "route_config": "configs/scenarios/loop-house-route-reference.json"
+    },
+    "development": {
+      "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world",
+      "sha256": "77c5b126f4344c6f4c6c64979d24467797332d9d68b27ef3015a124febda475c",
+      "lighting": "day_side",
+      "camera_config": "configs/scenarios/loop-house-camera-development.json",
+      "planned_views": 30,
+      "route_config": "configs/scenarios/loop-house-route-development.json"
+    },
+    "calibration": {
+      "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world",
+      "sha256": "f7f20e6c81aeb29e6d433f16d328514fd8f8aa67fbc76778bdf8377acdbf5cab",
+      "lighting": "evening_mixed",
+      "camera_config": "configs/scenarios/loop-house-camera-calibration.json",
+      "planned_views": 45,
+      "route_config": "configs/scenarios/loop-house-route-calibration.json"
+    },
+    "test": {
+      "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_test.world",
+      "sha256": "9b5b47aa05fc24212c84172622746b3b4b26326195b73b56f0df316f57956d6b",
+      "lighting": "night_spot",
+      "camera_config": "configs/scenarios/loop-house-camera-test.json",
+      "planned_views": 45,
+      "route_config": "configs/scenarios/loop-house-route-test.json"
+    }
+  },
+  "static_certificate": {
+    "footprint_radius_m": 0.6,
+    "tracking_margin_m": 0.1,
+    "wall_half_thickness_m": 0.075,
+    "swept_radius_m": 0.7749999999999999,
+    "corridor_area_m2": 82.08,
+    "edges": [
+      {
+        "source": "W0",
+        "target": "C0",
+        "length_m": 4.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "C0",
+        "target": "E0",
+        "length_m": 4.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "W1",
+        "target": "C1",
+        "length_m": 4.0,
+        "minimum_boundary_clearance_m": 0.9,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "C1",
+        "target": "E1",
+        "length_m": 4.0,
+        "minimum_boundary_clearance_m": 0.9,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "W2",
+        "target": "C2",
+        "length_m": 4.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "C2",
+        "target": "E2",
+        "length_m": 4.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "W0",
+        "target": "W1",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "W1",
+        "target": "W2",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "C0",
+        "target": "C1",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.9000000000000001,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "C1",
+        "target": "C2",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "E0",
+        "target": "E1",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "E1",
+        "target": "E2",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "C0",
+        "target": "S",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.8999999999999999,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "W1",
+        "target": "Ucal",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.9,
+        "status": "static_swept_disk_only"
+      },
+      {
+        "source": "E1",
+        "target": "Utest",
+        "length_m": 3.0,
+        "minimum_boundary_clearance_m": 0.9,
+        "status": "static_swept_disk_only"
+      }
+    ],
+    "dynamic_traversal": "pending"
+  },
+  "route_certificate": {
+    "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/route-certificate.json",
+    "sha256": "5112e08514bf18343df69968af3b5a5947976792bc8bad3411311ccef144f92f"
+  },
+  "status": "static_geometry_only; Gazebo and dynamic route validation pending"
+}
