@@ -10,6 +10,34 @@ SelectionMethod = Literal["uniform", "random", "visual_diversity", "facility",
                           "spatial_diversity", "combined"]
 
 
+def select_place_balanced_views(descriptors: np.ndarray, places: list[str],
+                                budget: int, method: str, *, seed: int = 0) -> list[int]:
+    """Начать с одного reference-медоида каждого места и заполнить бюджет.
+
+    Это контролирует покрытие мест при сравнении с Pair Margin, который
+    также начинает с медоидов. `transition` надо исключить до вызова:
+    разные физические рёбра не образуют одно топологическое место.
+    """
+    vectors = np.asarray(descriptors, dtype=float)
+    labels = np.asarray(places)
+    if (vectors.ndim != 2 or len(vectors) != len(labels)
+            or not len(set(places)) <= budget <= len(vectors)
+            or method not in ("uniform", "random", "visual_diversity", "facility")
+            or not np.isfinite(vectors).all()):
+        raise ValueError("Несогласованные reference-дескрипторы, места или бюджет")
+    unit = vectors / np.maximum(np.linalg.norm(vectors, axis=1, keepdims=True), 1e-12)
+    selected = []
+    for place in sorted(set(places)):
+        indices = np.flatnonzero(labels == place)
+        within = unit[indices] @ unit[indices].T
+        selected.append(int(indices[np.argmax(within.mean(axis=0))]))
+    order = (np.random.default_rng(seed).permutation(len(vectors)).tolist()
+             if method == "random" else
+             select_reference_views(vectors, len(vectors), method, seed=seed))
+    selected.extend(index for index in order if index not in selected)
+    return selected[:budget]
+
+
 def select_pair_distinguishable(
     reference: np.ndarray, reference_places: list[str],
     development: np.ndarray, development_places: list[str], budget: int,

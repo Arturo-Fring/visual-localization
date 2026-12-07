@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    {
+      "id": "loop-house-eigenplaces-open",
+      "argv": ["{repo}/.lab/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "--dataset", "{repo}/.lab/datasets/loop-house-v1",
+        "--model", "eigenplaces",
+        "--output", "{repo}/.lab/features/loop-house-v1/eigenplaces",
+        "--splits", "reference", "development"],
+      "inputs": [
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "{repo}/uirs/methods/vpr.py",
+        "{repo}/uirs/workflows/image_descriptors.py",
+        "{repo}/.lab/datasets/loop-house-v1/reference.json",
+        "{repo}/.lab/datasets/loop-house-v1/development.json",
+        "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_eigenplaces.pth",
+        "/home/arthur-u/.cache/torch/hub/gmberton_eigenplaces_main/eigenplaces_model"
+      ],
+      "outputs": ["{repo}/.lab/features/loop-house-v1/eigenplaces"],
+      "timeout_s": 300,
+      "reserve_bytes": 500000000,
+      "min_available_ram_bytes": 2500000000
+    },
+    {
+      "id": "loop-house-cosplace-open",
+      "argv": ["{repo}/.lab/envs/local-matching/bin/python",
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "--dataset", "{repo}/.lab/datasets/loop-house-v1",
+        "--model", "cosplace",
+        "--output", "{repo}/.lab/features/loop-house-v1/cosplace",
+        "--splits", "reference", "development"],
+      "inputs": [
+        "{repo}/scripts/lab_vpr_descriptors.py",
+        "{repo}/uirs/methods/vpr.py",
+        "{repo}/uirs/workflows/image_descriptors.py",
+        "{repo}/.lab/datasets/loop-house-v1/reference.json",
+        "{repo}/.lab/datasets/loop-house-v1/development.json",
+        "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth",
+        "/home/arthur-u/.cache/torch/hub/gmberton_cosplace_main/cosplace_model"
+      ],
+      "outputs": ["{repo}/.lab/features/loop-house-v1/cosplace"],
+      "timeout_s": 300,
+      "reserve_bytes": 500000000,
+      "min_available_ram_bytes": 2500000000
+    }
+  ]
+}

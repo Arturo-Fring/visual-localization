@@ -5,6 +5,9 @@
 
 Новый стенд Loop House: [SDF-миры, независимые сессии, сертификат
 геометрии и статус запуска](docs/LOOP_HOUSE_BENCH_2026-12-07.md).
+Первые [RGB-D и маршрутные наблюдения](docs/LOOP_HOUSE_CAPTURE_2026-12-07.md)
+и [контроль Keyviews на новой сцене](docs/LOOP_HOUSE_KEYVIEWS_DEVELOPMENT_2026-12-07.md)
+сохранены отдельно от калибровочной и тестовой сессий.
 
 Новый этап 2026-11-30: [независимая локализация, Keyviews и геометрия](docs/INDEPENDENT_LOCALIZATION_LAB.md) — 192 новых наблюдения, query-метрики, PyCOLMAP/MapAnything/MASt3R, PGO и XFeat.
 

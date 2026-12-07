@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from uirs.research.view_selection import select_reference_views
+from uirs.research.view_selection import select_reference_views, select_place_balanced_views
 from uirs.workflows.map_selection_study import freeze_maps, evaluate_frozen_maps
 from uirs.research.place_discovery import cluster_observations
 
@@ -44,3 +44,14 @@ def test_place_clustering_requires_reference_positions_only_when_used():
     assert labels[0] == labels[1] and labels[2] == labels[3]
     with pytest.raises(ValueError):
         cluster_observations(descriptors, 2, spatial_weight=.5)
+
+
+def test_balanced_selectors_keep_one_medoids_per_place():
+    """При одинаковом бюджете все контроли сохраняют каждое место."""
+    vectors = np.array([[1., 0.], [.99, .01], [.98, .02],
+                        [0., 1.], [.01, .99], [.02, .98]])
+    labels = ["a"] * 3 + ["b"] * 3
+    for method in ("uniform", "random", "visual_diversity", "facility"):
+        indices = select_place_balanced_views(vectors, labels, 4, method, seed=3)
+        assert len(indices) == len(set(indices)) == 4
+        assert {labels[index] for index in indices} == {"a", "b"}

@@ -18,6 +18,8 @@ def main() -> None:
     parser.add_argument("--dataset", type=Path, required=True)
     parser.add_argument("--model", choices=["eigenplaces", "cosplace"], required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--splits", nargs="+", default=["reference", "validation", "query"],
+                        help="Имена независимых сессий без фиксированной схемы старого набора")
     args = parser.parse_args()
     hub = Path.home() / ".cache/torch/hub"
     checkpoint = hub / "checkpoints" / f"ResNet18_512_{args.model}.pth"
@@ -28,7 +30,8 @@ def main() -> None:
         "adapter_sha256": hash_file(ROOT / "uirs/methods/vpr.py"),
         "method": args.model,
     }
-    summary = encode_dataset(args.dataset, args.output, encoder, identity)
+    summary = encode_dataset(args.dataset, args.output, encoder, identity,
+                             splits=args.splits)
     print(f"{args.model}: {summary['computed_descriptors']} computed, "
           f"{summary['reused_descriptors']} reused", flush=True)
 
