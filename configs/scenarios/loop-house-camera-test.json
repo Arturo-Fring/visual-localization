@@ -4,7 +4,7 @@
   "session_seed": 404,
   "lighting": "night_spot",
   "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_test.world",
-  "world_sha256": "9b5b47aa05fc24212c84172622746b3b4b26326195b73b56f0df316f57956d6b",
+  "world_sha256": "a78fe89406cddde86e7d0687b6f456e12322535b3de990c2959c967e9b04f574",
   "model_name": "uirs_loop_test_camera",
   "namespace": "/uirs_loop_test",
   "width": 400,

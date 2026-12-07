@@ -162,4 +162,22 @@ def build_world(config: Mapping, lighting: str) -> str:
             _box_model(world, f"place_pattern_{name}_{index}",
                        (x-.18+index*.36, y-.55, 1.05), (.20, .04, .45),
                        color, collision=False)
+    edge_colors = ("0.61 0.26 0.25 1", "0.19 0.48 0.58 1",
+                   "0.65 0.57 0.17 1", "0.29 0.55 0.31 1",
+                   "0.51 0.30 0.59 1")
+    smooth = set(config["geometry"]["smooth_wall_edge"])
+    for edge_index, (a, b) in enumerate(config["undirected_physical_edges"]):
+        if {a, b} == smooth:
+            continue
+        x0, y0 = nodes[a]
+        x1, y1 = nodes[b]
+        length = hypot(x1-x0, y1-y0)
+        nx, ny = -(y1-y0)/length, (x1-x0)/length
+        yaw = atan2(y1-y0, x1-x0)
+        for side in (-1, 1):
+            _box_model(world, f"edge_poster_{edge_index:02d}_{side:+d}",
+                       ((x0+x1)/2 + side*.76*nx,
+                        (y0+y1)/2 + side*.76*ny, 1.15),
+                       (.62, .025, .48), edge_colors[edge_index % len(edge_colors)],
+                       collision=False, yaw=yaw)
     return ET.tostring(root, encoding="unicode") + "\n"

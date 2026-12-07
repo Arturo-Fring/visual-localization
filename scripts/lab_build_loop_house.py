@@ -40,6 +40,12 @@ def build(config_path: Path, output: Path) -> dict:
                                           indent=2) + "\n")
         variants[session["role"]]["camera_config"] = str(camera_path.relative_to(ROOT))
         variants[session["role"]]["planned_views"] = len(session_config["views"])
+        if session["role"] == "reference":
+            pilot = {**session_config, "session_role": "pilot_excluded",
+                     "views": session_config["views"][:3],
+                     "capture_mode": "diagnostic_only; exclude from all dataset splits"}
+            (ROOT / "configs/scenarios/loop-house-camera-pilot.json").write_text(
+                json.dumps(pilot, ensure_ascii=False, indent=2) + "\n")
     routes = {}
     for session in config["sessions"]:
         names = session["route"]
@@ -53,6 +59,11 @@ def build(config_path: Path, output: Path) -> dict:
             "length_m": sum(hypot(b[0]-a[0], b[1]-a[1])
                             for a, b in zip(positions, positions[1:])),
             "status": "static_swept_disk_only; dynamic traversal pending"}
+    reference_route = routes["reference"]
+    routes["pilot"] = {"waypoints": reference_route["waypoints"][:3],
+                       "node_ids": reference_route["node_ids"][:3],
+                       "length_m": 8.0,
+                       "status": "diagnostic_only; exclude from all dataset splits"}
     certificate_path = output / "route-certificate.json"
     certificate = {"scene_id": config["scene_id"],
         "source_hashes": {str(config_path.resolve()): hashlib.sha256(source).hexdigest(),
@@ -79,6 +90,13 @@ def build(config_path: Path, output: Path) -> dict:
         route_path.write_text(json.dumps(route_config, ensure_ascii=False,
                                          indent=2) + "\n")
         variant["route_config"] = str(route_path.relative_to(ROOT))
+        if role == "reference":
+            pilot_route = {**route_config, "run_id": "loop_house_route_pilot",
+                           "route_id": "pilot", "speed": .12,
+                           "record_seconds": 95,
+                           "sensor_mode": "diagnostic RGB + odometry; exclude from dataset"}
+            (ROOT / "configs/scenarios/loop-house-route-pilot.json").write_text(
+                json.dumps(pilot_route, ensure_ascii=False, indent=2) + "\n")
     report = {"scene_id": config["scene_id"],
               "config_sha256": hashlib.sha256(source).hexdigest(),
               "world_variants": variants, "static_certificate": certificate["static_geometry"],

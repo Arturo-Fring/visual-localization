@@ -1,0 +1,20 @@
+{
+  "jobs": [{
+    "id": "loop-house-calibration-rgbd",
+    "argv": ["bash", "{repo}/scripts/lab_simulation_host.sh", "--house-camera",
+      "--config", "{repo}/configs/scenarios/loop-house-camera-calibration.json",
+      "--execute", "--output", "{attempt}/capture"],
+    "inputs": [
+      "{repo}/configs/scenarios/loop-house-camera-calibration.json",
+      "{repo}/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world",
+      "{repo}/scripts/lab_house_camera.py",
+      "{repo}/scripts/lab_simulation_host.sh",
+      "{repo}/scripts/lab_ros_entry.sh",
+      "{repo}/uirs/research/free_camera.py",
+      "{repo}/uirs/workflows/camera_capture.py"
+    ],
+    "timeout_s": 360,
+    "reserve_bytes": 2000000000,
+    "min_available_ram_bytes": 2500000000
+  }]
+}

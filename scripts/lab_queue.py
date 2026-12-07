@@ -63,7 +63,8 @@ def run_queue(config: dict, root: Path, execute: bool) -> list[dict]:
         write_json(attempt.parent/('inputs-'+attempt.name+'.json'),hashes)
         try:
             result = run_job(argv,attempt,job['timeout_s'],env=env,cwd=ROOT,
-                             capacity_root=root,external_roots=external)
+                             capacity_root=root,external_roots=external,
+                             min_available_ram_bytes=job.get('min_available_ram_bytes', 0))
         except BaseException:
             if (attempt/'status.json').exists():
                 result = json.loads((attempt/'status.json').read_text())

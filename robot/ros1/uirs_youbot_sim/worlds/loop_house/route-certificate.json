@@ -2,10 +2,10 @@
   "scene_id": "loop_house_v1",
   "source_hashes": {
     "/home/arthur-u/uirs/research-lab/configs/scenarios/loop-house-dataset-v1.json": "6623dcad0c1ab8b32befa0992e0680953a128dc82cb35941ad9701ee14d12cfb",
-    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_reference.world": "33faf4ca291ebd634942b2b8dfa7c537ed51c83b2e8412aebbec71340fdad5e6",
-    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world": "77c5b126f4344c6f4c6c64979d24467797332d9d68b27ef3015a124febda475c",
-    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world": "f7f20e6c81aeb29e6d433f16d328514fd8f8aa67fbc76778bdf8377acdbf5cab",
-    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_test.world": "9b5b47aa05fc24212c84172622746b3b4b26326195b73b56f0df316f57956d6b"
+    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_reference.world": "82ba3846d6284ef8109e129c14f9dc7234b70bfa21b1f742de9bff233f45e7f0",
+    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
+    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world": "2b92fd2abc006afab55a96bb286fc06538092a0dfb85373960349245bfd7d0b1",
+    "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_test.world": "a78fe89406cddde86e7d0687b6f456e12322535b3de990c2959c967e9b04f574"
   },
   "routes": {
     "reference": {
@@ -387,6 +387,32 @@
       ],
       "length_m": 51.0,
       "status": "static_swept_disk_only; dynamic traversal pending"
+    },
+    "pilot": {
+      "waypoints": [
+        [
+          -4.0,
+          -3.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.0,
+          0.0
+        ],
+        [
+          4.0,
+          -3.0,
+          1.5707963267948966
+        ]
+      ],
+      "node_ids": [
+        "W0",
+        "C0",
+        "E0"
+      ],
+      "length_m": 8.0,
+      "status": "diagnostic_only; exclude from all dataset splits"
     }
   },
   "static_geometry": {

@@ -1,0 +1,25 @@
+{
+  "queue_status": "passed",
+  "capture_status": "passed",
+  "world_sha256": "82ba3846d6284ef8109e129c14f9dc7234b70bfa21b1f742de9bff233f45e7f0",
+  "route_nodes": [
+    "W0",
+    "C0",
+    "E0"
+  ],
+  "sample_count": 1803,
+  "exported_rgb_frames": 96,
+  "max_cross_track_error_m": 0.034664520519106436,
+  "p95_cross_track_error_m": 0.00997912575838966,
+  "final_xy_m": [
+    3.965295064515715,
+    -2.998543859874068
+  ],
+  "final_target_distance_m": 0.0347354702146775,
+  "route_sim_seconds": 73.827,
+  "wall_seconds": 220.00187022799992,
+  "peak_container_rss_gib": 1.3858413696289062,
+  "peak_device_vram_mib": 119,
+  "sensor_bag_bytes": 988443356,
+  "ground_truth_bag_bytes": 137511
+}

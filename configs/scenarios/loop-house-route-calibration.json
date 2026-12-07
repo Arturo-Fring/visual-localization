@@ -2,9 +2,9 @@
   "run_id": "loop_house_calibration",
   "route_id": "calibration",
   "certificate": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/route-certificate.json",
-  "certificate_sha256": "5112e08514bf18343df69968af3b5a5947976792bc8bad3411311ccef144f92f",
+  "certificate_sha256": "fec1c290ab1417f60ef5f79ecc7a63059f54a74fef9f966a738158d705e5cada",
   "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world",
-  "world_sha256": "f7f20e6c81aeb29e6d433f16d328514fd8f8aa67fbc76778bdf8377acdbf5cab",
+  "world_sha256": "2b92fd2abc006afab55a96bb286fc06538092a0dfb85373960349245bfd7d0b1",
   "speed": 0.16,
   "record_seconds": 398,
   "sensor_mode": "robot RGB + wheel odometry; no onboard depth"

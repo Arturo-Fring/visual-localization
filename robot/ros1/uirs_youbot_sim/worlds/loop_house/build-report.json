@@ -4,7 +4,7 @@
   "world_variants": {
     "reference": {
       "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_reference.world",
-      "sha256": "33faf4ca291ebd634942b2b8dfa7c537ed51c83b2e8412aebbec71340fdad5e6",
+      "sha256": "82ba3846d6284ef8109e129c14f9dc7234b70bfa21b1f742de9bff233f45e7f0",
       "lighting": "day_uniform",
       "camera_config": "configs/scenarios/loop-house-camera-reference.json",
       "planned_views": 42,
@@ -12,7 +12,7 @@
     },
     "development": {
       "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world",
-      "sha256": "77c5b126f4344c6f4c6c64979d24467797332d9d68b27ef3015a124febda475c",
+      "sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
       "lighting": "day_side",
       "camera_config": "configs/scenarios/loop-house-camera-development.json",
       "planned_views": 30,
@@ -20,7 +20,7 @@
     },
     "calibration": {
       "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world",
-      "sha256": "f7f20e6c81aeb29e6d433f16d328514fd8f8aa67fbc76778bdf8377acdbf5cab",
+      "sha256": "2b92fd2abc006afab55a96bb286fc06538092a0dfb85373960349245bfd7d0b1",
       "lighting": "evening_mixed",
       "camera_config": "configs/scenarios/loop-house-camera-calibration.json",
       "planned_views": 45,
@@ -28,7 +28,7 @@
     },
     "test": {
       "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_test.world",
-      "sha256": "9b5b47aa05fc24212c84172622746b3b4b26326195b73b56f0df316f57956d6b",
+      "sha256": "a78fe89406cddde86e7d0687b6f456e12322535b3de990c2959c967e9b04f574",
       "lighting": "night_spot",
       "camera_config": "configs/scenarios/loop-house-camera-test.json",
       "planned_views": 45,
@@ -152,7 +152,7 @@
   },
   "route_certificate": {
     "path": "robot/ros1/uirs_youbot_sim/worlds/loop_house/route-certificate.json",
-    "sha256": "5112e08514bf18343df69968af3b5a5947976792bc8bad3411311ccef144f92f"
+    "sha256": "fec1c290ab1417f60ef5f79ecc7a63059f54a74fef9f966a738158d705e5cada"
   },
   "status": "static_geometry_only; Gazebo and dynamic route validation pending"
 }

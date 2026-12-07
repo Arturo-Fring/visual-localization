@@ -99,6 +99,17 @@ class LabRuntimeTests(unittest.TestCase):
             self.assertEqual(timed['status'], 'timeout')
             self.assertEqual(json.loads((Path(tmp)/'timed/status.json').read_text())['status'], 'timeout')
 
+    def test_ram_reserve_blocks_job_before_start(self):
+        """При недостатке доступной RAM процесс не запускается."""
+        from uirs.research.lab import available_ram_bytes
+
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / 'blocked'
+            with self.assertRaises(RuntimeError):
+                run_job([sys.executable, '-c', 'pass'], output, timeout=1,
+                        min_available_ram_bytes=available_ram_bytes() + 1_000_000_000)
+            self.assertFalse(output.exists())
+
 
 if __name__ == '__main__':
     unittest.main()

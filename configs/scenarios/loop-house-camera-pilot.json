@@ -1,0 +1,70 @@
+{
+  "scene_id": "loop_house_v1",
+  "session_role": "pilot_excluded",
+  "session_seed": 101,
+  "lighting": "day_uniform",
+  "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_reference.world",
+  "world_sha256": "82ba3846d6284ef8109e129c14f9dc7234b70bfa21b1f742de9bff233f45e7f0",
+  "model_name": "uirs_loop_reference_camera",
+  "namespace": "/uirs_loop_reference",
+  "width": 400,
+  "height": 300,
+  "horizontal_fov": 1.0,
+  "near_m": 0.08,
+  "far_m": 15.0,
+  "update_hz": 5.0,
+  "capture_mode": "diagnostic_only; exclude from all dataset splits",
+  "views": [
+    {
+      "id": "reference_000",
+      "pose": [
+        -3.4,
+        -2.9290347991023116,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "W0",
+      "route_edge": [
+        "W0",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "reference_001",
+      "pose": [
+        -2.0,
+        -3.0224926346653485,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W0",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "reference_002",
+      "pose": [
+        -0.6000000000000001,
+        -2.9544311340848037,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "W0",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    }
+  ]
+}

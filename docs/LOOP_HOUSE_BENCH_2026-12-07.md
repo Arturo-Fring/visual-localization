@@ -41,7 +41,7 @@ SDF-варианта в `robot/ros1/uirs_youbot_sim/worlds/loop_house/`.
 сертификат, SHA мира, отклонение от оси, падение робота и границу диска;
 фактическая динамическая проходимость пока не проверена.
 
-## Воспроизведение и текущий блокер
+## Воспроизведение и проверка на хосте
 
 ```bash
 PYTHONPATH=. .lab/envs/scene-geometry/bin/python scripts/lab_build_loop_house.py
@@ -53,12 +53,11 @@ PYTHONPATH=.lab/envs/test-tools/lib/python3.12/site-packages:. \
   tests/test_dataset_design.py tests/test_house_camera.py tests/test_route_control.py
 ```
 
-Результат: **13 тестов прошли**. XML всех четырёх SDF разбирается,
-но `gz sdf -k` в ROS-контейнере не удалось выполнить: `podman exec`
-завершился ошибкой `newuidmap: write to uid_map failed: Operation not
-permitted` даже при разрешённом запуске вне sandbox. Gazebo не запускался;
-на момент проверки доступно около 5,3 ГиБ RAM. На хосте, где контейнер
-доступен, сначала проверить SDF без запуска мира:
+Первоначально `podman exec` из sandbox завершался ошибкой `newuidmap`.
+Пользователь подтвердил на хосте `gz sdf -k` для reference; после запуска
+контейнера из текущего сеанса тем же способом проверены все четыре
+обновлённых SDF. Позднее две открытые сессии и маршрутный пилот
+успешно запущены; результаты приведены ниже. Прямая команда проверки:
 
 ```bash
 podman exec --user arthur-u ros1-nvidia bash -lc \
@@ -92,3 +91,8 @@ calibration и test не использовать при настройке ка
 
 Этот документ фиксирует готовность **статического стенда и конфигураций**,
 а не новый набор наблюдений и не экспериментальную победу какого-либо метода.
+
+Обновление после проверки на хосте: reference/development SDF прошли
+`gz sdf -k`, 72 RGB-D кадра собраны, два перехода youBot динамически
+пройдены. Фактические числа и ограничения — в
+[LOOP_HOUSE_CAPTURE_2026-12-07.md](LOOP_HOUSE_CAPTURE_2026-12-07.md).

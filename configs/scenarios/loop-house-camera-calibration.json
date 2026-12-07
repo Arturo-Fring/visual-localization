@@ -4,7 +4,7 @@
   "session_seed": 303,
   "lighting": "evening_mixed",
   "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_calibration.world",
-  "world_sha256": "f7f20e6c81aeb29e6d433f16d328514fd8f8aa67fbc76778bdf8377acdbf5cab",
+  "world_sha256": "2b92fd2abc006afab55a96bb286fc06538092a0dfb85373960349245bfd7d0b1",
   "model_name": "uirs_loop_calibration_camera",
   "namespace": "/uirs_loop_calibration",
   "width": 400,

@@ -4,7 +4,7 @@
   "session_seed": 202,
   "lighting": "day_side",
   "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world",
-  "world_sha256": "77c5b126f4344c6f4c6c64979d24467797332d9d68b27ef3015a124febda475c",
+  "world_sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
   "model_name": "uirs_loop_development_camera",
   "namespace": "/uirs_loop_development",
   "width": 400,

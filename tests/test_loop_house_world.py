@@ -43,6 +43,9 @@ def test_world_variants_have_collision_walls_and_distinct_light() -> None:
         patterns = [model for model in models if model.attrib["name"].startswith("place_pattern")]
         assert len(patterns) == 20
         assert all(model.find("./link/collision") is None for model in patterns)
+        posters = [model for model in models if model.attrib["name"].startswith("edge_poster")]
+        assert len(posters) == 28
+        assert all(model.find("./link/collision") is None for model in posters)
         variants[session["role"]] = ET.tostring(root.find("./world/scene"))
     assert len(set(variants.values())) == 4
 

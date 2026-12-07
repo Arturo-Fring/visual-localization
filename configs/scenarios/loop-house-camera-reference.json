@@ -4,7 +4,7 @@
   "session_seed": 101,
   "lighting": "day_uniform",
   "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_reference.world",
-  "world_sha256": "33faf4ca291ebd634942b2b8dfa7c537ed51c83b2e8412aebbec71340fdad5e6",
+  "world_sha256": "82ba3846d6284ef8109e129c14f9dc7234b70bfa21b1f742de9bff233f45e7f0",
   "model_name": "uirs_loop_reference_camera",
   "namespace": "/uirs_loop_reference",
   "width": 400,

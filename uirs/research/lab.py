@@ -16,6 +16,14 @@ from typing import Iterator
 GB = 1_000_000_000
 
 
+def available_ram_bytes() -> int:
+    """Прочитать MemAvailable Linux: оценку доступной без вытеснения памяти."""
+    for line in Path('/proc/meminfo').read_text().splitlines():
+        if line.startswith('MemAvailable:'):
+            return int(line.split()[1]) * 1024
+    raise RuntimeError('MemAvailable missing from /proc/meminfo')
+
+
 def storage_roots() -> list[Path]:
     """Учитывать также общее хранилище кода, кэшей и контейнеров."""
     home = Path.home()
@@ -151,10 +159,13 @@ def rss_for_environment(key: str, value: str) -> dict:
 
 def run_job(argv: list[str], output: Path, timeout: float,
             env: dict[str, str] | None = None, cwd: Path | None = None,
-            capacity_root: Path | None = None, external_roots: list[Path] | None = None) -> dict:
+            capacity_root: Path | None = None, external_roots: list[Path] | None = None,
+            min_available_ram_bytes: int = 0) -> dict:
     """Запустить одно дерево процессов и сохранить лог, ресурсы и checkpoint."""
-    if not argv or timeout <= 0:
+    if not argv or timeout <= 0 or min_available_ram_bytes < 0:
         raise ValueError('An argv and positive wall timeout are required')
+    if min_available_ram_bytes and available_ram_bytes() < min_available_ram_bytes:
+        raise RuntimeError('Insufficient available RAM before job')
     output.mkdir(parents=True, exist_ok=False)
     status = {'argv': argv, 'status': 'running', 'returncode': None,
               'started_unix_s': time.time(), 'cwd': str(cwd or Path.cwd()),
@@ -182,6 +193,8 @@ def run_job(argv: list[str], output: Path, timeout: float,
                     break
                 if shutil.disk_usage('/').free < 30*GB:
                     raise RuntimeError('System reserve reached during job')
+                if min_available_ram_bytes and available_ram_bytes() < min_available_ram_bytes:
+                    raise RuntimeError('Available RAM reserve reached during job')
                 if capacity_root is not None and shutil.disk_usage(output).free < GB:
                     raise RuntimeError('Output filesystem reserve reached during job')
                 if capacity_root is not None and time.monotonic() >= next_capacity_check:
