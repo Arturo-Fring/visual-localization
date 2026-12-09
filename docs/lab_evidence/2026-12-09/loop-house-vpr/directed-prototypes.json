@@ -1,0 +1,263 @@
+{
+  "protocol": "Same RGB descriptors/reference, three non-tuned representations; query yaw and GT unavailable to scorer",
+  "reference_transition_groups": {
+    "W0->C0": [
+      "reference_001"
+    ],
+    "C0->E0": [
+      "reference_004"
+    ],
+    "E0->E1": [
+      "reference_007"
+    ],
+    "E1->C1": [
+      "reference_010",
+      "reference_028"
+    ],
+    "C1->W1": [
+      "reference_013"
+    ],
+    "W1->W2": [
+      "reference_016"
+    ],
+    "W2->C2": [
+      "reference_019"
+    ],
+    "C2->E2": [
+      "reference_022"
+    ],
+    "E2->E1": [
+      "reference_025"
+    ],
+    "C1->C0": [
+      "reference_031"
+    ],
+    "C0->S": [
+      "reference_034"
+    ],
+    "S->C0": [
+      "reference_037"
+    ],
+    "C0->W0": [
+      "reference_040"
+    ]
+  },
+  "results": [
+    {
+      "model": "cosplace",
+      "development_role": "development",
+      "map": "individual_views",
+      "stored_vectors": 28,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.55,
+        "3": 0.75,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development",
+      "map": "place_mean",
+      "stored_vectors": 10,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.5,
+        "3": 0.65,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development",
+      "map": "directed_prototypes",
+      "stored_vectors": 22,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.5,
+        "3": 0.7,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development_reverse",
+      "map": "individual_views",
+      "stored_vectors": 28,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.6,
+        "3": 0.85,
+        "5": 0.9
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development_reverse",
+      "map": "place_mean",
+      "stored_vectors": 10,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.25,
+        "3": 0.7,
+        "5": 0.9
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development_reverse",
+      "map": "directed_prototypes",
+      "stored_vectors": 22,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.45,
+        "3": 0.8,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development_cross",
+      "map": "individual_views",
+      "stored_vectors": 28,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.2,
+        "3": 0.65,
+        "5": 0.7
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development_cross",
+      "map": "place_mean",
+      "stored_vectors": 10,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.35,
+        "3": 0.75,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "cosplace",
+      "development_role": "development_cross",
+      "map": "directed_prototypes",
+      "stored_vectors": 22,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.25,
+        "3": 0.7,
+        "5": 0.7
+      }
+    },
+    {
+      "model": "eigenplaces",
+      "development_role": "development",
+      "map": "individual_views",
+      "stored_vectors": 28,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.45,
+        "3": 0.7,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "eigenplaces",
+      "development_role": "development",
+      "map": "place_mean",
+      "stored_vectors": 10,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.45,
+        "3": 0.7,
+        "5": 0.8
+      }
+    },
+    {
+      "model": "eigenplaces",
+      "development_role": "development",
+      "map": "directed_prototypes",
+      "stored_vectors": 22,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.35,
+        "3": 0.8,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "mixvpr",
+      "development_role": "development",
+      "map": "individual_views",
+      "stored_vectors": 28,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.3,
+        "3": 0.7,
+        "5": 0.75
+      }
+    },
+    {
+      "model": "mixvpr",
+      "development_role": "development",
+      "map": "place_mean",
+      "stored_vectors": 10,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.4,
+        "3": 0.7,
+        "5": 0.8
+      }
+    },
+    {
+      "model": "mixvpr",
+      "development_role": "development",
+      "map": "directed_prototypes",
+      "stored_vectors": 22,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.4,
+        "3": 0.7,
+        "5": 0.75
+      }
+    },
+    {
+      "model": "boq",
+      "development_role": "development",
+      "map": "individual_views",
+      "stored_vectors": 28,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.5,
+        "3": 0.7,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "boq",
+      "development_role": "development",
+      "map": "place_mean",
+      "stored_vectors": 10,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.3,
+        "3": 0.75,
+        "5": 0.85
+      }
+    },
+    {
+      "model": "boq",
+      "development_role": "development",
+      "map": "directed_prototypes",
+      "stored_vectors": 22,
+      "known_queries": 20,
+      "topk": {
+        "1": 0.45,
+        "3": 0.75,
+        "5": 0.85
+      }
+    }
+  ]
+}
