@@ -41,3 +41,38 @@ PYTHONPATH=. .lab/envs/limap-cpu/bin/python \
 ```
 
 Четырёхвидовой результат — `docs/lab_evidence/2026-12-07/limap-rgbd-lines/`.
+
+## Новый стенд Loop House, 2026-12-09
+
+Тот же установленный LIMAP core и тот же OpenCV LSD применены к пяти
+сохранённым RGB-D видам новой сцены при одинаковой калибровке K.
+Выходы `uv` и `xyz_camera_m` в NPZ, RGB-превью и
+[отчёт](lab_evidence/2026-12-09/loop-house-limap-lines/report.json)
+сохранены отдельно. GT-позы для подъёма линий не использовались.
+
+| Вид | RGB std | LSD | Принятые 3D линии | Медиана длины, м |
+|---|---:|---:|---:|---:|
+| reference_000 | 50,0 | 43 | 19 | 0,476 |
+| reference_005 | 44,9 | 39 | 13 | 0,618 |
+| development_005 | 6,5 | 0 | 0 | — |
+| development_023 | 0,8 | 0 | 0 | — |
+| development_024 | 79,2 | 46 | 21 | 0,552 |
+
+Два низкотекстурных кадра, ошибочные у всех четырёх VPR-моделей,
+не дали ни одной 2D-линии. Поэтому геометрическая проверка по линиям
+не восстановит их без другого сигнала или отказа от решения. В трёх
+остальных кадрах есть 13–21 локальная 3D-линия; это подтверждает
+наличие линейных примитивов в Loop House, но не полноценное
+сопоставление линий между кадрами и не оценку позы. Длинные сегменты
+до 2,34 м остаются кандидатом на ложное объединение поверхностей.
+
+```bash
+PYTHONPATH=. .lab/envs/limap-cpu/bin/python examples/library/limap_rgbd_lines.py \
+  --camera .lab/queue/loop-house-reference-rgbd/attempt-1796623416575162926/capture/camera.json \
+  --output .lab/results/loop-house-limap-lines-2026-12-09 \
+  .lab/queue/loop-house-reference-rgbd/attempt-1796623416575162926/capture/views/reference_000 \
+  .lab/queue/loop-house-reference-rgbd/attempt-1796623416575162926/capture/views/reference_005 \
+  .lab/queue/loop-house-development-rgbd/attempt-1796623453355784792/capture/views/development_005 \
+  .lab/queue/loop-house-development-rgbd/attempt-1796623453355784792/capture/views/development_023 \
+  .lab/queue/loop-house-development-rgbd/attempt-1796623453355784792/capture/views/development_024
+```

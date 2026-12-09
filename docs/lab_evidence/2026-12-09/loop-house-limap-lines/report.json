@@ -1,0 +1,52 @@
+{
+  "limap_version": "2.0.0",
+  "camera": ".lab/queue/loop-house-reference-rgbd/attempt-1796623416575162926/capture/camera.json",
+  "coordinate_frame": "independent camera optical frames, metres",
+  "views": [
+    {
+      "view": ".lab/queue/loop-house-reference-rgbd/attempt-1796623416575162926/capture/views/reference_000",
+      "detected": 43,
+      "rejected_short": 11,
+      "rejected_depth": 13,
+      "accepted": 19,
+      "median_3d_length_m": 0.4757839981970904,
+      "max_3d_length_m": 2.2014245729240254
+    },
+    {
+      "view": ".lab/queue/loop-house-reference-rgbd/attempt-1796623416575162926/capture/views/reference_005",
+      "detected": 39,
+      "rejected_short": 7,
+      "rejected_depth": 19,
+      "accepted": 13,
+      "median_3d_length_m": 0.617818540654066,
+      "max_3d_length_m": 2.0185376076796935
+    },
+    {
+      "view": ".lab/queue/loop-house-development-rgbd/attempt-1796623453355784792/capture/views/development_005",
+      "detected": 0,
+      "rejected_short": 0,
+      "rejected_depth": 0,
+      "accepted": 0,
+      "median_3d_length_m": null,
+      "max_3d_length_m": null
+    },
+    {
+      "view": ".lab/queue/loop-house-development-rgbd/attempt-1796623453355784792/capture/views/development_023",
+      "detected": 0,
+      "rejected_short": 0,
+      "rejected_depth": 0,
+      "accepted": 0,
+      "median_3d_length_m": null,
+      "max_3d_length_m": null
+    },
+    {
+      "view": ".lab/queue/loop-house-development-rgbd/attempt-1796623453355784792/capture/views/development_024",
+      "detected": 46,
+      "rejected_short": 12,
+      "rejected_depth": 13,
+      "accepted": 21,
+      "median_3d_length_m": 0.55168039284061,
+      "max_3d_length_m": 2.3365132275300753
+    }
+  ]
+}
