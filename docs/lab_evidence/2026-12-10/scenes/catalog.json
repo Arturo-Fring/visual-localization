@@ -1,0 +1,568 @@
+{
+  "schema_version": 1,
+  "scenes": [
+    {
+      "id": "clearpath_office",
+      "source": "cpr_gazebo",
+      "kind": "urdf_spawn",
+      "world": "cpr_office_gazebo/worlds/actually_empty_world.world",
+      "geometry": "cpr_office_gazebo/urdf/office_geometry.urdf.xacro",
+      "model_roots": [
+        "cpr_office_gazebo"
+      ],
+      "license": "BSD-3-Clause (package)",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo",
+      "world_sha256": "c25fe9196af671ceff5f0b608f3937b2a9c9f7a563345d1c375ef4c0e18cf6b9",
+      "source_revision": "509afbeec942c6aad376a5a76a24330f1c56dc17",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo"
+      ],
+      "asset_audit": {
+        "geometry": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/urdf/office_geometry.urdf.xacro",
+        "mesh_files": 1,
+        "texture_files": 26,
+        "missing_package_meshes": [],
+        "missing_collada_textures": {}
+      },
+      "gazebo_sdf_status": "xacro_and_urdf_to_sdf_pass",
+      "camera_status": "spawn_timeout",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "clearpath_office_construction",
+      "source": "cpr_gazebo",
+      "kind": "urdf_spawn",
+      "world": "cpr_office_gazebo/worlds/actually_empty_world.world",
+      "geometry": "cpr_office_gazebo/urdf/office_construction_geometry.urdf.xacro",
+      "model_roots": [
+        "cpr_office_gazebo"
+      ],
+      "license": "BSD-3-Clause (package)",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo",
+      "world_sha256": "c25fe9196af671ceff5f0b608f3937b2a9c9f7a563345d1c375ef4c0e18cf6b9",
+      "source_revision": "509afbeec942c6aad376a5a76a24330f1c56dc17",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo"
+      ],
+      "asset_audit": {
+        "geometry": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/urdf/office_construction_geometry.urdf.xacro",
+        "mesh_files": 1,
+        "texture_files": 26,
+        "missing_package_meshes": [],
+        "missing_collada_textures": {}
+      },
+      "gazebo_sdf_status": "xacro_and_urdf_to_sdf_pass",
+      "camera_status": "not_run",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "aws_hospital",
+      "source": "aws-hospital",
+      "kind": "sdf_world",
+      "world": "worlds/hospital.world",
+      "model_roots": [
+        "models",
+        "fuel_models"
+      ],
+      "license": "AWS MIT-style; Fuel models carry individual licenses",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital",
+      "world_sha256": "70830baa0c3e6fd61fcf80e4c42c063553562aba931a725f9aea2591058e1a7b",
+      "source_revision": "39969a9d250135835cf13b480865647d1a87b6f4",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/fuel_models"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/worlds/hospital.world",
+        "world_bytes": 41375,
+        "available_models": 80,
+        "referenced_models": 69,
+        "missing_model_or_asset_uris": [],
+        "file_uris_requiring_gazebo_resolution": [],
+        "mesh_files": 144,
+        "texture_files": 411,
+        "referenced_collada_files": 52,
+        "missing_collada_textures": {
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE": [
+            "../../../../photos/PortraitA_01.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE": [
+            "../../../../photos/PortraitD_01.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE": [
+            "../../../../photos/PortraitD_02.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE": [
+            "../../../../photos/PortraitE_01.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE": [
+            "../../../../photos/PortraitE_02.jpg"
+          ]
+        },
+        "scanned_sdf_files": 70
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "four_nonblank_rgbd_views",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "aws_hospital_two_floors",
+      "source": "aws-hospital",
+      "kind": "sdf_world",
+      "world": "worlds/hospital_two_floors.world",
+      "model_roots": [
+        "models",
+        "fuel_models"
+      ],
+      "license": "AWS MIT-style; Fuel models carry individual licenses",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital",
+      "world_sha256": "51623b457200d9eb4753a151952385d399641a2fdb077cd2f7424b67f2bb95bb",
+      "source_revision": "39969a9d250135835cf13b480865647d1a87b6f4",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/fuel_models"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/worlds/hospital_two_floors.world",
+        "world_bytes": 83372,
+        "available_models": 80,
+        "referenced_models": 69,
+        "missing_model_or_asset_uris": [],
+        "file_uris_requiring_gazebo_resolution": [],
+        "mesh_files": 144,
+        "texture_files": 411,
+        "referenced_collada_files": 52,
+        "missing_collada_textures": {
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE": [
+            "../../../../photos/PortraitA_01.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE": [
+            "../../../../photos/PortraitD_01.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE": [
+            "../../../../photos/PortraitD_02.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE": [
+            "../../../../photos/PortraitE_01.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE": [
+            "../../../../photos/PortraitE_02.jpg"
+          ]
+        },
+        "scanned_sdf_files": 70
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "not_run",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "aws_bookstore",
+      "source": "aws-bookstore",
+      "kind": "sdf_world",
+      "world": "worlds/bookstore.world",
+      "model_roots": [
+        "models"
+      ],
+      "license": "AWS MIT-style",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore",
+      "world_sha256": "5213f8039c89b5d273f21ec376408808e29d259adbc8f509d855dfae000d0de2",
+      "source_revision": "ed542eb41809d5c5f1c67f32d4ba24e0e90886b3",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/models"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/worlds/bookstore.world",
+        "world_bytes": 36738,
+        "available_models": 34,
+        "referenced_models": 28,
+        "missing_model_or_asset_uris": [],
+        "file_uris_requiring_gazebo_resolution": [
+          "models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_collision.DAE",
+          "models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_visual.DAE",
+          "models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_collision.DAE",
+          "models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_visual.DAE",
+          "models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_collision.DAE",
+          "models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_visual.DAE",
+          "models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_collision.DAE",
+          "models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_visual.DAE",
+          "models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_collision.DAE",
+          "models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_visual.DAE",
+          "models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_collision.DAE",
+          "models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_visual.DAE",
+          "models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_collision.DAE",
+          "models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_visual.DAE",
+          "models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_collision.DAE",
+          "models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_visual.DAE",
+          "models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_collision.DAE",
+          "models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_visual.DAE",
+          "models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_collision.DAE",
+          "models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_visual.DAE",
+          "models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_collision.DAE",
+          "models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_visual.DAE",
+          "models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_collision.DAE",
+          "models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_visual.DAE",
+          "models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_collision.DAE",
+          "models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_visual.DAE",
+          "models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_collision.DAE",
+          "models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_visual.DAE",
+          "models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_collision.DAE",
+          "models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_visual.DAE",
+          "models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_collision.DAE",
+          "models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_visual.DAE",
+          "models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_collision.DAE",
+          "models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_visual.DAE",
+          "models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_collision.DAE",
+          "models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_visual.DAE",
+          "models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_collision.DAE",
+          "models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_visual.DAE",
+          "models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_collision.DAE",
+          "models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_visual.DAE",
+          "models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_collision.DAE",
+          "models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_visual.DAE",
+          "models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_collision.DAE",
+          "models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_visual.DAE",
+          "models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_collision.DAE",
+          "models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_visual.DAE",
+          "models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_collision.DAE",
+          "models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_visual.DAE",
+          "models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_collision.DAE",
+          "models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_visual.DAE",
+          "models/aws_robomaker_retail_Spotlight_01/meshes/aws_Spotlight_01_collision.DAE",
+          "models/aws_robomaker_retail_Spotlight_01/meshes/aws_Spotlight_01_visual.DAE",
+          "models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_collision.DAE",
+          "models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_visual.DAE",
+          "models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_collision.DAE",
+          "models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_visual.DAE"
+        ],
+        "mesh_files": 68,
+        "texture_files": 41,
+        "referenced_collada_files": 0,
+        "missing_collada_textures": {},
+        "scanned_sdf_files": 29
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "four_nonblank_rgbd_views",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "aws_small_warehouse",
+      "source": "aws-small-warehouse",
+      "kind": "sdf_world",
+      "world": "worlds/small_warehouse.world",
+      "model_roots": [
+        "models"
+      ],
+      "license": "AWS MIT-style",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse",
+      "world_sha256": "4a7d96866367df85668b09a71c60ce3a2807e7d3fe05df77a0edc62a1fa8e263",
+      "source_revision": "3c23a698bf0b4e366ddf8b084af507c519bd3483",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/models"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/worlds/small_warehouse.world",
+        "world_bytes": 7732,
+        "available_models": 14,
+        "referenced_models": 14,
+        "missing_model_or_asset_uris": [],
+        "file_uris_requiring_gazebo_resolution": [],
+        "mesh_files": 28,
+        "texture_files": 31,
+        "referenced_collada_files": 28,
+        "missing_collada_textures": {
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_collision.DAE": [
+            "C:\\Users\\Administrator\\Desktop\\Amazon1\\aws_Desk_01\\materials\\textures\\aws_Desk_01.png"
+          ]
+        },
+        "scanned_sdf_files": 15
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "four_nonblank_rgbd_views",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "aws_small_warehouse_no_roof",
+      "source": "aws-small-warehouse",
+      "kind": "sdf_world",
+      "world": "worlds/no_roof_small_warehouse.world",
+      "model_roots": [
+        "models"
+      ],
+      "license": "AWS MIT-style",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse",
+      "world_sha256": "bd05d247e4715b7810c1f1edd8353a907af5bd8b81391c126dcb73803b7906bf",
+      "source_revision": "3c23a698bf0b4e366ddf8b084af507c519bd3483",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/models"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/worlds/no_roof_small_warehouse.world",
+        "world_bytes": 8002,
+        "available_models": 14,
+        "referenced_models": 14,
+        "missing_model_or_asset_uris": [],
+        "file_uris_requiring_gazebo_resolution": [],
+        "mesh_files": 28,
+        "texture_files": 31,
+        "referenced_collada_files": 28,
+        "missing_collada_textures": {
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_collision.DAE": [
+            "C:\\Users\\Administrator\\Desktop\\Amazon1\\aws_Desk_01\\materials\\textures\\aws_Desk_01.png"
+          ]
+        },
+        "scanned_sdf_files": 15
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "one_nonblank_rgbd_overhead_view",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "3dgems_office_small",
+      "source": "3dgems",
+      "kind": "sdf_world",
+      "world": "worlds/office_small.world",
+      "model_roots": [
+        "decoration",
+        "earthquake",
+        "electronics",
+        "food",
+        "furniture",
+        "kitchen",
+        "miscellaneous",
+        "shapes",
+        "stationery",
+        "tools"
+      ],
+      "license": "No dataset-wide license stated; meshes from third parties",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems",
+      "world_sha256": "6533091f8431bf1f8ee7934589adb21de33c4409606f0dcb02e4dc563390d5fb",
+      "source_revision": null,
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/decoration",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/earthquake",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/electronics",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/food",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/furniture",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/kitchen",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/miscellaneous",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/shapes",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/stationery",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/tools"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/worlds/office_small.world",
+        "world_bytes": 454589,
+        "available_models": 274,
+        "referenced_models": 68,
+        "missing_model_or_asset_uris": [],
+        "file_uris_requiring_gazebo_resolution": [
+          "media/materials/scripts/gazebo.material"
+        ],
+        "mesh_files": 643,
+        "texture_files": 378,
+        "referenced_collada_files": 115,
+        "missing_collada_textures": {},
+        "scanned_sdf_files": 1
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "spawn_timeout",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "3dgems_office_large",
+      "source": "3dgems",
+      "kind": "sdf_world",
+      "world": "worlds/office_env_large.world",
+      "model_roots": [
+        "decoration",
+        "earthquake",
+        "electronics",
+        "food",
+        "furniture",
+        "kitchen",
+        "miscellaneous",
+        "shapes",
+        "stationery",
+        "tools"
+      ],
+      "license": "No dataset-wide license stated; meshes from third parties",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems",
+      "world_sha256": "e61cbf8b6473cf7a1300c6ee9770a04446ba3e04b94c461ddbc442cfb9d45ca0",
+      "source_revision": null,
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/decoration",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/earthquake",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/electronics",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/food",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/furniture",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/kitchen",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/miscellaneous",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/shapes",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/stationery",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/tools"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/worlds/office_env_large.world",
+        "world_bytes": 1373946,
+        "available_models": 274,
+        "referenced_models": 158,
+        "missing_model_or_asset_uris": [
+          "model://bowl_1"
+        ],
+        "file_uris_requiring_gazebo_resolution": [
+          "media/materials/scripts/gazebo.material"
+        ],
+        "mesh_files": 643,
+        "texture_files": 378,
+        "referenced_collada_files": 269,
+        "missing_collada_textures": {},
+        "scanned_sdf_files": 1
+      },
+      "gazebo_sdf_status": "sdf_check_pass",
+      "camera_status": "not_run",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "3dgems_workshop",
+      "source": "3dgems",
+      "kind": "sdf_world",
+      "world": "worlds/workshop_example.world",
+      "model_roots": [
+        "decoration",
+        "earthquake",
+        "electronics",
+        "food",
+        "furniture",
+        "kitchen",
+        "miscellaneous",
+        "shapes",
+        "stationery",
+        "tools"
+      ],
+      "license": "No dataset-wide license stated; meshes from third parties",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems",
+      "world_sha256": "9f761a64405c70befdd7ee6983709ebf4385d542962ecec517190aaaa25d2db5",
+      "source_revision": null,
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/decoration",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/earthquake",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/electronics",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/food",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/furniture",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/kitchen",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/miscellaneous",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/shapes",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/stationery",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/tools"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/worlds/workshop_example.world",
+        "world_bytes": 4428,
+        "available_models": 274,
+        "referenced_models": 16,
+        "missing_model_or_asset_uris": [
+          "model://construction_cone_jtl",
+          "model://cordless_drill",
+          "model://first_2015_trash_can",
+          "model://hammer",
+          "model://monkey_wrench",
+          "model://standpipe",
+          "model://washer"
+        ],
+        "file_uris_requiring_gazebo_resolution": [
+          "media/materials/scripts/gazebo.material"
+        ],
+        "mesh_files": 643,
+        "texture_files": 378,
+        "referenced_collada_files": 9,
+        "missing_collada_textures": {},
+        "scanned_sdf_files": 17
+      },
+      "gazebo_sdf_status": "xml_parse_error",
+      "camera_status": "not_run",
+      "robot_status": "not_run"
+    },
+    {
+      "id": "robot_worlds_office",
+      "source": "robot_worlds",
+      "kind": "sdf_world",
+      "world": "worlds/office/service.world",
+      "model_roots": [
+        "worlds/office/models"
+      ],
+      "license": "Mixed upstream assets; redistribution terms not audited",
+      "source_root": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds",
+      "world_sha256": "e8aca13aee881bedf40df1145a74a95227134f54d366143ffa07eb697d4bd6c6",
+      "source_revision": "a5ee841246856580c44856cf40855d6a383ad306",
+      "model_paths": [
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models"
+      ],
+      "asset_audit": {
+        "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/service.world",
+        "world_bytes": 645216,
+        "available_models": 31,
+        "referenced_models": 22,
+        "missing_model_or_asset_uris": [
+          "model://cubicle_corner",
+          "model://cubicle_island",
+          "model://cubicle_wall",
+          "model://door",
+          "model://turtlebot3_waffle_pi"
+        ],
+        "file_uris_requiring_gazebo_resolution": [
+          "media/materials/scripts/",
+          "media/materials/textures/",
+          "media/meshes/bathroom.obj",
+          "media/meshes/carpet.obj",
+          "media/meshes/meeting_room_large.obj",
+          "media/meshes/meeting_room_small.obj",
+          "media/meshes/office_large.obj",
+          "media/meshes/office_small.obj",
+          "media/meshes/refreshment_area.obj",
+          "media/meshes/tile.obj"
+        ],
+        "mesh_files": 43,
+        "texture_files": 73,
+        "referenced_collada_files": 8,
+        "missing_collada_textures": {
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/office_box/meshes/office_box.dae": [
+            "office_box.png"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/office_cafe_table/meshes/office_cafe_table.dae": [
+            "Wood_Floor_Dark.jpg",
+            "Maple.jpg"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/office_chair/meshes/office_chair.dae": [
+            "model://office_chair/materials/textures/office_chair_diffuse.png",
+            "model://office_chair/materials/textures/office_chair_specular.png"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/office_couch/meshes/office_couch.dae": [
+            "model://office_couch/materials/textures/office_couch_diffuse.png",
+            "model://office_couch/materials/textures/office_couch_specular.png"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/office_table/meshes/office_table.dae": [
+            "model://office_table/materials/textures/office_table_diffuse.png",
+            "model://office_table/materials/textures/office_table_specular.png"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/toilet/meshes/toilet.dae": [
+            "model://toilet/materials/textures/toilet_diffuse_specular.png"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/tv_stand/meshes/tv_stand.dae": [
+            "model://tv_stand/materials/textures/tv_diffuse.png",
+            "model://tv_stand/materials/textures/tv_specular.png",
+            "model://tv_stand/materials/textures/stand_diffuse.png",
+            "model://tv_stand/materials/textures/stand_specular.png"
+          ],
+          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/robot_worlds/worlds/office/models/wastebasket/meshes/wastebasket.dae": [
+            "model://wastebasket/materials/textures/wastebasket_diffuse.png"
+          ]
+        },
+        "scanned_sdf_files": 22
+      },
+      "gazebo_sdf_status": "not_checked",
+      "camera_status": "not_checked",
+      "robot_status": "not_checked"
+    }
+  ],
+  "scope": "local source and direct model URI audit; no inferred traversability"
+}

@@ -1,0 +1,389 @@
+{
+  "AdjTable": {
+    "owner": "OpenRobotics",
+    "version": 4,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/AdjTable/4/AdjTable.zip",
+    "zip_sha256": "f5c80739fb4fae8206344e0588a6a8d234ead1318ed8a06d6d1e8c82c92b4437",
+    "zip_bytes": 4100585
+  },
+  "AnesthesiaMachine": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/AnesthesiaMachine/2/AnesthesiaMachine.zip",
+    "zip_sha256": "a04a157ed5a93ac4d81519ab6ddeb4c8dd03f0ff76dfd36d5f215e67a928abe0",
+    "zip_bytes": 541299
+  },
+  "BMWCart": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/BMWCart/2/BMWCart.zip",
+    "zip_sha256": "315dbb83a3d93904c67832c1cea9043ea9b1f6949cd6be9120b8c68647c1a0d8",
+    "zip_bytes": 1607574
+  },
+  "BPCart": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/BPCart/2/BPCart.zip",
+    "zip_sha256": "68266a1e2d67e64c0e6aa4a6cd563d83d6751f2883b54b4b1f42a88bdfdae4cb",
+    "zip_bytes": 1659990
+  },
+  "BedTable": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/BedTable/2/BedTable.zip",
+    "zip_sha256": "3a8ec34d5014d096f9ad3ae4dbd4c95df7b3ed749acfdec1c5c314256cffd085",
+    "zip_bytes": 1088303
+  },
+  "BedsideTable": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/BedsideTable/2/BedsideTable.zip",
+    "zip_sha256": "3d73df3e65ba665f9ad44632d5fcedcb24ecca26b9f96cb1964374262b038bfb",
+    "zip_bytes": 691910
+  },
+  "BloodPressureMonitor": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/BloodPressureMonitor/2/BloodPressureMonitor.zip",
+    "zip_sha256": "1d8d49997fccca39e1bc992634d9f2a68500bf799ccca271c477d65e9475ba23",
+    "zip_bytes": 237020
+  },
+  "CGMClassic": {
+    "owner": "OpenRobotics",
+    "version": 4,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/CGMClassic/4/CGMClassic.zip",
+    "zip_sha256": "2f8366ef6c5650457ee0f1357956098fa1f4afe8caee983cd2d9b5284b40f6b7",
+    "zip_bytes": 1597545
+  },
+  "Chair": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Chair/3/Chair.zip",
+    "zip_sha256": "5bcf90f8177efdd373cf8099209372e6c13179113320db0a24c6f5f573a11e33",
+    "zip_bytes": 2741574
+  },
+  "Drawer": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Drawer/2/Drawer.zip",
+    "zip_sha256": "5d53702e45435df493df51c05e559382c44d158b492f4ab5f992537a024e161d",
+    "zip_bytes": 135520
+  },
+  "ElderLadyPatient": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/ElderLadyPatient/2/ElderLadyPatient.zip",
+    "zip_sha256": "56ecd1c48b672484d5f7dc129a8e789e77a6d0524b4c16556ee00b1f6be410c2",
+    "zip_bytes": 2731549
+  },
+  "ElderMalePatient": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/ElderMalePatient/2/ElderMalePatient.zip",
+    "zip_sha256": "db7e9d2235107aadfbf7b3360c2c286beeaf0b725b2144e87be56220db0af2aa",
+    "zip_bytes": 2918271
+  },
+  "FemaleVisitor": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/FemaleVisitor/2/FemaleVisitor.zip",
+    "zip_sha256": "5454b3bf1ac579851b9874179dcb0c30f6115996be8ad28290f5d0416c88f95e",
+    "zip_bytes": 685516
+  },
+  "FemaleVisitorSit": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/FemaleVisitorSit/2/FemaleVisitorSit.zip",
+    "zip_sha256": "84d2a9c65c6e8841d9671e9cb871d2c3834ae303a0086d55f5d9e37a9579d1fd",
+    "zip_bytes": 669884
+  },
+  "IVStand": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/IVStand/2/IVStand.zip",
+    "zip_sha256": "874383744f719ac95892f980fbd774fa31ef79c29cbe10252a234cbc8f25f848",
+    "zip_bytes": 774855
+  },
+  "InstrumentCart1": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/InstrumentCart1/2/InstrumentCart1.zip",
+    "zip_sha256": "70b5ebb40b11a0cd702fe671d3708ca45f2dde6a3211603a2a69260039e7bb64",
+    "zip_bytes": 135677
+  },
+  "InstrumentCart2": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/InstrumentCart2/2/InstrumentCart2.zip",
+    "zip_sha256": "b62a40f8a05386f365713d132cab2deb74b07da5168fb4c769531f602f981d70",
+    "zip_bytes": 702606
+  },
+  "KitchenSink": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/KitchenSink/2/KitchenSink.zip",
+    "zip_sha256": "f75f80b5a5295d73200c99ed6d64be7f84eeb5dbe3a62c12e182b1cf4c5dbdea",
+    "zip_bytes": 41731
+  },
+  "MalePatientBed": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/MalePatientBed/2/MalePatientBed.zip",
+    "zip_sha256": "4ac3f758e9f9400b45caf73747eceb4c7f682c5dc6478d7a9ee05707a729ea54",
+    "zip_bytes": 2087725
+  },
+  "MaleVisitorOnPhone": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/MaleVisitorOnPhone/2/MaleVisitorOnPhone.zip",
+    "zip_sha256": "b9d7538433569ddb9e62f21034490ff933a1db6d81a7895fff1a8a7d40742d22",
+    "zip_bytes": 1394258
+  },
+  "MaleVisitorSit": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/MaleVisitorSit/2/MaleVisitorSit.zip",
+    "zip_sha256": "7bba6117aa8b1de518801c9b14a66600026adc28e531f3e58b6c758ca10914d3",
+    "zip_bytes": 596416
+  },
+  "MetalCabinet": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/MetalCabinet/2/MetalCabinet.zip",
+    "zip_sha256": "c2644af380a622d1cb3ef0fce40d69ad1dcd8ce49416bcae4d36d0274e9dbea5",
+    "zip_bytes": 29065
+  },
+  "MopCart3": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/MopCart3/2/MopCart3.zip",
+    "zip_sha256": "54e9e9db2d1a32d342709b540df5d5d290d04f474ad2ef72c78adb60dcfe2821",
+    "zip_bytes": 5787981
+  },
+  "OfficeChairBlack": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/OfficeChairBlack/2/OfficeChairBlack.zip",
+    "zip_sha256": "c1984e58808c4a3660d597c8d3fc34126d7812fb2f3b3f905de2a73897ea7eae",
+    "zip_bytes": 793096
+  },
+  "ParkingTrolleyMax": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/ParkingTrolleyMax/3/ParkingTrolleyMax.zip",
+    "zip_sha256": "807eaa4b6eeb05f4ff9085310f238f6ab3399ce5f29b83ee38db3ed9413ff411",
+    "zip_bytes": 778398
+  },
+  "ParkingTrolleyMin": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/ParkingTrolleyMin/3/ParkingTrolleyMin.zip",
+    "zip_sha256": "9f842baaf6977e11a5c413366d2ffa0fe0a5eb5a4a2ea42df72a70a6309c3073",
+    "zip_bytes": 1946726
+  },
+  "PatientFSit": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/PatientFSit/2/PatientFSit.zip",
+    "zip_sha256": "23c94538b01818d163e5df4d93aef8e88fd2201e57dbf08a85d9a4a3fcc7aefa",
+    "zip_bytes": 657045
+  },
+  "PatientWheelChair": {
+    "owner": "OpenRobotics",
+    "version": 4,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/PatientWheelChair/4/PatientWheelChair.zip",
+    "zip_sha256": "52d1d43fc56b093ff8f44e151b42894dee11fc283ed19243f7a53129e9a90e76",
+    "zip_bytes": 1175273
+  },
+  "PotatoChipChair": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/PotatoChipChair/3/PotatoChipChair.zip",
+    "zip_sha256": "97ea8b33161f6ca424e45065d01af8f54aea0c1f2db544b27e5203313e675fbd",
+    "zip_bytes": 824743
+  },
+  "Scrubs": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Scrubs/2/Scrubs.zip",
+    "zip_sha256": "1e4a5fbdfc8d02c688290d1c4e39430ec872bf3f976c5fc720cf6e98c740aea7",
+    "zip_bytes": 1028421
+  },
+  "Shower": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Shower/2/Shower.zip",
+    "zip_sha256": "cac1b4f5986ec9e20e8c14a35a9f6a0b61a754c4c84b79d9d5465f104d88bdb7",
+    "zip_bytes": 568856
+  },
+  "StorageRack": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/StorageRack/2/StorageRack.zip",
+    "zip_sha256": "8828cfa9ebbcc7652a71e9eb7ae8191190ccd3c0b76c75530b2d7e6abaae2e7e",
+    "zip_bytes": 70905
+  },
+  "StorageRackCoverOpen": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/StorageRackCoverOpen/2/StorageRackCoverOpen.zip",
+    "zip_sha256": "5dbaa6e783b1c4e24e62101db6dca0e0074138ce2eb50479fb86eb29efa5c710",
+    "zip_bytes": 635216
+  },
+  "StorageRackCovered": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/StorageRackCovered/2/StorageRackCovered.zip",
+    "zip_sha256": "fc94bfaf762d7c39e8a2ed27aa2f2172717d2a005cd416b172357a78fc995426",
+    "zip_bytes": 536807
+  },
+  "SurgicalTrolley": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/SurgicalTrolley/2/SurgicalTrolley.zip",
+    "zip_sha256": "651f5553c160be33395eb3e7e40520e8d38c74d350cc649ca9e6870d48b8d5b7",
+    "zip_bytes": 849805
+  },
+  "SurgicalTrolleyMed": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/SurgicalTrolleyMed/2/SurgicalTrolleyMed.zip",
+    "zip_sha256": "f4c29738dfe4af280dcfbed0f9fa1e1affa1e60792d6a936fa386ba1b48b5519",
+    "zip_bytes": 860176
+  },
+  "Toilet": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Toilet/2/Toilet.zip",
+    "zip_sha256": "27f2bf063764bf8ff7f0e0d1599457902daa87c03d58e7b2a6e1e5b4fec18d86",
+    "zip_bytes": 205503
+  },
+  "TrolleyBed": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/TrolleyBed/3/TrolleyBed.zip",
+    "zip_sha256": "7eaa8144f09b715ed8ff6768c80de6cc4b44447cc6a0449f18549c509f701cd7",
+    "zip_bytes": 1015682
+  },
+  "TrolleyBedPatient": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/TrolleyBedPatient/3/TrolleyBedPatient.zip",
+    "zip_sha256": "46ddf111c7698ce2f4096977181b18d6a8594f8c7873c7f38665ccf81b1d684b",
+    "zip_bytes": 1479205
+  },
+  "VendingMachine": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/VendingMachine/3/VendingMachine.zip",
+    "zip_sha256": "ef8c9b5f62b815dbc3866d6439556de82819b4bb7363248cf2f5df94fc4d9c5c",
+    "zip_bytes": 619550
+  },
+  "VisitorKidSit": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/VisitorKidSit/2/VisitorKidSit.zip",
+    "zip_sha256": "c913b16f720e9e044ee8f524ba14676a25807ca76f98f2f1bd0d2a15c1362122",
+    "zip_bytes": 744956
+  },
+  "WhiteChipChair": {
+    "owner": "OpenRobotics",
+    "version": 3,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/WhiteChipChair/3/WhiteChipChair.zip",
+    "zip_sha256": "a1f3ab975862ae39fbcb39b1722731a9cf41670b0db5b23cca6f43dc868d0e3c",
+    "zip_bytes": 792333
+  },
+  "XRayMachine": {
+    "owner": "OpenRobotics",
+    "version": 2,
+    "license": "Creative Commons Attribution 4.0 International",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/XRayMachine/2/XRayMachine.zip",
+    "zip_sha256": "353d10ac99d34ede865949fa09d0df73ff18deac53c39f35b9347ffe4ebd1f94",
+    "zip_bytes": 345665
+  }
+}

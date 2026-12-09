@@ -1,0 +1,68 @@
+{
+  "worlds": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/worlds.tar.gz",
+    "sha256": "2939b0daa73bd560362bbcb3b2657628462e8cb2512f8cb5b22d2255448cadf5",
+    "archive_bytes": 121759,
+    "members": 8
+  },
+  "decoration": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/decoration.tar.gz",
+    "sha256": "fd2a0bfd6c9511a9f5eb63b751956de4772eb2094ca8451384c052c750df1c93",
+    "archive_bytes": 21517381,
+    "members": 342
+  },
+  "earthquake": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/earthquake.tar.gz",
+    "sha256": "835f27916c5ce3ce817605dcb865bd3ab3d9c9412ce2e039ff64045f9e69e810",
+    "archive_bytes": 11479734,
+    "members": 153
+  },
+  "electronics": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/electronics.tar.gz",
+    "sha256": "f14bec5e0c3aedc73c015935de5bc23560ea5b8f6ee302567c9d4dddaaf6a3aa",
+    "archive_bytes": 14971767,
+    "members": 211
+  },
+  "food": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/food.tar.gz",
+    "sha256": "8e6db768b0fe910f93ff19edd829349b82363d32b4ecd92c43fc76901f49e76e",
+    "archive_bytes": 6338134,
+    "members": 153
+  },
+  "furniture": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/furniture.tar.gz",
+    "sha256": "81770a6b6158e7c0d51216d391dd5e91f4eb62adc2c40096cf4e4f65c78a164d",
+    "archive_bytes": 73848712,
+    "members": 419
+  },
+  "kitchen": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/kitchen.tar.gz",
+    "sha256": "7f38248df1d41d35bce65135a9a55f7a82a29d2f10719748b6418c7d196dba57",
+    "archive_bytes": 4869642,
+    "members": 118
+  },
+  "miscellaneous": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/miscellaneous.tar.gz",
+    "sha256": "6bbf388b4950e89d4544ebffcf81865514581f032f02604a1cb33dac6b8ec610",
+    "archive_bytes": 165645889,
+    "members": 614
+  },
+  "shapes": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/shapes.tar.gz",
+    "sha256": "7ebbbd6ba020d8f30e51d017c711f177164da4a1c9d5cd5b8544ef7987c1f85f",
+    "archive_bytes": 5167,
+    "members": 109
+  },
+  "stationery": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/stationery.tar.gz",
+    "sha256": "62cfd035841e77a26ca52f415b7d7dcf09ee97732051f8c140abe362c7479cdf",
+    "archive_bytes": 16757826,
+    "members": 456
+  },
+  "tools": {
+    "url": "https://data.nvision2.eecs.yorku.ca/3DGEMS/data/tools.tar.gz",
+    "sha256": "1264857f73a0b08aab34ca78a3cce7ad42d7ceef676e1b4fa0a71a0df9619f27",
+    "archive_bytes": 2084611,
+    "members": 44
+  }
+}
