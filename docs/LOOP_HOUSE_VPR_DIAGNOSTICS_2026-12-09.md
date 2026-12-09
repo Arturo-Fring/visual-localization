@@ -169,3 +169,43 @@ python3 scripts/lab_queue.py configs/lab/loop-house-route-pilot-reverse.json --e
 MPLCONFIGDIR=/tmp/mpl-uirs PYTHONPATH=. .lab/envs/cpu-geometry/bin/python \
   examples/library/audit_loop_house_route_pilot.py --reverse
 ```
+
+## Последовательная локализация на роботных RGB
+
+Для прямого и обратного пилота создан отдельный sensor index: RGB-путь,
+SHA и время кадра. GT XY, ближайшая с допуском 0,5 с метка узла или
+ориентированного ребра находятся только в `evaluation/`. В каждом
+проходе 96 кадров; на обратном 71 кадр имеет близкую GT-пробу, из них
+25 — внутри радиуса 0,6 м от W0, C0 или E0. Это узкая узловая метрика:
+промежутки на рёбрах не записываются как ошибки места.
+
+CosPlace с прежней FreeCamera reference-картой этих трёх мест дал на
+25 узловых кадрах обратного роботного прохода Top-1 **0,72**.
+Причинный фильтр с полным графом (временная память без физической
+топологии) и фильтр с физической цепью W0—C0—E0 дали те же **0,72**.
+Использованы одинаковые сохранённые scores и фиксированные параметры
+существующего кода: temperature 0,07, rate 0,2 с⁻¹, recovery 0,02.
+Это не показывает вклада графа в данный короткий маршрут. При
+искусственно неверной начальной массе в W0 правильное известное место
+впервые восстановилось лишь на кадре 31 (33,86 с записи), уже после
+начального участка E0: раннее восстановление здесь не удалось.
+
+Причинный DTW по пяти уже увиденным кадрам с прямым роботным маршрутом
+как шаблоном дал Top-1 **0,48** на тех же 25 узловых кадрах; лишь 20
+из 25 сопоставлений указали на узловой, а не переходный шаблонный кадр.
+Шаблонный прямой и проверочный обратный проходы имеют разные направления
+камеры и свет. Большая часть DTW сопоставлений предпочла прямой порядок,
+несмотря на реальный обратный ход. Это отрицательный результат для
+текущего шаблона, окна и дескрипторов, без подбора по test.
+[Покадровые оценки и апостериорные распределения](lab_evidence/2026-12-09/loop-house-vpr/route-sequence.json),
+[график](lab_evidence/2026-12-09/loop-house-vpr/route-sequence.png).
+
+```bash
+PYTHONPATH=. .lab/envs/cpu-geometry/bin/python scripts/lab_prepare_loop_house_route_dataset.py
+OMP_NUM_THREADS=2 PYTHONPATH=. .lab/envs/local-matching/bin/python \
+  scripts/lab_vpr_descriptors.py --dataset .lab/datasets/loop-house-v1 \
+  --model cosplace --output .lab/features/loop-house-v1/cosplace \
+  --splits route_forward route_reverse
+MPLCONFIGDIR=/tmp/mpl-uirs PYTHONPATH=. .lab/envs/cpu-geometry/bin/python \
+  examples/library/compare_loop_house_route_sequence.py
+```
