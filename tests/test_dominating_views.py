@@ -42,3 +42,13 @@ def test_dominating_set_independent_of_edge_insertion_order() -> None:
     first = nx.Graph(edges)
     second = nx.Graph(reversed(edges))
     assert dominating_views(first) == dominating_views(second)
+
+
+def test_surface_coverage_uses_reference_union() -> None:
+    """Покрытие поверхности не следует путать с доминированием вершин."""
+    from scripts.lab_compare_dominating_views import surface_coverage
+
+    voxels = {"a": {(0, 0, 0), (1, 0, 0)},
+              "b": {(1, 0, 0), (2, 0, 0)}}
+    assert surface_coverage(voxels, ["a"]) == 2 / 3
+    assert surface_coverage(voxels, ["a", "b"]) == 1

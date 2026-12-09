@@ -172,7 +172,105 @@
           "target": "west_yaw270",
           "iou": 0.1937869822485207
         }
-      ]
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "south_yaw000"
+          ],
+          "observed_surface_fraction": 0.5969387755102041,
+          "distinct_camera_xy": 3
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180"
+          ],
+          "observed_surface_fraction": 0.7554945054945055,
+          "distinct_camera_xy": 2
+        },
+        "uniform": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.4552590266875981,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090"
+          ],
+          "observed_surface_fraction": 0.3536106750392465,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_1": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw090"
+          ],
+          "observed_surface_fraction": 0.37755102040816324,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "desk_yaw090",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw090"
+          ],
+          "observed_surface_fraction": 0.5,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "south_yaw000",
+            "west_yaw000",
+            "west_yaw180"
+          ],
+          "observed_surface_fraction": 0.640502354788069,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_4": {
+          "selected": [
+            "east_yaw270",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.5078492935635793,
+          "distinct_camera_xy": 3
+        }
+      }
     },
     {
       "threshold": 0.1,
@@ -251,7 +349,113 @@
           "target": "west_yaw270",
           "iou": 0.1937869822485207
         }
-      ]
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw000"
+          ],
+          "observed_surface_fraction": 0.6012558869701727,
+          "distinct_camera_xy": 3
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090"
+          ],
+          "observed_surface_fraction": 0.8296703296703297,
+          "distinct_camera_xy": 2
+        },
+        "uniform": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.5031397174254317,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000"
+          ],
+          "observed_surface_fraction": 0.5058869701726845,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_1": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw090"
+          ],
+          "observed_surface_fraction": 0.4085557299843014,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw000",
+            "west_yaw000"
+          ],
+          "observed_surface_fraction": 0.6444270015698587,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "south_yaw000",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.6495290423861853,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_4": {
+          "selected": [
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.5345368916797488,
+          "distinct_camera_xy": 3
+        }
+      }
     },
     {
       "threshold": 0.2,
@@ -300,7 +504,153 @@
           "target": "west_yaw090",
           "iou": 0.2860696517412935
         }
-      ]
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.859497645211931,
+          "distinct_camera_xy": 4
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090",
+            "west_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "east_yaw270"
+          ],
+          "observed_surface_fraction": 0.9831240188383046,
+          "distinct_camera_xy": 4
+        },
+        "uniform": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.7656985871271585,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180"
+          ],
+          "observed_surface_fraction": 0.8677394034536892,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_1": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090"
+          ],
+          "observed_surface_fraction": 0.7594191522762951,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9258241758241759,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.7488226059654631,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_4": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.8092621664050236,
+          "distinct_camera_xy": 4
+        }
+      }
     },
     {
       "threshold": 0.3,
@@ -336,7 +686,169 @@
           "target": "west_yaw090",
           "iou": 0.3010948905109489
         }
-      ]
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9615384615384616,
+          "distinct_camera_xy": 4
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090",
+            "west_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "east_yaw270",
+            "desk_yaw000",
+            "east_yaw180"
+          ],
+          "observed_surface_fraction": 0.9960753532182104,
+          "distinct_camera_xy": 4
+        },
+        "uniform": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9752747252747253,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9839089481946625,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_1": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9823390894819466,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.8795133437990581,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9120879120879121,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_4": {
+          "selected": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "observed_surface_fraction": 0.9419152276295133,
+          "distinct_camera_xy": 4
+        }
+      }
     }
   ]
 }

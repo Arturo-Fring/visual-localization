@@ -22,6 +22,20 @@ from uirs.maps.rgbd_surfaces import RgbdView
 from uirs.research.dominating_views import (
     dominating_views, pairwise_voxel_iou, visible_voxels,
 )
+from uirs.research.keyviews import greedy_landmark_cover
+
+
+def surface_coverage(voxels: dict[str, set[tuple[int, int, int]]],
+                     selected: list[str]) -> float:
+    """Долю уникальных наблюдаемых reference-ячеек, покрытых кадрами S.
+
+    Знаменатель — объединение только снятых reference-кадров, а не все
+    поверхности помещения. Метрика не оценивает невидимые области.
+    """
+    universe = set().union(*voxels.values()) if voxels else set()
+    if not universe:
+        return 0.0
+    return len(set().union(*(voxels[name] for name in selected))) / len(universe)
 
 
 def load_views(capture: Path) -> list[RgbdView]:
@@ -75,6 +89,24 @@ def compare(capture: Path, output: Path, *, voxel_m: float = 0.3,
                      "dominated_count": len(covered), "coverage_fraction": len(covered) / len(names),
                      "edge_data": [{"source": a, "target": b, "iou": data["iou"]}
                                    for a, b, data in graph.edges(data=True)]})
+        budget = len(selected)
+        baselines = {
+            "dominating_set": selected,
+            "maximum_surface_coverage": greedy_landmark_cover(voxels, budget),
+            "uniform": [names[i] for i in np.linspace(0, len(names) - 1,
+                                                       budget, dtype=int)],
+        }
+        for seed in range(5):
+            baselines[f"random_seed_{seed}"] = sorted(
+                np.random.default_rng(seed).choice(names, budget, replace=False).tolist())
+        positions = {view.name: tuple(float(value) for value in
+                                     view.T_world_optical[:2, 3]) for view in views}
+        rows[-1]["equal_budget_baselines"] = {
+            method: {"selected": ids,
+                     "observed_surface_fraction": surface_coverage(voxels, ids),
+                     "distinct_camera_xy": len({positions[name] for name in ids})}
+            for method, ids in baselines.items()
+        }
     result = {"capture": str(capture.resolve()), "ids": names,
               "voxel_m": voxel_m, "pixel_stride": pixel_stride,
               "voxel_counts": {name: len(voxels[name]) for name in names},
