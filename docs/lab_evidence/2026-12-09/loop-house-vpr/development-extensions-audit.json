@@ -1,0 +1,659 @@
+{
+  "development_reverse": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/loop-house-development-reverse-rgbd/attempt-1796833002832127647/capture",
+    "scene_id": "loop_house_v1",
+    "session_role": "development_reverse",
+    "world_sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
+    "frame_count": 30,
+    "counts_by_planned_place": {
+      "E2": 2,
+      "transition": 10,
+      "E1": 2,
+      "E0": 2,
+      "C0": 4,
+      "S": 2,
+      "C1": 2,
+      "W1": 2,
+      "W2": 2,
+      "C2": 2
+    },
+    "min_valid_depth_fraction": 0.9503083333333333,
+    "low_texture_frames_rgb_std_lt_10": [
+      "development_reverse_001",
+      "development_reverse_005",
+      "development_reverse_011",
+      "development_reverse_026"
+    ],
+    "identical_rgb_groups": [
+      [
+        "development_reverse_005",
+        "development_reverse_011"
+      ]
+    ],
+    "max_position_error_m": 0.0,
+    "max_yaw_error_rad": 2.220446049250313e-16,
+    "K": [
+      [
+        366.0975443424904,
+        0.0,
+        200.5
+      ],
+      [
+        0.0,
+        366.0975443424904,
+        150.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "views": [
+      {
+        "id": "development_reverse_000",
+        "planned_place": "E2",
+        "rgb_std": 58.61298709936932,
+        "valid_depth_fraction": 0.9861833333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "b58226a130af85e1e5d24911fd2511cc56903add0211d87163b037673eff4b76"
+      },
+      {
+        "id": "development_reverse_001",
+        "planned_place": "transition",
+        "rgb_std": 8.430653737992715,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "49d41fdc8a045be9f702d5c7d46a568c3caaa5a2569f30d58ad462ad87a58e6f"
+      },
+      {
+        "id": "development_reverse_002",
+        "planned_place": "E1",
+        "rgb_std": 67.86427419984798,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "af2f6bce6ee40bfa0ecd66f576a78e246ab86cfc1d35c35c65448a6506ce0291"
+      },
+      {
+        "id": "development_reverse_003",
+        "planned_place": "E1",
+        "rgb_std": 76.26210902780223,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "65857ef58facff8988bc7cb5da94ee7ea6e570046af2f3fd18438507eae0c541"
+      },
+      {
+        "id": "development_reverse_004",
+        "planned_place": "transition",
+        "rgb_std": 46.08343869600674,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "8e60b3c0e77df0cbefb7089aaea2b948e2ea0abd3d9e24a2810f814fbab40b3c"
+      },
+      {
+        "id": "development_reverse_005",
+        "planned_place": "E0",
+        "rgb_std": 0.816496580927726,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "b20a04828dd6087b7d5ff28451bb5c4575784bae65e7ee2ae274efbd11edd986"
+      },
+      {
+        "id": "development_reverse_006",
+        "planned_place": "E0",
+        "rgb_std": 64.15305613235896,
+        "valid_depth_fraction": 0.9503583333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "ef018a0bb706a5a12cae91c0280a08ea8a5f143e748bd6828969371b8e5a87bb"
+      },
+      {
+        "id": "development_reverse_007",
+        "planned_place": "transition",
+        "rgb_std": 38.314463018672875,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 2.220446049250313e-16,
+        "rgb_sha256": "6f973cd2c95ce6c4ce84cbd9b1a62331e4625cd3cc630f2be9f9d28631932585"
+      },
+      {
+        "id": "development_reverse_008",
+        "planned_place": "C0",
+        "rgb_std": 56.19519104398848,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 2.220446049250313e-16,
+        "rgb_sha256": "8a3d82f399ce1470c2ac9bd3932ad71afc208d8ef223307f17547aeafd5378b8"
+      },
+      {
+        "id": "development_reverse_009",
+        "planned_place": "C0",
+        "rgb_std": 59.21179812139518,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "3dd49fb38df4a34f22fca6417f740502aa4fd334a3fb28aee1991715890c4902"
+      },
+      {
+        "id": "development_reverse_010",
+        "planned_place": "transition",
+        "rgb_std": 42.12829414443887,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "85d52113b320562be12c5195e8c35a11c13471387b72d6ab45e4c04075db896e"
+      },
+      {
+        "id": "development_reverse_011",
+        "planned_place": "S",
+        "rgb_std": 0.816496580927726,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "b20a04828dd6087b7d5ff28451bb5c4575784bae65e7ee2ae274efbd11edd986"
+      },
+      {
+        "id": "development_reverse_012",
+        "planned_place": "S",
+        "rgb_std": 55.61055864656696,
+        "valid_depth_fraction": 0.9555083333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "91d2b9122795bd0e55e1a904691526a7656cf2e317ab69546d35655b8738cbb7"
+      },
+      {
+        "id": "development_reverse_013",
+        "planned_place": "transition",
+        "rgb_std": 12.286987201912806,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "9693551c554e49fcd429b087daf639b120a2db5ecb0caf67e2db59117e45cbf4"
+      },
+      {
+        "id": "development_reverse_014",
+        "planned_place": "C0",
+        "rgb_std": 55.888739814946355,
+        "valid_depth_fraction": 0.9926,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "44689ed52d8e94c04432fbf2528bec495c6efc8763187827e0111d412249a7e6"
+      },
+      {
+        "id": "development_reverse_015",
+        "planned_place": "C0",
+        "rgb_std": 51.60379931645861,
+        "valid_depth_fraction": 0.9633166666666667,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "e8526bbc767dc35c15ed1ff1b887d424ab0615e5a86276587ad198ff6666df7b"
+      },
+      {
+        "id": "development_reverse_016",
+        "planned_place": "transition",
+        "rgb_std": 12.935485965029457,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "e342bb2fe1b26a679792bdce9b5e4279f98c634d450dcaad2c002dc80a58a00b"
+      },
+      {
+        "id": "development_reverse_017",
+        "planned_place": "C1",
+        "rgb_std": 43.356741235098426,
+        "valid_depth_fraction": 0.9519583333333334,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "ae6ca2bee947aa14794f82eb2693948cea3f7019c6f499db9e1abaf809fd68db"
+      },
+      {
+        "id": "development_reverse_018",
+        "planned_place": "C1",
+        "rgb_std": 35.98431430845678,
+        "valid_depth_fraction": 0.9576916666666667,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "2d851ba0cbbff841c30abf201d97c6203777d1101f433b164d8190590e0fe8e9"
+      },
+      {
+        "id": "development_reverse_019",
+        "planned_place": "transition",
+        "rgb_std": 25.010797689481368,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 2.220446049250313e-16,
+        "rgb_sha256": "c275f4f42099ce2030ca9042847ba69511a4561348e1cee146cb09822ca0720c"
+      },
+      {
+        "id": "development_reverse_020",
+        "planned_place": "W1",
+        "rgb_std": 31.07965224078216,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 2.220446049250313e-16,
+        "rgb_sha256": "306fef4466e0d554c04d6440b33feea84fe1705c8f99f4da768936beb1500568"
+      },
+      {
+        "id": "development_reverse_021",
+        "planned_place": "W1",
+        "rgb_std": 28.812082545732423,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "6d864308251dc8c0041474172ac9eaae03fe4abf56fa534859572b2eda548c07"
+      },
+      {
+        "id": "development_reverse_022",
+        "planned_place": "transition",
+        "rgb_std": 12.575416995662893,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "2b1037c714ffedf33ea4f361e29986e7eaa58af0623fd0372ffc1716b2f346a2"
+      },
+      {
+        "id": "development_reverse_023",
+        "planned_place": "W2",
+        "rgb_std": 15.322516261234718,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "e7a60036881707227255962a4984e5a1ec742543342e220b64729948e98bd77d"
+      },
+      {
+        "id": "development_reverse_024",
+        "planned_place": "W2",
+        "rgb_std": 40.672558929201585,
+        "valid_depth_fraction": 0.9503083333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "64fed883cee408ee7ef958799296981e95de005284f86de41588cfc5ec9e5178"
+      },
+      {
+        "id": "development_reverse_025",
+        "planned_place": "transition",
+        "rgb_std": 10.32689708318027,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "5bf80a20a9e379b9b43a9519fb8515db4925b825767458c900c2936b7b252d28"
+      },
+      {
+        "id": "development_reverse_026",
+        "planned_place": "C2",
+        "rgb_std": 9.527291075417661,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "ff45593ff0de7685978f852b9f5e2ef2b273a254d50b26572a8add4508626e3b"
+      },
+      {
+        "id": "development_reverse_027",
+        "planned_place": "C2",
+        "rgb_std": 50.71596063023111,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "ec8c7c1e229113ee0b227c8a1cc8ed738ac9ccc020aaac320320d5f52a954ff5"
+      },
+      {
+        "id": "development_reverse_028",
+        "planned_place": "transition",
+        "rgb_std": 14.265686410244404,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "047520bdaa0548996202241964839bb33335b6d4340ea03eb43b8669cd0934ab"
+      },
+      {
+        "id": "development_reverse_029",
+        "planned_place": "E2",
+        "rgb_std": 13.783321990160589,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "5c1023daf98ef93ad4db39acd9c756935eb49b5a868d24a1840a3b08d093afb1"
+      }
+    ]
+  },
+  "development_cross": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/loop-house-development-cross-rgbd/attempt-1796833037150183678/capture",
+    "scene_id": "loop_house_v1",
+    "session_role": "development_cross",
+    "world_sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
+    "frame_count": 30,
+    "counts_by_planned_place": {
+      "W0": 1,
+      "transition": 10,
+      "W1": 2,
+      "C1": 4,
+      "C2": 2,
+      "E2": 2,
+      "E1": 2,
+      "C0": 4,
+      "S": 2,
+      "E0": 1
+    },
+    "min_valid_depth_fraction": 0.9121833333333333,
+    "low_texture_frames_rgb_std_lt_10": [
+      "development_cross_011",
+      "development_cross_013",
+      "development_cross_024",
+      "development_cross_029"
+    ],
+    "identical_rgb_groups": [
+      [
+        "development_cross_011",
+        "development_cross_013",
+        "development_cross_024"
+      ]
+    ],
+    "max_position_error_m": 0.0,
+    "max_yaw_error_rad": 2.220446049250313e-16,
+    "K": [
+      [
+        366.0975443424904,
+        0.0,
+        200.5
+      ],
+      [
+        0.0,
+        366.0975443424904,
+        150.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "views": [
+      {
+        "id": "development_cross_000",
+        "planned_place": "W0",
+        "rgb_std": 38.47360368703024,
+        "valid_depth_fraction": 0.9121833333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "bf36d4e811327f953c6844fe43e839e301a2554539ac6968e2e8694f4a389626"
+      },
+      {
+        "id": "development_cross_001",
+        "planned_place": "transition",
+        "rgb_std": 44.17124485378287,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "56e1be2a62e2e339e8dca38f6bd876c8c8ba067865c4179ea74a13eab837c20c"
+      },
+      {
+        "id": "development_cross_002",
+        "planned_place": "W1",
+        "rgb_std": 38.20936900822198,
+        "valid_depth_fraction": 0.9911416666666667,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "0ea3a09b82546fc1e410e576dedb122a5654d0e3290b685191d4cb910da97483"
+      },
+      {
+        "id": "development_cross_003",
+        "planned_place": "W1",
+        "rgb_std": 34.05418481380577,
+        "valid_depth_fraction": 0.9939833333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "1cdaf820fa0b88223b2e248b4061107559c228ecdddc908294c8ad200129c4eb"
+      },
+      {
+        "id": "development_cross_004",
+        "planned_place": "transition",
+        "rgb_std": 40.52792919909179,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "1fddefec9023473029ca7ac523fff2a7a5e37e5d8c57bf37170835f7be64a55e"
+      },
+      {
+        "id": "development_cross_005",
+        "planned_place": "C1",
+        "rgb_std": 73.74490898619338,
+        "valid_depth_fraction": 0.9171583333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "1c82aeed4fd6c50c95a5d32160f3e56b55536434754a1d9a29187f3ed1102b7b"
+      },
+      {
+        "id": "development_cross_006",
+        "planned_place": "C1",
+        "rgb_std": 72.52637238483543,
+        "valid_depth_fraction": 0.91615,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "9577530d8e965e1d9a06f27fbafc51368e884e80211b89246e03d1394fdb73a0"
+      },
+      {
+        "id": "development_cross_007",
+        "planned_place": "transition",
+        "rgb_std": 35.633872354440534,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "57f9a353ca3e700c5ce5a6e9d1013eafba74495b59e00bf2c89e013f8a305135"
+      },
+      {
+        "id": "development_cross_008",
+        "planned_place": "C2",
+        "rgb_std": 11.233175429639454,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "9da24d33cfdef997c4338a565deb97bc9def63a3c93fe5be78de4b83d5128b24"
+      },
+      {
+        "id": "development_cross_009",
+        "planned_place": "C2",
+        "rgb_std": 49.19591900338656,
+        "valid_depth_fraction": 0.9138916666666667,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "f67c0cec379f7b7cc6f53fa2ffc97e718ab267ce0d6d496902c698a6d0acad1a"
+      },
+      {
+        "id": "development_cross_010",
+        "planned_place": "transition",
+        "rgb_std": 56.902410675977976,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "6e65ecaf96765f7eefe4f9ca3b1d63df70b4563ae1000a80eef558cafa1cee68"
+      },
+      {
+        "id": "development_cross_011",
+        "planned_place": "E2",
+        "rgb_std": 0.816496580927726,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "b20a04828dd6087b7d5ff28451bb5c4575784bae65e7ee2ae274efbd11edd986"
+      },
+      {
+        "id": "development_cross_012",
+        "planned_place": "E2",
+        "rgb_std": 52.745316455445234,
+        "valid_depth_fraction": 0.9212333333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "35d7508b69433b5a5081230ec66c868ba21ebadd1654697580f9d75ef6ba1f60"
+      },
+      {
+        "id": "development_cross_013",
+        "planned_place": "transition",
+        "rgb_std": 0.816496580927726,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "b20a04828dd6087b7d5ff28451bb5c4575784bae65e7ee2ae274efbd11edd986"
+      },
+      {
+        "id": "development_cross_014",
+        "planned_place": "E1",
+        "rgb_std": 82.79817768100331,
+        "valid_depth_fraction": 0.9708,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "0cbb808e17728f26068dd9a9b5075a843f699dbfd140c15531f86958068bc04a"
+      },
+      {
+        "id": "development_cross_015",
+        "planned_place": "E1",
+        "rgb_std": 64.66561134870419,
+        "valid_depth_fraction": 0.9925,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 2.220446049250313e-16,
+        "rgb_sha256": "6c0f795c6f3fa4be7b7bb9f121f8917f808e087c2deaea573053f3ed80a0cbba"
+      },
+      {
+        "id": "development_cross_016",
+        "planned_place": "transition",
+        "rgb_std": 19.429041457893945,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 2.220446049250313e-16,
+        "rgb_sha256": "1f2fc385ab8a599ad72b18415406f5fb69b825b6a677e50ba631b2ff9119855e"
+      },
+      {
+        "id": "development_cross_017",
+        "planned_place": "C1",
+        "rgb_std": 41.096719790735904,
+        "valid_depth_fraction": 0.9171333333333334,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "7ae89c51f5849e8e727d73f8e57d71cade141415451f456772859111b93cc045"
+      },
+      {
+        "id": "development_cross_018",
+        "planned_place": "C1",
+        "rgb_std": 37.755729556118816,
+        "valid_depth_fraction": 0.91595,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "0b17cf16780167ceda722bf1b34ba9fccf5867555e04ac97d0578291ddf93b62"
+      },
+      {
+        "id": "development_cross_019",
+        "planned_place": "transition",
+        "rgb_std": 19.596532491894965,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "357ab1f625ff8cca0084ab9d11046fe0cfa7ab08076999f1da49629bbf72bd13"
+      },
+      {
+        "id": "development_cross_020",
+        "planned_place": "C0",
+        "rgb_std": 80.14506381851335,
+        "valid_depth_fraction": 0.9766833333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "fd24348379ec0500b15f188fdfdbbd94555eec0c3789a487f54f1c0f815affc5"
+      },
+      {
+        "id": "development_cross_021",
+        "planned_place": "C0",
+        "rgb_std": 52.96895229061223,
+        "valid_depth_fraction": 0.9505416666666666,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "17f01525c8f8de9da578764c6fd60976b40141219bda9d8a21207d09fe1d0eef"
+      },
+      {
+        "id": "development_cross_022",
+        "planned_place": "transition",
+        "rgb_std": 22.4526653858238,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "04c0f061e184ae7c5a944a3d21a1b3cd53dc052626bab340e7f74e9bf19174f4"
+      },
+      {
+        "id": "development_cross_023",
+        "planned_place": "S",
+        "rgb_std": 35.787712707015466,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "c6abcb7cfeb7cd5a0e7c687efd613cea621161a36fa6b39edd4d2b5898b4091a"
+      },
+      {
+        "id": "development_cross_024",
+        "planned_place": "S",
+        "rgb_std": 0.816496580927726,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 3.2526065174565133e-19,
+        "rgb_sha256": "b20a04828dd6087b7d5ff28451bb5c4575784bae65e7ee2ae274efbd11edd986"
+      },
+      {
+        "id": "development_cross_025",
+        "planned_place": "transition",
+        "rgb_std": 75.33869451522561,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "1fdcdd0ab26791792ee8d4f73066e422a9528b98c238f4d3403770372a5c8cec"
+      },
+      {
+        "id": "development_cross_026",
+        "planned_place": "C0",
+        "rgb_std": 64.68419587997285,
+        "valid_depth_fraction": 0.9172333333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "011654c4740bfc90437c6c98af4170ebaf177f29c3a2298ab2e12be1ce5d81fc"
+      },
+      {
+        "id": "development_cross_027",
+        "planned_place": "C0",
+        "rgb_std": 59.74365496408145,
+        "valid_depth_fraction": 0.9918333333333333,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "6e092d89370398aa7cfe7a6686e2dd100ecc271639c07d121873984e3e4c71a4"
+      },
+      {
+        "id": "development_cross_028",
+        "planned_place": "transition",
+        "rgb_std": 57.89565870943713,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "52ae2644aa69689cc900b7b8f619369ecab4a5bc53cdea29a2e4b72a2be4dbae"
+      },
+      {
+        "id": "development_cross_029",
+        "planned_place": "E0",
+        "rgb_std": 4.40707109170893,
+        "valid_depth_fraction": 1.0,
+        "position_error_m": 0.0,
+        "yaw_error_rad": 0.0,
+        "rgb_sha256": "2fc021a0f5a6c92c6da16567013b072d22e85455079c95a015c975ac1f1d46ac"
+      }
+    ]
+  },
+  "cross_session_identical_rgb": [
+    [
+      "development_reverse:development_reverse_005",
+      "development_reverse:development_reverse_011",
+      "development_cross:development_cross_011",
+      "development_cross:development_cross_013",
+      "development_cross:development_cross_024",
+      "development:development_023"
+    ]
+  ]
+}

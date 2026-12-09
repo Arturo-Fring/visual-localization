@@ -1,0 +1,529 @@
+{
+  "scene_id": "loop_house_v1",
+  "session_role": "development_cross",
+  "session_seed": 606,
+  "lighting": "day_side",
+  "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world",
+  "world_sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
+  "model_name": "uirs_loop_development_cross_camera",
+  "namespace": "/uirs_loop_development_cross",
+  "width": 400,
+  "height": 300,
+  "horizontal_fov": 1.0,
+  "near_m": 0.08,
+  "far_m": 15.0,
+  "update_hz": 5.0,
+  "capture_mode": "oracle_free_camera_static; robot route is separate",
+  "views": [
+    {
+      "id": "development_cross_000",
+      "pose": [
+        -4.043892978530233,
+        -2.55,
+        1.1,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "W0",
+      "route_edge": [
+        "W0",
+        "W1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_001",
+      "pose": [
+        -4.037041354755015,
+        -1.5,
+        1.1,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W0",
+        "W1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_002",
+      "pose": [
+        -3.9243130080662265,
+        -0.4500000000000002,
+        1.1,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "W0",
+        "W1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_003",
+      "pose": [
+        -3.4,
+        -0.010231891980279406,
+        1.1,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "W1",
+        "C1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_004",
+      "pose": [
+        -2.0,
+        -0.06456124847639984,
+        1.1,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W1",
+        "C1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_005",
+      "pose": [
+        -0.6000000000000001,
+        -0.07287941826859945,
+        1.1,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "W1",
+        "C1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_006",
+      "pose": [
+        0.026655884831287044,
+        0.44999999999999996,
+        1.1,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C1",
+        "C2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_007",
+      "pose": [
+        -0.030650120510471127,
+        1.5,
+        1.1,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C1",
+        "C2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_008",
+      "pose": [
+        0.05224622466471656,
+        2.55,
+        1.1,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "C2",
+      "route_edge": [
+        "C1",
+        "C2"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_009",
+      "pose": [
+        0.6,
+        3.0537565413939434,
+        1.1,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "C2",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_010",
+      "pose": [
+        2.0,
+        3.0068677079475035,
+        1.1,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_011",
+      "pose": [
+        3.4,
+        2.967236467741967,
+        1.1,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "E2",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_012",
+      "pose": [
+        3.9796265699912183,
+        2.55,
+        1.1,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "E2",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_013",
+      "pose": [
+        3.97845680029675,
+        1.5,
+        1.1,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_014",
+      "pose": [
+        4.001828305285899,
+        0.4500000000000002,
+        1.1,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_015",
+      "pose": [
+        3.4,
+        -0.0052989319737924145,
+        1.1,
+        0.0,
+        0.05,
+        1.571592653589793
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "E1",
+        "C1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_016",
+      "pose": [
+        2.0,
+        -0.07173373872766133,
+        1.1,
+        0.0,
+        0.05,
+        -1.571592653589793
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E1",
+        "C1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_017",
+      "pose": [
+        0.6000000000000001,
+        0.00807747772397828,
+        1.1,
+        0.0,
+        0.05,
+        3.141592653589793
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "E1",
+        "C1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_018",
+      "pose": [
+        -0.06857243308850126,
+        -0.44999999999999996,
+        1.1,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C1",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_019",
+      "pose": [
+        0.03677297486489749,
+        -1.5,
+        1.1,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C1",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_020",
+      "pose": [
+        -0.01015824475825386,
+        -2.55,
+        1.1,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C1",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_021",
+      "pose": [
+        0.06371945641726044,
+        -3.45,
+        1.1,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_022",
+      "pose": [
+        0.07105880982739159,
+        -4.5,
+        1.1,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_023",
+      "pose": [
+        -0.032394059134145524,
+        -5.55,
+        1.1,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "S",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_024",
+      "pose": [
+        0.03500310036411708,
+        -5.55,
+        1.1,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "S",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_025",
+      "pose": [
+        -0.07417067950297547,
+        -4.5,
+        1.1,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_026",
+      "pose": [
+        0.0353230260269992,
+        -3.45,
+        1.1,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_cross_027",
+      "pose": [
+        0.6,
+        -2.9506954345053122,
+        1.1,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "E0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_cross_028",
+      "pose": [
+        2.0,
+        -2.9898025617672577,
+        1.1,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "E0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_cross_029",
+      "pose": [
+        3.4,
+        -3.0794778508499028,
+        1.1,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "E0",
+      "route_edge": [
+        "C0",
+        "E0"
+      ],
+      "edge_fraction": 0.85
+    }
+  ]
+}

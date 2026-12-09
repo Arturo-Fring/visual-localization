@@ -1,0 +1,529 @@
+{
+  "scene_id": "loop_house_v1",
+  "session_role": "development_reverse",
+  "session_seed": 505,
+  "lighting": "day_side",
+  "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world",
+  "world_sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
+  "model_name": "uirs_loop_development_reverse_camera",
+  "namespace": "/uirs_loop_development_reverse",
+  "width": 400,
+  "height": 300,
+  "horizontal_fov": 1.0,
+  "near_m": 0.08,
+  "far_m": 15.0,
+  "update_hz": 5.0,
+  "capture_mode": "oracle_free_camera_static; robot route is separate",
+  "views": [
+    {
+      "id": "development_reverse_000",
+      "pose": [
+        4.05606767474901,
+        2.55,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "E2",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_001",
+      "pose": [
+        4.032534098524812,
+        1.5,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_002",
+      "pose": [
+        3.9227880561628266,
+        0.4500000000000002,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "E2",
+        "E1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_003",
+      "pose": [
+        4.079875339281249,
+        -0.44999999999999996,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "E1",
+      "route_edge": [
+        "E1",
+        "E0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_004",
+      "pose": [
+        4.044687020748865,
+        -1.5,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E1",
+        "E0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_005",
+      "pose": [
+        4.001618140392599,
+        -2.55,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "E0",
+      "route_edge": [
+        "E1",
+        "E0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_006",
+      "pose": [
+        3.4,
+        -2.932527141111758,
+        0.75,
+        0.0,
+        0.05,
+        3.141592653589793
+      ],
+      "planned_place": "E0",
+      "route_edge": [
+        "E0",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_007",
+      "pose": [
+        2.0,
+        -2.9724221994436975,
+        0.75,
+        0.0,
+        0.05,
+        1.571592653589793
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "E0",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_008",
+      "pose": [
+        0.6000000000000001,
+        -3.0489504541189896,
+        0.75,
+        0.0,
+        0.05,
+        -1.571592653589793
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "E0",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_009",
+      "pose": [
+        0.028208887612564057,
+        -3.45,
+        0.75,
+        0.0,
+        0.05,
+        -1.5707963267948966
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_010",
+      "pose": [
+        0.04842157856285019,
+        -4.5,
+        0.75,
+        0.0,
+        0.05,
+        -3.140796326794897
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_011",
+      "pose": [
+        0.07596366715836335,
+        -5.55,
+        0.75,
+        0.0,
+        0.05,
+        -0.0007963267948964958
+      ],
+      "planned_place": "S",
+      "route_edge": [
+        "C0",
+        "S"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_012",
+      "pose": [
+        -0.01191709424554313,
+        -5.55,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "S",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_013",
+      "pose": [
+        0.04279737667550691,
+        -4.5,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_014",
+      "pose": [
+        0.032710116306651306,
+        -3.45,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "S",
+        "C0"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_015",
+      "pose": [
+        -0.05549907717496276,
+        -2.55,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "C0",
+      "route_edge": [
+        "C0",
+        "C1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_016",
+      "pose": [
+        -0.0017321832707621887,
+        -1.5,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C0",
+        "C1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_017",
+      "pose": [
+        -0.024652071745961096,
+        -0.4500000000000002,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C0",
+        "C1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_018",
+      "pose": [
+        -0.6,
+        0.02095567894618624,
+        0.75,
+        0.0,
+        0.05,
+        3.141592653589793
+      ],
+      "planned_place": "C1",
+      "route_edge": [
+        "C1",
+        "W1"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_019",
+      "pose": [
+        -2.0,
+        -0.050325700599694004,
+        0.75,
+        0.0,
+        0.05,
+        1.571592653589793
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C1",
+        "W1"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_020",
+      "pose": [
+        -3.4,
+        0.006715360367969173,
+        0.75,
+        0.0,
+        0.05,
+        -1.571592653589793
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "C1",
+        "W1"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_021",
+      "pose": [
+        -3.9866713943476646,
+        0.44999999999999996,
+        0.75,
+        0.0,
+        0.05,
+        1.5707963267948966
+      ],
+      "planned_place": "W1",
+      "route_edge": [
+        "W1",
+        "W2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_022",
+      "pose": [
+        -4.076074873526041,
+        1.5,
+        0.75,
+        0.0,
+        0.05,
+        0.0007963267948964958
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W1",
+        "W2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_023",
+      "pose": [
+        -3.9983412136225795,
+        2.55,
+        0.75,
+        0.0,
+        0.05,
+        3.140796326794897
+      ],
+      "planned_place": "W2",
+      "route_edge": [
+        "W1",
+        "W2"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_024",
+      "pose": [
+        -3.4,
+        2.9849970526803338,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "W2",
+      "route_edge": [
+        "W2",
+        "C2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_025",
+      "pose": [
+        -2.0,
+        3.050940551476798,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "W2",
+        "C2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_026",
+      "pose": [
+        -0.6000000000000001,
+        3.0030343875968213,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "C2",
+      "route_edge": [
+        "W2",
+        "C2"
+      ],
+      "edge_fraction": 0.85
+    },
+    {
+      "id": "development_reverse_027",
+      "pose": [
+        0.6,
+        3.0720191101534975,
+        0.75,
+        0.0,
+        0.05,
+        0.0
+      ],
+      "planned_place": "C2",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.15
+    },
+    {
+      "id": "development_reverse_028",
+      "pose": [
+        2.0,
+        3.0686185498673297,
+        0.75,
+        0.0,
+        0.05,
+        -1.57
+      ],
+      "planned_place": "transition",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.5
+    },
+    {
+      "id": "development_reverse_029",
+      "pose": [
+        3.4,
+        2.9339965245747077,
+        0.75,
+        0.0,
+        0.05,
+        1.57
+      ],
+      "planned_place": "E2",
+      "route_edge": [
+        "C2",
+        "E2"
+      ],
+      "edge_fraction": 0.85
+    }
+  ]
+}

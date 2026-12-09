@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import argparse
 from pathlib import Path
 import sys
 
@@ -21,7 +22,8 @@ def prepare(captures: dict[str, Path], output: Path) -> dict:
     содержит запланированное место и фактическую позу. Вызов только для
     явно переданных ролей; test нельзя незаметно примешать в reference.
     """
-    if not captures or set(captures) - {"reference", "development", "calibration", "test"}:
+    if not captures or set(captures) - {"reference", "development", "development_reverse",
+                                        "development_cross", "calibration", "test"}:
         raise ValueError("Неизвестные роли сессий")
     output.mkdir(parents=True, exist_ok=True)
     (output / "evaluation").mkdir(exist_ok=True)
@@ -53,9 +55,14 @@ def prepare(captures: dict[str, Path], output: Path) -> dict:
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--include-extensions", action="store_true")
+    args = parser.parse_args()
     captures = {}
-    for role in ("reference", "development"):
-        root = ROOT / ".lab/queue" / f"loop-house-{role}-rgbd"
+    roles = ("reference", "development", "development_reverse", "development_cross") \
+        if args.include_extensions else ("reference", "development")
+    for role in roles:
+        root = ROOT / ".lab/queue" / f"loop-house-{role.replace('_', '-')}-rgbd"
         captures[role] = sorted(root.glob("attempt-*/capture"))[-1]
     print(json.dumps(prepare(captures, ROOT / ".lab/datasets/loop-house-v1"),
                      ensure_ascii=False, indent=2))
