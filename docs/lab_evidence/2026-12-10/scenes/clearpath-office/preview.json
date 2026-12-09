@@ -1,0 +1,30 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/clearpath-office-camera-pilot/attempt-1796849542275932919/capture",
+  "views": [
+    {
+      "id": "origin_yaw000",
+      "rgb_std": 33.62759573330136,
+      "valid_depth_fraction": 0.9367578125,
+      "median_valid_depth_m": 3.4853625297546387
+    },
+    {
+      "id": "origin_yaw090",
+      "rgb_std": 52.38862441911299,
+      "valid_depth_fraction": 0.76234375,
+      "median_valid_depth_m": 4.68242073059082
+    },
+    {
+      "id": "origin_yaw180",
+      "rgb_std": 56.23878316820661,
+      "valid_depth_fraction": 0.6854947916666667,
+      "median_valid_depth_m": 3.982766628265381
+    },
+    {
+      "id": "origin_yaw270",
+      "rgb_std": 46.5965700883993,
+      "valid_depth_fraction": 0.8897395833333334,
+      "median_valid_depth_m": 2.3736166954040527
+    }
+  ],
+  "all_views_nonblank": true
+}

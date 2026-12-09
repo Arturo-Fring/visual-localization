@@ -29,6 +29,8 @@ def model_centres(world: Path) -> list[tuple[str, float, float]]:
         if element.tag not in {"model", "include"}:
             continue
         raw = element.findtext("pose") or element.findtext("include/pose")
+        if raw is None and element.tag == "model":
+            raw = "0 0 0 0 0 0"
         if raw is None:
             continue
         values = raw.split()
@@ -55,7 +57,8 @@ def draw_layout(world: Path, camera_config: Path, output: Path) -> dict:
              xlabel="X мира, м", ylabel="Y мира, м")
     axis.set_aspect("equal", adjustable="datalim")
     axis.grid(alpha=0.25)
-    axis.legend(loc="best")
+    if centres:
+        axis.legend(loc="best")
     fig.tight_layout()
     output.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(output, dpi=140)

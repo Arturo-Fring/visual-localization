@@ -25,7 +25,7 @@
         "missing_collada_textures": {}
       },
       "gazebo_sdf_status": "xacro_and_urdf_to_sdf_pass",
-      "camera_status": "spawn_timeout",
+      "camera_status": "four_nonblank_rgbd_views_prepared_copy",
       "robot_status": "not_run"
     },
     {
@@ -82,23 +82,7 @@
         "mesh_files": 144,
         "texture_files": 411,
         "referenced_collada_files": 52,
-        "missing_collada_textures": {
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE": [
-            "../../../../photos/PortraitA_01.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE": [
-            "../../../../photos/PortraitD_01.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE": [
-            "../../../../photos/PortraitD_02.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE": [
-            "../../../../photos/PortraitE_01.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE": [
-            "../../../../photos/PortraitE_02.jpg"
-          ]
-        },
+        "missing_collada_textures": {},
         "scanned_sdf_files": 70
       },
       "gazebo_sdf_status": "sdf_check_pass",
@@ -132,23 +116,7 @@
         "mesh_files": 144,
         "texture_files": 411,
         "referenced_collada_files": 52,
-        "missing_collada_textures": {
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE": [
-            "../../../../photos/PortraitA_01.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE": [
-            "../../../../photos/PortraitD_01.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE": [
-            "../../../../photos/PortraitD_02.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE": [
-            "../../../../photos/PortraitE_01.jpg"
-          ],
-          "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE": [
-            "../../../../photos/PortraitE_02.jpg"
-          ]
-        },
+        "missing_collada_textures": {},
         "scanned_sdf_files": 70
       },
       "gazebo_sdf_status": "sdf_check_pass",
@@ -365,7 +333,7 @@
         "scanned_sdf_files": 1
       },
       "gazebo_sdf_status": "sdf_check_pass",
-      "camera_status": "spawn_timeout",
+      "camera_status": "four_nonblank_rgbd_views_prepared_copy",
       "robot_status": "not_run"
     },
     {

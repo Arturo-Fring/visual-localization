@@ -5,13 +5,40 @@
   "results": {
     "clearpath_office": {
       "gazebo11": "xacro_and_urdf_to_sdf_pass",
-      "camera": "spawn_timeout",
+      "camera": "four_nonblank_rgbd_views_prepared_copy",
       "robot": "not_run",
-      "queue_status": "failed",
-      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/clearpath-office-camera-pilot/attempt-1796836833391907125",
-      "wall_s": 90.06653553499928,
-      "sampled_device_vram_mib": 26,
-      "sampled_container_rss_sum_bytes": 454828032
+      "queue_status": "passed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/clearpath-office-camera-pilot/attempt-1796849542275932919",
+      "wall_s": 12.497242325000116,
+      "sampled_device_vram_mib": 337,
+      "sampled_container_rss_sum_bytes": 666025984,
+      "rgbd_preview": "docs/lab_evidence/2026-12-10/scenes/clearpath-office/preview.json",
+      "views": [
+        {
+          "id": "origin_yaw000",
+          "rgb_std": 33.62759573330136,
+          "valid_depth_fraction": 0.9367578125,
+          "median_valid_depth_m": 3.4853625297546387
+        },
+        {
+          "id": "origin_yaw090",
+          "rgb_std": 52.38862441911299,
+          "valid_depth_fraction": 0.76234375,
+          "median_valid_depth_m": 4.68242073059082
+        },
+        {
+          "id": "origin_yaw180",
+          "rgb_std": 56.23878316820661,
+          "valid_depth_fraction": 0.6854947916666667,
+          "median_valid_depth_m": 3.982766628265381
+        },
+        {
+          "id": "origin_yaw270",
+          "rgb_std": 46.5965700883993,
+          "valid_depth_fraction": 0.8897395833333334,
+          "median_valid_depth_m": 2.3736166954040527
+        }
+      ]
     },
     "clearpath_office_construction": {
       "gazebo11": "xacro_and_urdf_to_sdf_pass",
@@ -131,13 +158,40 @@
     },
     "3dgems_office_small": {
       "gazebo11": "sdf_check_pass",
-      "camera": "spawn_timeout",
+      "camera": "four_nonblank_rgbd_views_prepared_copy",
       "robot": "not_run",
-      "queue_status": "failed",
-      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/3dgems-office-small-camera-pilot/attempt-1796836477855453460",
-      "wall_s": 10.254265917999874,
-      "sampled_device_vram_mib": 103,
-      "sampled_container_rss_sum_bytes": 566714368
+      "queue_status": "passed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/3dgems-office-small-clean-camera-pilot/attempt-1796849337320382298",
+      "wall_s": 17.154505086997233,
+      "sampled_device_vram_mib": 736,
+      "sampled_container_rss_sum_bytes": 1402847232,
+      "rgbd_preview": "docs/lab_evidence/2026-12-10/scenes/3dgems-office-small-clean/preview.json",
+      "views": [
+        {
+          "id": "center_yaw000",
+          "rgb_std": 56.50067296489317,
+          "valid_depth_fraction": 0.8833333333333333,
+          "median_valid_depth_m": 4.6791863441467285
+        },
+        {
+          "id": "center_yaw090",
+          "rgb_std": 68.14900894655841,
+          "valid_depth_fraction": 0.8833333333333333,
+          "median_valid_depth_m": 4.628337860107422
+        },
+        {
+          "id": "center_yaw180",
+          "rgb_std": 64.17436313100397,
+          "valid_depth_fraction": 0.8791666666666667,
+          "median_valid_depth_m": 3.884173631668091
+        },
+        {
+          "id": "center_yaw270",
+          "rgb_std": 48.64002735699503,
+          "valid_depth_fraction": 0.8791666666666667,
+          "median_valid_depth_m": 4.3390045166015625
+        }
+      ]
     },
     "aws_hospital_two_floors": {
       "gazebo11": "sdf_check_pass",

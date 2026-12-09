@@ -1,0 +1,537 @@
+{
+  "world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/3dgems-office-small-clean.world",
+  "model_centres": [
+    {
+      "name": "ground_plane",
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "name": "desk_brown",
+      "x_m": -3.38468,
+      "y_m": -2.15022
+    },
+    {
+      "name": "desk_brown_clone",
+      "x_m": -4.30767,
+      "y_m": -3.75192
+    },
+    {
+      "name": "desk_brown_clone_clone",
+      "x_m": 4.32448,
+      "y_m": -0.374902
+    },
+    {
+      "name": "desk_brown_clone_clone_clone",
+      "x_m": 2.73494,
+      "y_m": -3.33592
+    },
+    {
+      "name": "desk_brown_clone_clone_clone_clone",
+      "x_m": -1.59993,
+      "y_m": -4.37435
+    },
+    {
+      "name": "file_cabinet_small",
+      "x_m": 2.39228,
+      "y_m": 2.84
+    },
+    {
+      "name": "file_cabinet_large",
+      "x_m": 1.05187,
+      "y_m": 2.38672
+    },
+    {
+      "name": "file_cabinet_large_0",
+      "x_m": 0.151762,
+      "y_m": 2.37654
+    },
+    {
+      "name": "office_small_1",
+      "x_m": -0.806453,
+      "y_m": -0.104884
+    },
+    {
+      "name": "office_chair",
+      "x_m": 3.42267,
+      "y_m": 2.41788
+    },
+    {
+      "name": "office_chair_clone",
+      "x_m": 4.06649,
+      "y_m": -2.06605
+    },
+    {
+      "name": "office_chair_0",
+      "x_m": 2.03878,
+      "y_m": -4.13564
+    },
+    {
+      "name": "office_chair_0_clone",
+      "x_m": -2.0604,
+      "y_m": -4.08396
+    },
+    {
+      "name": "office_chair_1",
+      "x_m": 2.17373,
+      "y_m": 3.57094
+    },
+    {
+      "name": "table_conference_2",
+      "x_m": -2.90397,
+      "y_m": 4.14563
+    },
+    {
+      "name": "chair_set_2",
+      "x_m": -3.63987,
+      "y_m": 1.97383
+    },
+    {
+      "name": "sofa_set_2",
+      "x_m": -3.49808,
+      "y_m": -0.918362
+    },
+    {
+      "name": "chair_set_2_clone",
+      "x_m": -3.12351,
+      "y_m": -1.8249
+    },
+    {
+      "name": "coffee_table_set_1",
+      "x_m": -3.04021,
+      "y_m": -0.33395
+    },
+    {
+      "name": "table_breakfast",
+      "x_m": 0.828911,
+      "y_m": -0.5656
+    },
+    {
+      "name": "chair_3",
+      "x_m": 0.857731,
+      "y_m": 0.76379
+    },
+    {
+      "name": "chair_3_clone",
+      "x_m": 0.933193,
+      "y_m": -0.848788
+    },
+    {
+      "name": "file_cabinet_small_clone",
+      "x_m": 0.057919,
+      "y_m": -4.13285
+    },
+    {
+      "name": "side_table_set_1",
+      "x_m": -4.32256,
+      "y_m": -1.71096
+    },
+    {
+      "name": "side_table_set_1_0",
+      "x_m": -4.33672,
+      "y_m": 1.33315
+    },
+    {
+      "name": "side_table_1",
+      "x_m": -4.34093,
+      "y_m": -4.38266
+    },
+    {
+      "name": "monitor_1",
+      "x_m": -1.11706,
+      "y_m": -3.80788
+    },
+    {
+      "name": "monitor_2",
+      "x_m": 2.5145,
+      "y_m": -3.72552
+    },
+    {
+      "name": "monitor_3",
+      "x_m": 3.6678,
+      "y_m": -1.0166
+    },
+    {
+      "name": "computer_case",
+      "x_m": -1.30335,
+      "y_m": -4.6378
+    },
+    {
+      "name": "computer_case_clone",
+      "x_m": 2.89381,
+      "y_m": -4.61602
+    },
+    {
+      "name": "computer_case_0",
+      "x_m": 3.65115,
+      "y_m": -1.45695
+    },
+    {
+      "name": "keyboard",
+      "x_m": -0.987758,
+      "y_m": -3.91061
+    },
+    {
+      "name": "keyboard_clone",
+      "x_m": 2.01775,
+      "y_m": -4.33878
+    },
+    {
+      "name": "mouse",
+      "x_m": 1.71828,
+      "y_m": -4.54789
+    },
+    {
+      "name": "mouse_0",
+      "x_m": -2.46897,
+      "y_m": -4.37788
+    },
+    {
+      "name": "mouse_1",
+      "x_m": 4.08596,
+      "y_m": -1.38782
+    },
+    {
+      "name": "keyboard_0",
+      "x_m": 4.03202,
+      "y_m": -0.724221
+    },
+    {
+      "name": "laptop_pc_1",
+      "x_m": 3.29365,
+      "y_m": 3.54899
+    },
+    {
+      "name": "labtop_mac_2",
+      "x_m": 3.9379,
+      "y_m": 1.61419
+    },
+    {
+      "name": "picture_frame_large_2",
+      "x_m": -4.79137,
+      "y_m": -2.74197
+    },
+    {
+      "name": "picture_frame_large_7",
+      "x_m": -4.85682,
+      "y_m": 3.19241
+    },
+    {
+      "name": "picture_frame_large_1",
+      "x_m": 1.75824,
+      "y_m": 3.49858
+    },
+    {
+      "name": "picture_frame_large_6",
+      "x_m": 0.489371,
+      "y_m": -3.40707
+    },
+    {
+      "name": "bookshelf",
+      "x_m": 3.6024,
+      "y_m": -3.3222
+    },
+    {
+      "name": "book_10",
+      "x_m": 4.15878,
+      "y_m": -3.3895
+    },
+    {
+      "name": "book_1",
+      "x_m": 4.17385,
+      "y_m": -3.10632
+    },
+    {
+      "name": "book_12",
+      "x_m": 3.9057,
+      "y_m": -2.93898
+    },
+    {
+      "name": "book_14",
+      "x_m": 3.80199,
+      "y_m": -2.69205
+    },
+    {
+      "name": "book_17",
+      "x_m": 3.79352,
+      "y_m": -3.24546
+    },
+    {
+      "name": "book_8",
+      "x_m": 2.3295,
+      "y_m": -3.44263
+    },
+    {
+      "name": "book_9",
+      "x_m": 3.14391,
+      "y_m": -3.11532
+    },
+    {
+      "name": "book_18",
+      "x_m": 2.50908,
+      "y_m": -2.81431
+    },
+    {
+      "name": "book_16",
+      "x_m": 0.928029,
+      "y_m": -2.90968
+    },
+    {
+      "name": "file_1",
+      "x_m": 4.15255,
+      "y_m": -3.36293
+    },
+    {
+      "name": "file_1_clone",
+      "x_m": 4.49017,
+      "y_m": -3.55777
+    },
+    {
+      "name": "file_1_clone_0",
+      "x_m": 4.48868,
+      "y_m": -3.64486
+    },
+    {
+      "name": "file_1_clone_1",
+      "x_m": 4.49035,
+      "y_m": -3.7315
+    },
+    {
+      "name": "file_box_3",
+      "x_m": 4.18778,
+      "y_m": -3.97199
+    },
+    {
+      "name": "file_2",
+      "x_m": 4.21537,
+      "y_m": -3.19334
+    },
+    {
+      "name": "file_2_clone",
+      "x_m": 4.51196,
+      "y_m": -3.55974
+    },
+    {
+      "name": "file_2_clone_0",
+      "x_m": 4.50879,
+      "y_m": -3.65068
+    },
+    {
+      "name": "file_2_clone_1",
+      "x_m": 4.50866,
+      "y_m": -3.73865
+    },
+    {
+      "name": "file_2_clone_2",
+      "x_m": 4.5091,
+      "y_m": -3.82377
+    },
+    {
+      "name": "file_box_4",
+      "x_m": 4.20919,
+      "y_m": -3.56598
+    },
+    {
+      "name": "file_box_4_clone",
+      "x_m": 4.45819,
+      "y_m": -4.05575
+    },
+    {
+      "name": "file_box_4_clone_0",
+      "x_m": 4.45733,
+      "y_m": -4.16715
+    },
+    {
+      "name": "newspaper_2",
+      "x_m": 1.98455,
+      "y_m": -1.61022
+    },
+    {
+      "name": "book_open",
+      "x_m": -0.571964,
+      "y_m": -4.23484
+    },
+    {
+      "name": "pen_black",
+      "x_m": 0.463578,
+      "y_m": -6.1994
+    },
+    {
+      "name": "book_3",
+      "x_m": 3.64,
+      "y_m": -4.20182
+    },
+    {
+      "name": "pencil",
+      "x_m": 3.48652,
+      "y_m": -4.00439
+    },
+    {
+      "name": "picture_frame_small_4",
+      "x_m": 4.21323,
+      "y_m": -0.635006
+    },
+    {
+      "name": "book_19",
+      "x_m": 3.82569,
+      "y_m": 3.66723
+    },
+    {
+      "name": "pen_red",
+      "x_m": 4.25445,
+      "y_m": 2.93477
+    },
+    {
+      "name": "trash_bin",
+      "x_m": 4.53946,
+      "y_m": 4.57605
+    },
+    {
+      "name": "cup_paper",
+      "x_m": 1.84986,
+      "y_m": 4.24052
+    },
+    {
+      "name": "coffee_machine",
+      "x_m": -4.53429,
+      "y_m": 3.91456
+    },
+    {
+      "name": "tray",
+      "x_m": -3.49505,
+      "y_m": 3.96598
+    },
+    {
+      "name": "donut_frost_2",
+      "x_m": -3.19115,
+      "y_m": 3.78869
+    },
+    {
+      "name": "donut_3",
+      "x_m": -3.39662,
+      "y_m": 3.75348
+    },
+    {
+      "name": "donut_frost_1",
+      "x_m": -3.7276,
+      "y_m": 4.46488
+    },
+    {
+      "name": "tea_box",
+      "x_m": -3.39634,
+      "y_m": 3.77456
+    },
+    {
+      "name": "coffee_box",
+      "x_m": -3.64321,
+      "y_m": 3.93386
+    },
+    {
+      "name": "can_pepsi",
+      "x_m": -3.69459,
+      "y_m": 3.96396
+    },
+    {
+      "name": "bottle_white_wine",
+      "x_m": -3.58687,
+      "y_m": 4.39649
+    },
+    {
+      "name": "cup_glass_hex",
+      "x_m": -2.23891,
+      "y_m": 4.45098
+    },
+    {
+      "name": "tissue_box_3",
+      "x_m": -4.46369,
+      "y_m": -2.17732
+    },
+    {
+      "name": "lamp_table_metal",
+      "x_m": -4.02819,
+      "y_m": -4.14135
+    },
+    {
+      "name": "camera_fujica",
+      "x_m": -2.21739,
+      "y_m": -0.182658
+    },
+    {
+      "name": "cup_yellow",
+      "x_m": 1.31462,
+      "y_m": -0.689246
+    },
+    {
+      "name": "cup_green",
+      "x_m": -2.24432,
+      "y_m": -0.251061
+    },
+    {
+      "name": "cup_blue",
+      "x_m": 3.62487,
+      "y_m": 1.52681
+    },
+    {
+      "name": "book_purple",
+      "x_m": 3.32571,
+      "y_m": -3.94838
+    },
+    {
+      "name": "can_coke",
+      "x_m": 0.975169,
+      "y_m": -4.23194
+    },
+    {
+      "name": "can_fanta",
+      "x_m": -1.70268,
+      "y_m": 3.77005
+    }
+  ],
+  "camera_poses": [
+    {
+      "id": "center_yaw000",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "center_yaw090",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "center_yaw180",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "center_yaw270",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    }
+  ],
+  "limitation": "Centres only; no footprint or free-space inference"
+}

@@ -12,14 +12,14 @@
 
 | Мир | Исходник и лицензия | Gazebo 11 / ROS1 | RGB-D свободной камеры | Ограничения |
 |---|---|---|---|---|
-| Clearpath Office | [cpr_gazebo](https://github.com/clearpathrobotics/cpr_gazebo), `noetic-devel`, BSD-3-Clause для пакета | xacro → URDF → SDF и проверка SDF прошли | Spawn камеры завершился таймаутом после 90 с; изображений нет | Исходный `.world` пуст: офис добавляется через xacro; запуск визуализации и youBot ещё не подтверждён |
+| Clearpath Office | [cpr_gazebo](https://github.com/clearpathrobotics/cpr_gazebo), `noetic-devel`, BSD-3-Clause для пакета | xacro → URDF → SDF и проверка SDF прошли | 4/4 содержательных RGB-D вида из производной SDF-копии | Исходный `.world` пуст: офис добавляется через xacro; youBot ещё не проверен |
 | Clearpath Office Construction | тот же источник | xacro → URDF → SDF прошло | Не проверено | Конверсия и рендер полного мира ещё не проверены |
-| AWS Hospital | [aws-robomaker-hospital-world](https://github.com/aws-robotics/aws-robomaker-hospital-world), `ros1`, MIT-подобная лицензия пакета; 43 Fuel-модели с отдельными лицензиями | `gz sdf -k` прошёл, без пропущенных `model://` | 4/4 содержательных RGB-D вида | 5 визуальных DAE ссылаются на отсутствующие фотографии; проходимость youBot не проверена |
+| AWS Hospital | [aws-robomaker-hospital-world](https://github.com/aws-robotics/aws-robomaker-hospital-world), `ros1`, MIT-подобная лицензия пакета; 43 Fuel-модели с отдельными лицензиями | `gz sdf -k` прошёл, без пропущенных `model://` | 4/4 содержательных RGB-D вида | 5 DAE используют неверный относительный путь к оригинальным фотографиям; ссылка на исходный каталог создана вне Git; youBot не проверен |
 | AWS Hospital Two Floors | тот же источник | `gz sdf -k` прошёл | Не проверено | Требуется отдельная съёмка этажей и перехода |
 | AWS Bookstore | [aws-robomaker-bookstore-world](https://github.com/aws-robotics/aws-robomaker-bookstore-world), `ros1`, MIT-подобная | `gz sdf -k` прошёл | 4/4 содержательных RGB-D вида | Четыре направления из одной точки не дают покрытия магазина |
 | AWS Small Warehouse | [aws-robomaker-small-warehouse-world](https://github.com/aws-robotics/aws-robomaker-small-warehouse-world), `ros1`, MIT-подобная | `gz sdf -k` прошёл | 4/4 содержательных RGB-D вида | Collision DAE стола содержит старый абсолютный Windows-путь к текстуре; RGB-рендер работает |
 | AWS Small Warehouse No Roof | тот же источник | `gz sdf -k` прошёл | 1/1 содержательный вид сверху, глубина 100% | Крыша отсутствует намеренно, только для обзора |
-| 3DGEMS Office Small | [официальный 3DGEMS](https://data.nvision2.eecs.yorku.ca/3DGEMS/) | `gz sdf -k` прошёл; прямых недостающих `model://` нет | Gazebo не подтвердил появление камеры; таймаут spawn, 0 кадров | Исходная коллекция рассчитана на Gazebo 7; единая лицензия датасета не заявлена |
+| 3DGEMS Office Small | [официальный 3DGEMS](https://data.nvision2.eecs.yorku.ca/3DGEMS/) | `gz sdf -k` прошёл; прямых недостающих `model://` нет | 4/4 содержательных RGB-D вида из копии без старого `state` | Исходная коллекция рассчитана на Gazebo 7; единая лицензия датасета не заявлена |
 | 3DGEMS Office Large | тот же источник | Парсер завершился `Check complete` | Не проверено | Отсутствует `model://bowl_1`; мир пока неполон |
 | 3DGEMS Workshop | тот же источник | Ошибка XML: `Error reading end tag` | Не проверено | Также отсутствуют 7 моделей в исходных архивах |
 | robot_worlds Office | [robot_worlds](https://github.com/yojuna/robot_worlds) | Не проверено | Не проверено | Агрегатор ROS2; 5 отсутствующих model URI, смешанные условия исходных ассетов |
@@ -32,6 +32,15 @@
 опровергает её. Лицензии отдельных 3DGEMS-мешей требуют проверки до
 перераспространения; исходные ресурсы в Git не добавляются.
 
+Первоначальные таймауты Clearpath Office и 3DGEMS Office Small сохранены
+в журнале. Из производной копии 3DGEMS удалён только старый `state` с
+часами и состояниями моделей. У Clearpath после удаления `state` камера
+заработала, но сначала видела пустой фон: конвертер URDF→SDF переписал
+`package://` в неразрешённый `model://`. Производная копия теперь ссылается
+на тот же оригинальный DAE через абсолютный `file://`. Mesh, текстуры и
+исходные SDF не изменены. SHA подготовленных копий — в
+[манифесте](lab_evidence/2026-12-10/scenes/prepared-worlds.json).
+
 ### Предпросмотр
 
 ![AWS Bookstore: четыре направления](lab_evidence/2026-12-10/scenes/aws-bookstore/rgb-contact.png)
@@ -41,6 +50,10 @@
 ![AWS Small Warehouse: четыре направления](lab_evidence/2026-12-10/scenes/aws-small-warehouse/rgb-contact.png)
 
 ![AWS Small Warehouse No Roof: камера над помещением](lab_evidence/2026-12-10/scenes/aws-small-warehouse/overhead.png)
+
+![Clearpath Office: четыре направления](lab_evidence/2026-12-10/scenes/clearpath-office/rgb-contact.png)
+
+![3DGEMS Office Small: четыре направления](lab_evidence/2026-12-10/scenes/3dgems-office-small-clean/rgb-contact.png)
 
 Схемы центров объектов и стрелок камеры находятся рядом с каждым контактным
 листом в `model-layout.png`/`.json`. Это **не** геометрический план и **не**
@@ -58,8 +71,8 @@ Sampled RSS суммирует процессы контейнерной съё�
 | Bookstore | 14.7 | 0.96 | 238 | 0.967 / 0.981 / 0.675 / 0.915 |
 | Hospital | 15.5 | 1.14 | 785 | см. `preview.json`, 4/4 содержательные |
 | Small Warehouse | 11.3 | 0.66 | 270 | см. `preview.json`, 4/4 содержательные |
-| 3DGEMS Office Small | 10.3 | 0.53 | 103 | кадров нет: spawn timeout |
-| Clearpath Office | 90.1 | 0.42 | 26 | кадров нет: spawn timeout |
+| 3DGEMS Office Small, подготовленная копия | 17.2 | см. `validation.json` | см. `validation.json` | 4/4 содержательные |
+| Clearpath Office, подготовленная копия | 13.9 | см. `validation.json` | см. `validation.json` | 4/4 содержательные |
 
 Первый запуск Bookstore дал одинаковый серый фон и нулевую глубину при
 формально успешной записи. Причина: после разворачивания `model://` Gazebo

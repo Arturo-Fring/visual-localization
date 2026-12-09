@@ -1,0 +1,37 @@
+{
+  "3dgems-office-small-clean": {
+    "prepared_world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/3dgems-office-small-clean.world",
+    "sha256": "cd572de14ce4dfc0064758ea8dba2db15e364379aae0c9d1a29f76ff9b1f57c7",
+    "preparation": {
+      "source": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/3dgems/worlds/office_small.world",
+      "source_sha256": "6533091f8431bf1f8ee7934589adb21de33c4409606f0dcb02e4dc563390d5fb",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/3dgems-office-small-clean.world",
+      "prepared_sha256": "cd572de14ce4dfc0064758ea8dba2db15e364379aae0c9d1a29f76ff9b1f57c7",
+      "removed_state_elements": 1
+    }
+  },
+  "clearpath-office": {
+    "prepared_world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office.world",
+    "sha256": "eb2e131ef37d0c6c0c43ed7e7061b7a0bab5606c70da078696fcdcb6faac7e5b",
+    "preparation": {
+      "source_xacro": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/urdf/office_geometry.urdf.xacro",
+      "source_world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/worlds/actually_empty_world.world",
+      "geometry_model": "office_world",
+      "mesh_uris": [
+        "file:///home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/meshes/office.dae"
+      ]
+    }
+  },
+  "clearpath-office_construction": {
+    "prepared_world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office_construction.world",
+    "sha256": "6aa5d69197bc2634b0cfd9563d10f0ba3bae8a8f8edcd429dbaed9b2d3a1f70f",
+    "preparation": {
+      "source_xacro": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/urdf/office_construction_geometry.urdf.xacro",
+      "source_world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/worlds/actually_empty_world.world",
+      "geometry_model": "office_world",
+      "mesh_uris": [
+        "file:///home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/meshes/office_construction.dae"
+      ]
+    }
+  }
+}

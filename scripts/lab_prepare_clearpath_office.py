@@ -37,9 +37,10 @@ def build(variant: str) -> Path:
     model = ET.fromstring(sdf).find("model")
     if model is None:
         raise ValueError("Конвертация URDF не создала модель")
-    prefix = "package://cpr_office_gazebo/"
+    prefixes = ("package://cpr_office_gazebo/", "model://cpr_office_gazebo/")
     for uri in model.iter("uri"):
-        if uri.text and uri.text.startswith(prefix):
+        prefix = next((item for item in prefixes if uri.text and uri.text.startswith(item)), None)
+        if prefix:
             asset = SOURCE / uri.text[len(prefix):]
             if not asset.is_file():
                 raise FileNotFoundError(asset)
@@ -50,6 +51,10 @@ def build(variant: str) -> Path:
     target = root.find("world")
     if target is None:
         raise ValueError("Исходный Clearpath world не содержит world")
+    # Снимок прежней симуляции не нужен для нового запуска и может
+    # конфликтовать с динамическим появлением свободной камеры.
+    for state in target.findall("state"):
+        target.remove(state)
     target.append(model)
     path = OUTPUT / f"clearpath-{variant}.world"
     world.write(path, encoding="unicode", xml_declaration=True)

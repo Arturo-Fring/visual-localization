@@ -1,0 +1,30 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/3dgems-office-small-clean-camera-pilot/attempt-1796849337320382298/capture",
+  "views": [
+    {
+      "id": "center_yaw000",
+      "rgb_std": 56.50067296489317,
+      "valid_depth_fraction": 0.8833333333333333,
+      "median_valid_depth_m": 4.6791863441467285
+    },
+    {
+      "id": "center_yaw090",
+      "rgb_std": 68.14900894655841,
+      "valid_depth_fraction": 0.8833333333333333,
+      "median_valid_depth_m": 4.628337860107422
+    },
+    {
+      "id": "center_yaw180",
+      "rgb_std": 64.17436313100397,
+      "valid_depth_fraction": 0.8791666666666667,
+      "median_valid_depth_m": 3.884173631668091
+    },
+    {
+      "id": "center_yaw270",
+      "rgb_std": 48.64002735699503,
+      "valid_depth_fraction": 0.8791666666666667,
+      "median_valid_depth_m": 4.3390045166015625
+    }
+  ],
+  "all_views_nonblank": true
+}

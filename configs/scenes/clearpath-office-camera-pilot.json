@@ -1,7 +1,7 @@
 {
   "scene_id": "clearpath_office",
   "world_path": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office.world",
-  "world_sha256": "29cd1e3a2f032d963d206dd3032cc023d8f0742797593854a131ace3799584a9",
+  "world_sha256": "eb2e131ef37d0c6c0c43ed7e7061b7a0bab5606c70da078696fcdcb6faac7e5b",
   "model_paths": [
     "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo"
   ],

@@ -1,0 +1,57 @@
+{
+  "world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office.world",
+  "model_centres": [
+    {
+      "name": "office_world",
+      "x_m": 0.0,
+      "y_m": 0.0
+    }
+  ],
+  "camera_poses": [
+    {
+      "id": "origin_yaw000",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "origin_yaw090",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "origin_yaw180",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "origin_yaw270",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    }
+  ],
+  "limitation": "Centres only; no footprint or free-space inference"
+}
