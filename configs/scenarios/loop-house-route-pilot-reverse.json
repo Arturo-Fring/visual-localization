@@ -1,0 +1,11 @@
+{
+  "run_id": "loop_house_route_pilot_reverse",
+  "route_id": "pilot_reverse",
+  "certificate": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/route-certificate-reverse-pilot.json",
+  "certificate_sha256": "8cafdc447d25b7ae28bc02f602bdac82601fe32addf4651bf12853da32ccbcdc",
+  "world_path": "/home/arthur-u/uirs/research-lab/robot/ros1/uirs_youbot_sim/worlds/loop_house/loop_house_development.world",
+  "world_sha256": "0c04d22550b348069bd405e543d7335cba74715b100b4b5909aa0ae667ab25ef",
+  "speed": 0.12,
+  "record_seconds": 95,
+  "sensor_mode": "diagnostic RGB + odometry; exclude from dataset"
+}

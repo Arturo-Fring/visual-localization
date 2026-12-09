@@ -116,3 +116,56 @@ OMP_NUM_THREADS=2 PYTHONPATH=. .lab/envs/local-matching/bin/python \
   --model cosplace --output .lab/features/loop-house-v1/cosplace \
   --splits development_reverse development_cross
 ```
+
+## Представления места и направленные переходы
+
+При неизменных дескрипторах сравнивались 28 отдельных reference видов,
+10 L2-нормированных средних прототипов мест и 22 средних прототипа
+по (место, сектор мирового азимута). Query-азимут не подавался методу:
+оценка места — максимум по его секторам. Переходные кадры хранятся по
+ориентированному ключу `A->B`, который отличен от `B->A`; это ссылки на
+наблюдения, а не новые вершины физического графа.
+
+| Модель / проход | Виды 28 | Средние 10 | Направленные 22 |
+|---|---:|---:|---:|
+| CosPlace / development | 0,55 | 0,50 | 0,50 |
+| CosPlace / reverse | 0,60 | 0,25 | 0,45 |
+| CosPlace / cross | 0,20 | 0,35 | 0,25 |
+| EigenPlaces / development | 0,45 | 0,45 | 0,35 |
+| MixVPR / development | 0,30 | 0,40 | 0,40 |
+| BoQ / development | 0,50 | 0,30 | 0,45 |
+
+Числа — Top-1 на 20 известных кадрах каждого прохода. Один прототип
+уменьшает хранение, но может уничтожить важные ракурсы; направленные
+прототипы частично восстанавливают их. Улучшение CosPlace на cross
+при среднем прототипе не компенсирует ухудшение reverse. Это пилотная
+проверка представлений без настройки числа секторов и без test.
+[Машиночитаемые результаты](lab_evidence/2026-12-09/loop-house-vpr/directed-prototypes.json)
+и [график](lab_evidence/2026-12-09/loop-house-vpr/directed-prototypes.png).
+
+```bash
+MPLCONFIGDIR=/tmp/mpl-uirs PYTHONPATH=. .lab/envs/cpu-geometry/bin/python \
+  examples/library/compare_directed_place_prototypes.py
+```
+
+## Динамический обратный переход youBot
+
+Отдельный статический сертификат для E0→C0→W0 получен из уже
+проверенной геометрии, после чего виртуальный youBot прошёл маршрут в
+варианте мира development. Два контрольных пункта достигнуты, статусы
+очереди и сценария `passed`, экспортировано 96 RGB-кадров. Движение
+заняло 71,1 с симуляции, полный цикл 190,1 с; пик RSS контейнера
+1,38 ГиБ, VRAM 119 МиБ. Максимальное отклонение от оси маршрута
+0,0345 м, p95 0,00009 м, расстояние до последней цели 0,0342 м.
+Сенсорный bag и GT bag сохранены раздельно в игнорируемом `.lab`;
+[компактный отчёт](lab_evidence/2026-12-09/loop-house-vpr/route-pilot-reverse.json)
+и [траектория](lab_evidence/2026-12-09/loop-house-vpr/route-pilot-reverse.png)
+входят в Git. Проверены только эти два ребра в обоих направлениях,
+остальные 13 переходов остаются без динамического подтверждения.
+
+```bash
+python3 scripts/lab_build_loop_house_reverse_pilot.py
+python3 scripts/lab_queue.py configs/lab/loop-house-route-pilot-reverse.json --execute
+MPLCONFIGDIR=/tmp/mpl-uirs PYTHONPATH=. .lab/envs/cpu-geometry/bin/python \
+  examples/library/audit_loop_house_route_pilot.py --reverse
+```

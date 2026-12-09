@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import argparse
 import json
 from pathlib import Path
 import sys
@@ -34,7 +35,8 @@ def audit(attempt: Path, destination: Path) -> dict:
     resources = json.loads((capture / "resources.json").read_text())
     config = json.loads((capture / "config.json").read_text())
     certificate = json.loads(Path(config["certificate"]).read_text())
-    waypoints = np.asarray(certificate["routes"]["pilot"]["waypoints"], dtype=float)
+    route_id = config["route_id"]
+    waypoints = np.asarray(certificate["routes"][route_id]["waypoints"], dtype=float)
     samples = json.loads((capture / "motion-evaluation-only.json").read_text())
     checkpoint = json.loads((capture / "waypoint-checkpoint.json").read_text())
     if checkpoint["reached"] != checkpoint["total"] or not samples:
@@ -51,7 +53,7 @@ def audit(attempt: Path, destination: Path) -> dict:
     report = {"queue_status": queue_status["status"],
               "capture_status": capture_status["status"],
               "world_sha256": config["world_sha256"],
-              "route_nodes": certificate["routes"]["pilot"]["node_ids"],
+              "route_nodes": certificate["routes"][route_id]["node_ids"],
               "sample_count": len(samples), "exported_rgb_frames": frames,
               "max_cross_track_error_m": max(errors),
               "p95_cross_track_error_m": float(np.quantile(errors, .95)),
@@ -66,8 +68,9 @@ def audit(attempt: Path, destination: Path) -> dict:
               "sensor_bag_bytes": (session / "sensors.bag").stat().st_size,
               "ground_truth_bag_bytes": (session / "ground_truth.bag").stat().st_size}
     destination.mkdir(parents=True, exist_ok=True)
-    (destination / "route-pilot.json").write_text(json.dumps(report, ensure_ascii=False,
-                                                     indent=2) + "\n")
+    stem = "route-pilot-reverse" if route_id == "pilot_reverse" else "route-pilot"
+    (destination / f"{stem}.json").write_text(json.dumps(report, ensure_ascii=False,
+                                                    indent=2) + "\n")
     trajectory = np.asarray([[row["x"], row["y"]] for row in samples])
     figure, axes = plt.subplots(2, 1, figsize=(9, 5), sharex=True)
     axes[0].plot(waypoints[:, 0], waypoints[:, 1], "k--o", label="План")
@@ -82,13 +85,18 @@ def audit(attempt: Path, destination: Path) -> dict:
     for axis in axes:
         axis.grid(alpha=.3)
     figure.tight_layout()
-    figure.savefig(destination / "route-pilot.png", dpi=150)
+    figure.savefig(destination / f"{stem}.png", dpi=150)
     plt.close(figure)
     return report
 
 
 if __name__ == "__main__":
-    attempts = sorted((ROOT / ".lab/queue/loop-house-route-pilot").glob("attempt-*"))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reverse", action="store_true")
+    args = parser.parse_args()
+    job = "loop-house-route-pilot-reverse" if args.reverse else "loop-house-route-pilot"
+    attempts = sorted((ROOT / ".lab/queue" / job).glob("attempt-*"))
     print(json.dumps(audit(attempts[-1],
-                          ROOT / "docs/lab_evidence/2026-12-07/loop-house-capture"),
+                          ROOT / ("docs/lab_evidence/2026-12-09/loop-house-vpr" if args.reverse
+                                  else "docs/lab_evidence/2026-12-07/loop-house-capture")),
                      ensure_ascii=False, indent=2))
