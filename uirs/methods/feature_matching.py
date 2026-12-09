@@ -62,6 +62,30 @@ def sift_ratio_mutual(first: tuple, second: tuple, *, ratio: float = 0.8) -> tup
             np.asarray([keys1[m.trainIdx].pt for m in accepted], dtype=float).reshape(-1, 2))
 
 
+def fundamental_inlier_count(points0: np.ndarray, points1: np.ndarray,
+                             threshold_px: float = 1.5) -> dict:
+    """Оценить F по пикселям N×2 и число RANSAC-инлайеров.
+
+    Уравнение x₂ᵀ F x₁=0 не задаёт метрической позы и масштаба. При N<8
+    или вырожденной конфигурации возвращается ноль; большой счёт сам по
+    себе не доказывает правильное топологическое место.
+    """
+    import cv2
+
+    first, second = np.asarray(points0), np.asarray(points1)
+    if (first.ndim != 2 or second.ndim != 2 or first.shape != second.shape
+            or first.shape[1] != 2 or not np.isfinite(first).all()
+            or not np.isfinite(second).all() or threshold_px <= 0):
+        raise ValueError("Ожидаются конечные соответствия N×2 и положительный порог")
+    if len(first) < 8:
+        return {"matches": len(first), "inliers": 0, "status": "insufficient_matches"}
+    _, mask = cv2.findFundamentalMat(first, second, cv2.FM_RANSAC,
+                                     threshold_px, .99)
+    if mask is None:
+        return {"matches": len(first), "inliers": 0, "status": "failed"}
+    return {"matches": len(first), "inliers": int(mask.sum()), "status": "estimated"}
+
+
 class SuperPointLightGlueMatcher:
     """Сопоставить два набора SuperPoint через закреплённый код LightGlue."""
 

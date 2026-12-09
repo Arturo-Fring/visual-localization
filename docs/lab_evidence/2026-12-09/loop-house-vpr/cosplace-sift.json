@@ -1,0 +1,753 @@
+{
+  "protocol": "CosPlace Top-3 unique places; highest-cosine image per place; SIFT 512 + ratio/mutual + F RANSAC; no tuning",
+  "queries": 20,
+  "pairs": 60,
+  "vpr_top1": 0.55,
+  "inlier_rank_top1": 0.45,
+  "top3_oracle_ceiling": 0.75,
+  "extraction_seconds": 0.6114244660002441,
+  "pair_rows": [
+    {
+      "query": "development_000",
+      "reference": "reference_006",
+      "place": "E0",
+      "cosine": 0.7722825868211146,
+      "matching_seconds": 0.005260965001070872,
+      "matches": 4,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_000",
+      "reference": "reference_002",
+      "place": "C0",
+      "cosine": 0.7588878145443382,
+      "matching_seconds": 8.865699965099338e-05,
+      "matches": 6,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_000",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.740619448274637,
+      "matching_seconds": 8.016100036911666e-05,
+      "matches": 7,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_002",
+      "reference": "reference_035",
+      "place": "S",
+      "cosine": 0.7054484913087568,
+      "matching_seconds": 1.726200025586877e-05,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_002",
+      "reference": "reference_020",
+      "place": "C2",
+      "cosine": 0.7035912813918487,
+      "matching_seconds": 3.6170004023006186e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_002",
+      "reference": "reference_023",
+      "place": "E2",
+      "cosine": 0.7035912813918487,
+      "matching_seconds": 3.1250001484295353e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_003",
+      "reference": "reference_008",
+      "place": "E1",
+      "cosine": 0.7848540784991942,
+      "matching_seconds": 9.743200098455418e-05,
+      "matches": 4,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_003",
+      "reference": "reference_030",
+      "place": "C1",
+      "cosine": 0.7678632223183929,
+      "matching_seconds": 9.23629995668307e-05,
+      "matches": 7,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_003",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.7641958788374613,
+      "matching_seconds": 8.816599984129425e-05,
+      "matches": 7,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_005",
+      "reference": "reference_020",
+      "place": "C2",
+      "cosine": 0.9379097809899972,
+      "matching_seconds": 2.4750006559770554e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_005",
+      "reference": "reference_023",
+      "place": "E2",
+      "cosine": 0.9379097809899972,
+      "matching_seconds": 2.034001227002591e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_005",
+      "reference": "reference_035",
+      "place": "S",
+      "cosine": 0.9310008855082049,
+      "matching_seconds": 2.164000761695206e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_006",
+      "reference": "reference_018",
+      "place": "W2",
+      "cosine": 0.8591789116368197,
+      "matching_seconds": 7.320700024138205e-05,
+      "matches": 7,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_006",
+      "reference": "reference_000",
+      "place": "W0",
+      "cosine": 0.8473757234863772,
+      "matching_seconds": 6.757599840057082e-05,
+      "matches": 6,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_006",
+      "reference": "reference_012",
+      "place": "C1",
+      "cosine": 0.8460008961686626,
+      "matching_seconds": 6.02529999014223e-05,
+      "matches": 4,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_008",
+      "reference": "reference_014",
+      "place": "W1",
+      "cosine": 0.7543445120671417,
+      "matching_seconds": 3.973499951825943e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_008",
+      "reference": "reference_032",
+      "place": "C0",
+      "cosine": 0.7512152979226943,
+      "matching_seconds": 4.1847999455058016e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_008",
+      "reference": "reference_026",
+      "place": "E1",
+      "cosine": 0.7394624656077244,
+      "matching_seconds": 3.9893999201012775e-05,
+      "matches": 1,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_009",
+      "reference": "reference_015",
+      "place": "W1",
+      "cosine": 0.7140128044015326,
+      "matching_seconds": 5.1977000111946836e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_009",
+      "reference": "reference_002",
+      "place": "C0",
+      "cosine": 0.6898478267033136,
+      "matching_seconds": 5.4492000344907865e-05,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_009",
+      "reference": "reference_006",
+      "place": "E0",
+      "cosine": 0.6833110656726609,
+      "matching_seconds": 5.4092000937089324e-05,
+      "matches": 2,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_011",
+      "reference": "reference_030",
+      "place": "C1",
+      "cosine": 0.8075596096504876,
+      "matching_seconds": 0.007037924000542262,
+      "matches": 9,
+      "inliers": 8,
+      "status": "estimated"
+    },
+    {
+      "query": "development_011",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.7568254977713997,
+      "matching_seconds": 0.003927157000362058,
+      "matches": 11,
+      "inliers": 9,
+      "status": "estimated"
+    },
+    {
+      "query": "development_011",
+      "reference": "reference_008",
+      "place": "E1",
+      "cosine": 0.7547940307328909,
+      "matching_seconds": 0.00037326900019252207,
+      "matches": 8,
+      "inliers": 9,
+      "status": "estimated"
+    },
+    {
+      "query": "development_012",
+      "reference": "reference_012",
+      "place": "C1",
+      "cosine": 0.8247831925847222,
+      "matching_seconds": 9.752299956744537e-05,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_012",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.8193096892533609,
+      "matching_seconds": 0.00036114599970460404,
+      "matches": 9,
+      "inliers": 8,
+      "status": "estimated"
+    },
+    {
+      "query": "development_012",
+      "reference": "reference_009",
+      "place": "E1",
+      "cosine": 0.8067465967375742,
+      "matching_seconds": 0.0001215169995703036,
+      "matches": 7,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_014",
+      "reference": "reference_039",
+      "place": "C0",
+      "cosine": 0.8218466630234944,
+      "matching_seconds": 5.9871999837923795e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_014",
+      "reference": "reference_021",
+      "place": "C2",
+      "cosine": 0.7850014317604219,
+      "matching_seconds": 5.91710013395641e-05,
+      "matches": 4,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_014",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.7807086860984622,
+      "matching_seconds": 7.542200000898447e-05,
+      "matches": 4,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_015",
+      "reference": "reference_003",
+      "place": "C0",
+      "cosine": 0.8423665256466977,
+      "matching_seconds": 5.2688999858219177e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_015",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.8207797332430027,
+      "matching_seconds": 6.137499985925388e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_015",
+      "reference": "reference_021",
+      "place": "C2",
+      "cosine": 0.8198192999771104,
+      "matching_seconds": 4.376200013211928e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_017",
+      "reference": "reference_035",
+      "place": "S",
+      "cosine": 0.8395787302145029,
+      "matching_seconds": 4.0169998101191595e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_017",
+      "reference": "reference_020",
+      "place": "C2",
+      "cosine": 0.8366342020076656,
+      "matching_seconds": 3.8880007195984945e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_017",
+      "reference": "reference_023",
+      "place": "E2",
+      "cosine": 0.8366342020076656,
+      "matching_seconds": 2.2740005078958347e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_018",
+      "reference": "reference_035",
+      "place": "S",
+      "cosine": 0.8466595838331712,
+      "matching_seconds": 2.9249986255308613e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_018",
+      "reference": "reference_020",
+      "place": "C2",
+      "cosine": 0.8444096722213581,
+      "matching_seconds": 1.8739992810878903e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_018",
+      "reference": "reference_023",
+      "place": "E2",
+      "cosine": 0.8444096722213581,
+      "matching_seconds": 1.9029994291486219e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_020",
+      "reference": "reference_003",
+      "place": "C0",
+      "cosine": 0.8453226208692379,
+      "matching_seconds": 4.8901998525252566e-05,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_020",
+      "reference": "reference_021",
+      "place": "C2",
+      "cosine": 0.8299930420172145,
+      "matching_seconds": 4.706799882114865e-05,
+      "matches": 4,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_020",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.825180656081163,
+      "matching_seconds": 6.517200017697178e-05,
+      "matches": 2,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_021",
+      "reference": "reference_030",
+      "place": "C1",
+      "cosine": 0.6945323713206513,
+      "matching_seconds": 0.0003995889983343659,
+      "matches": 8,
+      "inliers": 8,
+      "status": "estimated"
+    },
+    {
+      "query": "development_021",
+      "reference": "reference_002",
+      "place": "C0",
+      "cosine": 0.6883909028610555,
+      "matching_seconds": 0.003908882001269376,
+      "matches": 8,
+      "inliers": 8,
+      "status": "estimated"
+    },
+    {
+      "query": "development_021",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.6717999985437247,
+      "matching_seconds": 0.00012139700083935168,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_023",
+      "reference": "reference_020",
+      "place": "C2",
+      "cosine": 0.9521613496362522,
+      "matching_seconds": 3.2759999157860875e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_023",
+      "reference": "reference_023",
+      "place": "E2",
+      "cosine": 0.9521613496362522,
+      "matching_seconds": 2.3240008886205032e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_023",
+      "reference": "reference_035",
+      "place": "S",
+      "cosine": 0.942536347882996,
+      "matching_seconds": 2.164000761695206e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_024",
+      "reference": "reference_012",
+      "place": "C1",
+      "cosine": 0.7847744416211718,
+      "matching_seconds": 9.52990012592636e-05,
+      "matches": 2,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_024",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.7780340761066681,
+      "matching_seconds": 0.00011017600081686396,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_024",
+      "reference": "reference_009",
+      "place": "E1",
+      "cosine": 0.7730301779846096,
+      "matching_seconds": 9.604000115359668e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_026",
+      "reference": "reference_039",
+      "place": "C0",
+      "cosine": 0.7838811899724925,
+      "matching_seconds": 4.969300061929971e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_026",
+      "reference": "reference_026",
+      "place": "E1",
+      "cosine": 0.7424974120177787,
+      "matching_seconds": 4.0937000449048355e-05,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_026",
+      "reference": "reference_021",
+      "place": "C2",
+      "cosine": 0.7416882594679814,
+      "matching_seconds": 4.4503000026452355e-05,
+      "matches": 3,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_027",
+      "reference": "reference_009",
+      "place": "E1",
+      "cosine": 0.8191898852739712,
+      "matching_seconds": 0.00013636599942401517,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_027",
+      "reference": "reference_024",
+      "place": "E2",
+      "cosine": 0.8087085971966792,
+      "matching_seconds": 0.000110977000076673,
+      "matches": 7,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_027",
+      "reference": "reference_012",
+      "place": "C1",
+      "cosine": 0.7992428589457411,
+      "matching_seconds": 0.00010244199984299485,
+      "matches": 5,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_029",
+      "reference": "reference_041",
+      "place": "W0",
+      "cosine": 0.6359123508061229,
+      "matching_seconds": 4.108000211999752e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_029",
+      "reference": "reference_017",
+      "place": "W2",
+      "cosine": 0.5477197720777932,
+      "matching_seconds": 2.6649995561456308e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "query": "development_029",
+      "reference": "reference_035",
+      "place": "S",
+      "cosine": 0.5431691517583155,
+      "matching_seconds": 2.1239993657218292e-06,
+      "matches": 0,
+      "inliers": 0,
+      "status": "insufficient_matches"
+    }
+  ],
+  "comparison": [
+    {
+      "query": "development_000",
+      "truth": "E2",
+      "vpr": "E0",
+      "inliers_rank": "E0",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_002",
+      "truth": "C2",
+      "vpr": "S",
+      "inliers_rank": "S",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_003",
+      "truth": "C2",
+      "vpr": "E1",
+      "inliers_rank": "E1",
+      "top3_contains_truth": false
+    },
+    {
+      "query": "development_005",
+      "truth": "W2",
+      "vpr": "C2",
+      "inliers_rank": "C2",
+      "top3_contains_truth": false
+    },
+    {
+      "query": "development_006",
+      "truth": "W2",
+      "vpr": "W2",
+      "inliers_rank": "W2",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_008",
+      "truth": "W1",
+      "vpr": "W1",
+      "inliers_rank": "W1",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_009",
+      "truth": "W1",
+      "vpr": "W1",
+      "inliers_rank": "W1",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_011",
+      "truth": "C1",
+      "vpr": "C1",
+      "inliers_rank": "E2",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_012",
+      "truth": "C1",
+      "vpr": "C1",
+      "inliers_rank": "E2",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_014",
+      "truth": "C0",
+      "vpr": "C0",
+      "inliers_rank": "C0",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_015",
+      "truth": "C0",
+      "vpr": "C0",
+      "inliers_rank": "C0",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_017",
+      "truth": "S",
+      "vpr": "S",
+      "inliers_rank": "S",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_018",
+      "truth": "S",
+      "vpr": "S",
+      "inliers_rank": "S",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_020",
+      "truth": "C0",
+      "vpr": "C0",
+      "inliers_rank": "C0",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_021",
+      "truth": "C0",
+      "vpr": "C1",
+      "inliers_rank": "C1",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_023",
+      "truth": "E0",
+      "vpr": "C2",
+      "inliers_rank": "C2",
+      "top3_contains_truth": false
+    },
+    {
+      "query": "development_024",
+      "truth": "E0",
+      "vpr": "C1",
+      "inliers_rank": "C1",
+      "top3_contains_truth": false
+    },
+    {
+      "query": "development_026",
+      "truth": "E1",
+      "vpr": "C0",
+      "inliers_rank": "C0",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_027",
+      "truth": "E1",
+      "vpr": "E1",
+      "inliers_rank": "E1",
+      "top3_contains_truth": true
+    },
+    {
+      "query": "development_029",
+      "truth": "E2",
+      "vpr": "W0",
+      "inliers_rank": "W0",
+      "top3_contains_truth": false
+    }
+  ]
+}
