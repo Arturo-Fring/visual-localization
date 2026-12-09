@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "gazebo": "Gazebo Classic 11 in existing ROS1 Noetic container",
+  "parser_command": "GAZEBO_MODEL_DATABASE_URI=\"\" gz sdf -k <world> with original model paths",
+  "results": {
+    "clearpath_office": {
+      "gazebo11": "xacro_and_urdf_to_sdf_pass",
+      "camera": "spawn_timeout",
+      "robot": "not_run",
+      "queue_status": "failed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/clearpath-office-camera-pilot/attempt-1796836833391907125",
+      "wall_s": 90.06653553499928,
+      "sampled_device_vram_mib": 26,
+      "sampled_container_rss_sum_bytes": 454828032
+    },
+    "clearpath_office_construction": {
+      "gazebo11": "xacro_and_urdf_to_sdf_pass",
+      "camera": "not_run",
+      "robot": "not_run"
+    },
+    "aws_hospital": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "four_nonblank_rgbd_views",
+      "robot": "not_run",
+      "queue_status": "passed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-hospital-camera-pilot/attempt-1796836560705450287",
+      "wall_s": 15.446474062999187,
+      "sampled_device_vram_mib": 785,
+      "sampled_container_rss_sum_bytes": 1223778304,
+      "rgbd_preview": "docs/lab_evidence/2026-12-10/scenes/aws-hospital/preview.json",
+      "views": [
+        {
+          "id": "center_yaw000",
+          "rgb_std": 53.164814143968016,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 3.3505427837371826
+        },
+        {
+          "id": "center_yaw090",
+          "rgb_std": 49.03932323997812,
+          "valid_depth_fraction": 0.9601953125,
+          "median_valid_depth_m": 4.5141520500183105
+        },
+        {
+          "id": "center_yaw180",
+          "rgb_std": 56.17135116363586,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 3.3756089210510254
+        },
+        {
+          "id": "center_yaw270",
+          "rgb_std": 52.266982558478546,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 4.471346855163574
+        }
+      ]
+    },
+    "aws_bookstore": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "four_nonblank_rgbd_views",
+      "robot": "not_run",
+      "queue_status": "passed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-camera-pilot/attempt-1796836388284074062",
+      "wall_s": 14.731449916998827,
+      "sampled_device_vram_mib": 238,
+      "sampled_container_rss_sum_bytes": 1029365760,
+      "rgbd_preview": "docs/lab_evidence/2026-12-10/scenes/aws-bookstore/preview.json",
+      "views": [
+        {
+          "id": "desk_yaw000",
+          "rgb_std": 55.94355059448287,
+          "valid_depth_fraction": 0.966875,
+          "median_valid_depth_m": 0.35013511776924133
+        },
+        {
+          "id": "desk_yaw090",
+          "rgb_std": 51.951547820665205,
+          "valid_depth_fraction": 0.9805338541666667,
+          "median_valid_depth_m": 2.8823134899139404
+        },
+        {
+          "id": "desk_yaw180",
+          "rgb_std": 46.59521603883582,
+          "valid_depth_fraction": 0.6748307291666666,
+          "median_valid_depth_m": 2.152883529663086
+        },
+        {
+          "id": "desk_yaw270",
+          "rgb_std": 49.254516472683235,
+          "valid_depth_fraction": 0.9154947916666667,
+          "median_valid_depth_m": 2.20929217338562
+        }
+      ]
+    },
+    "aws_small_warehouse": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "four_nonblank_rgbd_views",
+      "robot": "not_run",
+      "queue_status": "passed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-small-warehouse-camera-pilot/attempt-1796836521162963492",
+      "wall_s": 11.324622579002607,
+      "sampled_device_vram_mib": 270,
+      "sampled_container_rss_sum_bytes": 708390912,
+      "rgbd_preview": "docs/lab_evidence/2026-12-10/scenes/aws-small-warehouse/preview.json",
+      "views": [
+        {
+          "id": "center_yaw000",
+          "rgb_std": 82.98113354644936,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 3.5254693031311035
+        },
+        {
+          "id": "center_yaw090",
+          "rgb_std": 86.40249995579083,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 3.3774561882019043
+        },
+        {
+          "id": "center_yaw180",
+          "rgb_std": 77.60935175596077,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 5.058322906494141
+        },
+        {
+          "id": "center_yaw270",
+          "rgb_std": 64.84124725794597,
+          "valid_depth_fraction": 1.0,
+          "median_valid_depth_m": 6.2661638259887695
+        }
+      ]
+    },
+    "3dgems_office_small": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "spawn_timeout",
+      "robot": "not_run",
+      "queue_status": "failed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/3dgems-office-small-camera-pilot/attempt-1796836477855453460",
+      "wall_s": 10.254265917999874,
+      "sampled_device_vram_mib": 103,
+      "sampled_container_rss_sum_bytes": 566714368
+    },
+    "aws_hospital_two_floors": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "not_run",
+      "robot": "not_run"
+    },
+    "aws_small_warehouse_no_roof": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "one_nonblank_rgbd_overhead_view",
+      "robot": "not_run",
+      "queue_status": "passed",
+      "attempt": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-small-warehouse-overhead/attempt-1796837089997896958",
+      "wall_s": 9.692101894997904,
+      "sampled_device_vram_mib": 284,
+      "sampled_container_rss_sum_bytes": 705146880,
+      "views": [
+        {
+          "id": "overhead",
+          "stamp_ns": 2790000000,
+          "rgb": "views/overhead/rgb.png",
+          "depth": "views/overhead/depth_m.npy",
+          "depth_encoding": "float32 metres, optical Z; invalid NaN/Inf retained",
+          "width": 640,
+          "height": 480,
+          "valid_depth_fraction": 1.0,
+          "rgb_std": 64.9468133480939,
+          "near_depth_fraction": 0.0,
+          "sha256": {
+            "depth_m.npy": "2398a726daec5b8c814177d99a20fd60d0f0e7d419effc1f255ab3a7e1f03bbb",
+            "rgb.png": "2de331162a6d443bab5ef41bf3a65119ec45ece2598eba61adbebef6394ce5ed"
+          }
+        }
+      ]
+    },
+    "3dgems_office_large": {
+      "gazebo11": "sdf_check_pass",
+      "camera": "not_run",
+      "robot": "not_run"
+    },
+    "3dgems_workshop": {
+      "gazebo11": "xml_parse_error",
+      "camera": "not_run",
+      "robot": "not_run"
+    }
+  },
+  "limitations": [
+    "SDF parser does not verify physical robot traversal or image textures",
+    "GPU VRAM is sampled device-wide, not attributable solely to Gazebo",
+    "RGB-D camera pilot is independent teleport, not a youBot route"
+  ]
+}

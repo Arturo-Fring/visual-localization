@@ -1,0 +1,30 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-hospital-camera-pilot/attempt-1796836560705450287/capture",
+  "views": [
+    {
+      "id": "center_yaw000",
+      "rgb_std": 53.164814143968016,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 3.3505427837371826
+    },
+    {
+      "id": "center_yaw090",
+      "rgb_std": 49.03932323997812,
+      "valid_depth_fraction": 0.9601953125,
+      "median_valid_depth_m": 4.5141520500183105
+    },
+    {
+      "id": "center_yaw180",
+      "rgb_std": 56.17135116363586,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 3.3756089210510254
+    },
+    {
+      "id": "center_yaw270",
+      "rgb_std": 52.266982558478546,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 4.471346855163574
+    }
+  ],
+  "all_views_nonblank": true
+}

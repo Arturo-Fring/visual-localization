@@ -94,3 +94,13 @@ class CameraGeometryTests(unittest.TestCase):
             trial.update(change)
             with self.assertRaises(ValueError):
                 m.validate_views(trial)
+
+    def test_explicit_bounds_allow_larger_realistic_world(self):
+        """Большой мир требует явных безопасных границ для поз камеры."""
+        cfg = {"width": 320, "height": 240, "horizontal_fov": 1.2,
+               "camera_xy_limit_m": 30, "camera_height_limit_m": 5,
+               "views": [{"id": "corridor", "pose": [24, -18, 3, 0, 0, 0]}]}
+        m.validate_views(cfg)
+        cfg["camera_xy_limit_m"] = 0
+        with self.assertRaises(ValueError):
+            m.validate_views(cfg)

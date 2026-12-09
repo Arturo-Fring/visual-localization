@@ -1,0 +1,962 @@
+{
+  "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/worlds/hospital.world",
+  "model_centres": [
+    {
+      "name": "model://ground_plane",
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "name": "aws_robomaker_hospital_floor_01_floor_1",
+      "x_m": -0.001425,
+      "y_m": -0.014447
+    },
+    {
+      "name": "aws_robomaker_hospital_floor_01_walls_1",
+      "x_m": -0.013823,
+      "y_m": -0.013783
+    },
+    {
+      "name": "aws_robomaker_hospital_nursesstation_01_1",
+      "x_m": 0.0,
+      "y_m": 1.5
+    },
+    {
+      "name": "aws_robomaker_hospital_elevator_01_portal_1",
+      "x_m": -1.50654,
+      "y_m": 19.4813
+    },
+    {
+      "name": "aws_robomaker_hospital_elevator_01_portal_2",
+      "x_m": 1.51134,
+      "y_m": 19.487
+    },
+    {
+      "name": "aws_robomaker_hospital_elevator_01_car_1",
+      "x_m": -1.49587,
+      "y_m": 19.35
+    },
+    {
+      "name": "aws_robomaker_hospital_elevator_01_car_2",
+      "x_m": 1.5407,
+      "y_m": 19.35
+    },
+    {
+      "name": "aws_robomaker_hospital_elevator_01_door_1",
+      "x_m": -1.51,
+      "y_m": 19.35
+    },
+    {
+      "name": "aws_robomaker_hospital_elevator_01_door_2",
+      "x_m": 1.52843,
+      "y_m": 19.3627
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_1",
+      "x_m": -11.0216,
+      "y_m": -13.8069
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_1",
+      "x_m": -11.022,
+      "y_m": -7.27757
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_2",
+      "x_m": 11.1417,
+      "y_m": -21.4039
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_3",
+      "x_m": 11.1068,
+      "y_m": -17.8472
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_4",
+      "x_m": 11.1374,
+      "y_m": -14.1551
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_5",
+      "x_m": -11.0332,
+      "y_m": -17.61
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_6",
+      "x_m": -11.0086,
+      "y_m": -21.7566
+    },
+    {
+      "name": "CGMClassic_1",
+      "x_m": 11.1777,
+      "y_m": -18.4129
+    },
+    {
+      "name": "StorageRack_1",
+      "x_m": 9.07005,
+      "y_m": -10.3582
+    },
+    {
+      "name": "CGMClassic_2",
+      "x_m": 11.1179,
+      "y_m": -14.6493
+    },
+    {
+      "name": "Chair_1",
+      "x_m": -0.603067,
+      "y_m": -0.77859
+    },
+    {
+      "name": "Chair_2",
+      "x_m": 0.626494,
+      "y_m": -0.743667
+    },
+    {
+      "name": "Scrubs_1",
+      "x_m": -9.61916,
+      "y_m": -12.5112
+    },
+    {
+      "name": "Scrubs_2",
+      "x_m": 0.054597,
+      "y_m": 4.05849
+    },
+    {
+      "name": "PatientWheelChair_1",
+      "x_m": -5.46091,
+      "y_m": 1.23577
+    },
+    {
+      "name": "Scrubs_3",
+      "x_m": -5.38513,
+      "y_m": 1.82526
+    },
+    {
+      "name": "WhiteChipChair_1",
+      "x_m": -8.87142,
+      "y_m": 9.15707
+    },
+    {
+      "name": "TrolleyBed_1",
+      "x_m": 4.85934,
+      "y_m": -4.87229
+    },
+    {
+      "name": "SurgicalTrolley_1",
+      "x_m": 11.4301,
+      "y_m": 3.56328
+    },
+    {
+      "name": "CGMClassic_3",
+      "x_m": -11.2304,
+      "y_m": -21.1134
+    },
+    {
+      "name": "PotatoChipChair_1",
+      "x_m": -7.9025,
+      "y_m": 6.49258
+    },
+    {
+      "name": "PotatoChipChair_2",
+      "x_m": -7.89464,
+      "y_m": 8.01997
+    },
+    {
+      "name": "PotatoChipChair_3",
+      "x_m": -6.39087,
+      "y_m": 6.45458
+    },
+    {
+      "name": "PotatoChipChair_4",
+      "x_m": -6.41405,
+      "y_m": 8.00716
+    },
+    {
+      "name": "PotatoChipChair_5",
+      "x_m": -6.32415,
+      "y_m": 6.47504
+    },
+    {
+      "name": "PotatoChipChair_6",
+      "x_m": -6.32415,
+      "y_m": 8.03277
+    },
+    {
+      "name": "PotatoChipChair_7",
+      "x_m": -4.83084,
+      "y_m": 6.47504
+    },
+    {
+      "name": "PotatoChipChair_8",
+      "x_m": -4.85665,
+      "y_m": 8.03277
+    },
+    {
+      "name": "VisitorKidSit_1",
+      "x_m": -7.69163,
+      "y_m": 6.9857
+    },
+    {
+      "name": "FemaleVisitorSit_1",
+      "x_m": -7.61435,
+      "y_m": 7.50057
+    },
+    {
+      "name": "AdjTable_1",
+      "x_m": 1.2174,
+      "y_m": -5.60888
+    },
+    {
+      "name": "PotatoChipChair_9",
+      "x_m": 8.18933,
+      "y_m": 6.61196
+    },
+    {
+      "name": "PotatoChipChair_10",
+      "x_m": 8.18939,
+      "y_m": 8.16786
+    },
+    {
+      "name": "PotatoChipChair_11",
+      "x_m": 6.80281,
+      "y_m": 6.60106
+    },
+    {
+      "name": "PotatoChipChair_12",
+      "x_m": 6.80281,
+      "y_m": 8.1542
+    },
+    {
+      "name": "PotatoChipChair_13",
+      "x_m": 6.73748,
+      "y_m": 6.5915
+    },
+    {
+      "name": "PotatoChipChair_14",
+      "x_m": 6.7505,
+      "y_m": 8.15453
+    },
+    {
+      "name": "PotatoChipChair_15",
+      "x_m": 5.17897,
+      "y_m": 6.59309
+    },
+    {
+      "name": "PotatoChipChair_16",
+      "x_m": 5.1811,
+      "y_m": 8.14489
+    },
+    {
+      "name": "aws_robomaker_residential_CoffeeTable_01_1",
+      "x_m": -10.2383,
+      "y_m": -29.9144
+    },
+    {
+      "name": "aws_robomaker_residential_Sofa_01_1",
+      "x_m": -11.077,
+      "y_m": -30.5544
+    },
+    {
+      "name": "aws_robomaker_residential_TV_02_1",
+      "x_m": -12.4122,
+      "y_m": -28.4594
+    },
+    {
+      "name": "aws_robomaker_residential_KitchenCabinet_01_1",
+      "x_m": -11.1379,
+      "y_m": -25.6941
+    },
+    {
+      "name": "aws_robomaker_residential_Refrigerator_01_1",
+      "x_m": -9.28238,
+      "y_m": -24.5015
+    },
+    {
+      "name": "aws_robomaker_residential_SofaB_01_1",
+      "x_m": -10.8238,
+      "y_m": -28.6662
+    },
+    {
+      "name": "aws_robomaker_residential_SofaB_01_2",
+      "x_m": -9.73697,
+      "y_m": -28.6538
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitA_01_1",
+      "x_m": 1.14738,
+      "y_m": -6.92303
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_1",
+      "x_m": 2.40772,
+      "y_m": -3.61975
+    },
+    {
+      "name": "MopCart3_1",
+      "x_m": 1.07736,
+      "y_m": -8.59036
+    },
+    {
+      "name": "MaleVisitorSit_1",
+      "x_m": 6.41259,
+      "y_m": 8.18749
+    },
+    {
+      "name": "Drawer_1",
+      "x_m": 3.18472,
+      "y_m": -6.54185
+    },
+    {
+      "name": "Drawer_2",
+      "x_m": 3.19085,
+      "y_m": -5.94838
+    },
+    {
+      "name": "OfficeChairBlack_1",
+      "x_m": 1.20234,
+      "y_m": -6.39435
+    },
+    {
+      "name": "OfficeChairBlack_2",
+      "x_m": -1.25321,
+      "y_m": -6.4505
+    },
+    {
+      "name": "AdjTable_2",
+      "x_m": -1.26728,
+      "y_m": -5.69226
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitA_01_2",
+      "x_m": -0.706092,
+      "y_m": -6.93108
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitA_01_3",
+      "x_m": -1.97245,
+      "y_m": -6.9216
+    },
+    {
+      "name": "Drawer_3",
+      "x_m": -3.02001,
+      "y_m": -6.54343
+    },
+    {
+      "name": "Drawer_4",
+      "x_m": -2.99762,
+      "y_m": -5.94782
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_2",
+      "x_m": -2.43341,
+      "y_m": -3.38621
+    },
+    {
+      "name": "ElderLadyPatient_1",
+      "x_m": -10.9972,
+      "y_m": 0.231354
+    },
+    {
+      "name": "ElderLadyPatient_2",
+      "x_m": -10.8133,
+      "y_m": -13.5925
+    },
+    {
+      "name": "CGMClassic_4",
+      "x_m": -11.0878,
+      "y_m": -7.00992
+    },
+    {
+      "name": "aws_robomaker_residential_Trash_01_1",
+      "x_m": 0.316178,
+      "y_m": -6.58235
+    },
+    {
+      "name": "aws_robomaker_residential_Trash_01_2",
+      "x_m": -0.436645,
+      "y_m": -6.57758
+    },
+    {
+      "name": "aws_robomaker_residential_Trash_01_3",
+      "x_m": -12.1773,
+      "y_m": -27.6293
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_01_1",
+      "x_m": -9.06141,
+      "y_m": -31.9238
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_01_2",
+      "x_m": -11.7398,
+      "y_m": -31.9011
+    },
+    {
+      "name": "InstrumentCart1_1",
+      "x_m": -11.8071,
+      "y_m": -16.1825
+    },
+    {
+      "name": "ElderMalePatient_1",
+      "x_m": -11.1165,
+      "y_m": -17.2377
+    },
+    {
+      "name": "InstrumentCart2_1",
+      "x_m": -12.0906,
+      "y_m": -1.87329
+    },
+    {
+      "name": "InstrumentCart2_2",
+      "x_m": -11.5231,
+      "y_m": 1.34237
+    },
+    {
+      "name": "aws_robomaker_residential_Carpet_01_1",
+      "x_m": -10.7338,
+      "y_m": -29.9243
+    },
+    {
+      "name": "MetalCabinet_1",
+      "x_m": -11.1128,
+      "y_m": 11.6546
+    },
+    {
+      "name": "MetalCabinet_2",
+      "x_m": -11.1876,
+      "y_m": 4.2888
+    },
+    {
+      "name": "CGMClassic_5",
+      "x_m": -11.0106,
+      "y_m": 8.9505
+    },
+    {
+      "name": "CGMClassic_6",
+      "x_m": -11.025,
+      "y_m": 7.10335
+    },
+    {
+      "name": "BedTable_1",
+      "x_m": -10.4759,
+      "y_m": 1.39442
+    },
+    {
+      "name": "BedTable_2",
+      "x_m": -10.5874,
+      "y_m": -12.5084
+    },
+    {
+      "name": "BedsideTable_1",
+      "x_m": -12.1499,
+      "y_m": -2.63111
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_7",
+      "x_m": -11.0426,
+      "y_m": 0.066126
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_half_open_01_8",
+      "x_m": -11.0309,
+      "y_m": -3.75145
+    },
+    {
+      "name": "aws_robomaker_hospital_floor_01_ceiling_1",
+      "x_m": 0.016552,
+      "y_m": 0.050728
+    },
+    {
+      "name": "aws_robomaker_hospital_ramp_01_1",
+      "x_m": -1.70996,
+      "y_m": 16.3685
+    },
+    {
+      "name": "AnesthesiaMachine_1",
+      "x_m": -1.28478,
+      "y_m": -21.1127
+    },
+    {
+      "name": "TrolleyBedPatient_1",
+      "x_m": -1.83202,
+      "y_m": -19.2612
+    },
+    {
+      "name": "Scrubs_4",
+      "x_m": -0.93616,
+      "y_m": -18.2252
+    },
+    {
+      "name": "Shower_1",
+      "x_m": -1.07422,
+      "y_m": -16.1332
+    },
+    {
+      "name": "Shower_2",
+      "x_m": 0.853327,
+      "y_m": -16.1492
+    },
+    {
+      "name": "SurgicalTrolley_2",
+      "x_m": -0.411421,
+      "y_m": -22.2085
+    },
+    {
+      "name": "SurgicalTrolley_3",
+      "x_m": 3.11747,
+      "y_m": -19.6565
+    },
+    {
+      "name": "SurgicalTrolleyMed_1",
+      "x_m": 0.770804,
+      "y_m": -19.7749
+    },
+    {
+      "name": "Scrubs_5",
+      "x_m": -2.66657,
+      "y_m": -18.3733
+    },
+    {
+      "name": "InstrumentCart1_2",
+      "x_m": -11.8071,
+      "y_m": -16.1825
+    },
+    {
+      "name": "InstrumentCart2_3",
+      "x_m": -0.869537,
+      "y_m": -17.7436
+    },
+    {
+      "name": "StorageRackCovered_1",
+      "x_m": 0.546476,
+      "y_m": -18.3985
+    },
+    {
+      "name": "StorageRack_2",
+      "x_m": -2.69866,
+      "y_m": -22.4178
+    },
+    {
+      "name": "KitchenSink_1",
+      "x_m": 3.06236,
+      "y_m": -11.8809
+    },
+    {
+      "name": "KitchenSink_2",
+      "x_m": -3.09305,
+      "y_m": -11.8988
+    },
+    {
+      "name": "Toilet_1",
+      "x_m": 0.464522,
+      "y_m": -11.8023
+    },
+    {
+      "name": "Toilet_2",
+      "x_m": -0.54552,
+      "y_m": -11.8033
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_1",
+      "x_m": -1.14723,
+      "y_m": -10.143
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_2",
+      "x_m": 1.16956,
+      "y_m": -10.1327
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_3",
+      "x_m": 1.2703,
+      "y_m": -12.9084
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_4",
+      "x_m": -1.06108,
+      "y_m": -12.9155
+    },
+    {
+      "name": "Toilet_3",
+      "x_m": 7.4839,
+      "y_m": 1.42958
+    },
+    {
+      "name": "Toilet_4",
+      "x_m": -7.01185,
+      "y_m": 1.4183
+    },
+    {
+      "name": "Toilet_5",
+      "x_m": -7.02851,
+      "y_m": -12.7728
+    },
+    {
+      "name": "Toilet_6",
+      "x_m": 7.48696,
+      "y_m": -12.617
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_3",
+      "x_m": 7.89294,
+      "y_m": -13.6155
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_4",
+      "x_m": 7.88791,
+      "y_m": 0.445446
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_5",
+      "x_m": -7.92095,
+      "y_m": 0.84255
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_6",
+      "x_m": -7.90937,
+      "y_m": -13.3417
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_7",
+      "x_m": -12.3841,
+      "y_m": 6.01232
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_8",
+      "x_m": -12.4276,
+      "y_m": 9.98828
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_02_1",
+      "x_m": -9.08927,
+      "y_m": 9.19494
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_9",
+      "x_m": -8.94468,
+      "y_m": 7.73571
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_02_2",
+      "x_m": -9.08305,
+      "y_m": 7.04089
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_5",
+      "x_m": -9.9148,
+      "y_m": 11.9172
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_6",
+      "x_m": -10.2134,
+      "y_m": 7.89752
+    },
+    {
+      "name": "CGMClassic_7",
+      "x_m": 10.6166,
+      "y_m": 9.06291
+    },
+    {
+      "name": "CGMClassic_8",
+      "x_m": 10.6006,
+      "y_m": 6.90956
+    },
+    {
+      "name": "MetalCabinet_3",
+      "x_m": 11.1356,
+      "y_m": 4.33826
+    },
+    {
+      "name": "MetalCabinet_4",
+      "x_m": 11.1318,
+      "y_m": 11.6838
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_10",
+      "x_m": 9.06517,
+      "y_m": 6.78742
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_02_11",
+      "x_m": 9.06517,
+      "y_m": 9.05858
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_02_3",
+      "x_m": 12.3972,
+      "y_m": 6.98849
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_02_4",
+      "x_m": 12.3972,
+      "y_m": 8.87466
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_02_5",
+      "x_m": -3.4385,
+      "y_m": -6.00525
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_7",
+      "x_m": 10.596,
+      "y_m": 7.88308
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitD_01_8",
+      "x_m": 9.98896,
+      "y_m": 11.914
+    },
+    {
+      "name": "ParkingTrolleyMin_1",
+      "x_m": 0.715846,
+      "y_m": -17.1496
+    },
+    {
+      "name": "PatientFSit_1",
+      "x_m": -10.8902,
+      "y_m": 9.18683
+    },
+    {
+      "name": "MaleVisitorOnPhone_1",
+      "x_m": -0.760316,
+      "y_m": 7.58474
+    },
+    {
+      "name": "FemaleVisitor_1",
+      "x_m": 0.416835,
+      "y_m": 7.44353
+    },
+    {
+      "name": "MaleVisitorSit_2",
+      "x_m": -5.98588,
+      "y_m": 6.41261
+    },
+    {
+      "name": "Scrubs_6",
+      "x_m": -1.29468,
+      "y_m": -20.4093
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_open_01_1",
+      "x_m": 11.0051,
+      "y_m": -6.91002
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_2",
+      "x_m": 11.0303,
+      "y_m": -3.70124
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_3",
+      "x_m": 10.9586,
+      "y_m": 0.159483
+    },
+    {
+      "name": "MalePatientBed_1",
+      "x_m": 11.3771,
+      "y_m": -7.38891
+    },
+    {
+      "name": "CGMClassic_9",
+      "x_m": 11.3613,
+      "y_m": -21.8867
+    },
+    {
+      "name": "StorageRackCoverOpen_1",
+      "x_m": 9.15016,
+      "y_m": 3.44263
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_1",
+      "x_m": -10.5553,
+      "y_m": 15.0297
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringA_01_1",
+      "x_m": 10.8233,
+      "y_m": 15.2153
+    },
+    {
+      "name": "StorageRack_3",
+      "x_m": -10.1178,
+      "y_m": -10.4694
+    },
+    {
+      "name": "StorageRack_4",
+      "x_m": -9.91557,
+      "y_m": 3.5644
+    },
+    {
+      "name": "StorageRackCovered_2",
+      "x_m": 10.294,
+      "y_m": -10.577
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_4",
+      "x_m": 10.9819,
+      "y_m": -26.2149
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_5",
+      "x_m": 1.31506,
+      "y_m": -30.5771
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_6",
+      "x_m": 5.49659,
+      "y_m": -30.5364
+    },
+    {
+      "name": "aws_robomaker_hospital_curtain_closed_01_7",
+      "x_m": 9.80048,
+      "y_m": -30.5918
+    },
+    {
+      "name": "FemaleVisitorSit_2",
+      "x_m": 7.85005,
+      "y_m": 6.59766
+    },
+    {
+      "name": "InstrumentCart1_3",
+      "x_m": -1.83539,
+      "y_m": -17.5879
+    },
+    {
+      "name": "ParkingTrolleyMax_1",
+      "x_m": 7.71054,
+      "y_m": -25.1326
+    },
+    {
+      "name": "ElderMalePatient_2",
+      "x_m": -11.2471,
+      "y_m": -3.5813
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_02_6",
+      "x_m": -3.74211,
+      "y_m": 14.8725
+    },
+    {
+      "name": "aws_robomaker_residential_PortraitE_01_3",
+      "x_m": 3.85701,
+      "y_m": 14.8779
+    },
+    {
+      "name": "Chair_3",
+      "x_m": -1.37633,
+      "y_m": -0.795802
+    },
+    {
+      "name": "XRayMachine_1",
+      "x_m": 1.79424,
+      "y_m": -21.3329
+    },
+    {
+      "name": "IVStand_1",
+      "x_m": -11.0966,
+      "y_m": -16.4963
+    },
+    {
+      "name": "BloodPressureMonitor_1",
+      "x_m": -9.96258,
+      "y_m": -11.9361
+    },
+    {
+      "name": "IVStand_2",
+      "x_m": -2.30593,
+      "y_m": -20.2447
+    },
+    {
+      "name": "BMWCart_1",
+      "x_m": -10.931,
+      "y_m": -1.9483
+    },
+    {
+      "name": "Scrubs_7",
+      "x_m": -9.75875,
+      "y_m": -2.67552
+    },
+    {
+      "name": "BPCart_1",
+      "x_m": -10.1788,
+      "y_m": 11.173
+    },
+    {
+      "name": "BPCart_2",
+      "x_m": 12.0072,
+      "y_m": 4.64765
+    },
+    {
+      "name": "BPCart_3",
+      "x_m": -11.7236,
+      "y_m": 11.4294
+    },
+    {
+      "name": "BPCart_4",
+      "x_m": -11.4703,
+      "y_m": 5.05999
+    },
+    {
+      "name": "VendingMachine_1",
+      "x_m": -8.45694,
+      "y_m": 9.63064
+    },
+    {
+      "name": "VendingMachine_2",
+      "x_m": 8.35378,
+      "y_m": 9.64852
+    },
+    {
+      "name": "Chair_4",
+      "x_m": 1.30985,
+      "y_m": -0.727185
+    }
+  ],
+  "camera_poses": [
+    {
+      "id": "center_yaw000",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "center_yaw090",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "center_yaw180",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "center_yaw270",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    }
+  ],
+  "limitation": "Centres only; no footprint or free-space inference"
+}

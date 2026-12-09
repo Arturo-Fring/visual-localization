@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": "clearpath-office-camera-pilot",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/clearpath-office-camera-pilot.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/clearpath-office-camera-pilot.json",
+        "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office.world"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    }
+  ]
+}

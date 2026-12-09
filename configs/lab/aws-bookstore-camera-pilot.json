@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": "aws-bookstore-camera-pilot",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "{repo}/configs/scenes/aws-bookstore-camera-pilot.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/configs/scenes/aws-bookstore-camera-pilot.json",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/worlds/bookstore.world"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    }
+  ]
+}

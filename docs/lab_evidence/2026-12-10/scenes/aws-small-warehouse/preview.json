@@ -1,0 +1,30 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-small-warehouse-camera-pilot/attempt-1796836521162963492/capture",
+  "views": [
+    {
+      "id": "center_yaw000",
+      "rgb_std": 82.98113354644936,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 3.5254693031311035
+    },
+    {
+      "id": "center_yaw090",
+      "rgb_std": 86.40249995579083,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 3.3774561882019043
+    },
+    {
+      "id": "center_yaw180",
+      "rgb_std": 77.60935175596077,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 5.058322906494141
+    },
+    {
+      "id": "center_yaw270",
+      "rgb_std": 64.84124725794597,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 6.2661638259887695
+    }
+  ],
+  "all_views_nonblank": true
+}

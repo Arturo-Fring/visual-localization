@@ -46,13 +46,18 @@ def validate_views(config: dict) -> None:
     ids = [v["id"] for v in views]
     if not 1 <= len(views) <= 100 or len(ids) != len(set(ids)):
         raise ValueError("Require 1..100 unique keyviews")
+    xy_limit = float(config.get("camera_xy_limit_m", 15))
+    height_limit = float(config.get("camera_height_limit_m", 2))
+    if not (0 < xy_limit <= 100 and 0.2 < height_limit <= 30):
+        raise ValueError("Invalid bounded camera volume")
     for view in views:
         if not re.fullmatch(r"[A-Za-z0-9_-]+", view["id"]):
             raise ValueError("Unsafe keyview ID")
         pose = view["pose"]
         if len(pose) != 6 or not all(math.isfinite(v) for v in pose):
             raise ValueError("Pose must contain six finite xyz/rpy values")
-        if not (abs(pose[0]) <= 15 and abs(pose[1]) <= 15 and 0.2 <= pose[2] <= 2):
+        if not (abs(pose[0]) <= xy_limit and abs(pose[1]) <= xy_limit
+                and 0.2 <= pose[2] <= height_limit):
             raise ValueError("Pose outside bounded indoor camera volume")
 
 
@@ -81,21 +86,28 @@ def remaining_config(capture: Path) -> dict:
 def execute(config: dict, output: Path) -> None:
     import rospy
     from cv_bridge import CvBridge
-    from gazebo_msgs.srv import GetModelState
+    from gazebo_msgs.srv import GetModelState, GetWorldProperties
 
     output.mkdir(parents=True, exist_ok=False)
     write_json(output / "config.json", config)
     world = Path(config["world_path"]).resolve() if "world_path" in config else (
         HOUSE / "worlds/small_house.world")
     master = "http://127.0.0.1:11381"
+    model_paths = [str(Path(path).resolve()) for path in
+                   config.get("model_paths", [str(HOUSE / "models")])]
+    resource_paths = [str(Path(path).resolve()) for path in
+                      config.get("resource_paths", [])]
+    if any(not Path(path).is_dir() for path in model_paths + resource_paths):
+        raise FileNotFoundError("Configured Gazebo resource directory is missing")
     os.environ.update(
         ROS_MASTER_URI=master,
         ROS_IP="127.0.0.1",
         GAZEBO_MASTER_URI="http://127.0.0.1:11382",
         ROS_LOG_DIR=str(output / "ros-logs"),
-        GAZEBO_MODEL_PATH=str(HOUSE / "models")
-        + ":"
-        + os.environ.get("GAZEBO_MODEL_PATH", ""),
+        GAZEBO_MODEL_PATH=":".join(model_paths +
+                                   [os.environ.get("GAZEBO_MODEL_PATH", "")]),
+        GAZEBO_RESOURCE_PATH=":".join(resource_paths +
+                                      [os.environ.get("GAZEBO_RESOURCE_PATH", "")]),
         GAZEBO_MODEL_DATABASE_URI="",
     )
     state = {"status": "running", "completed_views": []}
@@ -184,6 +196,20 @@ def execute(config: dict, output: Path) -> None:
             "uirs_house_camera_survey", anonymous=True, disable_signals=True
         )
         signal.signal(signal.SIGINT, interrupted)
+        expected_models = config.get("minimum_world_models")
+        if expected_models is not None:
+            if not isinstance(expected_models, int) or expected_models < 1:
+                raise ValueError("minimum_world_models must be a positive integer")
+            properties = rospy.ServiceProxy("/gazebo/get_world_properties", GetWorldProperties)
+            while True:
+                check()
+                try:
+                    world_state = properties()
+                    if world_state.success and len(world_state.model_names) >= expected_models:
+                        break
+                except Exception:
+                    pass
+                time.sleep(0.25)
         camera = FreeCamera.spawn(settings, timeout_s=120)
         get_pose = rospy.ServiceProxy("/gazebo/get_model_state", GetModelState)
         assert_simulation(

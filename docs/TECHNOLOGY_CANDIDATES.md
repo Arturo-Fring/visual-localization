@@ -273,6 +273,15 @@
 - Gazebo Classic, Gazebo Sim, Webots, CoppeliaSim, NVIDIA Isaac Sim, Isaac Lab, Habitat-Sim, iGibson, AI2-THOR, SAPIEN, MuJoCo, BlenderProc.
 - Open3D, MeshLab, Blender, Nerfstudio, gsplat.
 
+Статус готовых Gazebo Classic сцен на 2026-12-10: AWS Bookstore, Hospital
+и Small Warehouse **загружены, проверены Gazebo 11 и экспериментально сняты
+свободной RGB-D камерой**; Clearpath Office и 3DGEMS Office Small загружены и
+проходят статическую проверку, но динамический spawn камеры дал таймаут.
+Физическая проходимость youBot ещё не проверена ни в одном новом мире.
+Миры 3DGEMS Office Large, Workshop и `robot_worlds` Office имеют обнаруженные
+неполные ресурсы или ошибку XML. Подробные источники, лицензии и ограничения:
+[каталог сцен](SCENE_CATALOG.md). Это не статус моделей локализации.
+
 ### N2. Современные Real2Sim
 - SplatSim, RoboGSim (2024–2025).
 - Real2Render2Real, RoboSimGS, GaussGym (2025–2026).

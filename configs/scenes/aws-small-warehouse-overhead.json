@@ -1,0 +1,30 @@
+{
+  "scene_id": "aws_small_warehouse_no_roof_overhead",
+  "world_path": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/worlds/no_roof_small_warehouse.world",
+  "world_sha256": "bd05d247e4715b7810c1f1edd8353a907af5bd8b81391c126dcb73803b7906bf",
+  "model_paths": [
+    "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/models"
+  ],
+  "resource_paths": [
+    "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse"
+  ],
+  "width": 640,
+  "height": 480,
+  "horizontal_fov": 1.5,
+  "far_m": 30.0,
+  "camera_height_limit_m": 20,
+  "minimum_world_models": 25,
+  "views": [
+    {
+      "id": "overhead",
+      "pose": [
+        0,
+        0,
+        15,
+        0,
+        1.5707963267948966,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/worlds/small_warehouse.world",
+  "model_centres": [
+    {
+      "name": "aws_robomaker_warehouse_RoofB_01_001",
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfF_01_001",
+      "x_m": -5.795143,
+      "y_m": -0.956635
+    },
+    {
+      "name": "aws_robomaker_warehouse_WallB_01_001",
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfE_01_001",
+      "x_m": 4.73156,
+      "y_m": 0.57943
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfE_01_002",
+      "x_m": 4.73156,
+      "y_m": -4.827049
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfE_01_003",
+      "x_m": 4.73156,
+      "y_m": -8.6651
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfD_01_001",
+      "x_m": 4.73156,
+      "y_m": -1.242668
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfD_01_002",
+      "x_m": 4.73156,
+      "y_m": -3.038551
+    },
+    {
+      "name": "aws_robomaker_warehouse_ShelfD_01_003",
+      "x_m": 4.73156,
+      "y_m": -6.750542
+    },
+    {
+      "name": "aws_robomaker_warehouse_GroundB_01_001",
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "name": "aws_robomaker_warehouse_Lamp_01_005",
+      "x_m": 0.0,
+      "y_m": 0.0
+    },
+    {
+      "name": "aws_robomaker_warehouse_Bucket_01_020",
+      "x_m": 0.433449,
+      "y_m": 9.631706
+    },
+    {
+      "name": "aws_robomaker_warehouse_Bucket_01_021",
+      "x_m": -1.8321,
+      "y_m": -6.3752
+    },
+    {
+      "name": "aws_robomaker_warehouse_Bucket_01_022",
+      "x_m": 0.433449,
+      "y_m": 8.59
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringA_01_016",
+      "x_m": 5.708138,
+      "y_m": 8.616844
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringA_01_017",
+      "x_m": 3.408638,
+      "y_m": 8.616844
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringA_01_018",
+      "x_m": -1.491287,
+      "y_m": 5.222435
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_027",
+      "x_m": 3.324959,
+      "y_m": 3.822449
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_028",
+      "x_m": 5.54171,
+      "y_m": 3.816475
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_029",
+      "x_m": 5.384239,
+      "y_m": 6.137154
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_030",
+      "x_m": 3.236,
+      "y_m": 6.137154
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_031",
+      "x_m": -1.573677,
+      "y_m": 2.301994
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringC_01_032",
+      "x_m": -1.2196,
+      "y_m": 9.407
+    },
+    {
+      "name": "aws_robomaker_warehouse_ClutteringD_01_005",
+      "x_m": -1.634682,
+      "y_m": -7.811813
+    },
+    {
+      "name": "aws_robomaker_warehouse_TrashCanC_01_002",
+      "x_m": -1.592441,
+      "y_m": 7.71542
+    },
+    {
+      "name": "aws_robomaker_warehouse_PalletJackB_01_001",
+      "x_m": -0.276098,
+      "y_m": -9.481944
+    }
+  ],
+  "camera_poses": [
+    {
+      "id": "center_yaw000",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "center_yaw090",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "center_yaw180",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "center_yaw270",
+      "pose": [
+        0,
+        0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    }
+  ],
+  "limitation": "Centres only; no footprint or free-space inference"
+}

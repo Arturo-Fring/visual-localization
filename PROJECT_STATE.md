@@ -489,3 +489,22 @@ CosPlace Top-1 при той же reference карте: 0,60 на обратно
 LIMAP core на пяти Loop House RGB-D видах дал 13–21 локальную 3D-линию
 на трёх содержательных кадрах и ноль на двух почти пустых. Межвидовое
 сопоставление линий и оценка позы остаются открытой задачей.
+
+## 2026-12-10: коллекция реалистичных Gazebo-миров
+
+После смены приоритета загружены оригинальные `cpr_gazebo` (ветка
+`noetic-devel`), AWS Hospital/Bookstore/Small Warehouse (`ros1`),
+`robot_worlds` и все 11 официальных архивов 3DGEMS. Для Hospital отдельно
+скачаны 43 модели OpenRobotics Fuel с версиями, лицензиями и SHA архивов.
+Система сохраняет исходные ассеты в `.lab`, не меняет системный Gazebo.
+Подробные статусы и отрицательные результаты: [каталог сцен](docs/SCENE_CATALOG.md).
+
+Gazebo 11 разобрал Hospital, Bookstore, Warehouse, 3DGEMS Office Small и
+варианты сцен. Clearpath Office собран из исходного xacro в отдельный SDF.
+Реальная свободная RGB-D камера сняла по четыре содержательных направления
+в Bookstore, Hospital и Warehouse; RGB/depth и истинные позы записаны
+раздельно. Для Clearpath Office и 3DGEMS Office Small запуск камеры пока
+заканчивается таймаутом spawn. 3DGEMS Workshop имеет ошибку XML; 3DGEMS
+Office Large и часть `robot_worlds` ссылаются на отсутствующие модели.
+Проходимость youBot в новых сценах ещё не проверена. Loop House остаётся
+стендом предельной визуальной неоднозначности; его закрытый test не открывался.
