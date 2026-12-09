@@ -1,0 +1,342 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture",
+  "ids": [
+    "desk_yaw000",
+    "desk_yaw090",
+    "desk_yaw180",
+    "desk_yaw270",
+    "east_yaw000",
+    "east_yaw090",
+    "east_yaw180",
+    "east_yaw270",
+    "south_yaw000",
+    "south_yaw090",
+    "south_yaw180",
+    "south_yaw270",
+    "west_yaw000",
+    "west_yaw090",
+    "west_yaw180",
+    "west_yaw270"
+  ],
+  "voxel_m": 0.3,
+  "pixel_stride": 4,
+  "voxel_counts": {
+    "desk_yaw000": 65,
+    "desk_yaw090": 430,
+    "desk_yaw180": 274,
+    "desk_yaw270": 510,
+    "east_yaw000": 7,
+    "east_yaw090": 234,
+    "east_yaw180": 16,
+    "east_yaw270": 89,
+    "south_yaw000": 257,
+    "south_yaw090": 303,
+    "south_yaw180": 296,
+    "south_yaw270": 465,
+    "west_yaw000": 185,
+    "west_yaw090": 283,
+    "west_yaw180": 110,
+    "west_yaw270": 342
+  },
+  "reference_only": true,
+  "pose_source": "evaluation/GT map-authoring oracle",
+  "rows": [
+    {
+      "threshold": 0.03,
+      "edges": 23,
+      "isolated_views": 1,
+      "selected": [
+        "desk_yaw000",
+        "desk_yaw090",
+        "desk_yaw180",
+        "desk_yaw270",
+        "east_yaw000",
+        "south_yaw000"
+      ],
+      "selected_count": 6,
+      "dominated_count": 16,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "desk_yaw000",
+          "target": "west_yaw000",
+          "iou": 0.19617224880382775
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "east_yaw090",
+          "iou": 0.45614035087719296
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "south_yaw090",
+          "iou": 0.11908396946564885
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.3010948905109489
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "south_yaw090",
+          "iou": 0.03776978417266187
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "south_yaw180",
+          "iou": 0.10038610038610038
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "west_yaw180",
+          "iou": 0.2113564668769716
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "west_yaw270",
+          "iou": 0.031825795644891124
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "east_yaw270",
+          "iou": 0.10110294117647059
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "south_yaw180",
+          "iou": 0.041343669250646
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "south_yaw270",
+          "iou": 0.2662337662337662
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "west_yaw000",
+          "iou": 0.03576751117734724
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "west_yaw270",
+          "iou": 0.18169209431345354
+        },
+        {
+          "source": "east_yaw000",
+          "target": "east_yaw180",
+          "iou": 0.045454545454545456
+        },
+        {
+          "source": "east_yaw090",
+          "target": "south_yaw090",
+          "iou": 0.07615230460921844
+        },
+        {
+          "source": "east_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.2860696517412935
+        },
+        {
+          "source": "east_yaw270",
+          "target": "south_yaw270",
+          "iou": 0.045283018867924525
+        },
+        {
+          "source": "east_yaw270",
+          "target": "west_yaw000",
+          "iou": 0.033962264150943396
+        },
+        {
+          "source": "east_yaw270",
+          "target": "west_yaw270",
+          "iou": 0.05121951219512195
+        },
+        {
+          "source": "south_yaw090",
+          "target": "west_yaw000",
+          "iou": 0.13225058004640372
+        },
+        {
+          "source": "south_yaw180",
+          "target": "west_yaw180",
+          "iou": 0.05454545454545454
+        },
+        {
+          "source": "south_yaw180",
+          "target": "west_yaw270",
+          "iou": 0.07226890756302522
+        },
+        {
+          "source": "south_yaw270",
+          "target": "west_yaw270",
+          "iou": 0.1937869822485207
+        }
+      ]
+    },
+    {
+      "threshold": 0.1,
+      "edges": 12,
+      "isolated_views": 3,
+      "selected": [
+        "desk_yaw000",
+        "desk_yaw090",
+        "desk_yaw180",
+        "desk_yaw270",
+        "east_yaw000",
+        "east_yaw180",
+        "south_yaw000"
+      ],
+      "selected_count": 7,
+      "dominated_count": 16,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "desk_yaw000",
+          "target": "west_yaw000",
+          "iou": 0.19617224880382775
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "east_yaw090",
+          "iou": 0.45614035087719296
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "south_yaw090",
+          "iou": 0.11908396946564885
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.3010948905109489
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "south_yaw180",
+          "iou": 0.10038610038610038
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "west_yaw180",
+          "iou": 0.2113564668769716
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "east_yaw270",
+          "iou": 0.10110294117647059
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "south_yaw270",
+          "iou": 0.2662337662337662
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "west_yaw270",
+          "iou": 0.18169209431345354
+        },
+        {
+          "source": "east_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.2860696517412935
+        },
+        {
+          "source": "south_yaw090",
+          "target": "west_yaw000",
+          "iou": 0.13225058004640372
+        },
+        {
+          "source": "south_yaw270",
+          "target": "west_yaw270",
+          "iou": 0.1937869822485207
+        }
+      ]
+    },
+    {
+      "threshold": 0.2,
+      "edges": 5,
+      "isolated_views": 9,
+      "selected": [
+        "desk_yaw000",
+        "desk_yaw090",
+        "desk_yaw180",
+        "desk_yaw270",
+        "east_yaw000",
+        "east_yaw180",
+        "east_yaw270",
+        "south_yaw000",
+        "south_yaw090",
+        "south_yaw180",
+        "west_yaw000",
+        "west_yaw270"
+      ],
+      "selected_count": 12,
+      "dominated_count": 16,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "desk_yaw090",
+          "target": "east_yaw090",
+          "iou": 0.45614035087719296
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.3010948905109489
+        },
+        {
+          "source": "desk_yaw180",
+          "target": "west_yaw180",
+          "iou": 0.2113564668769716
+        },
+        {
+          "source": "desk_yaw270",
+          "target": "south_yaw270",
+          "iou": 0.2662337662337662
+        },
+        {
+          "source": "east_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.2860696517412935
+        }
+      ]
+    },
+    {
+      "threshold": 0.3,
+      "edges": 2,
+      "isolated_views": 13,
+      "selected": [
+        "desk_yaw000",
+        "desk_yaw090",
+        "desk_yaw180",
+        "desk_yaw270",
+        "east_yaw000",
+        "east_yaw180",
+        "east_yaw270",
+        "south_yaw000",
+        "south_yaw090",
+        "south_yaw180",
+        "south_yaw270",
+        "west_yaw000",
+        "west_yaw180",
+        "west_yaw270"
+      ],
+      "selected_count": 14,
+      "dominated_count": 16,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "desk_yaw090",
+          "target": "east_yaw090",
+          "iou": 0.45614035087719296
+        },
+        {
+          "source": "desk_yaw090",
+          "target": "west_yaw090",
+          "iou": 0.3010948905109489
+        }
+      ]
+    }
+  ]
+}

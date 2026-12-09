@@ -1,0 +1,196 @@
+{
+  "scene_id": "aws_bookstore_reference_pilot",
+  "world_path": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/worlds/bookstore.world",
+  "world_sha256": "5213f8039c89b5d273f21ec376408808e29d259adbc8f509d855dfae000d0de2",
+  "model_paths": [
+    "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/models"
+  ],
+  "width": 320,
+  "height": 240,
+  "horizontal_fov": 1.2217304764,
+  "camera_xy_limit_m": 15,
+  "camera_height_limit_m": 2,
+  "views": [
+    {
+      "id": "desk_yaw000",
+      "pose": [
+        0.5,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "desk_yaw090",
+      "pose": [
+        0.5,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "desk_yaw180",
+      "pose": [
+        0.5,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "desk_yaw270",
+      "pose": [
+        0.5,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    },
+    {
+      "id": "west_yaw000",
+      "pose": [
+        -2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "west_yaw090",
+      "pose": [
+        -2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "west_yaw180",
+      "pose": [
+        -2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "west_yaw270",
+      "pose": [
+        -2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    },
+    {
+      "id": "east_yaw000",
+      "pose": [
+        2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "east_yaw090",
+      "pose": [
+        2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "east_yaw180",
+      "pose": [
+        2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "east_yaw270",
+      "pose": [
+        2.0,
+        1.0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    },
+    {
+      "id": "south_yaw000",
+      "pose": [
+        0.5,
+        -2.0,
+        1.1,
+        0,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "south_yaw090",
+      "pose": [
+        0.5,
+        -2.0,
+        1.1,
+        0,
+        0.1,
+        1.5707963267948966
+      ]
+    },
+    {
+      "id": "south_yaw180",
+      "pose": [
+        0.5,
+        -2.0,
+        1.1,
+        0,
+        0.1,
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "south_yaw270",
+      "pose": [
+        0.5,
+        -2.0,
+        1.1,
+        0,
+        0.1,
+        4.71238898038469
+      ]
+    }
+  ],
+  "minimum_world_models": 139,
+  "resource_paths": [
+    "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore"
+  ],
+  "session_role": "reference"
+}

@@ -282,6 +282,12 @@
 неполные ресурсы или ошибку XML. Подробные источники, лицензии и ограничения:
 [каталог сцен](SCENE_CATALOG.md). Это не статус моделей локализации.
 
+Авторская реализация [PlaceRecognitionDB](https://github.com/prime-slam/place-recognition-db)
+для отбора Dominating Set **скачана и изучена**; её полный pipeline не
+устанавливался. Математический шаг по воксельному IoU и NetworkX
+**экспериментально проверен** на 16 новых reference-кадрах Bookstore:
+[отчёт и ограничения](DOMINATING_SET_BOOKSTORE_2026-12-10.md).
+
 ### N2. Современные Real2Sim
 - SplatSim, RoboGSim (2024–2025).
 - Real2Render2Real, RoboSimGS, GaussGym (2025–2026).
