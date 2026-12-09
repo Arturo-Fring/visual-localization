@@ -72,3 +72,44 @@ def retrieval_report(places: list[str], scores: np.ndarray,
             "competitors": [{"truth": a, "predicted": b, "count": n}
                             for (a, b), n in competitors.most_common()],
             "queries": rows}
+
+
+def reference_subset_report(reference: np.ndarray, reference_places: list[str],
+                            query: np.ndarray, query_places: list[str],
+                            query_ids: list[str], selected: list[int]) -> dict:
+    """Оценить сокращённую карту по всем query, включая пропавшие места.
+
+    Максимальный cosine по эталонам каждого представленного места
+    рассчитывается только из RGB-дескрипторов. Место без выбранного
+    эталона невозможно предсказать и даёт ошибку на соответствующем
+    query. Top-K делится на полное число запросов, а не только на классы,
+    случайно оставшиеся после отбора. GT query используется лишь здесь.
+    """
+    if (not selected or not len(query) or len(selected) != len(set(selected))
+            or min(selected) < 0 or max(selected) >= len(reference)
+            or len(query_places) != len(query) or len(query_ids) != len(query)
+            or set(query_places) - set(reference_places)):
+        raise ValueError("Несогласованные индексы эталонов или метки query")
+    chosen = np.asarray(selected, dtype=int)
+    places, scores = place_scores(reference[chosen],
+                                  [reference_places[i] for i in chosen], query)
+    order = np.argsort(-scores, axis=1, kind="stable")
+    predictions = [places[order[i, 0]] for i in range(len(query))]
+    labels = sorted(set(reference_places))
+    confusion = [[sum(truth == a and guess == b
+                      for truth, guess in zip(query_places, predictions))
+                  for b in labels] for a in labels]
+    topk = {str(k): sum(query_places[i] in [places[j] for j in order[i, :k]]
+                         for i in range(len(query))) / len(query)
+            for k in (1, 3, 5)}
+    return {"selected_count": len(selected), "represented_places": places,
+            "missing_reference_places": sorted(set(reference_places) - set(places)),
+            "reference_per_place": {place: sum(reference_places[i] == place
+                                                for i in selected) for place in labels},
+            "query_count": len(query), "topk": topk, "labels": labels,
+            "confusion": confusion,
+            "queries": [{"id": identifier, "truth": truth, "predicted": guess,
+                         "ranked_places": [places[j] for j in order[index]],
+                         "best_cosine": float(scores[index, order[index, 0]])}
+                        for index, (identifier, truth, guess) in
+                        enumerate(zip(query_ids, query_places, predictions))]}

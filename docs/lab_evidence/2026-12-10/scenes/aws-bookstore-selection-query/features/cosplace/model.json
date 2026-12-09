@@ -1,0 +1,18 @@
+{
+  "checkpoint": "/home/arthur-u/.cache/torch/hub/checkpoints/ResNet18_512_cosplace.pth",
+  "checkpoint_sha256": "db09310a175e325fe25e7a460b41886ab9357b19c41d370a9ed3ed81bc9abf9f",
+  "layers": "/home/arthur-u/.cache/torch/hub/gmberton_cosplace_main/cosplace_model/layers.py",
+  "layers_sha256": "f11faa403f384a7e68c7abe24cdd2460727c9c89eceb00d2dfe107c312fe9005",
+  "architecture_sha256": "53c5c5e0d01bb705d2a94b7e029ea0cf819186bb1070f396abfb0522e782e523",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "resize_hw": [
+    240,
+    320
+  ],
+  "device": "cpu",
+  "threads": 2,
+  "normalization": "ImageNet RGB; descriptor L2",
+  "adapter_sha256": "95ae1accba636c1f110b45b89d7550466269a285e58a316c6ea553d0679e7283",
+  "method": "cosplace"
+}

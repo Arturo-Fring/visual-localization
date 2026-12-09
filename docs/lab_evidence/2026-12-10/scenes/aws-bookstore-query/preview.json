@@ -1,0 +1,102 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture",
+  "views": [
+    {
+      "id": "query_desk_yaw000",
+      "rgb_std": 48.4387967426598,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.14194664359092712
+    },
+    {
+      "id": "query_desk_yaw090",
+      "rgb_std": 48.85389918457706,
+      "valid_depth_fraction": 0.9632682291666667,
+      "median_valid_depth_m": 0.4174191355705261
+    },
+    {
+      "id": "query_desk_yaw180",
+      "rgb_std": 51.63764828314045,
+      "valid_depth_fraction": 0.7051171875,
+      "median_valid_depth_m": 0.23653769493103027
+    },
+    {
+      "id": "query_desk_yaw270",
+      "rgb_std": 52.52661099259982,
+      "valid_depth_fraction": 0.9403515625,
+      "median_valid_depth_m": 0.24889402091503143
+    },
+    {
+      "id": "query_west_yaw000",
+      "rgb_std": 44.279175460284726,
+      "valid_depth_fraction": 0.9184244791666667,
+      "median_valid_depth_m": 0.48312410712242126
+    },
+    {
+      "id": "query_west_yaw090",
+      "rgb_std": 66.4611565089294,
+      "valid_depth_fraction": 0.9735677083333333,
+      "median_valid_depth_m": 0.3363887667655945
+    },
+    {
+      "id": "query_west_yaw180",
+      "rgb_std": 48.81027723678914,
+      "valid_depth_fraction": 0.6655989583333334,
+      "median_valid_depth_m": 0.25299376249313354
+    },
+    {
+      "id": "query_west_yaw270",
+      "rgb_std": 59.400783010966784,
+      "valid_depth_fraction": 0.9245963541666666,
+      "median_valid_depth_m": 0.2991219162940979
+    },
+    {
+      "id": "query_east_yaw000",
+      "rgb_std": 68.72536498604155,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.15896837413311005
+    },
+    {
+      "id": "query_east_yaw090",
+      "rgb_std": 82.4761691560119,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.10917308926582336
+    },
+    {
+      "id": "query_east_yaw180",
+      "rgb_std": 72.20119594955888,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.07953210175037384
+    },
+    {
+      "id": "query_east_yaw270",
+      "rgb_std": 51.837986854161244,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.15545490384101868
+    },
+    {
+      "id": "query_south_yaw000",
+      "rgb_std": 83.57027383193639,
+      "valid_depth_fraction": 0.9761979166666667,
+      "median_valid_depth_m": 0.5246577262878418
+    },
+    {
+      "id": "query_south_yaw090",
+      "rgb_std": 68.35681663412804,
+      "valid_depth_fraction": 0.8759505208333334,
+      "median_valid_depth_m": 2.711120367050171
+    },
+    {
+      "id": "query_south_yaw180",
+      "rgb_std": 74.19582287822763,
+      "valid_depth_fraction": 0.80515625,
+      "median_valid_depth_m": 2.621764659881592
+    },
+    {
+      "id": "query_south_yaw270",
+      "rgb_std": 55.60707730362215,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 2.7848944664001465
+    }
+  ],
+  "all_views_nonblank": true
+}

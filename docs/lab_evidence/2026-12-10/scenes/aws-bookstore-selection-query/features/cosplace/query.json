@@ -1,0 +1,22 @@
+{
+  "ids": [
+    "query_000",
+    "query_001",
+    "query_002",
+    "query_003",
+    "query_004",
+    "query_005",
+    "query_006",
+    "query_007",
+    "query_008",
+    "query_009",
+    "query_010",
+    "query_011",
+    "query_012",
+    "query_013",
+    "query_014",
+    "query_015"
+  ],
+  "input_sha256": "80f77943a434dd0d9f6c85bff3ab7ac1cd0d95c5eb0196779c51e77769af23f1",
+  "descriptors_sha256": "8d9ceec8d10a0ac62759c083405035c4173b6c203b9dc787be6088dba4d0973a"
+}

@@ -1,0 +1,162 @@
+{
+  "reference_000": {
+    "place": "desk",
+    "source_id": "desk_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_001": {
+    "place": "desk",
+    "source_id": "desk_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_002": {
+    "place": "desk",
+    "source_id": "desk_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_003": {
+    "place": "desk",
+    "source_id": "desk_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_004": {
+    "place": "west",
+    "source_id": "west_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_005": {
+    "place": "west",
+    "source_id": "west_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_006": {
+    "place": "west",
+    "source_id": "west_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_007": {
+    "place": "west",
+    "source_id": "west_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_008": {
+    "place": "east",
+    "source_id": "east_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_009": {
+    "place": "east",
+    "source_id": "east_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_010": {
+    "place": "east",
+    "source_id": "east_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_011": {
+    "place": "east",
+    "source_id": "east_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_012": {
+    "place": "south",
+    "source_id": "south_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_013": {
+    "place": "south",
+    "source_id": "south_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_014": {
+    "place": "south",
+    "source_id": "south_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "reference_015": {
+    "place": "south",
+    "source_id": "south_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture"
+  },
+  "query_000": {
+    "place": "desk",
+    "source_id": "query_desk_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_001": {
+    "place": "desk",
+    "source_id": "query_desk_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_002": {
+    "place": "desk",
+    "source_id": "query_desk_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_003": {
+    "place": "desk",
+    "source_id": "query_desk_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_004": {
+    "place": "west",
+    "source_id": "query_west_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_005": {
+    "place": "west",
+    "source_id": "query_west_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_006": {
+    "place": "west",
+    "source_id": "query_west_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_007": {
+    "place": "west",
+    "source_id": "query_west_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_008": {
+    "place": "east",
+    "source_id": "query_east_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_009": {
+    "place": "east",
+    "source_id": "query_east_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_010": {
+    "place": "east",
+    "source_id": "query_east_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_011": {
+    "place": "east",
+    "source_id": "query_east_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_012": {
+    "place": "south",
+    "source_id": "query_south_yaw000",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_013": {
+    "place": "south",
+    "source_id": "query_south_yaw090",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_014": {
+    "place": "south",
+    "source_id": "query_south_yaw180",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  },
+  "query_015": {
+    "place": "south",
+    "source_id": "query_south_yaw270",
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-query-pilot/attempt-1796850066174823182/capture"
+  }
+}

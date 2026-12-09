@@ -1,0 +1,5172 @@
+{
+  "selection_source": "/home/arthur-u/uirs/research-lab/docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/dominating-views/results.json",
+  "labels_source": "/home/arthur-u/uirs/research-lab/.lab/evaluation/aws-bookstore-v1/labels.json",
+  "models": {
+    "cosplace": {
+      "features": "/home/arthur-u/uirs/research-lab/.lab/features/aws-bookstore-v1/cosplace",
+      "full": {
+        "selected_count": 16,
+        "represented_places": [
+          "desk",
+          "east",
+          "south",
+          "west"
+        ],
+        "missing_reference_places": [],
+        "reference_per_place": {
+          "desk": 4,
+          "east": 4,
+          "south": 4,
+          "west": 4
+        },
+        "query_count": 16,
+        "topk": {
+          "1": 0.875,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "labels": [
+          "desk",
+          "east",
+          "south",
+          "west"
+        ],
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "queries": [
+          {
+            "id": "query_000",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "east",
+              "west",
+              "south"
+            ],
+            "best_cosine": 0.49237265222658855
+          },
+          {
+            "id": "query_001",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "west",
+              "east",
+              "south"
+            ],
+            "best_cosine": 0.790419919021891
+          },
+          {
+            "id": "query_002",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "west",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.6186837962735802
+          },
+          {
+            "id": "query_003",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "west",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.764717042588116
+          },
+          {
+            "id": "query_004",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "east",
+              "desk",
+              "south"
+            ],
+            "best_cosine": 0.819754724200182
+          },
+          {
+            "id": "query_005",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.7303473135183123
+          },
+          {
+            "id": "query_006",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "east",
+              "south"
+            ],
+            "best_cosine": 0.887646442533446
+          },
+          {
+            "id": "query_007",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.7517863573583139
+          },
+          {
+            "id": "query_008",
+            "truth": "east",
+            "predicted": "east",
+            "ranked_places": [
+              "east",
+              "west",
+              "desk",
+              "south"
+            ],
+            "best_cosine": 0.4394477768147153
+          },
+          {
+            "id": "query_009",
+            "truth": "east",
+            "predicted": "east",
+            "ranked_places": [
+              "east",
+              "desk",
+              "south",
+              "west"
+            ],
+            "best_cosine": 0.4122701058516036
+          },
+          {
+            "id": "query_010",
+            "truth": "east",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "east",
+              "desk",
+              "south"
+            ],
+            "best_cosine": 0.17729639111908385
+          },
+          {
+            "id": "query_011",
+            "truth": "east",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "east",
+              "west",
+              "south"
+            ],
+            "best_cosine": 0.43406234089795254
+          },
+          {
+            "id": "query_012",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "east",
+              "desk",
+              "west"
+            ],
+            "best_cosine": 0.6594750528797102
+          },
+          {
+            "id": "query_013",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "desk",
+              "east",
+              "west"
+            ],
+            "best_cosine": 0.8723933051142835
+          },
+          {
+            "id": "query_014",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "desk",
+              "east",
+              "west"
+            ],
+            "best_cosine": 0.7602343834942848
+          },
+          {
+            "id": "query_015",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "desk",
+              "west",
+              "east"
+            ],
+            "best_cosine": 0.8714397127798832
+          }
+        ]
+      },
+      "equal_budget": [
+        {
+          "threshold": 0.03,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "south_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_012"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 1,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.5969387755102041
+        },
+        {
+          "threshold": 0.03,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014"
+          ],
+          "topk": {
+            "1": 0.375,
+            "3": 0.5,
+            "5": 0.5
+          },
+          "represented_places": [
+            "desk",
+            "south"
+          ],
+          "missing_reference_places": [
+            "east",
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 3,
+            "west": 0
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.7554945054945055
+        },
+        {
+          "threshold": 0.03,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_003",
+            "reference_010",
+            "reference_013",
+            "reference_004",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 1,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.4552590266875981
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_013"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 3,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              1,
+              1,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.3536106750392465
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_009",
+            "reference_010",
+            "reference_013",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 1
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "observed_surface_fraction": 0.37755102040816324
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw090",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_001",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_013",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 1
+          },
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ]
+          ],
+          "observed_surface_fraction": 0.5
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "south_yaw000",
+            "west_yaw000",
+            "west_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_012",
+            "reference_004",
+            "reference_006"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "east"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.640502354788069
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "east_yaw270",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_011",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "desk"
+          ],
+          "reference_per_place": {
+            "desk": 0,
+            "east": 1,
+            "south": 1,
+            "west": 4
+          },
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.5078492935635793
+        },
+        {
+          "threshold": 0.1,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_012"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 2,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.6012558869701727
+        },
+        {
+          "threshold": 0.1,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014",
+            "reference_013"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.5,
+            "5": 0.5
+          },
+          "represented_places": [
+            "desk",
+            "south"
+          ],
+          "missing_reference_places": [
+            "east",
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 4,
+            "west": 0
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.8296703296703297
+        },
+        {
+          "threshold": 0.1,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_009",
+            "reference_011",
+            "reference_014",
+            "reference_004",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.5031397174254317
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 3,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.5058869701726845
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_008",
+            "reference_009",
+            "reference_013",
+            "reference_004",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.625,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.4085557299843014
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw000",
+            "west_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_009",
+            "reference_011",
+            "reference_012",
+            "reference_004"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 2,
+            "south": 1,
+            "west": 1
+          },
+          "confusion": [
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.6444270015698587
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "south_yaw000",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_003",
+            "reference_012",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "east"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 1,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.6495290423861853
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_010",
+            "reference_011",
+            "reference_014",
+            "reference_015",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "desk"
+          ],
+          "reference_per_place": {
+            "desk": 0,
+            "east": 2,
+            "south": 2,
+            "west": 3
+          },
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.5345368916797488
+        },
+        {
+          "threshold": 0.2,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 3,
+            "west": 2
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.859497645211931
+        },
+        {
+          "threshold": 0.2,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090",
+            "west_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "east_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014",
+            "reference_013",
+            "reference_007",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_011"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 0.8125,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 1,
+            "south": 4,
+            "west": 4
+          },
+          "confusion": [
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.9831240188383046
+        },
+        {
+          "threshold": 0.2,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 3,
+            "south": 3,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.7656985871271585
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_006"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 2,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.8677394034536892
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_013",
+            "reference_015",
+            "reference_004",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 4,
+            "south": 2,
+            "west": 2
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.7594191522762951
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_012",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 1,
+            "south": 3,
+            "west": 4
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.9258241758241759
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 3,
+            "south": 3,
+            "west": 4
+          },
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.7488226059654631
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 3,
+            "south": 3,
+            "west": 4
+          },
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.8092621664050236
+        },
+        {
+          "threshold": 0.3,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9615384615384616
+        },
+        {
+          "threshold": 0.3,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090",
+            "west_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "east_yaw270",
+            "desk_yaw000",
+            "east_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014",
+            "reference_013",
+            "reference_007",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_011",
+            "reference_000",
+            "reference_010"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 2,
+            "south": 4,
+            "west": 4
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.9960753532182104
+        },
+        {
+          "threshold": 0.3,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9752747252747253
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9839089481946625
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9823390894819466
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 4,
+            "south": 3,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.8795133437990581
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 4,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9120879120879121
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 4,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9419152276295133
+        }
+      ]
+    },
+    "eigenplaces": {
+      "features": "/home/arthur-u/uirs/research-lab/.lab/features/aws-bookstore-v1/eigenplaces",
+      "full": {
+        "selected_count": 16,
+        "represented_places": [
+          "desk",
+          "east",
+          "south",
+          "west"
+        ],
+        "missing_reference_places": [],
+        "reference_per_place": {
+          "desk": 4,
+          "east": 4,
+          "south": 4,
+          "west": 4
+        },
+        "query_count": 16,
+        "topk": {
+          "1": 0.875,
+          "3": 1.0,
+          "5": 1.0
+        },
+        "labels": [
+          "desk",
+          "east",
+          "south",
+          "west"
+        ],
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "queries": [
+          {
+            "id": "query_000",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "east",
+              "west",
+              "south"
+            ],
+            "best_cosine": 0.4263448079407425
+          },
+          {
+            "id": "query_001",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "west",
+              "east",
+              "south"
+            ],
+            "best_cosine": 0.666501964068826
+          },
+          {
+            "id": "query_002",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "west",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.5735983888026865
+          },
+          {
+            "id": "query_003",
+            "truth": "desk",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "west",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.7237269306922561
+          },
+          {
+            "id": "query_004",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "east",
+              "south"
+            ],
+            "best_cosine": 0.8048158352196702
+          },
+          {
+            "id": "query_005",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.7033890224780381
+          },
+          {
+            "id": "query_006",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "east",
+              "south"
+            ],
+            "best_cosine": 0.8557502681462246
+          },
+          {
+            "id": "query_007",
+            "truth": "west",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "desk",
+              "south",
+              "east"
+            ],
+            "best_cosine": 0.7030027273484258
+          },
+          {
+            "id": "query_008",
+            "truth": "east",
+            "predicted": "east",
+            "ranked_places": [
+              "east",
+              "west",
+              "desk",
+              "south"
+            ],
+            "best_cosine": 0.4296297713850936
+          },
+          {
+            "id": "query_009",
+            "truth": "east",
+            "predicted": "east",
+            "ranked_places": [
+              "east",
+              "south",
+              "desk",
+              "west"
+            ],
+            "best_cosine": 0.34833639140470407
+          },
+          {
+            "id": "query_010",
+            "truth": "east",
+            "predicted": "west",
+            "ranked_places": [
+              "west",
+              "east",
+              "desk",
+              "south"
+            ],
+            "best_cosine": 0.11855455658561595
+          },
+          {
+            "id": "query_011",
+            "truth": "east",
+            "predicted": "desk",
+            "ranked_places": [
+              "desk",
+              "east",
+              "south",
+              "west"
+            ],
+            "best_cosine": 0.34199778879331577
+          },
+          {
+            "id": "query_012",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "west",
+              "east",
+              "desk"
+            ],
+            "best_cosine": 0.6432776339092572
+          },
+          {
+            "id": "query_013",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "desk",
+              "east",
+              "west"
+            ],
+            "best_cosine": 0.8508906580484181
+          },
+          {
+            "id": "query_014",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "desk",
+              "east",
+              "west"
+            ],
+            "best_cosine": 0.7311279348155462
+          },
+          {
+            "id": "query_015",
+            "truth": "south",
+            "predicted": "south",
+            "ranked_places": [
+              "south",
+              "desk",
+              "west",
+              "east"
+            ],
+            "best_cosine": 0.8477903496842056
+          }
+        ]
+      },
+      "equal_budget": [
+        {
+          "threshold": 0.03,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "south_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_012"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 1,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.5969387755102041
+        },
+        {
+          "threshold": 0.03,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.5,
+            "5": 0.5
+          },
+          "represented_places": [
+            "desk",
+            "south"
+          ],
+          "missing_reference_places": [
+            "east",
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 3,
+            "west": 0
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.7554945054945055
+        },
+        {
+          "threshold": 0.03,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_003",
+            "reference_010",
+            "reference_013",
+            "reference_004",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 1,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.4552590266875981
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_013"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 3,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.3536106750392465
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_009",
+            "reference_010",
+            "reference_013",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.625,
+            "3": 0.8125,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 1
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "observed_surface_fraction": 0.37755102040816324
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw090",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_001",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_013",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 1
+          },
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              1
+            ]
+          ],
+          "observed_surface_fraction": 0.5
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "south_yaw000",
+            "west_yaw000",
+            "west_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_012",
+            "reference_004",
+            "reference_006"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "east"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.640502354788069
+        },
+        {
+          "threshold": 0.03,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "east_yaw270",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_011",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.375,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "desk"
+          ],
+          "reference_per_place": {
+            "desk": 0,
+            "east": 1,
+            "south": 1,
+            "west": 4
+          },
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.5078492935635793
+        },
+        {
+          "threshold": 0.1,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_012"
+          ],
+          "topk": {
+            "1": 0.5625,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 2,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.6012558869701727
+        },
+        {
+          "threshold": 0.1,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014",
+            "reference_013"
+          ],
+          "topk": {
+            "1": 0.4375,
+            "3": 0.5,
+            "5": 0.5
+          },
+          "represented_places": [
+            "desk",
+            "south"
+          ],
+          "missing_reference_places": [
+            "east",
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 4,
+            "west": 0
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.8296703296703297
+        },
+        {
+          "threshold": 0.1,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_009",
+            "reference_011",
+            "reference_014",
+            "reference_004",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.5031397174254317
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south"
+          ],
+          "missing_reference_places": [
+            "west"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 3,
+            "south": 1,
+            "west": 0
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ],
+          "observed_surface_fraction": 0.5058869701726845
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_008",
+            "reference_009",
+            "reference_013",
+            "reference_004",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 2,
+            "south": 1,
+            "west": 2
+          },
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.4085557299843014
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw000",
+            "west_yaw000"
+          ],
+          "selected_opaque_ids": [
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_009",
+            "reference_011",
+            "reference_012",
+            "reference_004"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 2,
+            "south": 1,
+            "west": 1
+          },
+          "confusion": [
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.6444270015698587
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "south_yaw000",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_003",
+            "reference_012",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.5,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "desk",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "east"
+          ],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 0,
+            "south": 1,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.6495290423861853
+        },
+        {
+          "threshold": 0.1,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_010",
+            "reference_011",
+            "reference_014",
+            "reference_015",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.625,
+            "3": 0.75,
+            "5": 0.75
+          },
+          "represented_places": [
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [
+            "desk"
+          ],
+          "reference_per_place": {
+            "desk": 0,
+            "east": 2,
+            "south": 2,
+            "west": 3
+          },
+          "confusion": [
+            [
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              3,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.5345368916797488
+        },
+        {
+          "threshold": 0.2,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 3,
+            "west": 2
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.859497645211931
+        },
+        {
+          "threshold": 0.2,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090",
+            "west_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "east_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014",
+            "reference_013",
+            "reference_007",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_011"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 1,
+            "south": 4,
+            "west": 4
+          },
+          "confusion": [
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.9831240188383046
+        },
+        {
+          "threshold": 0.2,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 3,
+            "south": 3,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.7656985871271585
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_006"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 2,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.8677394034536892
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_013",
+            "reference_015",
+            "reference_004",
+            "reference_005"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 4,
+            "south": 2,
+            "west": 2
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              3,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              2
+            ]
+          ],
+          "observed_surface_fraction": 0.7594191522762951
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_012",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 1,
+            "south": 3,
+            "west": 4
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.9258241758241759
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 3,
+            "south": 3,
+            "west": 4
+          },
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.7488226059654631
+        },
+        {
+          "threshold": 0.2,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.6875,
+            "3": 0.875,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 2,
+            "east": 3,
+            "south": 3,
+            "west": 4
+          },
+          "confusion": [
+            [
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.8092621664050236
+        },
+        {
+          "threshold": 0.3,
+          "method": "dominating_set",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9615384615384616
+        },
+        {
+          "threshold": 0.3,
+          "method": "maximum_surface_coverage",
+          "selected_source_ids": [
+            "desk_yaw270",
+            "desk_yaw090",
+            "desk_yaw180",
+            "south_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw090",
+            "west_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw180",
+            "east_yaw270",
+            "desk_yaw000",
+            "east_yaw180"
+          ],
+          "selected_opaque_ids": [
+            "reference_003",
+            "reference_001",
+            "reference_002",
+            "reference_015",
+            "reference_012",
+            "reference_014",
+            "reference_013",
+            "reference_007",
+            "reference_004",
+            "reference_005",
+            "reference_006",
+            "reference_011",
+            "reference_000",
+            "reference_010"
+          ],
+          "topk": {
+            "1": 0.875,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 2,
+            "south": 4,
+            "west": 4
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.9960753532182104
+        },
+        {
+          "threshold": 0.3,
+          "method": "uniform",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9752747252747253
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_0",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9839089481946625
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_1",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 1.0,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 3,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9823390894819466
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_2",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw090",
+            "west_yaw180",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_005",
+            "reference_006",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.8125,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 4,
+            "east": 4,
+            "south": 3,
+            "west": 3
+          },
+          "confusion": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "observed_surface_fraction": 0.8795133437990581
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_3",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "desk_yaw180",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_001",
+            "reference_002",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 4,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9120879120879121
+        },
+        {
+          "threshold": 0.3,
+          "method": "random_seed_4",
+          "selected_source_ids": [
+            "desk_yaw000",
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw090",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw000",
+            "west_yaw090",
+            "west_yaw270"
+          ],
+          "selected_opaque_ids": [
+            "reference_000",
+            "reference_002",
+            "reference_003",
+            "reference_008",
+            "reference_009",
+            "reference_010",
+            "reference_011",
+            "reference_012",
+            "reference_013",
+            "reference_014",
+            "reference_015",
+            "reference_004",
+            "reference_005",
+            "reference_007"
+          ],
+          "topk": {
+            "1": 0.75,
+            "3": 0.9375,
+            "5": 1.0
+          },
+          "represented_places": [
+            "desk",
+            "east",
+            "south",
+            "west"
+          ],
+          "missing_reference_places": [],
+          "reference_per_place": {
+            "desk": 3,
+            "east": 4,
+            "south": 4,
+            "west": 3
+          },
+          "confusion": [
+            [
+              3,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3
+            ]
+          ],
+          "observed_surface_fraction": 0.9419152276295133
+        }
+      ]
+    }
+  }
+}

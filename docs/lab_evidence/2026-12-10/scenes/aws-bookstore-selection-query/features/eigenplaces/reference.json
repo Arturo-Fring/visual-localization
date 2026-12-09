@@ -1,0 +1,22 @@
+{
+  "ids": [
+    "reference_000",
+    "reference_001",
+    "reference_002",
+    "reference_003",
+    "reference_004",
+    "reference_005",
+    "reference_006",
+    "reference_007",
+    "reference_008",
+    "reference_009",
+    "reference_010",
+    "reference_011",
+    "reference_012",
+    "reference_013",
+    "reference_014",
+    "reference_015"
+  ],
+  "input_sha256": "c9de476031273e7a854ff2a20f0eefad06d864e0af8ea88b5126e19b5796d13e",
+  "descriptors_sha256": "5082371564f72e013b39ca55a812f69dbc03ccac6ed8c484a8a941a52b153128"
+}

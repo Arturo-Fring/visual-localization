@@ -9,6 +9,9 @@ Classic](docs/SCENE_CATALOG.md) с исходниками, лицензиями,
 как отдельный стенд визуальной неоднозначности.
 Первый [эксперимент с Dominating Set по RGB-D перекрытию](docs/DOMINATING_SET_BOOKSTORE_2026-12-10.md)
 проведён на 16 новых reference-ракурсах Bookstore.
+Следующие результаты: [карты наблюдённого свободного пространства пяти
+сцен](docs/FREE_SPACE_PILOT_2026-12-10.md) и [проверка сокращения Bookstore
+reference-карты на отдельной query-сессии](docs/BOOKSTORE_SELECTION_LOCALIZATION_2026-12-10.md).
 
 Новый стенд Loop House: [SDF-миры, независимые сессии, сертификат
 геометрии и статус запуска](docs/LOOP_HOUSE_BENCH_2026-12-07.md).

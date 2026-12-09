@@ -1,0 +1,84 @@
+{
+  "frames": [
+    {
+      "id": "reference_000",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/desk_yaw000/rgb.png",
+      "rgb_sha256": "8b2a8c4475c0506c4b194df12482aaeddf159698afded679bb66598daf48609f"
+    },
+    {
+      "id": "reference_001",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/desk_yaw090/rgb.png",
+      "rgb_sha256": "db37f2f3fd39ddb5766ff462d0daafb0e6b018295994e4f70350d0c7a6760148"
+    },
+    {
+      "id": "reference_002",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/desk_yaw180/rgb.png",
+      "rgb_sha256": "d94e49f38742e98847859a1bf07a6862236b8c5631983c71f8bbe3648bf11947"
+    },
+    {
+      "id": "reference_003",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/desk_yaw270/rgb.png",
+      "rgb_sha256": "06029bd4d51d6a0fa3de698208420983e176167005100858b820688aec58da36"
+    },
+    {
+      "id": "reference_004",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/west_yaw000/rgb.png",
+      "rgb_sha256": "322263b2a0eb959635c2aa3436e72020810a0d3fd40b75a65d73e4577842c8ae"
+    },
+    {
+      "id": "reference_005",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/west_yaw090/rgb.png",
+      "rgb_sha256": "fc2150ad8646c3267fa955656eb9f36c229a2fcb15da6d1e3654713fc6af748b"
+    },
+    {
+      "id": "reference_006",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/west_yaw180/rgb.png",
+      "rgb_sha256": "6aca5b15e7c107b09de75662c94281479692e25d824885a328f260e478c59c56"
+    },
+    {
+      "id": "reference_007",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/west_yaw270/rgb.png",
+      "rgb_sha256": "81c99bc1c5dba182299a773349f2cd8cbd113ed10936da08687cea22be0eeb2d"
+    },
+    {
+      "id": "reference_008",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/east_yaw000/rgb.png",
+      "rgb_sha256": "95868f932bbd1f080a38fb22ce116951168a51c324280fc73ee457ba1f778255"
+    },
+    {
+      "id": "reference_009",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/east_yaw090/rgb.png",
+      "rgb_sha256": "6463be181cc9d9b9299efce8d8ed99f48c329ebb2eb645306b610a0bd951d0f5"
+    },
+    {
+      "id": "reference_010",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/east_yaw180/rgb.png",
+      "rgb_sha256": "f342497e52e58188d3c46678ff1e1a88997630b9708fc92fdcd3c64dd71a852c"
+    },
+    {
+      "id": "reference_011",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/east_yaw270/rgb.png",
+      "rgb_sha256": "8c7dbdea6742e1573834af7dd9d20dad2745bc265f64d2eeaa5d5275ec3d8d14"
+    },
+    {
+      "id": "reference_012",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/south_yaw000/rgb.png",
+      "rgb_sha256": "182fa6040f2542fc7946efac103daa43fb024eb89e5644ada8a90c51eb0283c9"
+    },
+    {
+      "id": "reference_013",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/south_yaw090/rgb.png",
+      "rgb_sha256": "ba0e2d41a2faa7e8ef89903e30be17cf71ed4b70889ee614f57c31f03f0ebd6e"
+    },
+    {
+      "id": "reference_014",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/south_yaw180/rgb.png",
+      "rgb_sha256": "4536948391842c20d19b6473f3d5550c62a622652bac126d8ba10c46ca0228a0"
+    },
+    {
+      "id": "reference_015",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture/views/south_yaw270/rgb.png",
+      "rgb_sha256": "ca6c3b373e3118eded4a571931d58daac9c09c73a0312919d4b2500babfd2388"
+    }
+  ]
+}

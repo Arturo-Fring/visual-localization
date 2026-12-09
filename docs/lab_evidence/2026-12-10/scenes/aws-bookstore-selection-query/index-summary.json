@@ -1,0 +1,6 @@
+{
+  "reference_count": 16,
+  "query_count": 16,
+  "cross_split_duplicate_hashes": 0,
+  "evaluation_labels": "/home/arthur-u/uirs/research-lab/.lab/evaluation/aws-bookstore-v1/labels.json"
+}
