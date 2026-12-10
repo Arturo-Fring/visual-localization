@@ -32,6 +32,8 @@ def load_descriptors(dataset: Path, features: Path, split: str) -> tuple[list[di
     vectors = np.load(vector_path, allow_pickle=False)
     if vectors.ndim != 2 or vectors.shape[0] != len(frames) or not np.isfinite(vectors).all():
         raise ValueError(f"{split} descriptor array invalid")
+    if not np.allclose(np.linalg.norm(vectors, axis=1), 1.0, atol=1e-4):
+        raise ValueError(f"{split} descriptors must be L2-normalized for cosine scoring")
     return frames, vectors
 
 
@@ -86,6 +88,10 @@ def main() -> None:
     reference_frames, reference = load_descriptors(args.dataset, args.features, "reference")
     validation_frames, validation = load_descriptors(args.dataset, args.features, "validation")
     query_frames, query = load_descriptors(args.dataset, args.features, "query")
+    pixel_sets = [{row["rgb_sha256"] for row in frames}
+                  for frames in (reference_frames, validation_frames, query_frames)]
+    if any(left & right for i, left in enumerate(pixel_sets) for right in pixel_sets[i + 1:]):
+        raise ValueError("RGB duplicates across reference, validation and query")
     labels = aligned_reference_labels(list(place_map.observations),
                                       [row["id"] for row in reference_frames])
     if any(a["rgb_sha256"] != b["rgb_sha256"]
@@ -143,6 +149,38 @@ def main() -> None:
     evaluation = {name: place_metrics(record["prediction"], expected,
         None if record["posterior"] is None else np.asarray(record["posterior"]))
         for name, record in predictions.items()}
+    if args.goal is not None:
+        import networkx as nx
+
+        # Независимая проверка пути по направленным рёбрам и их длинам.
+        oracle = nx.DiGraph()
+        oracle.add_nodes_from(graph.nodes)
+        for edge in graph.edges:
+            a, b = edge["source"], edge["target"]
+            oracle.add_edge(a, b, weight=edge["cost"])
+            if edge.get("bidirectional", True):
+                oracle.add_edge(b, a, weight=edge["cost"])
+        counts = {"correct_route": 0, "wrong_start": 0, "known_rejected": 0,
+                  "unknown_rejected": 0, "unreachable_known": 0}
+        for row, actual in zip(route_rows, expected):
+            start, path = row["start"], row["route"]
+            if start == "unknown":
+                if path or row["cost_m"] is not None:
+                    raise ValueError("Route emitted for unknown start")
+                key = "known_rejected" if actual in nodes else "unknown_rejected"
+            elif not nx.has_path(oracle, start, args.goal):
+                if row["status"] != "unreachable" or path or row["cost_m"] is not None:
+                    raise ValueError("Invalid unreachable route")
+                key = "unreachable_known" if actual == start else "wrong_start"
+            else:
+                optimum = nx.shortest_path_length(oracle, start, args.goal, weight="weight")
+                if (not path or path[0] != start or path[-1] != args.goal
+                        or not np.isclose(nx.path_weight(oracle, path, "weight"), optimum)
+                        or not np.isclose(row["cost_m"], optimum)):
+                    raise ValueError("Invalid physical route or cost")
+                key = "correct_route" if actual == start else "wrong_start"
+            counts[key] += 1
+        write_json(args.output / "route-evaluation.json", counts)
     write_json(args.output / "evaluation.json", evaluation)
     print(json.dumps({"output": str(args.output), "query_frames": len(query_frames),
                       "methods": list(evaluation), "image_known_accuracy": evaluation["image"]["known_accuracy"]}))

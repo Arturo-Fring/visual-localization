@@ -31,7 +31,7 @@ def run(goal: str = "kitchen") -> dict:
     for path,sha in proof['source_hashes'].items():
         if hash_file(Path(path)) != sha: raise ValueError('Изменилась геометрия физического сертификата')
     nodes=[a['id'] for a in old['areas']]
-    reference=json.loads((dataset/'reference.json').read_text())['frames']
+    reference, vectors = load_descriptors(dataset, features, "reference")
     labels=[]
     for frame in reference:
         truth=json.loads((dataset/'reference-capture/evaluation'/(frame['id']+'.json')).read_text())
@@ -40,7 +40,6 @@ def run(goal: str = "kitchen") -> dict:
                and a['bounds_xy'][1] <= y < a['bounds_xy'][3]]
         if len(areas)!=1:raise ValueError('Неоднозначная область reference')
         labels.append({'id':frame['id'],'place':areas[0]})
-    vectors=np.load(features/'reference.npy')
     visual=reference_visual_graph(vectors,[r['place'] for r in labels],nodes,.9)
     write_json(out/'places.json',{'areas':old['areas']})
     write_json(out/'physical.json',{'physical_edges':old['physical_edges']})
@@ -54,8 +53,7 @@ def run(goal: str = "kitchen") -> dict:
                'provenance':{'physical_source_sha256':hash_file(source),
                              'query_GT_used_for_map':False}})
     model=LayeredMap.load(out/'map.json')
-    queries=json.loads((dataset/'query.json').read_text())['frames']
-    query=np.load(features/'query.npy')
+    queries, query = load_descriptors(dataset, features, "query")
     scores=node_scores(query@vectors.T,[r['place'] for r in labels],nodes)
     sequence_dir = ROOT / ".lab/datasets/house-sequences-v1"
     val_frames, val = load_descriptors(sequence_dir, ROOT / ".lab/features/house-sequences-v1/eigenplaces", "validation")
