@@ -283,3 +283,13 @@ Normalized Cut графа наблюдений. `scripts/lab_partition_places.py
 сохраняет планы, метки, контакты и группы; самостоятельное начало —
 `examples/library/partition_observed_space.py`. Проверка пяти сцен и
 ограничения: `docs/AUTOMATIC_PLACE_PARTITION_2026-12-10.md`.
+
+`uirs/maps/collision_control.py` читает развёрнутый SDF и сравнивает
+поверхности исходных Gazebo collision-мешей с RGB-D кандидатами.
+`scripts/assimp_collision_to_ply.cpp` экспортирует COLLADA через штатный
+Assimp из ROS-контейнера, `scripts/lab_prepare_bookstore_collision.sh`
+готовит игнорируемый кэш, `scripts/lab_compare_collision_bookstore.py`
+сохраняет маски и план. Самостоятельный пример —
+`examples/library/check_collision_geometry.py`. Чувствительность к
+высоте/числу свободных уровней — `scripts/lab_free_space_sensitivity.py`.
+Проверка и ограничения: `docs/COLLISION_FREE_SPACE_CONTROL_2026-12-10.md`.

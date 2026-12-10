@@ -1,0 +1,160 @@
+{
+  "mode": "sensitivity_of_sensor_occupancy_not_collision_ground_truth",
+  "scenes": [
+    {
+      "scene": "3dgems-office-small-clean-camera-pilot",
+      "occupancy": "docs/lab_evidence/2026-12-10/scenes/3dgems-office-small-clean-camera-pilot/free-space/occupancy3d.npz",
+      "voxel_m": 0.25,
+      "cases": [
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 1,
+          "candidate_cells": 589,
+          "candidate_edges": 962
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 1,
+          "candidate_cells": 179,
+          "candidate_edges": 227
+        },
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 3,
+          "candidate_cells": 536,
+          "candidate_edges": 868
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 3,
+          "candidate_cells": 141,
+          "candidate_edges": 158
+        }
+      ]
+    },
+    {
+      "scene": "aws-bookstore-reference",
+      "occupancy": "docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/free-space/occupancy3d.npz",
+      "voxel_m": 0.25,
+      "cases": [
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 1,
+          "candidate_cells": 860,
+          "candidate_edges": 1425
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 1,
+          "candidate_cells": 478,
+          "candidate_edges": 745
+        },
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 3,
+          "candidate_cells": 396,
+          "candidate_edges": 591
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 3,
+          "candidate_cells": 120,
+          "candidate_edges": 137
+        }
+      ]
+    },
+    {
+      "scene": "aws-hospital-camera-pilot",
+      "occupancy": "docs/lab_evidence/2026-12-10/scenes/aws-hospital-camera-pilot/free-space/occupancy3d.npz",
+      "voxel_m": 0.25,
+      "cases": [
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 1,
+          "candidate_cells": 840,
+          "candidate_edges": 1433
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 1,
+          "candidate_cells": 217,
+          "candidate_edges": 225
+        },
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 3,
+          "candidate_cells": 714,
+          "candidate_edges": 1204
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 3,
+          "candidate_cells": 167,
+          "candidate_edges": 162
+        }
+      ]
+    },
+    {
+      "scene": "aws-small-warehouse-camera-pilot",
+      "occupancy": "docs/lab_evidence/2026-12-10/scenes/aws-small-warehouse-camera-pilot/free-space/occupancy3d.npz",
+      "voxel_m": 0.25,
+      "cases": [
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 1,
+          "candidate_cells": 1103,
+          "candidate_edges": 1933
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 1,
+          "candidate_cells": 392,
+          "candidate_edges": 504
+        },
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 3,
+          "candidate_cells": 698,
+          "candidate_edges": 1144
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 3,
+          "candidate_cells": 207,
+          "candidate_edges": 238
+        }
+      ]
+    },
+    {
+      "scene": "clearpath-office-camera-pilot",
+      "occupancy": "docs/lab_evidence/2026-12-10/scenes/clearpath-office-camera-pilot/free-space/occupancy3d.npz",
+      "voxel_m": 0.25,
+      "cases": [
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 1,
+          "candidate_cells": 981,
+          "candidate_edges": 1757
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 1,
+          "candidate_cells": 332,
+          "candidate_edges": 451
+        },
+        {
+          "z_min_m": 0.2,
+          "min_free_levels": 3,
+          "candidate_cells": 705,
+          "candidate_edges": 1221
+        },
+        {
+          "z_min_m": 0.05,
+          "min_free_levels": 3,
+          "candidate_cells": 207,
+          "candidate_edges": 256
+        }
+      ]
+    }
+  ]
+}
