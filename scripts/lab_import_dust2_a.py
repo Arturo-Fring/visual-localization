@@ -79,9 +79,10 @@ def convert_mesh(doc, binary, node, folder):
     geom = collada.geometry.Geometry(dae, "geom", node["name"], sources)
     inputs = source.InputList()
     inputs.addInput(0, "VERTEX", "#pos")
-    inputs.addInput(0, "NORMAL", "#norm")
-    inputs.addInput(0, "TEXCOORD", "#uv", set="0")
-    geom.primitives.append(geom.createTriangleSet(inds, inputs, "M"))
+    inputs.addInput(1, "NORMAL", "#norm")
+    inputs.addInput(2, "TEXCOORD", "#uv", set="0")
+    # Gazebo Classic считает шаг индексов по семантикам, даже если offset совпадает.
+    geom.primitives.append(geom.createTriangleSet(np.repeat(inds, 3), inputs, "M"))
     dae.geometries.append(geom)
     mat = mesh_material(dae, doc, binary, doc["materials"][prim["material"]], folder)
     part = scene.Node("object", [scene.GeometryNode(geom, [mat])])
@@ -133,7 +134,7 @@ def main():
     ET.ElementTree(world).write(world_path, encoding="utf-8", xml_declaration=True)
     (output / "conversion.json").write_text(json.dumps({
         "sha256": SHA256, "meshes": report, "markers_m": markers,
-        "meters_per_source_meter": 1.0}, indent=2))
+        "meters_per_source_meter": 1.0, "collada_index_offsets": [0, 1, 2]}, indent=2))
     cfg = {"scene_id": "dust2_a", "width": 320, "height": 240, "horizontal_fov": 1.22,
            "minimum_world_models": 1, "model_paths": [], "resource_paths": [str(folder)],
            "camera_xy_limit_m": 70, "world_path": str(world_path),

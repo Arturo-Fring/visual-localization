@@ -1,0 +1,353 @@
+{
+  "scene": "Dust II-inspired A sector",
+  "source_commit": "190a277555ff6a1b7112090fc0a2db3189006db8",
+  "source_glb_sha256": "77de8d4815005de52eaa84d8bf5fe909323456e8f492453fae9c0684bf69ab98",
+  "units": "m",
+  "coordinates": "Gazebo XYZ, Z up, origin at A Site",
+  "markers_xyz_m": {
+    "long_t": [
+      -60,
+      10,
+      0
+    ],
+    "long_1": [
+      -50,
+      10,
+      0
+    ],
+    "long_2": [
+      -40,
+      9,
+      0
+    ],
+    "long_3": [
+      -30,
+      11,
+      0
+    ],
+    "long_4": [
+      -22,
+      10,
+      0
+    ],
+    "long_corner": [
+      -16,
+      8,
+      0
+    ],
+    "car": [
+      -17,
+      12,
+      0
+    ],
+    "elbow": [
+      -11,
+      4,
+      0
+    ],
+    "barrels": [
+      -9,
+      11,
+      0
+    ],
+    "site_nw": [
+      -6,
+      7,
+      0
+    ],
+    "site_n": [
+      3,
+      10,
+      0
+    ],
+    "site_center": [
+      0,
+      0,
+      0
+    ],
+    "default": [
+      4,
+      1,
+      0
+    ],
+    "site_e": [
+      10,
+      4,
+      0
+    ],
+    "goose": [
+      13,
+      10,
+      0
+    ],
+    "site_s": [
+      0,
+      -6,
+      0
+    ],
+    "ninja": [
+      8.5,
+      -7.5,
+      0.0
+    ],
+    "triple": [
+      12,
+      -8,
+      0
+    ],
+    "ramp_top": [
+      13,
+      -13,
+      0
+    ],
+    "ramp_mid": [
+      13.0,
+      -20.0,
+      -1.75
+    ],
+    "ramp_bot": [
+      13.0,
+      -27.0,
+      -3.5
+    ],
+    "ct_spawn": [
+      6.0,
+      -35.0,
+      -3.5
+    ],
+    "short_t": [
+      -43.0,
+      -8.5,
+      2.5
+    ],
+    "short_1": [
+      -34.0,
+      -8.5,
+      2.5
+    ],
+    "short_2": [
+      -24.0,
+      -8.5,
+      2.5
+    ],
+    "short_plat": [
+      -11.0,
+      -8.5,
+      2.5
+    ],
+    "stairs_top": [
+      -7.5,
+      -8.5,
+      2.5
+    ],
+    "stairs_bot": [
+      -3.0,
+      -8.5,
+      0.0
+    ],
+    "site_sw": [
+      -8,
+      -3,
+      0
+    ],
+    "pit": [
+      -18.0,
+      -1.0,
+      -2.4000000953674316
+    ],
+    "long_doors": [
+      -56.4,
+      10,
+      0
+    ]
+  },
+  "callouts": [
+    {
+      "marker": "long_doors",
+      "label": "Long Doors",
+      "label_xy_m": [
+        -58,
+        18
+      ]
+    },
+    {
+      "marker": "long_2",
+      "label": "Long A",
+      "label_xy_m": [
+        -41,
+        18
+      ]
+    },
+    {
+      "marker": "long_corner",
+      "label": "Long Corner",
+      "label_xy_m": [
+        -21,
+        18
+      ]
+    },
+    {
+      "marker": "car",
+      "label": "A Car",
+      "label_xy_m": [
+        -20,
+        14.7
+      ]
+    },
+    {
+      "marker": "pit",
+      "label": "Pit",
+      "label_xy_m": [
+        -23,
+        -3.6
+      ]
+    },
+    {
+      "marker": "short_1",
+      "label": "Catwalk",
+      "label_xy_m": [
+        -37,
+        -14.5
+      ]
+    },
+    {
+      "marker": "short_plat",
+      "label": "A Short",
+      "label_xy_m": [
+        -15,
+        -14.5
+      ]
+    },
+    {
+      "marker": "stairs_top",
+      "label": "Short Stairs",
+      "label_xy_m": [
+        -7,
+        -18
+      ]
+    },
+    {
+      "marker": "site_center",
+      "label": "A Site",
+      "label_xy_m": [
+        1.5,
+        4.0
+      ]
+    },
+    {
+      "marker": "goose",
+      "label": "Goose",
+      "label_xy_m": [
+        20,
+        13.3
+      ]
+    },
+    {
+      "marker": "default",
+      "label": "Default",
+      "label_xy_m": [
+        9.5,
+        6.4
+      ]
+    },
+    {
+      "marker": "ninja",
+      "label": "Ninja",
+      "label_xy_m": [
+        17,
+        -5.1
+      ]
+    },
+    {
+      "marker": "ramp_mid",
+      "label": "A Ramp",
+      "label_xy_m": [
+        19,
+        -20
+      ]
+    },
+    {
+      "marker": "ct_spawn",
+      "label": "CT Spawn",
+      "label_xy_m": [
+        -3,
+        -39
+      ]
+    }
+  ],
+  "candidate_traces": {
+    "long": [
+      "long_t",
+      "long_doors",
+      "long_1",
+      "long_2",
+      "long_3",
+      "long_4",
+      "long_corner",
+      "site_nw",
+      "site_center"
+    ],
+    "short_upper": [
+      "short_t",
+      "short_1",
+      "short_2",
+      "short_plat",
+      "stairs_top"
+    ],
+    "short_lower": [
+      "stairs_bot",
+      "site_sw",
+      "site_center"
+    ],
+    "ramp": [
+      "site_center",
+      "site_s",
+      "ninja",
+      "triple",
+      "ramp_top",
+      "ramp_mid",
+      "ramp_bot",
+      "ct_spawn"
+    ]
+  },
+  "stairs_gap": [
+    "stairs_top",
+    "stairs_bot"
+  ],
+  "certified_robot_edges": [],
+  "rgbd_capture": [
+    {
+      "id": "long_east",
+      "xyz_rpy_m_rad": [
+        -50.0,
+        10.0,
+        0.55,
+        0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "site_north",
+      "xyz_rpy_m_rad": [
+        0.0,
+        0.0,
+        0.55,
+        0.0,
+        -0.0,
+        1.5700000000000003
+      ]
+    },
+    {
+      "id": "ramp_south",
+      "xyz_rpy_m_rad": [
+        13.0,
+        -13.0,
+        0.55,
+        1.4105683564922897e-17,
+        0.18,
+        -1.5700000000000003
+      ]
+    }
+  ]
+}
