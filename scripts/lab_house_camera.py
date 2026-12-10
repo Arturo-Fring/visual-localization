@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Управляемая RGB-D съёмка AWS Small House без драйвера робота."""
+"""Управляемая RGB-D съёмка готовых Gazebo-сцен без драйвера робота."""
 
 from __future__ import annotations
 

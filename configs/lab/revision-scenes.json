@@ -1,0 +1,175 @@
+{
+  "jobs": [
+    {
+      "id": "revision-aws-hospital",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/aws-hospital-camera-pilot.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/aws-hospital-camera-pilot.json",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/worlds/hospital.world"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    },
+    {
+      "id": "revision-aws-small-warehouse",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/aws-small-warehouse-camera-pilot.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/aws-small-warehouse-camera-pilot.json",
+        "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/worlds/small_warehouse.world"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    },
+    {
+      "id": "revision-clearpath-office",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/clearpath-office-camera-pilot.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "/home/arthur-u/uirs/research-lab/configs/scenes/clearpath-office-camera-pilot.json",
+        "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office.world"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    },
+    {
+      "id": "revision-3dgems-office-small-clean",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "{repo}/configs/scenes/3dgems-office-small-clean-camera-pilot.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/scripts/lab_simulation.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/configs/scenes/3dgems-office-small-clean-camera-pilot.json",
+        "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/3dgems-office-small-clean.world"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    },
+    {
+      "id": "revision-house-reference",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "{repo}/configs/scenes/revision-house-reference.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/configs/scenes/revision-house-reference.json",
+        "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world",
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/.lab/prepared/small-house-revision-v2/manifest.json"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    },
+    {
+      "id": "revision-house-query",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-camera",
+        "--config",
+        "{repo}/configs/scenes/revision-house-query.json",
+        "--execute",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/configs/scenes/revision-house-query.json",
+        "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world",
+        "{repo}/scripts/lab_house_camera.py",
+        "{repo}/.lab/prepared/small-house-revision-v2/manifest.json"
+      ],
+      "timeout_s": 480,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    },
+    {
+      "id": "revision-house-route-control",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-route",
+        "--execute",
+        "--config",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-reference.json",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-reference.json",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+        "{repo}/scripts/lab_house_route.py",
+        "{repo}/uirs/research/route_control.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/robot/ros1/uirs_youbot_sim",
+        "{repo}/scripts/lab_simulation.py",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_description",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_simulation/youbot_gazebo_control",
+        "/home/arthur-u/youbot_sim_ws/src/mecanum_drive_controller",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libmecanum_drive_controller.so",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libuirs_mecanum_friction_plugin.so"
+      ],
+      "timeout_s": 640,
+      "reserve_bytes": 32212254720,
+      "min_available_ram_bytes": 3221225472
+    }
+  ]
+}
