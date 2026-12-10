@@ -1,0 +1,131 @@
+{
+  "base_config": "/home/arthur-u/uirs/research-lab/configs/scenes/aws-bookstore-camera-pilot.json",
+  "mask": "/home/arthur-u/uirs/research-lab/docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/collision-control/collision-comparison.npz",
+  "mask_sha256": "790e1e671f5b028ca36fa859c17de92613acf184b16f666f6fb274d56ddb7036",
+  "centres_xy_m": [
+    [
+      -2.625,
+      5.375
+    ],
+    [
+      3.625,
+      -3.625
+    ],
+    [
+      -4.875,
+      -3.375
+    ],
+    [
+      1.625,
+      2.125
+    ],
+    [
+      -0.875,
+      -1.375
+    ],
+    [
+      1.375,
+      5.125
+    ],
+    [
+      0.625,
+      -3.625
+    ],
+    [
+      -5.125,
+      6.375
+    ],
+    [
+      -1.875,
+      -3.375
+    ],
+    [
+      -0.625,
+      6.375
+    ],
+    [
+      -0.875,
+      4.375
+    ],
+    [
+      -0.125,
+      1.875
+    ],
+    [
+      0.375,
+      -0.375
+    ],
+    [
+      -3.625,
+      4.375
+    ],
+    [
+      -3.625,
+      6.375
+    ],
+    [
+      -3.875,
+      -2.625
+    ],
+    [
+      0.375,
+      -1.625
+    ],
+    [
+      -1.875,
+      6.375
+    ],
+    [
+      -1.375,
+      -0.375
+    ],
+    [
+      0.375,
+      2.875
+    ],
+    [
+      -2.125,
+      4.375
+    ],
+    [
+      -1.375,
+      5.375
+    ],
+    [
+      -3.875,
+      5.375
+    ],
+    [
+      0.625,
+      -2.625
+    ]
+  ],
+  "label_radius_m": 0.2,
+  "reference_views": 192,
+  "query_views": 48,
+  "angular_step_degrees": 45,
+  "horizontal_fov_degrees": 70.00000000022743,
+  "screened_centres": 575,
+  "screened_centres_within_075m_fraction": 0.7530434782608696,
+  "max_screened_distance_m": 4.100304866714182,
+  "configurations": [
+    {
+      "role": "reference",
+      "job_id": "revision-bookstore-reference-0",
+      "config": "/home/arthur-u/uirs/research-lab/.lab/revision/bookstore-bank/reference-0.json"
+    },
+    {
+      "role": "reference",
+      "job_id": "revision-bookstore-reference-1",
+      "config": "/home/arthur-u/uirs/research-lab/.lab/revision/bookstore-bank/reference-1.json"
+    },
+    {
+      "role": "query",
+      "job_id": "revision-bookstore-query-0",
+      "config": "/home/arthur-u/uirs/research-lab/.lab/revision/bookstore-bank/query-0.json"
+    }
+  ],
+  "physical_traversal_verified": false,
+  "coverage_scope": "previously observed screened mask only, not whole room",
+  "protocol": "one fixed EigenPlaces model; full and uniform half references; no query tuning"
+}

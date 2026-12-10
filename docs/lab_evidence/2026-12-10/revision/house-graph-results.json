@@ -1,0 +1,2584 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/revision/house-dataset/reference-capture",
+  "ids": [
+    "reference_00000",
+    "reference_00001",
+    "reference_00002",
+    "reference_00003",
+    "reference_00004",
+    "reference_00005",
+    "reference_00006",
+    "reference_00007",
+    "reference_00008",
+    "reference_00009",
+    "reference_00010",
+    "reference_00011",
+    "reference_00012",
+    "reference_00013",
+    "reference_00014",
+    "reference_00015",
+    "reference_00016",
+    "reference_00017",
+    "reference_00018",
+    "reference_00019",
+    "reference_00020",
+    "reference_00021",
+    "reference_00022",
+    "reference_00023",
+    "reference_00024",
+    "reference_00025",
+    "reference_00026",
+    "reference_00027",
+    "reference_00028",
+    "reference_00029",
+    "reference_00030",
+    "reference_00031"
+  ],
+  "voxel_m": 0.3,
+  "pixel_stride": 4,
+  "voxel_counts": {
+    "reference_00000": 476,
+    "reference_00001": 409,
+    "reference_00002": 206,
+    "reference_00003": 457,
+    "reference_00004": 546,
+    "reference_00005": 344,
+    "reference_00006": 470,
+    "reference_00007": 462,
+    "reference_00008": 522,
+    "reference_00009": 714,
+    "reference_00010": 451,
+    "reference_00011": 288,
+    "reference_00012": 551,
+    "reference_00013": 620,
+    "reference_00014": 521,
+    "reference_00015": 469,
+    "reference_00016": 660,
+    "reference_00017": 590,
+    "reference_00018": 423,
+    "reference_00019": 417,
+    "reference_00020": 384,
+    "reference_00021": 550,
+    "reference_00022": 589,
+    "reference_00023": 667,
+    "reference_00024": 516,
+    "reference_00025": 375,
+    "reference_00026": 387,
+    "reference_00027": 675,
+    "reference_00028": 604,
+    "reference_00029": 651,
+    "reference_00030": 568,
+    "reference_00031": 599
+  },
+  "reference_only": true,
+  "pose_source": "evaluation/GT map-authoring oracle",
+  "rows": [
+    {
+      "threshold": 0.03,
+      "edges": 165,
+      "isolated_views": 0,
+      "selected": [
+        "reference_00000",
+        "reference_00002",
+        "reference_00004",
+        "reference_00006",
+        "reference_00010",
+        "reference_00024"
+      ],
+      "selected_count": 6,
+      "dominated_count": 32,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "reference_00000",
+          "target": "reference_00001",
+          "iou": 0.27155172413793105
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00007",
+          "iou": 0.10223266745005875
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00008",
+          "iou": 0.34864864864864864
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00009",
+          "iou": 0.24217118997912318
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00015",
+          "iou": 0.14130434782608695
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00016",
+          "iou": 0.04411764705882353
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00017",
+          "iou": 0.15743756786102062
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00018",
+          "iou": 0.03333333333333333
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00020",
+          "iou": 0.04242424242424243
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00021",
+          "iou": 0.05122950819672131
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00022",
+          "iou": 0.06927710843373494
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00023",
+          "iou": 0.07424812030075188
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00026",
+          "iou": 0.11498708010335917
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00027",
+          "iou": 0.11423039690222653
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00028",
+          "iou": 0.15755627009646303
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00029",
+          "iou": 0.06925996204933586
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00030",
+          "iou": 0.033663366336633666
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00002",
+          "iou": 0.06956521739130435
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00008",
+          "iou": 0.19974226804123713
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00009",
+          "iou": 0.3149882903981265
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00010",
+          "iou": 0.09554140127388536
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00011",
+          "iou": 0.07561728395061729
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00016",
+          "iou": 0.060515873015873016
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00017",
+          "iou": 0.14302059496567507
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00018",
+          "iou": 0.11229946524064172
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00019",
+          "iou": 0.1087248322147651
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00020",
+          "iou": 0.11533052039381153
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00025",
+          "iou": 0.031578947368421054
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00026",
+          "iou": 0.13068181818181818
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00027",
+          "iou": 0.30917874396135264
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00028",
+          "iou": 0.1751740139211137
+        },
+        {
+          "source": "reference_00002",
+          "target": "reference_00003",
+          "iou": 0.19030520646319568
+        },
+        {
+          "source": "reference_00002",
+          "target": "reference_00011",
+          "iou": 0.06926406926406926
+        },
+        {
+          "source": "reference_00002",
+          "target": "reference_00019",
+          "iou": 0.03145695364238411
+        },
+        {
+          "source": "reference_00002",
+          "target": "reference_00020",
+          "iou": 0.05357142857142857
+        },
+        {
+          "source": "reference_00002",
+          "target": "reference_00028",
+          "iou": 0.038461538461538464
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00004",
+          "iou": 0.25218476903870163
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00011",
+          "iou": 0.13914373088685014
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00012",
+          "iou": 0.16801853997682503
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00005",
+          "iou": 0.22758620689655173
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00011",
+          "iou": 0.1224764468371467
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00012",
+          "iou": 0.5494350282485876
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00013",
+          "iou": 0.155599603567889
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00020",
+          "iou": 0.0677382319173364
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00021",
+          "iou": 0.08086785009861933
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00006",
+          "iou": 0.20771513353115728
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00012",
+          "iou": 0.25
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00013",
+          "iou": 0.4539969834087481
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00014",
+          "iou": 0.08531994981179424
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00020",
+          "iou": 0.14106583072100312
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00021",
+          "iou": 0.16103896103896104
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00007",
+          "iou": 0.2784636488340192
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00013",
+          "iou": 0.3196125907990315
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00014",
+          "iou": 0.4791044776119403
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00015",
+          "iou": 0.04799107142857143
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00020",
+          "iou": 0.03640776699029126
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00021",
+          "iou": 0.17511520737327188
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00022",
+          "iou": 0.08393039918116683
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00028",
+          "iou": 0.03868471953578337
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00029",
+          "iou": 0.11988011988011989
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00008",
+          "iou": 0.0368809272918862
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00013",
+          "iou": 0.059745347698334964
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00014",
+          "iou": 0.4246376811594203
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00015",
+          "iou": 0.28591160220994477
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00021",
+          "iou": 0.19058823529411764
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00022",
+          "iou": 0.2497027348394768
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00023",
+          "iou": 0.051210428305400374
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00028",
+          "iou": 0.08113590263691683
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00029",
+          "iou": 0.29118329466357307
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00030",
+          "iou": 0.11592632719393282
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00009",
+          "iou": 0.26380368098159507
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00015",
+          "iou": 0.14831981460023175
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00016",
+          "iou": 0.2
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00017",
+          "iou": 0.2383073496659243
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00022",
+          "iou": 0.049102927289896126
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00023",
+          "iou": 0.10707635009310987
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00025",
+          "iou": 0.11567164179104478
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00026",
+          "iou": 0.16838046272493573
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00027",
+          "iou": 0.08818181818181818
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00028",
+          "iou": 0.11817279046673287
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00029",
+          "iou": 0.07614678899082569
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00030",
+          "iou": 0.037107516650808754
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00010",
+          "iou": 0.20725388601036268
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00016",
+          "iou": 0.1198044009779951
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00017",
+          "iou": 0.41278439869989164
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00018",
+          "iou": 0.3781818181818182
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00019",
+          "iou": 0.11758893280632411
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00025",
+          "iou": 0.10446247464503043
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00026",
+          "iou": 0.39367088607594936
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00027",
+          "iou": 0.36847290640394087
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00028",
+          "iou": 0.06548100242522231
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00011",
+          "iou": 0.21147540983606558
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00018",
+          "iou": 0.38950715421303655
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00019",
+          "iou": 0.631578947368421
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00020",
+          "iou": 0.09868421052631579
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00026",
+          "iou": 0.10263157894736842
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00027",
+          "iou": 0.4529032258064516
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00028",
+          "iou": 0.15553121577217963
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00012",
+          "iou": 0.15247252747252749
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00019",
+          "iou": 0.25444839857651247
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00020",
+          "iou": 0.15265866209262435
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00027",
+          "iou": 0.13829787234042554
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00028",
+          "iou": 0.1569390402075227
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00013",
+          "iou": 0.22489539748953974
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00020",
+          "iou": 0.1643835616438356
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00021",
+          "iou": 0.1444906444906445
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00014",
+          "iou": 0.2566079295154185
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00020",
+          "iou": 0.16744186046511628
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00021",
+          "iou": 0.2717391304347826
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00028",
+          "iou": 0.04170212765957447
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00029",
+          "iou": 0.058284762697751874
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00015",
+          "iou": 0.17577197149643706
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00021",
+          "iou": 0.23387096774193547
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00022",
+          "iou": 0.20915032679738563
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00028",
+          "iou": 0.06433301797540208
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00029",
+          "iou": 0.20949432404540763
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00030",
+          "iou": 0.06140350877192982
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00016",
+          "iou": 0.034830430797433545
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00021",
+          "iou": 0.08289054197662062
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00022",
+          "iou": 0.33417402269861285
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00023",
+          "iou": 0.24017467248908297
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00028",
+          "iou": 0.10277492291880781
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00029",
+          "iou": 0.2962962962962963
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00030",
+          "iou": 0.21713615023474178
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00031",
+          "iou": 0.03288201160541586
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00017",
+          "iou": 0.25502008032128515
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00023",
+          "iou": 0.15693112467306017
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00024",
+          "iou": 0.20739219712525667
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00025",
+          "iou": 0.295369211514393
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00026",
+          "iou": 0.10676532769556026
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00031",
+          "iou": 0.17116279069767443
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00018",
+          "iou": 0.16705069124423963
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00024",
+          "iou": 0.05433746425166826
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00025",
+          "iou": 0.2815405046480744
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00026",
+          "iou": 0.434654919236417
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00027",
+          "iou": 0.11552028218694885
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00019",
+          "iou": 0.2518628912071535
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00026",
+          "iou": 0.291866028708134
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00027",
+          "iou": 0.38811630847029077
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00020",
+          "iou": 0.16763848396501457
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00027",
+          "iou": 0.42745098039215684
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00028",
+          "iou": 0.23012048192771084
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00021",
+          "iou": 0.22894736842105262
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00027",
+          "iou": 0.11356466876971609
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00028",
+          "iou": 0.19902912621359223
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00029",
+          "iou": 0.03396603396603397
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00022",
+          "iou": 0.19392033542976939
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00028",
+          "iou": 0.15747241725175526
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00029",
+          "iou": 0.25627615062761505
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00023",
+          "iou": 0.250996015936255
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00028",
+          "iou": 0.07866184448462929
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00029",
+          "iou": 0.3963963963963964
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00030",
+          "iou": 0.32379862700228834
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00024",
+          "iou": 0.12774070543374644
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00029",
+          "iou": 0.1284246575342466
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00030",
+          "iou": 0.3845291479820628
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00031",
+          "iou": 0.25970149253731345
+        },
+        {
+          "source": "reference_00024",
+          "target": "reference_00025",
+          "iou": 0.24267782426778242
+        },
+        {
+          "source": "reference_00024",
+          "target": "reference_00031",
+          "iou": 0.20150862068965517
+        },
+        {
+          "source": "reference_00025",
+          "target": "reference_00026",
+          "iou": 0.13224368499257058
+        },
+        {
+          "source": "reference_00026",
+          "target": "reference_00027",
+          "iou": 0.18924972004479285
+        },
+        {
+          "source": "reference_00027",
+          "target": "reference_00028",
+          "iou": 0.2576204523107178
+        },
+        {
+          "source": "reference_00028",
+          "target": "reference_00029",
+          "iou": 0.19070208728652752
+        },
+        {
+          "source": "reference_00029",
+          "target": "reference_00030",
+          "iou": 0.2117296222664016
+        },
+        {
+          "source": "reference_00030",
+          "target": "reference_00031",
+          "iou": 0.1920326864147089
+        }
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "reference_00000",
+            "reference_00002",
+            "reference_00004",
+            "reference_00006",
+            "reference_00010",
+            "reference_00024"
+          ],
+          "observed_surface_fraction": 0.5328775387090288,
+          "distinct_camera_xy": 3
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "reference_00009",
+            "reference_00023",
+            "reference_00013",
+            "reference_00003",
+            "reference_00028",
+            "reference_00024"
+          ],
+          "observed_surface_fraction": 0.661371405590187,
+          "distinct_camera_xy": 4
+        },
+        "uniform": {
+          "selected": [
+            "reference_00000",
+            "reference_00006",
+            "reference_00012",
+            "reference_00018",
+            "reference_00024",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.5636436758495877,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "reference_00001",
+            "reference_00008",
+            "reference_00009",
+            "reference_00014",
+            "reference_00017",
+            "reference_00022"
+          ],
+          "observed_surface_fraction": 0.4313291775588176,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_1": {
+          "selected": [
+            "reference_00001",
+            "reference_00004",
+            "reference_00012",
+            "reference_00014",
+            "reference_00021",
+            "reference_00028"
+          ],
+          "observed_surface_fraction": 0.42348682887593003,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "reference_00003",
+            "reference_00007",
+            "reference_00008",
+            "reference_00012",
+            "reference_00022",
+            "reference_00026"
+          ],
+          "observed_surface_fraction": 0.48542127488437564,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "reference_00002",
+            "reference_00005",
+            "reference_00007",
+            "reference_00021",
+            "reference_00025",
+            "reference_00030"
+          ],
+          "observed_surface_fraction": 0.4246933440579127,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_4": {
+          "selected": [
+            "reference_00015",
+            "reference_00019",
+            "reference_00025",
+            "reference_00026",
+            "reference_00029",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.5059320329780816,
+          "distinct_camera_xy": 3
+        }
+      }
+    },
+    {
+      "threshold": 0.1,
+      "edges": 121,
+      "isolated_views": 0,
+      "selected": [
+        "reference_00000",
+        "reference_00002",
+        "reference_00004",
+        "reference_00006",
+        "reference_00010",
+        "reference_00016",
+        "reference_00020",
+        "reference_00022"
+      ],
+      "selected_count": 8,
+      "dominated_count": 32,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "reference_00000",
+          "target": "reference_00001",
+          "iou": 0.27155172413793105
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00007",
+          "iou": 0.10223266745005875
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00008",
+          "iou": 0.34864864864864864
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00009",
+          "iou": 0.24217118997912318
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00015",
+          "iou": 0.14130434782608695
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00017",
+          "iou": 0.15743756786102062
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00026",
+          "iou": 0.11498708010335917
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00027",
+          "iou": 0.11423039690222653
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00028",
+          "iou": 0.15755627009646303
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00008",
+          "iou": 0.19974226804123713
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00009",
+          "iou": 0.3149882903981265
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00017",
+          "iou": 0.14302059496567507
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00018",
+          "iou": 0.11229946524064172
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00019",
+          "iou": 0.1087248322147651
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00020",
+          "iou": 0.11533052039381153
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00026",
+          "iou": 0.13068181818181818
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00027",
+          "iou": 0.30917874396135264
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00028",
+          "iou": 0.1751740139211137
+        },
+        {
+          "source": "reference_00002",
+          "target": "reference_00003",
+          "iou": 0.19030520646319568
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00004",
+          "iou": 0.25218476903870163
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00011",
+          "iou": 0.13914373088685014
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00012",
+          "iou": 0.16801853997682503
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00005",
+          "iou": 0.22758620689655173
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00011",
+          "iou": 0.1224764468371467
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00012",
+          "iou": 0.5494350282485876
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00013",
+          "iou": 0.155599603567889
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00006",
+          "iou": 0.20771513353115728
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00012",
+          "iou": 0.25
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00013",
+          "iou": 0.4539969834087481
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00020",
+          "iou": 0.14106583072100312
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00021",
+          "iou": 0.16103896103896104
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00007",
+          "iou": 0.2784636488340192
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00013",
+          "iou": 0.3196125907990315
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00014",
+          "iou": 0.4791044776119403
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00021",
+          "iou": 0.17511520737327188
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00029",
+          "iou": 0.11988011988011989
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00014",
+          "iou": 0.4246376811594203
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00015",
+          "iou": 0.28591160220994477
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00021",
+          "iou": 0.19058823529411764
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00022",
+          "iou": 0.2497027348394768
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00029",
+          "iou": 0.29118329466357307
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00030",
+          "iou": 0.11592632719393282
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00009",
+          "iou": 0.26380368098159507
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00015",
+          "iou": 0.14831981460023175
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00016",
+          "iou": 0.2
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00017",
+          "iou": 0.2383073496659243
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00023",
+          "iou": 0.10707635009310987
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00025",
+          "iou": 0.11567164179104478
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00026",
+          "iou": 0.16838046272493573
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00028",
+          "iou": 0.11817279046673287
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00010",
+          "iou": 0.20725388601036268
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00016",
+          "iou": 0.1198044009779951
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00017",
+          "iou": 0.41278439869989164
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00018",
+          "iou": 0.3781818181818182
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00019",
+          "iou": 0.11758893280632411
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00025",
+          "iou": 0.10446247464503043
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00026",
+          "iou": 0.39367088607594936
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00027",
+          "iou": 0.36847290640394087
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00011",
+          "iou": 0.21147540983606558
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00018",
+          "iou": 0.38950715421303655
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00019",
+          "iou": 0.631578947368421
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00026",
+          "iou": 0.10263157894736842
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00027",
+          "iou": 0.4529032258064516
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00028",
+          "iou": 0.15553121577217963
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00012",
+          "iou": 0.15247252747252749
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00019",
+          "iou": 0.25444839857651247
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00020",
+          "iou": 0.15265866209262435
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00027",
+          "iou": 0.13829787234042554
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00028",
+          "iou": 0.1569390402075227
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00013",
+          "iou": 0.22489539748953974
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00020",
+          "iou": 0.1643835616438356
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00021",
+          "iou": 0.1444906444906445
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00014",
+          "iou": 0.2566079295154185
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00020",
+          "iou": 0.16744186046511628
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00021",
+          "iou": 0.2717391304347826
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00015",
+          "iou": 0.17577197149643706
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00021",
+          "iou": 0.23387096774193547
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00022",
+          "iou": 0.20915032679738563
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00029",
+          "iou": 0.20949432404540763
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00022",
+          "iou": 0.33417402269861285
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00023",
+          "iou": 0.24017467248908297
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00028",
+          "iou": 0.10277492291880781
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00029",
+          "iou": 0.2962962962962963
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00030",
+          "iou": 0.21713615023474178
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00017",
+          "iou": 0.25502008032128515
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00023",
+          "iou": 0.15693112467306017
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00024",
+          "iou": 0.20739219712525667
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00025",
+          "iou": 0.295369211514393
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00026",
+          "iou": 0.10676532769556026
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00031",
+          "iou": 0.17116279069767443
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00018",
+          "iou": 0.16705069124423963
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00025",
+          "iou": 0.2815405046480744
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00026",
+          "iou": 0.434654919236417
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00027",
+          "iou": 0.11552028218694885
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00019",
+          "iou": 0.2518628912071535
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00026",
+          "iou": 0.291866028708134
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00027",
+          "iou": 0.38811630847029077
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00020",
+          "iou": 0.16763848396501457
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00027",
+          "iou": 0.42745098039215684
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00028",
+          "iou": 0.23012048192771084
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00021",
+          "iou": 0.22894736842105262
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00027",
+          "iou": 0.11356466876971609
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00028",
+          "iou": 0.19902912621359223
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00022",
+          "iou": 0.19392033542976939
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00028",
+          "iou": 0.15747241725175526
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00029",
+          "iou": 0.25627615062761505
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00023",
+          "iou": 0.250996015936255
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00029",
+          "iou": 0.3963963963963964
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00030",
+          "iou": 0.32379862700228834
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00024",
+          "iou": 0.12774070543374644
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00029",
+          "iou": 0.1284246575342466
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00030",
+          "iou": 0.3845291479820628
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00031",
+          "iou": 0.25970149253731345
+        },
+        {
+          "source": "reference_00024",
+          "target": "reference_00025",
+          "iou": 0.24267782426778242
+        },
+        {
+          "source": "reference_00024",
+          "target": "reference_00031",
+          "iou": 0.20150862068965517
+        },
+        {
+          "source": "reference_00025",
+          "target": "reference_00026",
+          "iou": 0.13224368499257058
+        },
+        {
+          "source": "reference_00026",
+          "target": "reference_00027",
+          "iou": 0.18924972004479285
+        },
+        {
+          "source": "reference_00027",
+          "target": "reference_00028",
+          "iou": 0.2576204523107178
+        },
+        {
+          "source": "reference_00028",
+          "target": "reference_00029",
+          "iou": 0.19070208728652752
+        },
+        {
+          "source": "reference_00029",
+          "target": "reference_00030",
+          "iou": 0.2117296222664016
+        },
+        {
+          "source": "reference_00030",
+          "target": "reference_00031",
+          "iou": 0.1920326864147089
+        }
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "reference_00000",
+            "reference_00002",
+            "reference_00004",
+            "reference_00006",
+            "reference_00010",
+            "reference_00016",
+            "reference_00020",
+            "reference_00022"
+          ],
+          "observed_surface_fraction": 0.6740398150010054,
+          "distinct_camera_xy": 3
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "reference_00009",
+            "reference_00023",
+            "reference_00013",
+            "reference_00003",
+            "reference_00028",
+            "reference_00024",
+            "reference_00007",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.7749849185602252,
+          "distinct_camera_xy": 4
+        },
+        "uniform": {
+          "selected": [
+            "reference_00000",
+            "reference_00004",
+            "reference_00008",
+            "reference_00013",
+            "reference_00017",
+            "reference_00022",
+            "reference_00026",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.6392519605871707,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "reference_00000",
+            "reference_00001",
+            "reference_00002",
+            "reference_00007",
+            "reference_00008",
+            "reference_00013",
+            "reference_00016",
+            "reference_00021"
+          ],
+          "observed_surface_fraction": 0.5238286748441584,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_1": {
+          "selected": [
+            "reference_00001",
+            "reference_00004",
+            "reference_00011",
+            "reference_00013",
+            "reference_00020",
+            "reference_00025",
+            "reference_00026",
+            "reference_00030"
+          ],
+          "observed_surface_fraction": 0.5660567062135532,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "reference_00002",
+            "reference_00006",
+            "reference_00008",
+            "reference_00012",
+            "reference_00013",
+            "reference_00020",
+            "reference_00024",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.5958174140357932,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "reference_00002",
+            "reference_00004",
+            "reference_00005",
+            "reference_00006",
+            "reference_00018",
+            "reference_00020",
+            "reference_00024",
+            "reference_00026"
+          ],
+          "observed_surface_fraction": 0.5330786245726925,
+          "distinct_camera_xy": 3
+        },
+        "random_seed_4": {
+          "selected": [
+            "reference_00002",
+            "reference_00014",
+            "reference_00018",
+            "reference_00023",
+            "reference_00024",
+            "reference_00027",
+            "reference_00029",
+            "reference_00030"
+          ],
+          "observed_surface_fraction": 0.5960184998994571,
+          "distinct_camera_xy": 4
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "edges": 61,
+      "isolated_views": 1,
+      "selected": [
+        "reference_00000",
+        "reference_00002",
+        "reference_00003",
+        "reference_00005",
+        "reference_00007",
+        "reference_00010",
+        "reference_00016",
+        "reference_00020",
+        "reference_00023",
+        "reference_00026",
+        "reference_00028"
+      ],
+      "selected_count": 11,
+      "dominated_count": 32,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "reference_00000",
+          "target": "reference_00001",
+          "iou": 0.27155172413793105
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00008",
+          "iou": 0.34864864864864864
+        },
+        {
+          "source": "reference_00000",
+          "target": "reference_00009",
+          "iou": 0.24217118997912318
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00009",
+          "iou": 0.3149882903981265
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00027",
+          "iou": 0.30917874396135264
+        },
+        {
+          "source": "reference_00003",
+          "target": "reference_00004",
+          "iou": 0.25218476903870163
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00005",
+          "iou": 0.22758620689655173
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00012",
+          "iou": 0.5494350282485876
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00006",
+          "iou": 0.20771513353115728
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00012",
+          "iou": 0.25
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00013",
+          "iou": 0.4539969834087481
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00007",
+          "iou": 0.2784636488340192
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00013",
+          "iou": 0.3196125907990315
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00014",
+          "iou": 0.4791044776119403
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00014",
+          "iou": 0.4246376811594203
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00015",
+          "iou": 0.28591160220994477
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00022",
+          "iou": 0.2497027348394768
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00029",
+          "iou": 0.29118329466357307
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00009",
+          "iou": 0.26380368098159507
+        },
+        {
+          "source": "reference_00008",
+          "target": "reference_00017",
+          "iou": 0.2383073496659243
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00010",
+          "iou": 0.20725388601036268
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00017",
+          "iou": 0.41278439869989164
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00018",
+          "iou": 0.3781818181818182
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00026",
+          "iou": 0.39367088607594936
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00027",
+          "iou": 0.36847290640394087
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00011",
+          "iou": 0.21147540983606558
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00018",
+          "iou": 0.38950715421303655
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00019",
+          "iou": 0.631578947368421
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00027",
+          "iou": 0.4529032258064516
+        },
+        {
+          "source": "reference_00011",
+          "target": "reference_00019",
+          "iou": 0.25444839857651247
+        },
+        {
+          "source": "reference_00012",
+          "target": "reference_00013",
+          "iou": 0.22489539748953974
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00014",
+          "iou": 0.2566079295154185
+        },
+        {
+          "source": "reference_00013",
+          "target": "reference_00021",
+          "iou": 0.2717391304347826
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00021",
+          "iou": 0.23387096774193547
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00022",
+          "iou": 0.20915032679738563
+        },
+        {
+          "source": "reference_00014",
+          "target": "reference_00029",
+          "iou": 0.20949432404540763
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00022",
+          "iou": 0.33417402269861285
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00023",
+          "iou": 0.24017467248908297
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00029",
+          "iou": 0.2962962962962963
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00030",
+          "iou": 0.21713615023474178
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00017",
+          "iou": 0.25502008032128515
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00024",
+          "iou": 0.20739219712525667
+        },
+        {
+          "source": "reference_00016",
+          "target": "reference_00025",
+          "iou": 0.295369211514393
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00025",
+          "iou": 0.2815405046480744
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00026",
+          "iou": 0.434654919236417
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00019",
+          "iou": 0.2518628912071535
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00026",
+          "iou": 0.291866028708134
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00027",
+          "iou": 0.38811630847029077
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00027",
+          "iou": 0.42745098039215684
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00028",
+          "iou": 0.23012048192771084
+        },
+        {
+          "source": "reference_00020",
+          "target": "reference_00021",
+          "iou": 0.22894736842105262
+        },
+        {
+          "source": "reference_00021",
+          "target": "reference_00029",
+          "iou": 0.25627615062761505
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00023",
+          "iou": 0.250996015936255
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00029",
+          "iou": 0.3963963963963964
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00030",
+          "iou": 0.32379862700228834
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00030",
+          "iou": 0.3845291479820628
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00031",
+          "iou": 0.25970149253731345
+        },
+        {
+          "source": "reference_00024",
+          "target": "reference_00025",
+          "iou": 0.24267782426778242
+        },
+        {
+          "source": "reference_00024",
+          "target": "reference_00031",
+          "iou": 0.20150862068965517
+        },
+        {
+          "source": "reference_00027",
+          "target": "reference_00028",
+          "iou": 0.2576204523107178
+        },
+        {
+          "source": "reference_00029",
+          "target": "reference_00030",
+          "iou": 0.2117296222664016
+        }
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "reference_00000",
+            "reference_00002",
+            "reference_00003",
+            "reference_00005",
+            "reference_00007",
+            "reference_00010",
+            "reference_00016",
+            "reference_00020",
+            "reference_00023",
+            "reference_00026",
+            "reference_00028"
+          ],
+          "observed_surface_fraction": 0.7373818620550975,
+          "distinct_camera_xy": 4
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "reference_00009",
+            "reference_00023",
+            "reference_00013",
+            "reference_00003",
+            "reference_00028",
+            "reference_00024",
+            "reference_00007",
+            "reference_00031",
+            "reference_00004",
+            "reference_00016",
+            "reference_00019"
+          ],
+          "observed_surface_fraction": 0.8741202493464709,
+          "distinct_camera_xy": 4
+        },
+        "uniform": {
+          "selected": [
+            "reference_00000",
+            "reference_00003",
+            "reference_00006",
+            "reference_00009",
+            "reference_00012",
+            "reference_00015",
+            "reference_00018",
+            "reference_00021",
+            "reference_00024",
+            "reference_00027",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.8023325960184999,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "reference_00000",
+            "reference_00001",
+            "reference_00002",
+            "reference_00005",
+            "reference_00006",
+            "reference_00008",
+            "reference_00012",
+            "reference_00014",
+            "reference_00018",
+            "reference_00020",
+            "reference_00025"
+          ],
+          "observed_surface_fraction": 0.6117031972652323,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_1": {
+          "selected": [
+            "reference_00000",
+            "reference_00003",
+            "reference_00007",
+            "reference_00009",
+            "reference_00010",
+            "reference_00011",
+            "reference_00018",
+            "reference_00023",
+            "reference_00027",
+            "reference_00028",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.6621757490448421,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "reference_00002",
+            "reference_00006",
+            "reference_00007",
+            "reference_00010",
+            "reference_00012",
+            "reference_00018",
+            "reference_00021",
+            "reference_00026",
+            "reference_00028",
+            "reference_00029",
+            "reference_00030"
+          ],
+          "observed_surface_fraction": 0.6611703197265232,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "reference_00001",
+            "reference_00002",
+            "reference_00004",
+            "reference_00005",
+            "reference_00010",
+            "reference_00016",
+            "reference_00017",
+            "reference_00021",
+            "reference_00024",
+            "reference_00025",
+            "reference_00029"
+          ],
+          "observed_surface_fraction": 0.7351699175547959,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_4": {
+          "selected": [
+            "reference_00002",
+            "reference_00009",
+            "reference_00012",
+            "reference_00013",
+            "reference_00015",
+            "reference_00018",
+            "reference_00021",
+            "reference_00023",
+            "reference_00024",
+            "reference_00026",
+            "reference_00027"
+          ],
+          "observed_surface_fraction": 0.7540719887391917,
+          "distinct_camera_xy": 4
+        }
+      }
+    },
+    {
+      "threshold": 0.3,
+      "edges": 22,
+      "isolated_views": 10,
+      "selected": [
+        "reference_00000",
+        "reference_00001",
+        "reference_00002",
+        "reference_00003",
+        "reference_00004",
+        "reference_00005",
+        "reference_00006",
+        "reference_00007",
+        "reference_00010",
+        "reference_00011",
+        "reference_00015",
+        "reference_00016",
+        "reference_00017",
+        "reference_00020",
+        "reference_00021",
+        "reference_00023",
+        "reference_00024",
+        "reference_00025",
+        "reference_00028",
+        "reference_00029",
+        "reference_00031"
+      ],
+      "selected_count": 21,
+      "dominated_count": 32,
+      "coverage_fraction": 1.0,
+      "edge_data": [
+        {
+          "source": "reference_00000",
+          "target": "reference_00008",
+          "iou": 0.34864864864864864
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00009",
+          "iou": 0.3149882903981265
+        },
+        {
+          "source": "reference_00001",
+          "target": "reference_00027",
+          "iou": 0.30917874396135264
+        },
+        {
+          "source": "reference_00004",
+          "target": "reference_00012",
+          "iou": 0.5494350282485876
+        },
+        {
+          "source": "reference_00005",
+          "target": "reference_00013",
+          "iou": 0.4539969834087481
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00013",
+          "iou": 0.3196125907990315
+        },
+        {
+          "source": "reference_00006",
+          "target": "reference_00014",
+          "iou": 0.4791044776119403
+        },
+        {
+          "source": "reference_00007",
+          "target": "reference_00014",
+          "iou": 0.4246376811594203
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00017",
+          "iou": 0.41278439869989164
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00018",
+          "iou": 0.3781818181818182
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00026",
+          "iou": 0.39367088607594936
+        },
+        {
+          "source": "reference_00009",
+          "target": "reference_00027",
+          "iou": 0.36847290640394087
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00018",
+          "iou": 0.38950715421303655
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00019",
+          "iou": 0.631578947368421
+        },
+        {
+          "source": "reference_00010",
+          "target": "reference_00027",
+          "iou": 0.4529032258064516
+        },
+        {
+          "source": "reference_00015",
+          "target": "reference_00022",
+          "iou": 0.33417402269861285
+        },
+        {
+          "source": "reference_00017",
+          "target": "reference_00026",
+          "iou": 0.434654919236417
+        },
+        {
+          "source": "reference_00018",
+          "target": "reference_00027",
+          "iou": 0.38811630847029077
+        },
+        {
+          "source": "reference_00019",
+          "target": "reference_00027",
+          "iou": 0.42745098039215684
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00029",
+          "iou": 0.3963963963963964
+        },
+        {
+          "source": "reference_00022",
+          "target": "reference_00030",
+          "iou": 0.32379862700228834
+        },
+        {
+          "source": "reference_00023",
+          "target": "reference_00030",
+          "iou": 0.3845291479820628
+        }
+      ],
+      "equal_budget_baselines": {
+        "dominating_set": {
+          "selected": [
+            "reference_00000",
+            "reference_00001",
+            "reference_00002",
+            "reference_00003",
+            "reference_00004",
+            "reference_00005",
+            "reference_00006",
+            "reference_00007",
+            "reference_00010",
+            "reference_00011",
+            "reference_00015",
+            "reference_00016",
+            "reference_00017",
+            "reference_00020",
+            "reference_00021",
+            "reference_00023",
+            "reference_00024",
+            "reference_00025",
+            "reference_00028",
+            "reference_00029",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.9541524230846572,
+          "distinct_camera_xy": 4
+        },
+        "maximum_surface_coverage": {
+          "selected": [
+            "reference_00009",
+            "reference_00023",
+            "reference_00013",
+            "reference_00003",
+            "reference_00028",
+            "reference_00024",
+            "reference_00007",
+            "reference_00031",
+            "reference_00004",
+            "reference_00016",
+            "reference_00019",
+            "reference_00029",
+            "reference_00017",
+            "reference_00002",
+            "reference_00006",
+            "reference_00012",
+            "reference_00022",
+            "reference_00000",
+            "reference_00027",
+            "reference_00020",
+            "reference_00030"
+          ],
+          "observed_surface_fraction": 0.982304443997587,
+          "distinct_camera_xy": 4
+        },
+        "uniform": {
+          "selected": [
+            "reference_00000",
+            "reference_00001",
+            "reference_00003",
+            "reference_00004",
+            "reference_00006",
+            "reference_00007",
+            "reference_00009",
+            "reference_00010",
+            "reference_00012",
+            "reference_00013",
+            "reference_00015",
+            "reference_00017",
+            "reference_00018",
+            "reference_00020",
+            "reference_00021",
+            "reference_00023",
+            "reference_00024",
+            "reference_00026",
+            "reference_00027",
+            "reference_00029",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.9461089885381058,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_0": {
+          "selected": [
+            "reference_00000",
+            "reference_00001",
+            "reference_00003",
+            "reference_00004",
+            "reference_00007",
+            "reference_00008",
+            "reference_00010",
+            "reference_00012",
+            "reference_00014",
+            "reference_00015",
+            "reference_00016",
+            "reference_00017",
+            "reference_00018",
+            "reference_00019",
+            "reference_00020",
+            "reference_00024",
+            "reference_00025",
+            "reference_00027",
+            "reference_00028",
+            "reference_00030",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.9237884576714257,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_1": {
+          "selected": [
+            "reference_00000",
+            "reference_00002",
+            "reference_00004",
+            "reference_00005",
+            "reference_00006",
+            "reference_00009",
+            "reference_00010",
+            "reference_00011",
+            "reference_00014",
+            "reference_00015",
+            "reference_00017",
+            "reference_00018",
+            "reference_00019",
+            "reference_00020",
+            "reference_00023",
+            "reference_00024",
+            "reference_00025",
+            "reference_00027",
+            "reference_00029",
+            "reference_00030",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.9165493665795295,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_2": {
+          "selected": [
+            "reference_00001",
+            "reference_00003",
+            "reference_00004",
+            "reference_00006",
+            "reference_00007",
+            "reference_00008",
+            "reference_00009",
+            "reference_00010",
+            "reference_00012",
+            "reference_00013",
+            "reference_00015",
+            "reference_00016",
+            "reference_00017",
+            "reference_00018",
+            "reference_00019",
+            "reference_00020",
+            "reference_00022",
+            "reference_00023",
+            "reference_00024",
+            "reference_00026",
+            "reference_00029"
+          ],
+          "observed_surface_fraction": 0.9177558817615121,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_3": {
+          "selected": [
+            "reference_00000",
+            "reference_00001",
+            "reference_00002",
+            "reference_00003",
+            "reference_00004",
+            "reference_00006",
+            "reference_00007",
+            "reference_00009",
+            "reference_00011",
+            "reference_00013",
+            "reference_00014",
+            "reference_00015",
+            "reference_00017",
+            "reference_00019",
+            "reference_00020",
+            "reference_00021",
+            "reference_00022",
+            "reference_00024",
+            "reference_00029",
+            "reference_00030",
+            "reference_00031"
+          ],
+          "observed_surface_fraction": 0.9438970440378042,
+          "distinct_camera_xy": 4
+        },
+        "random_seed_4": {
+          "selected": [
+            "reference_00001",
+            "reference_00004",
+            "reference_00006",
+            "reference_00007",
+            "reference_00008",
+            "reference_00009",
+            "reference_00010",
+            "reference_00012",
+            "reference_00013",
+            "reference_00015",
+            "reference_00016",
+            "reference_00017",
+            "reference_00018",
+            "reference_00020",
+            "reference_00022",
+            "reference_00023",
+            "reference_00024",
+            "reference_00025",
+            "reference_00028",
+            "reference_00029",
+            "reference_00030"
+          ],
+          "observed_surface_fraction": 0.9030766137140559,
+          "distinct_camera_xy": 4
+        }
+      }
+    }
+  ]
+}

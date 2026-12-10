@@ -1,0 +1,17 @@
+{
+  "sessions": {
+    "reference": [
+      "/home/arthur-u/uirs/research-lab/.lab/queue/revision-bookstore-reference-0/attempt-1796891417524919563/capture",
+      "/home/arthur-u/uirs/research-lab/.lab/queue/revision-bookstore-reference-1/attempt-1796891505366506582/capture"
+    ],
+    "query": [
+      "/home/arthur-u/uirs/research-lab/.lab/queue/revision-bookstore-query-0/attempt-1796891597158905357/capture"
+    ]
+  },
+  "cross_split_rgb_duplicates": 0,
+  "counts": {
+    "reference": 192,
+    "query": 48
+  },
+  "query_GT_in_encoder_index": false
+}

@@ -1,0 +1,192 @@
+{
+  "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world",
+  "resource_root": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2",
+  "changes": [
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_01/meshes/aws_DeskPortraitA_01_visual.DAE",
+      "source_sha256": "45cc33035e390d15b6566a91f11e26560b0676feb5d3c475d6206f0d8de2d7e0",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitA_01/meshes/aws_DeskPortraitA_01_visual.DAE",
+      "prepared_sha256": "0e24ab157430981daa55fc043770466cb61a83792a45ba37d2d85a0964d078cb",
+      "references": [
+        "../../../../photos/DeskPortraitA_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_02/meshes/aws_DeskPortraitA_01_visual.DAE",
+      "source_sha256": "8da61ae2eda99f0c39223da0a54fff127d553852fdcb96819a3072926d9a192d",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitA_02/meshes/aws_DeskPortraitA_01_visual.DAE",
+      "prepared_sha256": "6175f3fc18ee53c68738ff3fcde8020b6c4cd05552b211622c68ac4bc3e8f3c1",
+      "references": [
+        "../../../../photos/DeskPortraitA_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_01/meshes/aws_DeskPortraitB_01_visual.DAE",
+      "source_sha256": "b865a6f96fe2e2bc7bbedba72ba3b641226a43b72f028bd2908d2ce35310ccd8",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitB_01/meshes/aws_DeskPortraitB_01_visual.DAE",
+      "prepared_sha256": "5587ddf44b875c0876eaf158263c7b39891d69feb4c9955d1794be87fd8ff6d6",
+      "references": [
+        "../../../../photos/DeskPortraitB_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_02/meshes/aws_DeskPortraitB_01_visual.DAE",
+      "source_sha256": "1871b5d6a412e57d89955f7358b4899da6808786180129c495a1a0304a4c3a4a",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitB_02/meshes/aws_DeskPortraitB_01_visual.DAE",
+      "prepared_sha256": "8795cfe14d7923f1e7a25c1f839d0a47cf072fc0beac0a1c5c6570820c0376d2",
+      "references": [
+        "../../../../photos/DeskPortraitB_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_02/meshes/aws_DeskPortraitC_01_visual.DAE",
+      "source_sha256": "6c6a17bb330aa9dfc9f90ffc5a21f1785762af99f5d12cb750cbe8a7b0fac805",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitC_02/meshes/aws_DeskPortraitC_01_visual.DAE",
+      "prepared_sha256": "2ddeb84aa1e3e13e3513d4b864d7ad7c277bf79a96d02a407f25f1b8d47d4a9e",
+      "references": [
+        "../../../../photos/DeskPortraitC_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_01/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "source_sha256": "12e681c66f72b53e65cf7ba9562727dbbf8909a141e4b2347cbc6d8f8626e2f1",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitD_01/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "prepared_sha256": "f375bee34a479bac7f20fa13fc4fcbfbbc09da2791cee035238915e55ff11492",
+      "references": [
+        "../../../../photos/DeskPortraitD_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_02/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "source_sha256": "85698e37e82b4f39b476f4fd5b070134c452bd769876717ff8deafecc661589b",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitD_02/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "prepared_sha256": "6c4e848bb6b559b842e6182d9f1d34ba2648d1ee4a5fd294a7ed5791c002b2a6",
+      "references": [
+        "../../../../photos/DeskPortraitD_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_03/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "source_sha256": "0052890f3e40fa5ade77c0ba04224d2707a33a4718116e62d0bb72e22910bfda",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitD_03/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "prepared_sha256": "522c7086b1843ae0316aa5428b5877c96b60476336151e3b34864ab2ed24af49",
+      "references": [
+        "../../../../photos/DeskPortraitD_03.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_04/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "source_sha256": "fe3bd3771d4b7ce22f07b34ea24969e55baa2b01c0d0212713f84e5c7520a20e",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_DeskPortraitD_04/meshes/aws_DeskPortraitD_01_visual.DAE",
+      "prepared_sha256": "595459b752ae3717ab84d9bd3fa3790a709bf4d44681188a7b845544acbfe408",
+      "references": [
+        "../../../../photos/DeskPortraitD_04.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE",
+      "source_sha256": "5478e366cf3c51d871a156cd3a4fc4e9469c8b2acf2a39b9e5cabac0a1a69319",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE",
+      "prepared_sha256": "af41b50d1cde593f8a1e87289041ac2e393de7346e2cb7e30d44c56e3e1052ce",
+      "references": [
+        "../../../../photos/PortraitA_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_02/meshes/aws_PortraitA_01_visual.DAE",
+      "source_sha256": "cd3fe9211459ad0fac8665df75826225343c3fc8422d3d36bc64e674f3e383a6",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitA_02/meshes/aws_PortraitA_01_visual.DAE",
+      "prepared_sha256": "47400ba7f7136cbe5ce750e69172bc290d615923316fc6a595e5e951fdc8f09a",
+      "references": [
+        "../../../../photos/PortraitA_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_01/meshes/aws_PortraitB_01_visual.DAE",
+      "source_sha256": "f15ef25b802bb3383710f5df94afcf2e03dcbf73e4aa920faba4e0c03372ba78",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitB_01/meshes/aws_PortraitB_01_visual.DAE",
+      "prepared_sha256": "dfc82653ebbc42f86c68836beb46ce80ae190749ac45918731e7744dd9c0a8dd",
+      "references": [
+        "../../../../photos/PortraitB_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_02/meshes/aws_PortraitB_01_visual.DAE",
+      "source_sha256": "f98a487b0708483a48670c37b7e3cd1448943a581ac85240de05cc0f904f00d4",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitB_02/meshes/aws_PortraitB_01_visual.DAE",
+      "prepared_sha256": "1550d03802ee1efecc30140834d55f1b4454b4adff9f12a1ff3a58c21b7e982f",
+      "references": [
+        "../../../../photos/PortraitB_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_03/meshes/aws_PortraitB_01_visual.DAE",
+      "source_sha256": "f70efc708c8ab78419d572f504232fbb9465eee2b9d7d6897d74ead95fa76b9f",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitB_03/meshes/aws_PortraitB_01_visual.DAE",
+      "prepared_sha256": "ced678e87ec706ef14fd70552de7200a8cd1c0d421938157c7d45da2c4d011fa",
+      "references": [
+        "../../../../photos/PortraitB_03.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitC_01/meshes/aws_PortraitC_01_visual.DAE",
+      "source_sha256": "1ae73ac231b34a13e2a95b7b502348487728deba86e7deacee3c936558cd50ec",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitC_01/meshes/aws_PortraitC_01_visual.DAE",
+      "prepared_sha256": "b31a070fd183116916482508bb59e25c0fb31657b9e5183ab364bc2b26fd8b88",
+      "references": [
+        "../../../../photos/PortraitC_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE",
+      "source_sha256": "0eb9535a7f73a40cf09bae1662251bfcad19c55358319e316ee37aea5d7c3172",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE",
+      "prepared_sha256": "0092cfe73cc5db2282d8ea93cdbeea6aabec4831cf43b73bcde9b182eea461c2",
+      "references": [
+        "../../../../photos/PortraitD_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE",
+      "source_sha256": "488eb9567b7385e681b595245c5624255ecd0af146a9837c6b13fb40278c23a1",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE",
+      "prepared_sha256": "c7092079bb5fc6e0f02efb235bb3da23304b0ee9ae13a8ccd81b1f171a5853c1",
+      "references": [
+        "../../../../photos/PortraitD_02.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE",
+      "source_sha256": "23df76a0a2c2d7b748ba7c28f187f21b7500f4f5ee5b19c32979d81d889ca9c4",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE",
+      "prepared_sha256": "982b545ea9d7e231433c5611b312e5da335e3f91ffa183599585e0f40c8d8347",
+      "references": [
+        "../../../../photos/PortraitE_01.jpg"
+      ]
+    },
+    {
+      "source": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE",
+      "source_sha256": "583350195d1dd61214331fc73106ce87d338e9ea88f98b314abcda39e99564c6",
+      "prepared": "/home/arthur-u/uirs/research-lab/.lab/prepared/small-house-revision-v2/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE",
+      "prepared_sha256": "27bba1dd50aacece6fbe5f84eea48847e60996c9f5036d2ea60606a7e1d8881b",
+      "references": [
+        "../../../../photos/PortraitE_02.jpg"
+      ]
+    }
+  ],
+  "source_assets_modified": false,
+  "unresolved": [
+    {
+      "mesh": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Chandelier_01/meshes/aws_Chandelier_01.DAE",
+      "reference": "G:\\机器人项目\\室内家具\\aws_Chandelier_01\\materilas\\aws_Chandelier_01.tga"
+    },
+    {
+      "mesh": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_CookingBench_01/meshes/aws_CookingBench_01.DAE",
+      "reference": "G:\\机器人项目\\室内家具\\aws_Cookingbench_01\\materilas\\aws_Cookingbench_01.tga"
+    },
+    {
+      "mesh": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_Refrigerator_01/meshes/aws_Refrigerator_01.DAE",
+      "reference": "G:\\机器人项目\\室内家具\\aws_Refrigerator_01\\materials\\aws_Refrigerator_01.tga"
+    }
+  ]
+}

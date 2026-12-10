@@ -1,0 +1,33 @@
+{
+  "map": "/home/arthur-u/uirs/research-lab/.lab/revision/house-e2e/map.json",
+  "reference_count": 32,
+  "query_count": 16,
+  "correct": 16,
+  "nodes": [
+    "west",
+    "doorway",
+    "living",
+    "kitchen"
+  ],
+  "physical_edges": 3,
+  "visual_edges": 0,
+  "route": [
+    "west",
+    "doorway",
+    "living",
+    "kitchen"
+  ],
+  "route_cost_m": 8.341861989938279,
+  "source_geometry_hashes_checked": 189,
+  "pose_source_for_map": "explicit reference GT authoring",
+  "query_GT_used_for_inference": false,
+  "motion_control_uses_GT": "simulation validation only, not visual localization",
+  "new_robot_run_status": "passed",
+  "new_robot_capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-house-route-control/attempt-1796891878045870226/capture",
+  "new_robot_route_completed": true,
+  "waypoints": {
+    "reached": 9,
+    "total": 9
+  },
+  "max_cross_track_error_m": 0.03488183830620373
+}

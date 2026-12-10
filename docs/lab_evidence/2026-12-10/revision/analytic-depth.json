@@ -1,0 +1,73 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-analytic-camera/attempt-1796877080484464452/capture",
+  "camera": {
+    "K": [
+      228.50379692330418,
+      0.0,
+      160.5,
+      0.0,
+      228.50379692330418,
+      120.5,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "D": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "width": 320,
+    "height": 240,
+    "frame": "survey_camera_optical",
+    "depth_unit": "metre",
+    "depth_convention": "optical Z, not Euclidean ray range",
+    "model_name": "uirs_survey_camera",
+    "namespace": "/uirs_survey",
+    "horizontal_fov": 1.2217304764,
+    "near_m": 0.05,
+    "far_m": 15.0,
+    "update_hz": 5.0
+  },
+  "views": [
+    {
+      "id": "pose0",
+      "samples": 4524,
+      "finite_fraction": 1.0,
+      "median_absolute_z_error_m": 9.5367431640625e-07,
+      "max_absolute_z_error_m": 0.03570316107948557,
+      "position_error_m": 0.0,
+      "rotation_error_rad": 0.0
+    },
+    {
+      "id": "pose1",
+      "samples": 4524,
+      "finite_fraction": 1.0,
+      "median_absolute_z_error_m": 1.9073486319243216e-06,
+      "max_absolute_z_error_m": 0.06353589647197921,
+      "position_error_m": 0.0,
+      "rotation_error_rad": 0.0
+    },
+    {
+      "id": "pose2",
+      "samples": 4524,
+      "finite_fraction": 1.0,
+      "median_absolute_z_error_m": 9.536743159621608e-07,
+      "max_absolute_z_error_m": 0.03570316107948557,
+      "position_error_m": 0.0,
+      "rotation_error_rad": 0.0
+    },
+    {
+      "id": "pose3",
+      "samples": 4524,
+      "finite_fraction": 1.0,
+      "median_absolute_z_error_m": 0.01007784221707586,
+      "max_absolute_z_error_m": 0.061572678701563355,
+      "position_error_m": 0.0,
+      "rotation_error_rad": 9.335326988569946e-17
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,498 @@
+{
+  "full": {
+    "selected_count": 32,
+    "represented_places": [
+      "p000",
+      "p001",
+      "p002",
+      "p003"
+    ],
+    "missing_reference_places": [],
+    "reference_per_place": {
+      "p000": 8,
+      "p001": 8,
+      "p002": 8,
+      "p003": 8
+    },
+    "query_count": 16,
+    "topk": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0
+    },
+    "labels": [
+      "p000",
+      "p001",
+      "p002",
+      "p003"
+    ],
+    "confusion": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "queries": [
+      {
+        "id": "query_00000",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p001",
+          "p002",
+          "p003"
+        ],
+        "best_cosine": 0.9276798944680137
+      },
+      {
+        "id": "query_00001",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p002",
+          "p003",
+          "p001"
+        ],
+        "best_cosine": 0.8756003013679561
+      },
+      {
+        "id": "query_00002",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p001",
+          "p003",
+          "p002"
+        ],
+        "best_cosine": 0.9359577284681918
+      },
+      {
+        "id": "query_00003",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p001",
+          "p003",
+          "p002"
+        ],
+        "best_cosine": 0.8519799361611666
+      },
+      {
+        "id": "query_00004",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p003",
+          "p002",
+          "p000"
+        ],
+        "best_cosine": 0.9206839392894577
+      },
+      {
+        "id": "query_00005",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p000",
+          "p002",
+          "p003"
+        ],
+        "best_cosine": 0.9366357240094524
+      },
+      {
+        "id": "query_00006",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p003",
+          "p000",
+          "p002"
+        ],
+        "best_cosine": 0.8999988492503075
+      },
+      {
+        "id": "query_00007",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p002",
+          "p003",
+          "p000"
+        ],
+        "best_cosine": 0.8426629260620192
+      },
+      {
+        "id": "query_00008",
+        "truth": "p002",
+        "predicted": "p002",
+        "ranked_places": [
+          "p002",
+          "p001",
+          "p003",
+          "p000"
+        ],
+        "best_cosine": 0.9264337291355333
+      },
+      {
+        "id": "query_00009",
+        "truth": "p002",
+        "predicted": "p002",
+        "ranked_places": [
+          "p002",
+          "p003",
+          "p001",
+          "p000"
+        ],
+        "best_cosine": 0.9451943008774564
+      },
+      {
+        "id": "query_00010",
+        "truth": "p002",
+        "predicted": "p002",
+        "ranked_places": [
+          "p002",
+          "p003",
+          "p001",
+          "p000"
+        ],
+        "best_cosine": 0.9227534330333151
+      },
+      {
+        "id": "query_00011",
+        "truth": "p002",
+        "predicted": "p002",
+        "ranked_places": [
+          "p002",
+          "p000",
+          "p001",
+          "p003"
+        ],
+        "best_cosine": 0.8810789484961521
+      },
+      {
+        "id": "query_00012",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p001",
+          "p000",
+          "p002"
+        ],
+        "best_cosine": 0.904077924080613
+      },
+      {
+        "id": "query_00013",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p001",
+          "p002",
+          "p000"
+        ],
+        "best_cosine": 0.9012750062516648
+      },
+      {
+        "id": "query_00014",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p000",
+          "p002",
+          "p001"
+        ],
+        "best_cosine": 0.8951170556808798
+      },
+      {
+        "id": "query_00015",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p002",
+          "p000",
+          "p001"
+        ],
+        "best_cosine": 0.9111473669299947
+      }
+    ]
+  },
+  "uniform_half": {
+    "selected_count": 16,
+    "represented_places": [
+      "p000",
+      "p001",
+      "p002",
+      "p003"
+    ],
+    "missing_reference_places": [],
+    "reference_per_place": {
+      "p000": 4,
+      "p001": 4,
+      "p002": 4,
+      "p003": 4
+    },
+    "query_count": 16,
+    "topk": {
+      "1": 0.625,
+      "3": 1.0,
+      "5": 1.0
+    },
+    "labels": [
+      "p000",
+      "p001",
+      "p002",
+      "p003"
+    ],
+    "confusion": [
+      [
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        3
+      ]
+    ],
+    "queries": [
+      {
+        "id": "query_00000",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p001",
+          "p002",
+          "p003"
+        ],
+        "best_cosine": 0.49414797419615974
+      },
+      {
+        "id": "query_00001",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p003",
+          "p001",
+          "p002"
+        ],
+        "best_cosine": 0.47172171858596945
+      },
+      {
+        "id": "query_00002",
+        "truth": "p000",
+        "predicted": "p000",
+        "ranked_places": [
+          "p000",
+          "p001",
+          "p002",
+          "p003"
+        ],
+        "best_cosine": 0.3457337737534727
+      },
+      {
+        "id": "query_00003",
+        "truth": "p000",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p000",
+          "p002",
+          "p003"
+        ],
+        "best_cosine": 0.4537968488767222
+      },
+      {
+        "id": "query_00004",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p003",
+          "p000",
+          "p002"
+        ],
+        "best_cosine": 0.4842662731825369
+      },
+      {
+        "id": "query_00005",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p000",
+          "p002",
+          "p003"
+        ],
+        "best_cosine": 0.47749815279866437
+      },
+      {
+        "id": "query_00006",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p000",
+          "p003",
+          "p002"
+        ],
+        "best_cosine": 0.478836345127881
+      },
+      {
+        "id": "query_00007",
+        "truth": "p001",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p002",
+          "p000",
+          "p003"
+        ],
+        "best_cosine": 0.5309377312186
+      },
+      {
+        "id": "query_00008",
+        "truth": "p002",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p002",
+          "p001",
+          "p000"
+        ],
+        "best_cosine": 0.5711234064574637
+      },
+      {
+        "id": "query_00009",
+        "truth": "p002",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p002",
+          "p003",
+          "p000"
+        ],
+        "best_cosine": 0.5386821446228662
+      },
+      {
+        "id": "query_00010",
+        "truth": "p002",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p002",
+          "p001",
+          "p000"
+        ],
+        "best_cosine": 0.517370288639959
+      },
+      {
+        "id": "query_00011",
+        "truth": "p002",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p002",
+          "p000",
+          "p003"
+        ],
+        "best_cosine": 0.5352964453696372
+      },
+      {
+        "id": "query_00012",
+        "truth": "p003",
+        "predicted": "p001",
+        "ranked_places": [
+          "p001",
+          "p003",
+          "p000",
+          "p002"
+        ],
+        "best_cosine": 0.44356467569419505
+      },
+      {
+        "id": "query_00013",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p001",
+          "p002",
+          "p000"
+        ],
+        "best_cosine": 0.6455014067543656
+      },
+      {
+        "id": "query_00014",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p001",
+          "p002",
+          "p000"
+        ],
+        "best_cosine": 0.40495714843314445
+      },
+      {
+        "id": "query_00015",
+        "truth": "p003",
+        "predicted": "p003",
+        "ranked_places": [
+          "p003",
+          "p002",
+          "p001",
+          "p000"
+        ],
+        "best_cosine": 0.46801426810653735
+      }
+    ]
+  }
+}

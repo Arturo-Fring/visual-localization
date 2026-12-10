@@ -1,0 +1,16 @@
+{
+  "sessions": {
+    "reference": [
+      "/home/arthur-u/uirs/research-lab/.lab/queue/revision-house-reference/attempt-1796891794701182578/capture"
+    ],
+    "query": [
+      "/home/arthur-u/uirs/research-lab/.lab/queue/revision-house-query/attempt-1796891836956094056/capture"
+    ]
+  },
+  "cross_split_rgb_duplicates": 0,
+  "counts": {
+    "reference": 32,
+    "query": 16
+  },
+  "query_GT_in_encoder_index": false
+}

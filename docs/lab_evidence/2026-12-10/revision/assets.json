@@ -1,0 +1,206 @@
+{
+  "aws_bookstore": {
+    "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/worlds/bookstore.world",
+    "world_bytes": 36738,
+    "available_models": 34,
+    "referenced_models": 28,
+    "missing_model_or_asset_uris": [],
+    "file_uris_requiring_gazebo_resolution": [
+      "models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_collision.DAE",
+      "models/aws_robomaker_retail_AirConditionerC_01/meshes/aws_AirConditionerC_01_visual.DAE",
+      "models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_collision.DAE",
+      "models/aws_robomaker_retail_Bicycle_01/meshes/aws_Bicycle_01_visual.DAE",
+      "models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_collision.DAE",
+      "models/aws_robomaker_retail_BookD_01/meshes/aws_BookD_01_visual.DAE",
+      "models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_collision.DAE",
+      "models/aws_robomaker_retail_BookE_01/meshes/aws_BookE_01_visual.DAE",
+      "models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_collision.DAE",
+      "models/aws_robomaker_retail_BookF_01/meshes/aws_BookF_01_visual.DAE",
+      "models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_collision.DAE",
+      "models/aws_robomaker_retail_BookshelfA_01/meshes/aws_BookshelfA_01_visual.DAE",
+      "models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_collision.DAE",
+      "models/aws_robomaker_retail_BookshelfB_01/meshes/aws_BookshelfB_01_visual.DAE",
+      "models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_collision.DAE",
+      "models/aws_robomaker_retail_BookshelfC_01/meshes/aws_BookshelfC_01_visual.DAE",
+      "models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_collision.DAE",
+      "models/aws_robomaker_retail_BookstoreLogo_01/meshes/aws_BookstoreLogo_01_visual.DAE",
+      "models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_collision.DAE",
+      "models/aws_robomaker_retail_ChairB_01/meshes/aws_ChairB_01_visual.DAE",
+      "models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_collision.DAE",
+      "models/aws_robomaker_retail_ColumnB_01/meshes/aws_ColumnB_01_visual.DAE",
+      "models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_collision.DAE",
+      "models/aws_robomaker_retail_Computer_01/meshes/aws_Computer_01_visual.DAE",
+      "models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_collision.DAE",
+      "models/aws_robomaker_retail_DeskA_01/meshes/aws_DeskA_01_visual.DAE",
+      "models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_collision.DAE",
+      "models/aws_robomaker_retail_DeskB_01/meshes/aws_DeskB_01_visual.DAE",
+      "models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_collision.DAE",
+      "models/aws_robomaker_retail_DoorB_01/meshes/aws_DoorB_01_visual.DAE",
+      "models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_collision.DAE",
+      "models/aws_robomaker_retail_Holder_01/meshes/aws_Holder_01_visual.DAE",
+      "models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_collision.DAE",
+      "models/aws_robomaker_retail_Horologe_01/meshes/aws_Horologe_01_visual.DAE",
+      "models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_collision.DAE",
+      "models/aws_robomaker_retail_InfoDesk_01/meshes/aws_InfoDesk_01_visual.DAE",
+      "models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_collision.DAE",
+      "models/aws_robomaker_retail_LightA_01/meshes/aws_LightA_01_visual.DAE",
+      "models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_collision.DAE",
+      "models/aws_robomaker_retail_MagicCube_01/meshes/aws_MagicCube_01_visual.DAE",
+      "models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_collision.DAE",
+      "models/aws_robomaker_retail_RetailShopCeiling_01/meshes/aws_RetailShopCeiling_01_visual.DAE",
+      "models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_collision.DAE",
+      "models/aws_robomaker_retail_RetailShopFloor_01/meshes/aws_RetailShopFloor_01_visual.DAE",
+      "models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_collision.DAE",
+      "models/aws_robomaker_retail_RetailShopWall_01/meshes/aws_RetailShopWall_01_visual.DAE",
+      "models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_collision.DAE",
+      "models/aws_robomaker_retail_SecurityCamera_01/meshes/aws_SecurityCamera_01_visual.DAE",
+      "models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_collision.DAE",
+      "models/aws_robomaker_retail_ShopWindow_01/meshes/aws_ShopWindow_01_visual.DAE",
+      "models/aws_robomaker_retail_Spotlight_01/meshes/aws_Spotlight_01_collision.DAE",
+      "models/aws_robomaker_retail_Spotlight_01/meshes/aws_Spotlight_01_visual.DAE",
+      "models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_collision.DAE",
+      "models/aws_robomaker_retail_TabletB_01/meshes/aws_TabletB_01_visual.DAE",
+      "models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_collision.DAE",
+      "models/aws_robomaker_retail_Tablet_01/meshes/aws_Tablet_01_visual.DAE"
+    ],
+    "mesh_files": 68,
+    "texture_files": 41,
+    "referenced_collada_files": 0,
+    "missing_collada_textures": {},
+    "scanned_sdf_files": 29
+  },
+  "aws_hospital": {
+    "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-hospital/worlds/hospital.world",
+    "world_bytes": 41375,
+    "available_models": 80,
+    "referenced_models": 69,
+    "missing_model_or_asset_uris": [],
+    "file_uris_requiring_gazebo_resolution": [],
+    "mesh_files": 144,
+    "texture_files": 411,
+    "referenced_collada_files": 52,
+    "missing_collada_textures": {},
+    "scanned_sdf_files": 70
+  },
+  "aws_small_warehouse": {
+    "world": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/worlds/small_warehouse.world",
+    "world_bytes": 7732,
+    "available_models": 14,
+    "referenced_models": 14,
+    "missing_model_or_asset_uris": [],
+    "file_uris_requiring_gazebo_resolution": [],
+    "mesh_files": 28,
+    "texture_files": 31,
+    "referenced_collada_files": 28,
+    "missing_collada_textures": {
+      "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-small-warehouse/models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_collision.DAE": [
+        "C:\\Users\\Administrator\\Desktop\\Amazon1\\aws_Desk_01\\materials\\textures\\aws_Desk_01.png"
+      ]
+    },
+    "scanned_sdf_files": 15
+  },
+  "clearpath_office": {
+    "world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/clearpath-office.world",
+    "world_bytes": 2468,
+    "available_models": 0,
+    "referenced_models": 0,
+    "missing_model_or_asset_uris": [],
+    "file_uris_requiring_gazebo_resolution": [
+      "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/cpr_gazebo/cpr_office_gazebo/meshes/office.dae"
+    ],
+    "mesh_files": 2,
+    "texture_files": 26,
+    "referenced_collada_files": 0,
+    "missing_collada_textures": {},
+    "scanned_sdf_files": 1
+  },
+  "3dgems_office_small_clean": {
+    "world": "/home/arthur-u/uirs/research-lab/.lab/prepared/worlds/3dgems-office-small-clean.world",
+    "world_bytes": 381815,
+    "available_models": 274,
+    "referenced_models": 68,
+    "missing_model_or_asset_uris": [],
+    "file_uris_requiring_gazebo_resolution": [
+      "media/materials/scripts/gazebo.material"
+    ],
+    "mesh_files": 643,
+    "texture_files": 378,
+    "referenced_collada_files": 115,
+    "missing_collada_textures": {},
+    "scanned_sdf_files": 1
+  },
+  "revision-house-reference": {
+    "world": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world",
+    "world_bytes": 29365,
+    "available_models": 68,
+    "referenced_models": 64,
+    "missing_model_or_asset_uris": [],
+    "file_uris_requiring_gazebo_resolution": [
+      "models/aws_robomaker_residential_Ball_01/meshes/aws_Ball_01_collision.DAE",
+      "models/aws_robomaker_residential_Ball_01/meshes/aws_Ball_01_visual.DAE"
+    ],
+    "mesh_files": 140,
+    "texture_files": 112,
+    "referenced_collada_files": 126,
+    "missing_collada_textures": {
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_01/meshes/aws_DeskPortraitA_01_visual.DAE": [
+        "../../../../photos/DeskPortraitA_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitA_02/meshes/aws_DeskPortraitA_01_visual.DAE": [
+        "../../../../photos/DeskPortraitA_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_01/meshes/aws_DeskPortraitB_01_visual.DAE": [
+        "../../../../photos/DeskPortraitB_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitB_02/meshes/aws_DeskPortraitB_01_visual.DAE": [
+        "../../../../photos/DeskPortraitB_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitC_02/meshes/aws_DeskPortraitC_01_visual.DAE": [
+        "../../../../photos/DeskPortraitC_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_01/meshes/aws_DeskPortraitD_01_visual.DAE": [
+        "../../../../photos/DeskPortraitD_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_02/meshes/aws_DeskPortraitD_01_visual.DAE": [
+        "../../../../photos/DeskPortraitD_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_03/meshes/aws_DeskPortraitD_01_visual.DAE": [
+        "../../../../photos/DeskPortraitD_03.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_DeskPortraitD_04/meshes/aws_DeskPortraitD_01_visual.DAE": [
+        "../../../../photos/DeskPortraitD_04.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_01/meshes/aws_PortraitA_01_visual.DAE": [
+        "../../../../photos/PortraitA_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitA_02/meshes/aws_PortraitA_01_visual.DAE": [
+        "../../../../photos/PortraitA_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_01/meshes/aws_PortraitB_01_visual.DAE": [
+        "../../../../photos/PortraitB_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_02/meshes/aws_PortraitB_01_visual.DAE": [
+        "../../../../photos/PortraitB_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitB_03/meshes/aws_PortraitB_01_visual.DAE": [
+        "../../../../photos/PortraitB_03.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitC_01/meshes/aws_PortraitC_01_visual.DAE": [
+        "../../../../photos/PortraitC_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_01/meshes/aws_PortraitD_01_visual.DAE": [
+        "../../../../photos/PortraitD_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitD_02/meshes/aws_PortraitD_01_visual.DAE": [
+        "../../../../photos/PortraitD_02.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_01/meshes/aws_PortraitE_01_visual.DAE": [
+        "../../../../photos/PortraitE_01.jpg"
+      ],
+      "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/models/aws_robomaker_residential_PortraitE_02/meshes/aws_PortraitE_01_visual.DAE": [
+        "../../../../photos/PortraitE_02.jpg"
+      ]
+    },
+    "scanned_sdf_files": 65
+  }
+}

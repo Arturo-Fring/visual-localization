@@ -1,0 +1,16 @@
+{
+  "world": "/home/arthur-u/youbot_sim_ws/src/aws-robomaker-small-house-world/worlds/small_house.world",
+  "world_bytes": 29365,
+  "available_models": 68,
+  "referenced_models": 64,
+  "missing_model_or_asset_uris": [],
+  "file_uris_requiring_gazebo_resolution": [
+    "models/aws_robomaker_residential_Ball_01/meshes/aws_Ball_01_collision.DAE",
+    "models/aws_robomaker_residential_Ball_01/meshes/aws_Ball_01_visual.DAE"
+  ],
+  "mesh_files": 38,
+  "texture_files": 57,
+  "referenced_collada_files": 126,
+  "missing_collada_textures": {},
+  "scanned_sdf_files": 65
+}

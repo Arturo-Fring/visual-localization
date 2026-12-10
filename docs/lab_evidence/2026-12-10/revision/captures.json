@@ -1,0 +1,146 @@
+{
+  "revision-bookstore-reference-0": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-bookstore-reference-0/attempt-1796891417524919563/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 96,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.4033333333333333,
+    "min_rgb_std": 26.17521799914683,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "ec7af0d5474bf665fe48a249dd5f106ea0e45474b7750359b35f886c37913ac2",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 1032474624
+  },
+  "revision-bookstore-reference-1": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-bookstore-reference-1/attempt-1796891505366506582/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 96,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.5099348958333333,
+    "min_rgb_std": 39.355027837667926,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "63a272ff89d18cc6454a57d094407cd38a3ebb7136af33a09651fe85f99add95",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 1031925760
+  },
+  "revision-bookstore-query-0": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-bookstore-query-0/attempt-1796891597158905357/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 48,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.45467447916666665,
+    "min_rgb_std": 35.86406100116392,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "483716ad0ca07ae54c95273d7ac35e210d6cc18f113f57f39abb5fe02f8ebebe",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 1026854912
+  },
+  "revision-aws-hospital": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-aws-hospital/attempt-1796891665986027983/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 4,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.9601953125,
+    "min_rgb_std": 49.03932323997812,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "8dee79cc894b464b0a05ecdd2ec68c81ccc0f70579278557bdafb6797b8083f5",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 1229357056
+  },
+  "revision-aws-small-warehouse": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-aws-small-warehouse/attempt-1796891704123920780/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 4,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 1.0,
+    "min_rgb_std": 64.84124725794597,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "4c5ea349f01cdfd4a0be8120ddf4469848814dac3384a2ca34846b9d12190945",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 705429504
+  },
+  "revision-clearpath-office": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-clearpath-office/attempt-1796891723928048728/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 4,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.6854947916666667,
+    "min_rgb_std": 33.62759573330136,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "52f2864d1a310aa22225db12b06cf7cff621c01293e139322d9c60d4fd958a61",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 705634304
+  },
+  "revision-3dgems-office-small-clean": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-3dgems-office-small-clean/attempt-1796891751140263969/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 4,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.8791666666666667,
+    "min_rgb_std": 48.64002735699503,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "11eef488364813977f4c9560eebad604328ff5f6e8653f90dce24779f275b456",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 1503776768
+  },
+  "revision-house-reference": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-house-reference/attempt-1796891794701182578/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 32,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.8336979166666667,
+    "min_rgb_std": 42.46498538709513,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "71dd08fcab3a711411d109a0aec987c8f687bbd870fd7e7e234fd726eee01b9b",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 1007595520
+  },
+  "revision-house-query": {
+    "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/revision-house-query/attempt-1796891836956094056/capture",
+    "queue_status": "passed",
+    "capture_status": "passed",
+    "views": 16,
+    "all_views_nonblank": true,
+    "min_valid_depth_fraction": 0.8733072916666667,
+    "min_rgb_std": 44.29910627748316,
+    "principal_point": [
+      159.5,
+      119.5
+    ],
+    "config_sha256": "694daddb5d584bb517084de41b6048d94c5fe3a3f0a78ff65d6db0cb663f18dc",
+    "camera_sdf_sha256": "1a0f4f56e3138f4f102c12ceb7e07b4c22df38389ef720921152e1e250a24d94",
+    "peak_sampled_container_rss_sum_bytes": 974802944
+  }
+}
