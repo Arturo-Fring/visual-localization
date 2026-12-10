@@ -1,0 +1,1900 @@
+{
+  "revisions": {
+    "litevloc_code": "97b1a98a442a493c841a4a4effaa5c278575e14a",
+    "OpenNavMap": "66a106832b121834662550a650389712f40aebde",
+    "VPR-methods-evaluation": "11830386b49557a8f3317c899af7e9bd07bec7c5",
+    "vismatch": "46b1a6f07e1f458e628e749756f61421e43d4582"
+  },
+  "source": "Open Gazebo Small House development captures",
+  "author_matterport3d": "Not executed: the direct documentation URL returns 404; public release file downloads return Google Drive Quota exceeded.",
+  "cosplace_ckpt_sha256": "b508d209d652d8fb7cc8ce8f5d8152e62552fb61ec743367353ea69318841b15",
+  "xfeat_weight_sha256": "0f5187fd7bedd26c7fe6acc9685444493a165a35ecc087b33c2db3627f3ea10b",
+  "rgb": {
+    "reference_frames": 44,
+    "query_frames": 154,
+    "candidate_threshold_inliers": 100,
+    "known_frames": 121,
+    "unknown_frames": 33,
+    "methods": {
+      "independent": {
+        "known_correct": 104,
+        "unknown_rejected": 28,
+        "known_rejected": 5
+      },
+      "tracker": {
+        "known_correct": 103,
+        "unknown_rejected": 28,
+        "known_rejected": 5
+      },
+      "cosplace_top1": {
+        "known_correct": 112,
+        "unknown_rejected": 0,
+        "known_rejected": 0
+      },
+      "litevloc_rgb": {
+        "known_correct": 110,
+        "unknown_rejected": 33,
+        "known_rejected": 8
+      }
+    },
+    "metric_poses": 0,
+    "median_CPU_localization_s": 0.13866710662841797,
+    "timing_scope": "offline LiteVLoc step with cached CosPlace, frame I/O/encoding excluded"
+  },
+  "rgbd_control": {
+    "reference_frames": 32,
+    "query_frames": 16,
+    "metric_poses": 15,
+    "median_translation_m": 0.010346651659334988,
+    "translation_rmse_m": 0.020293797527258055,
+    "p90_translation_m": 0.03485938315355877,
+    "median_rotation_deg": 0.2534762387072044,
+    "median_CPU_localization_s": 0.06621575355529785,
+    "candidate_threshold_inliers": 100,
+    "errors_are_conditional_on_pose": true
+  },
+  "rgb_frames": [
+    {
+      "key": "seq/000000.color.jpg",
+      "id": "house_open_development_dec11:00000",
+      "source_sha256": "eef549507fd45346a32d768f6bcbdd978b1f30232bf8ef7a24d74cc022b96228",
+      "place": "living",
+      "vpr_top1_node": 31,
+      "verified_node": 31,
+      "verify_inliers": 360,
+      "time_s": 0.17785882949829102
+    },
+    {
+      "key": "seq/000001.color.jpg",
+      "id": "house_open_development_dec11:00001",
+      "source_sha256": "92a5aa62ed0c6ebe39d1452010b5f4ebfd28a143a6b67dd400a35871468fee22",
+      "place": "living",
+      "vpr_top1_node": 32,
+      "verified_node": 32,
+      "verify_inliers": 227,
+      "time_s": 0.14171385765075684
+    },
+    {
+      "key": "seq/000002.color.jpg",
+      "id": "house_open_development_dec11:00002",
+      "source_sha256": "b73b1fa335c75020e6f9bf596f566bd1fe4d50bdf5726ea2fc28d6c8fdfc9d98",
+      "place": "living",
+      "vpr_top1_node": 32,
+      "verified_node": 32,
+      "verify_inliers": 352,
+      "time_s": 0.1405048370361328
+    },
+    {
+      "key": "seq/000003.color.jpg",
+      "id": "house_open_development_dec11:00003",
+      "source_sha256": "4c3344b267ace5c18682963bba6da143d7f655aaa716b301cdd4b3a1ea3f6c35",
+      "place": "living",
+      "vpr_top1_node": 32,
+      "verified_node": 32,
+      "verify_inliers": 298,
+      "time_s": 0.13605642318725586
+    },
+    {
+      "key": "seq/000004.color.jpg",
+      "id": "house_open_development_dec11:00004",
+      "source_sha256": "0372531017efddf4075251ded6fdd06c55e5eeb72f62a37708f49bbce8a8130c",
+      "place": "living",
+      "vpr_top1_node": 33,
+      "verified_node": 33,
+      "verify_inliers": 228,
+      "time_s": 0.1271209716796875
+    },
+    {
+      "key": "seq/000005.color.jpg",
+      "id": "house_open_development_dec11:00005",
+      "source_sha256": "209b47302de262958e125326894f38df89eb7f12f580297201b4ee059bd413f0",
+      "place": "living",
+      "vpr_top1_node": 33,
+      "verified_node": 33,
+      "verify_inliers": 562,
+      "time_s": 0.1238851547241211
+    },
+    {
+      "key": "seq/000006.color.jpg",
+      "id": "house_open_development_dec11:00006",
+      "source_sha256": "8af9e5d431cfde7166701053bbf01a622c2e776695799fa0004ca3597480da2c",
+      "place": "living",
+      "vpr_top1_node": 33,
+      "verified_node": 33,
+      "verify_inliers": 273,
+      "time_s": 0.12598538398742676
+    },
+    {
+      "key": "seq/000007.color.jpg",
+      "id": "house_open_development_dec11:00007",
+      "source_sha256": "8d441df376cfc5b767a543da109b4ff0f9b0bd02ca852558fd4415e22e402c34",
+      "place": "living",
+      "vpr_top1_node": 34,
+      "verified_node": 34,
+      "verify_inliers": 258,
+      "time_s": 0.1338810920715332
+    },
+    {
+      "key": "seq/000008.color.jpg",
+      "id": "house_open_development_dec11:00008",
+      "source_sha256": "914838d4c67a3799936f162a1aff93b88279ffd292403bc6b0ea700a7ab498a3",
+      "place": "doorway",
+      "vpr_top1_node": 34,
+      "verified_node": 34,
+      "verify_inliers": 493,
+      "time_s": 0.12521004676818848
+    },
+    {
+      "key": "seq/000009.color.jpg",
+      "id": "house_open_development_dec11:00009",
+      "source_sha256": "9317b4acfaa7d3d62c133b8c18ebe24bbda3b6c8da23e0cd75d1b657993e7f00",
+      "place": "doorway",
+      "vpr_top1_node": 34,
+      "verified_node": 34,
+      "verify_inliers": 209,
+      "time_s": 0.12642431259155273
+    },
+    {
+      "key": "seq/000010.color.jpg",
+      "id": "house_open_development_dec11:00010",
+      "source_sha256": "4a865e755f5c65cc6919b44429ca8f83dda8ef320986d5cfc88cb4682c7690c0",
+      "place": "doorway",
+      "vpr_top1_node": 35,
+      "verified_node": 35,
+      "verify_inliers": 217,
+      "time_s": 0.12941598892211914
+    },
+    {
+      "key": "seq/000011.color.jpg",
+      "id": "house_open_development_dec11:00011",
+      "source_sha256": "df8ea0209bf2cd60d0bbc76bd97367535755a7204ec8dfc963413a16e317e100",
+      "place": "doorway",
+      "vpr_top1_node": 35,
+      "verified_node": 35,
+      "verify_inliers": 390,
+      "time_s": 0.12514495849609375
+    },
+    {
+      "key": "seq/000012.color.jpg",
+      "id": "house_open_development_dec11:00012",
+      "source_sha256": "9ad0f4d8c7fac103df85a1a0e7b63d91cbfd12e859cc0520f0c2ae0115c63fda",
+      "place": "doorway",
+      "vpr_top1_node": 35,
+      "verified_node": 35,
+      "verify_inliers": 177,
+      "time_s": 0.12266182899475098
+    },
+    {
+      "key": "seq/000013.color.jpg",
+      "id": "house_open_development_dec11:00013",
+      "source_sha256": "17819da80aced98f65b67513924c9162ae2d8217ceabf945124cd6369e60514f",
+      "place": "doorway",
+      "vpr_top1_node": 36,
+      "verified_node": 36,
+      "verify_inliers": 224,
+      "time_s": 0.11371469497680664
+    },
+    {
+      "key": "seq/000014.color.jpg",
+      "id": "house_open_development_dec11:00014",
+      "source_sha256": "a4b1c8557a341672538ccb72c8e2973b13a98dafa12884ee481d352c36da570f",
+      "place": "doorway",
+      "vpr_top1_node": 36,
+      "verified_node": 36,
+      "verify_inliers": 333,
+      "time_s": 0.11383914947509766
+    },
+    {
+      "key": "seq/000015.color.jpg",
+      "id": "house_open_development_dec11:00015",
+      "source_sha256": "f0b21f3aae07e2f25a810ee0e66bb89f5c2a846ac1e3a5022ce45f8a585a57be",
+      "place": "doorway",
+      "vpr_top1_node": 36,
+      "verified_node": 36,
+      "verify_inliers": 209,
+      "time_s": 0.11974287033081055
+    },
+    {
+      "key": "seq/000016.color.jpg",
+      "id": "house_open_development_dec11:00016",
+      "source_sha256": "974caa5543ae9be46ba34a04a492168219a1d22da323e3b1def0bd67540466d8",
+      "place": "doorway",
+      "vpr_top1_node": 36,
+      "verified_node": 36,
+      "verify_inliers": 180,
+      "time_s": 0.12534427642822266
+    },
+    {
+      "key": "seq/000017.color.jpg",
+      "id": "house_open_development_dec11:00017",
+      "source_sha256": "b70db6e231b843540e9af005edf6f0153fbfb4cec628ad90f5f1f4852d5bd224",
+      "place": "doorway",
+      "vpr_top1_node": 37,
+      "verified_node": 37,
+      "verify_inliers": 167,
+      "time_s": 0.11332011222839355
+    },
+    {
+      "key": "seq/000018.color.jpg",
+      "id": "house_open_development_dec11:00018",
+      "source_sha256": "cdd87f169694cb22908987960215b9144933c97fbeb2d78a4426b9f3ed6686b9",
+      "place": "doorway",
+      "vpr_top1_node": 37,
+      "verified_node": 37,
+      "verify_inliers": 403,
+      "time_s": 0.12579727172851562
+    },
+    {
+      "key": "seq/000019.color.jpg",
+      "id": "house_open_development_dec11:00019",
+      "source_sha256": "53874ffe10cc4e114bdf28218c56d81bf1ce686f8c5ed180e38d24d9a15df3ca",
+      "place": "doorway",
+      "vpr_top1_node": 37,
+      "verified_node": 37,
+      "verify_inliers": 180,
+      "time_s": 0.11998271942138672
+    },
+    {
+      "key": "seq/000020.color.jpg",
+      "id": "house_open_development_dec11:00020",
+      "source_sha256": "ecf9d9fd8cd3b4dc8d1ef05d56736fd13529ebaf2a567f4ee94d8a851aae6357",
+      "place": "doorway",
+      "vpr_top1_node": 38,
+      "verified_node": 38,
+      "verify_inliers": 219,
+      "time_s": 0.14443373680114746
+    },
+    {
+      "key": "seq/000021.color.jpg",
+      "id": "house_open_development_dec11:00021",
+      "source_sha256": "a476439139ea418f661c5c6243a7c2874fef39fe858b38c0b377561edb84b8e1",
+      "place": "doorway",
+      "vpr_top1_node": 38,
+      "verified_node": 38,
+      "verify_inliers": 400,
+      "time_s": 0.1386885643005371
+    },
+    {
+      "key": "seq/000022.color.jpg",
+      "id": "house_open_development_dec11:00022",
+      "source_sha256": "2734c99f5172c8acb427b9610b02a98ddebd3f004f65f7d6922b3e9018a0bebf",
+      "place": "doorway",
+      "vpr_top1_node": 38,
+      "verified_node": 38,
+      "verify_inliers": 235,
+      "time_s": 0.14154314994812012
+    },
+    {
+      "key": "seq/000023.color.jpg",
+      "id": "house_open_development_dec11:00023",
+      "source_sha256": "44dba375b9602dc2218a7f934a0d00a80305172babbfb2bdbfba9ff7a009f202",
+      "place": "doorway",
+      "vpr_top1_node": 38,
+      "verified_node": 38,
+      "verify_inliers": 238,
+      "time_s": 0.1377882957458496
+    },
+    {
+      "key": "seq/000024.color.jpg",
+      "id": "house_open_development_dec11:00024",
+      "source_sha256": "7b52c70c9e3a7a6e639c19475ed22fbe2d4083b156ee8e1bf65851d6c388c5a4",
+      "place": "doorway",
+      "vpr_top1_node": 39,
+      "verified_node": 39,
+      "verify_inliers": 235,
+      "time_s": 0.1384906768798828
+    },
+    {
+      "key": "seq/000025.color.jpg",
+      "id": "house_open_development_dec11:00025",
+      "source_sha256": "75e700e852f1e05aff4b1b352c1b84cc7f26fac0a01326c82d91ddfc55275c9f",
+      "place": "doorway",
+      "vpr_top1_node": 39,
+      "verified_node": 39,
+      "verify_inliers": 373,
+      "time_s": 0.1389784812927246
+    },
+    {
+      "key": "seq/000026.color.jpg",
+      "id": "house_open_development_dec11:00026",
+      "source_sha256": "f63554592a3b01f4ea47e72b48feab260e143d9879b2cba6747ec144539afcc7",
+      "place": "doorway",
+      "vpr_top1_node": 39,
+      "verified_node": 39,
+      "verify_inliers": 407,
+      "time_s": 0.13570451736450195
+    },
+    {
+      "key": "seq/000027.color.jpg",
+      "id": "house_open_development_dec11:00027",
+      "source_sha256": "76bcc0baa7b48ca1ce83043542711b445462f93cf1ffe1c08489fc4d636c06a3",
+      "place": "doorway",
+      "vpr_top1_node": 40,
+      "verified_node": 40,
+      "verify_inliers": 223,
+      "time_s": 0.1421360969543457
+    },
+    {
+      "key": "seq/000028.color.jpg",
+      "id": "house_open_development_dec11:00028",
+      "source_sha256": "24d9539b33dc7baf5de4c8b1ddb42186e2e139ee47cff26621fd93c1b1ff63b7",
+      "place": "doorway",
+      "vpr_top1_node": 40,
+      "verified_node": 40,
+      "verify_inliers": 344,
+      "time_s": 0.13789868354797363
+    },
+    {
+      "key": "seq/000029.color.jpg",
+      "id": "house_open_development_dec11:00029",
+      "source_sha256": "1f1da6f0bfffb6501aa0ea2592165759e2b66ebc4ecaf5948cd273abf06ae454",
+      "place": "doorway",
+      "vpr_top1_node": 40,
+      "verified_node": 40,
+      "verify_inliers": 411,
+      "time_s": 0.1458418369293213
+    },
+    {
+      "key": "seq/000030.color.jpg",
+      "id": "house_open_development_dec11:00030",
+      "source_sha256": "376f81bac6611354e650b460d32bf0676b644d05add14f5445cfd209f6d1f2a2",
+      "place": "west",
+      "vpr_top1_node": 40,
+      "verified_node": 40,
+      "verify_inliers": 225,
+      "time_s": 0.14055728912353516
+    },
+    {
+      "key": "seq/000031.color.jpg",
+      "id": "house_open_development_dec11:00031",
+      "source_sha256": "8a83720733a56c4a7d1653f2d84d553fcf8a52748c463fb073afd2962bc43be0",
+      "place": "west",
+      "vpr_top1_node": 41,
+      "verified_node": 41,
+      "verify_inliers": 399,
+      "time_s": 0.14345693588256836
+    },
+    {
+      "key": "seq/000032.color.jpg",
+      "id": "house_open_development_dec11:00032",
+      "source_sha256": "1eb6af4563f2c0225699b3144b77797405d776c6e48022f1da8b84340d21e963",
+      "place": "west",
+      "vpr_top1_node": 41,
+      "verified_node": 41,
+      "verify_inliers": 362,
+      "time_s": 0.1395707130432129
+    },
+    {
+      "key": "seq/000033.color.jpg",
+      "id": "house_open_development_dec11:00033",
+      "source_sha256": "8e0a6c1e65518d40c4cbf605a17ea7ab6c1e9645f75892d23842d79ce1cf5059",
+      "place": "west",
+      "vpr_top1_node": 42,
+      "verified_node": 42,
+      "verify_inliers": 310,
+      "time_s": 0.13959717750549316
+    },
+    {
+      "key": "seq/000034.color.jpg",
+      "id": "house_open_development_dec11:00034",
+      "source_sha256": "d5df15a54fe6dbfcdd4efa5f8e947390763bf9bf41d291bb8bdba3c29836e8cf",
+      "place": "west",
+      "vpr_top1_node": 42,
+      "verified_node": 42,
+      "verify_inliers": 468,
+      "time_s": 0.13867568969726562
+    },
+    {
+      "key": "seq/000035.color.jpg",
+      "id": "house_open_development_dec11:00035",
+      "source_sha256": "cc7eb1e33bed571599e78aa21a0faf0fa54eac03c65c1940f639cea5183214d5",
+      "place": "west",
+      "vpr_top1_node": 42,
+      "verified_node": 42,
+      "verify_inliers": 328,
+      "time_s": 0.14034223556518555
+    },
+    {
+      "key": "seq/000036.color.jpg",
+      "id": "house_open_development_dec11:00036",
+      "source_sha256": "d56766446c186e1bb8bd60077e86adafa6c69c248f9f36c9d20be5466d29859a",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 288,
+      "time_s": 0.13803863525390625
+    },
+    {
+      "key": "seq/000037.color.jpg",
+      "id": "house_open_development_dec11:00037",
+      "source_sha256": "102c13f168d2b3fbf132740d1109db7ac506f7bd494f453b41cda4c1d7fdbc83",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 531,
+      "time_s": 0.13952994346618652
+    },
+    {
+      "key": "seq/000038.color.jpg",
+      "id": "house_open_development_dec11:00038",
+      "source_sha256": "ea63d458053beaef28906c917a1a0fd45f3c86d2002d4bccc81ffed306bc1451",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 287,
+      "time_s": 0.1386585235595703
+    },
+    {
+      "key": "seq/000039.color.jpg",
+      "id": "house_open_development_dec11:00039",
+      "source_sha256": "1b946e89dab8e94193239b0478207e5a696096b63dbcdd927c5b3b1f16188fa9",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 244,
+      "time_s": 0.1366260051727295
+    },
+    {
+      "key": "seq/000040.color.jpg",
+      "id": "house_open_development_dec11:00040",
+      "source_sha256": "8a55756e85f09935a38f548f50bf18876bd4f6456524d5b61d40c6c344ef7dcd",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 204,
+      "time_s": 0.13967156410217285
+    },
+    {
+      "key": "seq/000041.color.jpg",
+      "id": "house_open_development_dec11:00041",
+      "source_sha256": "0fde4907b5f767e08f1aaf02937c7daa8c6010cab4e6fdf07835ab89cab16de5",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 145,
+      "time_s": 0.12952089309692383
+    },
+    {
+      "key": "seq/000042.color.jpg",
+      "id": "house_open_development_dec11:00042",
+      "source_sha256": "496a5aa4fee14945ef92b0ca38707510012f85d0d6957f01226ad896b31c8446",
+      "place": "west",
+      "vpr_top1_node": 43,
+      "verified_node": 43,
+      "verify_inliers": 111,
+      "time_s": 0.13263297080993652
+    },
+    {
+      "key": "seq/000043.color.jpg",
+      "id": "house_open_development_dec11:00043",
+      "source_sha256": "4fa02212f0682ec2d97eed443df262f960be7aaa8d38ab5a667a6de3c9960c54",
+      "place": "west",
+      "vpr_top1_node": 20,
+      "verified_node": null,
+      "verify_inliers": 12,
+      "time_s": 0.3024168014526367
+    },
+    {
+      "key": "seq/000044.color.jpg",
+      "id": "house_open_development_dec11:00044",
+      "source_sha256": "71dcff1ac8d1f37d8ee89fea7e1ee04ff76dfda0549ce4dc0f487f3af370363d",
+      "place": "west",
+      "vpr_top1_node": 15,
+      "verified_node": null,
+      "verify_inliers": 11,
+      "time_s": 0.2836136817932129
+    },
+    {
+      "key": "seq/000045.color.jpg",
+      "id": "house_open_development_dec11:00045",
+      "source_sha256": "4cb435389d90bb53f743fb5f92b062166a7eb0714a15aa73d3b13ddd3ae6ff03",
+      "place": "west",
+      "vpr_top1_node": 9,
+      "verified_node": null,
+      "verify_inliers": 13,
+      "time_s": 0.31548333168029785
+    },
+    {
+      "key": "seq/000046.color.jpg",
+      "id": "house_open_development_dec11:00046",
+      "source_sha256": "d4061abccfffaf09e5948df6584bc791a9db1bd8991bc84baf53915d419bdf76",
+      "place": "west",
+      "vpr_top1_node": 21,
+      "verified_node": null,
+      "verify_inliers": 10,
+      "time_s": 0.2925291061401367
+    },
+    {
+      "key": "seq/000047.color.jpg",
+      "id": "house_open_development_dec11:00047",
+      "source_sha256": "f7d3663d5df05b4ca1823a56ee03279644bf9b7cfe1d6b7c40444cfb30fa0228",
+      "place": "west",
+      "vpr_top1_node": 36,
+      "verified_node": null,
+      "verify_inliers": 23,
+      "time_s": 0.2888171672821045
+    },
+    {
+      "key": "seq/000048.color.jpg",
+      "id": "house_open_development_dec11:00048",
+      "source_sha256": "2629a1b10379db62580428587617f197e607e3f9a60ed61bdce9b80a318afdcb",
+      "place": "west",
+      "vpr_top1_node": 36,
+      "verified_node": null,
+      "verify_inliers": 14,
+      "time_s": 0.286024808883667
+    },
+    {
+      "key": "seq/000049.color.jpg",
+      "id": "house_open_development_dec11:00049",
+      "source_sha256": "bc3ecde30ab803088976c13a07e621616b99bfecd40fbb170ab9158ce8445e56",
+      "place": "west",
+      "vpr_top1_node": 0,
+      "verified_node": 0,
+      "verify_inliers": 106,
+      "time_s": 0.12434124946594238
+    },
+    {
+      "key": "seq/000050.color.jpg",
+      "id": "house_open_development_dec11:00050",
+      "source_sha256": "379705cb80afbbcd34162a71f385b08e37e916709bb5351c695cc67a140a43dd",
+      "place": "west",
+      "vpr_top1_node": 0,
+      "verified_node": 0,
+      "verify_inliers": 219,
+      "time_s": 0.1246938705444336
+    },
+    {
+      "key": "seq/000051.color.jpg",
+      "id": "house_open_development_dec11:00051",
+      "source_sha256": "de3b3ccf5b74c8dba2d443d325e6c6f2a304b3b813101dfb07022b4723936e16",
+      "place": "west",
+      "vpr_top1_node": 0,
+      "verified_node": 0,
+      "verify_inliers": 287,
+      "time_s": 0.1285245418548584
+    },
+    {
+      "key": "seq/000052.color.jpg",
+      "id": "house_open_development_dec11:00052",
+      "source_sha256": "33828b1630d2e614edea8bcb4efa403c7000c5cddb9caf98047889ff6cf27951",
+      "place": "west",
+      "vpr_top1_node": 0,
+      "verified_node": 0,
+      "verify_inliers": 331,
+      "time_s": 0.12476849555969238
+    },
+    {
+      "key": "seq/000053.color.jpg",
+      "id": "house_open_development_dec11:00053",
+      "source_sha256": "68d03d2cb669380baf1a7aaea3a82f7a1f11d39dbcb45778eb955564b3414157",
+      "place": "west",
+      "vpr_top1_node": 0,
+      "verified_node": 0,
+      "verify_inliers": 438,
+      "time_s": 0.1294558048248291
+    },
+    {
+      "key": "seq/000054.color.jpg",
+      "id": "house_open_development_dec11:00054",
+      "source_sha256": "05d14575f315269324c23eef3cdbce8f06c3f8651e88211e9d5e31c01d31ce60",
+      "place": "west",
+      "vpr_top1_node": 1,
+      "verified_node": 1,
+      "verify_inliers": 196,
+      "time_s": 0.13140392303466797
+    },
+    {
+      "key": "seq/000055.color.jpg",
+      "id": "house_open_development_dec11:00055",
+      "source_sha256": "5aa4cac6b6c975f7cb5bd9d6231eba836b5007202c90ab548ea99a1f4f6da835",
+      "place": "west",
+      "vpr_top1_node": 1,
+      "verified_node": 1,
+      "verify_inliers": 341,
+      "time_s": 0.12835192680358887
+    },
+    {
+      "key": "seq/000056.color.jpg",
+      "id": "house_open_development_dec11:00056",
+      "source_sha256": "55d8132e4e7a799abc75def71a5d2c8330261ca8dfdf479e4a1bfb6169f80c81",
+      "place": "west",
+      "vpr_top1_node": 1,
+      "verified_node": 1,
+      "verify_inliers": 485,
+      "time_s": 0.12488484382629395
+    },
+    {
+      "key": "seq/000057.color.jpg",
+      "id": "house_open_development_dec11:00057",
+      "source_sha256": "fb3eebd0f9eac3febb9852ff83ee7ab47eb0e94a4638d297224a8296aaa58268",
+      "place": "west",
+      "vpr_top1_node": 1,
+      "verified_node": 1,
+      "verify_inliers": 272,
+      "time_s": 0.12715625762939453
+    },
+    {
+      "key": "seq/000058.color.jpg",
+      "id": "house_open_development_dec11:00058",
+      "source_sha256": "715144e666c3106bbf0ca6314efe43b453c88bd5eb9750a6b49f2509d1ded37f",
+      "place": "west",
+      "vpr_top1_node": 2,
+      "verified_node": 2,
+      "verify_inliers": 346,
+      "time_s": 0.13096117973327637
+    },
+    {
+      "key": "seq/000059.color.jpg",
+      "id": "house_open_development_dec11:00059",
+      "source_sha256": "dd03b945f0b66517da1c5dfa12243d3725d25791f5d2991413fc79808949eb61",
+      "place": "west",
+      "vpr_top1_node": 2,
+      "verified_node": 2,
+      "verify_inliers": 388,
+      "time_s": 0.12738585472106934
+    },
+    {
+      "key": "seq/000060.color.jpg",
+      "id": "house_open_development_dec11:00060",
+      "source_sha256": "eead44aa03a9d6cde0caad7d60699d0ba431b668a877c66d1c0e19b800af2c26",
+      "place": "west",
+      "vpr_top1_node": 3,
+      "verified_node": 3,
+      "verify_inliers": 224,
+      "time_s": 0.1348586082458496
+    },
+    {
+      "key": "seq/000061.color.jpg",
+      "id": "house_open_development_dec11:00061",
+      "source_sha256": "c57b39261ffda0de6c37ebd4528e5740bfdf2f0793c22c608faac31d6e5a49e7",
+      "place": "west",
+      "vpr_top1_node": 3,
+      "verified_node": 3,
+      "verify_inliers": 479,
+      "time_s": 0.1363983154296875
+    },
+    {
+      "key": "seq/000062.color.jpg",
+      "id": "house_open_development_dec11:00062",
+      "source_sha256": "a7854be9c54f072213df2b7f500e622d9c5709e553618c5a621207f9935f5132",
+      "place": "west",
+      "vpr_top1_node": 3,
+      "verified_node": 3,
+      "verify_inliers": 318,
+      "time_s": 0.1431591510772705
+    },
+    {
+      "key": "seq/000063.color.jpg",
+      "id": "house_open_development_dec11:00063",
+      "source_sha256": "dfed2c817d9a314b87e0035b8f56c6503d8eb8dd96451a49a6fd963d90dd6b23",
+      "place": "doorway",
+      "vpr_top1_node": 4,
+      "verified_node": 4,
+      "verify_inliers": 214,
+      "time_s": 0.140458345413208
+    },
+    {
+      "key": "seq/000064.color.jpg",
+      "id": "house_open_development_dec11:00064",
+      "source_sha256": "f7a4320bc37f1cd88167a26d9089b44741aecb8d2e819bf21c114f0d38a3cfe7",
+      "place": "doorway",
+      "vpr_top1_node": 4,
+      "verified_node": 4,
+      "verify_inliers": 443,
+      "time_s": 0.13983988761901855
+    },
+    {
+      "key": "seq/000065.color.jpg",
+      "id": "house_open_development_dec11:00065",
+      "source_sha256": "554759559d205813d59b71a10933284e0ed3b3829794d5971f3ab70f65a561cc",
+      "place": "doorway",
+      "vpr_top1_node": 4,
+      "verified_node": 4,
+      "verify_inliers": 254,
+      "time_s": 0.14542365074157715
+    },
+    {
+      "key": "seq/000066.color.jpg",
+      "id": "house_open_development_dec11:00066",
+      "source_sha256": "1a7be5d3ffcadb742d4e0e99ce223714cb59be60d9900f36b523a88aa8aa4544",
+      "place": "doorway",
+      "vpr_top1_node": 5,
+      "verified_node": 5,
+      "verify_inliers": 214,
+      "time_s": 0.14087891578674316
+    },
+    {
+      "key": "seq/000067.color.jpg",
+      "id": "house_open_development_dec11:00067",
+      "source_sha256": "b70c97246cd84a2a1d7a77cfebfdb84e59483dffe6f3debdadc77708ada1b800",
+      "place": "doorway",
+      "vpr_top1_node": 5,
+      "verified_node": 5,
+      "verify_inliers": 559,
+      "time_s": 0.14225292205810547
+    },
+    {
+      "key": "seq/000068.color.jpg",
+      "id": "house_open_development_dec11:00068",
+      "source_sha256": "c4ec91b3443292b51cd108804ebd01bf7596a4de47b5f72bdfd3655735ea3e23",
+      "place": "doorway",
+      "vpr_top1_node": 5,
+      "verified_node": 5,
+      "verify_inliers": 331,
+      "time_s": 0.14505314826965332
+    },
+    {
+      "key": "seq/000069.color.jpg",
+      "id": "house_open_development_dec11:00069",
+      "source_sha256": "bf5fc07842921a71049811fcb1de5f94746e72314aee3aa21eb6fa396a298238",
+      "place": "doorway",
+      "vpr_top1_node": 5,
+      "verified_node": 5,
+      "verify_inliers": 219,
+      "time_s": 0.13959550857543945
+    },
+    {
+      "key": "seq/000070.color.jpg",
+      "id": "house_open_development_dec11:00070",
+      "source_sha256": "74c790de7be0fabe67b745ae89ebc5b8dfae6f831982d5b91575b83c702a9399",
+      "place": "doorway",
+      "vpr_top1_node": 6,
+      "verified_node": 6,
+      "verify_inliers": 155,
+      "time_s": 0.13755035400390625
+    },
+    {
+      "key": "seq/000071.color.jpg",
+      "id": "house_open_development_dec11:00071",
+      "source_sha256": "3b7c816de045df21f24f3a14d1ed66e4b2d2f0dae91431954623817810cb46dd",
+      "place": "doorway",
+      "vpr_top1_node": 6,
+      "verified_node": 6,
+      "verify_inliers": 233,
+      "time_s": 0.13839030265808105
+    },
+    {
+      "key": "seq/000072.color.jpg",
+      "id": "house_open_development_dec11:00072",
+      "source_sha256": "6457b51c39ea484f0d109d2db52f79de3a5ab80e55ef1d006a51c3558e3dfe44",
+      "place": "doorway",
+      "vpr_top1_node": 6,
+      "verified_node": 6,
+      "verify_inliers": 334,
+      "time_s": 0.13622403144836426
+    },
+    {
+      "key": "seq/000073.color.jpg",
+      "id": "house_open_development_dec11:00073",
+      "source_sha256": "4f17bb827434bee2238fad323922bf6e12349f4a0f1a9f5440ee30e0cc162247",
+      "place": "doorway",
+      "vpr_top1_node": 7,
+      "verified_node": 7,
+      "verify_inliers": 185,
+      "time_s": 0.1336510181427002
+    },
+    {
+      "key": "seq/000074.color.jpg",
+      "id": "house_open_development_dec11:00074",
+      "source_sha256": "e065e6186cc16f50d20bcb8cef3c8e2c4e2178f319573333ebc2ffae12c197f4",
+      "place": "doorway",
+      "vpr_top1_node": 7,
+      "verified_node": 7,
+      "verify_inliers": 339,
+      "time_s": 0.13991236686706543
+    },
+    {
+      "key": "seq/000075.color.jpg",
+      "id": "house_open_development_dec11:00075",
+      "source_sha256": "6441dd9b562fb722ebd22e0fd4b2a4c7c12325816cc628dd24a850ad0df47793",
+      "place": "doorway",
+      "vpr_top1_node": 7,
+      "verified_node": 7,
+      "verify_inliers": 383,
+      "time_s": 0.13517045974731445
+    },
+    {
+      "key": "seq/000076.color.jpg",
+      "id": "house_open_development_dec11:00076",
+      "source_sha256": "d49441e10d2e5d0e5f0b8a1418964c8cd9227981f88f67abea62011fec55f547",
+      "place": "doorway",
+      "vpr_top1_node": 7,
+      "verified_node": 7,
+      "verify_inliers": 280,
+      "time_s": 0.13558268547058105
+    },
+    {
+      "key": "seq/000077.color.jpg",
+      "id": "house_open_development_dec11:00077",
+      "source_sha256": "a01ff71cc4f51e2d185f2d41a22ed6e29438df5f1735fe0e5267eb7bb13140e3",
+      "place": "doorway",
+      "vpr_top1_node": 7,
+      "verified_node": 7,
+      "verify_inliers": 225,
+      "time_s": 0.13886046409606934
+    },
+    {
+      "key": "seq/000078.color.jpg",
+      "id": "house_open_development_dec11:00078",
+      "source_sha256": "f6d803685799092c322753532f9d9629b283146d3ea5ce8d7058296bf489a83b",
+      "place": "doorway",
+      "vpr_top1_node": 8,
+      "verified_node": 8,
+      "verify_inliers": 254,
+      "time_s": 0.15150666236877441
+    },
+    {
+      "key": "seq/000079.color.jpg",
+      "id": "house_open_development_dec11:00079",
+      "source_sha256": "372301a950adbb900ea350c8b3103601f1e4ba50f48f172af8a9467636fcaf86",
+      "place": "doorway",
+      "vpr_top1_node": 8,
+      "verified_node": 8,
+      "verify_inliers": 539,
+      "time_s": 0.13662362098693848
+    },
+    {
+      "key": "seq/000080.color.jpg",
+      "id": "house_open_development_dec11:00080",
+      "source_sha256": "b1bb6ca7b5b8bfb9373cb9ee39672aac7b9c13b011996593104d00c0b42437aa",
+      "place": "doorway",
+      "vpr_top1_node": 8,
+      "verified_node": 8,
+      "verify_inliers": 281,
+      "time_s": 0.14137482643127441
+    },
+    {
+      "key": "seq/000081.color.jpg",
+      "id": "house_open_development_dec11:00081",
+      "source_sha256": "84862d63a6800143887da284662ae9e494bf658724849380f50bf7d35871f07f",
+      "place": "doorway",
+      "vpr_top1_node": 9,
+      "verified_node": 9,
+      "verify_inliers": 299,
+      "time_s": 0.1405651569366455
+    },
+    {
+      "key": "seq/000082.color.jpg",
+      "id": "house_open_development_dec11:00082",
+      "source_sha256": "a769427943c865c0bfb9c5abbb04e02d82ee343e82fb4b26b30db1fc7ff3c2bb",
+      "place": "doorway",
+      "vpr_top1_node": 9,
+      "verified_node": 9,
+      "verify_inliers": 413,
+      "time_s": 0.13618206977844238
+    },
+    {
+      "key": "seq/000083.color.jpg",
+      "id": "house_open_development_dec11:00083",
+      "source_sha256": "74740fa5371fa8b988d74eacb456cbf3deabe2a01d7f42d2fe6469935180ec28",
+      "place": "doorway",
+      "vpr_top1_node": 9,
+      "verified_node": 9,
+      "verify_inliers": 236,
+      "time_s": 0.13890290260314941
+    },
+    {
+      "key": "seq/000084.color.jpg",
+      "id": "house_open_development_dec11:00084",
+      "source_sha256": "d6fe8a3b16c2a6ccd4d11d4bbe529ae9044e1cfb75e33afbc37d02e44a559e27",
+      "place": "living",
+      "vpr_top1_node": 10,
+      "verified_node": 10,
+      "verify_inliers": 338,
+      "time_s": 0.13920354843139648
+    },
+    {
+      "key": "seq/000085.color.jpg",
+      "id": "house_open_development_dec11:00085",
+      "source_sha256": "3777d64b9b25d4f63452027e23af509435c58c165d353ec5890a8e6a0074e9b7",
+      "place": "living",
+      "vpr_top1_node": 10,
+      "verified_node": 10,
+      "verify_inliers": 391,
+      "time_s": 0.13954734802246094
+    },
+    {
+      "key": "seq/000086.color.jpg",
+      "id": "house_open_development_dec11:00086",
+      "source_sha256": "ea973498841c02ed9665f19e735d5a3e0e9e89ad0c503f748a8ef21f48ecd533",
+      "place": "living",
+      "vpr_top1_node": 10,
+      "verified_node": 10,
+      "verify_inliers": 245,
+      "time_s": 0.13654780387878418
+    },
+    {
+      "key": "seq/000087.color.jpg",
+      "id": "house_open_development_dec11:00087",
+      "source_sha256": "df81c7dc68b6a1833f70bbf6cc165bd9ced9bcf4344d2c816708f5ca3c5db8e8",
+      "place": "living",
+      "vpr_top1_node": 11,
+      "verified_node": 11,
+      "verify_inliers": 390,
+      "time_s": 0.1488945484161377
+    },
+    {
+      "key": "seq/000088.color.jpg",
+      "id": "house_open_development_dec11:00088",
+      "source_sha256": "1be70613e039ca3ebc878e48cd2ef352ac5a033ec842fe8c33bce67ad13f6576",
+      "place": "living",
+      "vpr_top1_node": 11,
+      "verified_node": 11,
+      "verify_inliers": 340,
+      "time_s": 0.1383504867553711
+    },
+    {
+      "key": "seq/000089.color.jpg",
+      "id": "house_open_development_dec11:00089",
+      "source_sha256": "dd3e9146f8e5cbe6d5df97f8e7970ea13b3fe5a9d8730b3c6abbe25b302dcee4",
+      "place": "living",
+      "vpr_top1_node": 12,
+      "verified_node": 12,
+      "verify_inliers": 247,
+      "time_s": 0.13730573654174805
+    },
+    {
+      "key": "seq/000090.color.jpg",
+      "id": "house_open_development_dec11:00090",
+      "source_sha256": "1e1fe68dd573cbbea020ca96de3c5f23012eebb2dbfcdb551c3512cf5dc84802",
+      "place": "living",
+      "vpr_top1_node": 12,
+      "verified_node": 12,
+      "verify_inliers": 379,
+      "time_s": 0.14850139617919922
+    },
+    {
+      "key": "seq/000091.color.jpg",
+      "id": "house_open_development_dec11:00091",
+      "source_sha256": "bf0350a3cec9ebdb936c1f3f61850f6166ae8bd9db563667e556b1177896bf0e",
+      "place": "living",
+      "vpr_top1_node": 12,
+      "verified_node": 12,
+      "verify_inliers": 339,
+      "time_s": 0.13505005836486816
+    },
+    {
+      "key": "seq/000092.color.jpg",
+      "id": "house_open_development_dec11:00092",
+      "source_sha256": "d903dc9e72624d378dd35a6027b88e14276967285bafce55bc169f3ff225f028",
+      "place": "living",
+      "vpr_top1_node": 12,
+      "verified_node": 12,
+      "verify_inliers": 258,
+      "time_s": 0.13956093788146973
+    },
+    {
+      "key": "seq/000093.color.jpg",
+      "id": "house_open_development_dec11:00093",
+      "source_sha256": "d7a3f05a5783352e31c949b37a0cba86be98eb810c449b1e9b38fff21f60d121",
+      "place": "living",
+      "vpr_top1_node": 12,
+      "verified_node": 12,
+      "verify_inliers": 255,
+      "time_s": 0.13714861869812012
+    },
+    {
+      "key": "seq/000094.color.jpg",
+      "id": "house_open_development_dec11:00094",
+      "source_sha256": "4df7a73b0b5fcc003a1ad22faadc656153e41cde141abb8de0e847baf1b7ad69",
+      "place": "living",
+      "vpr_top1_node": 13,
+      "verified_node": 13,
+      "verify_inliers": 456,
+      "time_s": 0.1250441074371338
+    },
+    {
+      "key": "seq/000095.color.jpg",
+      "id": "house_open_development_dec11:00095",
+      "source_sha256": "cf9a5546e584ccd1c9935f676685b160c393f10ef41eb125d006baabed42c09d",
+      "place": "living",
+      "vpr_top1_node": 13,
+      "verified_node": 13,
+      "verify_inliers": 306,
+      "time_s": 0.12665104866027832
+    },
+    {
+      "key": "seq/000096.color.jpg",
+      "id": "house_open_development_dec11:00096",
+      "source_sha256": "d1c09ab52a6f4ca9fbdff1cfaa6e2bd48a376a871d7543e334adc1a75f554c92",
+      "place": "living",
+      "vpr_top1_node": 14,
+      "verified_node": 14,
+      "verify_inliers": 255,
+      "time_s": 0.12534260749816895
+    },
+    {
+      "key": "seq/000097.color.jpg",
+      "id": "house_open_development_dec11:00097",
+      "source_sha256": "874bc01f0ede0e6a8f9e21d246cf10051b1916ee4b830848e5eeabf16b558276",
+      "place": "living",
+      "vpr_top1_node": 14,
+      "verified_node": 14,
+      "verify_inliers": 555,
+      "time_s": 0.12826132774353027
+    },
+    {
+      "key": "seq/000098.color.jpg",
+      "id": "house_open_development_dec11:00098",
+      "source_sha256": "5dd655e24fd82cad56e09223d162917bc7b34fda7e6a0bddd76581aa4dfb480b",
+      "place": "living",
+      "vpr_top1_node": 14,
+      "verified_node": 14,
+      "verify_inliers": 250,
+      "time_s": 0.1270453929901123
+    },
+    {
+      "key": "seq/000099.color.jpg",
+      "id": "house_open_development_dec11:00099",
+      "source_sha256": "98a451d54a70c79c05673ed499191fd132e906f8eb208db9db76547a92df8ff3",
+      "place": "living",
+      "vpr_top1_node": 15,
+      "verified_node": 15,
+      "verify_inliers": 234,
+      "time_s": 0.13476085662841797
+    },
+    {
+      "key": "seq/000100.color.jpg",
+      "id": "house_open_development_dec11:00100",
+      "source_sha256": "c6370308cbba37b6c5685afe55e83c5c062d2e45a49bbe0d2af762fcfa35a45f",
+      "place": "living",
+      "vpr_top1_node": 15,
+      "verified_node": 15,
+      "verify_inliers": 553,
+      "time_s": 0.12491774559020996
+    },
+    {
+      "key": "seq/000101.color.jpg",
+      "id": "house_open_development_dec11:00101",
+      "source_sha256": "5de9ee3112fc50996055793ffe02b0779ce1260417e02f66086d89e8dba6d4ab",
+      "place": "living",
+      "vpr_top1_node": 16,
+      "verified_node": 16,
+      "verify_inliers": 207,
+      "time_s": 0.13118505477905273
+    },
+    {
+      "key": "seq/000102.color.jpg",
+      "id": "house_open_development_dec11:00102",
+      "source_sha256": "f155f3e68f2d40bca069b3aefd5508ee9216f83495d93985ee3397756c304941",
+      "place": "kitchen",
+      "vpr_top1_node": 16,
+      "verified_node": 16,
+      "verify_inliers": 277,
+      "time_s": 0.13025593757629395
+    },
+    {
+      "key": "seq/000103.color.jpg",
+      "id": "house_open_development_dec11:00103",
+      "source_sha256": "25cef600319eb0b0031481c4919dd9982bdc69083fb59f3948662846dbe09798",
+      "place": "kitchen",
+      "vpr_top1_node": 16,
+      "verified_node": 16,
+      "verify_inliers": 442,
+      "time_s": 0.11880159378051758
+    },
+    {
+      "key": "seq/000104.color.jpg",
+      "id": "house_open_development_dec11:00104",
+      "source_sha256": "8393224bea59cf8082505f4833df51d8d712bfc70740ebf891e928aa42f99395",
+      "place": "kitchen",
+      "vpr_top1_node": 16,
+      "verified_node": 16,
+      "verify_inliers": 247,
+      "time_s": 0.12053990364074707
+    },
+    {
+      "key": "seq/000105.color.jpg",
+      "id": "house_open_development_dec11:00105",
+      "source_sha256": "27dfe407675e0d9d7d3180fb1c6c1483af5a83c6430cbe40a661e07d9fda980e",
+      "place": "kitchen",
+      "vpr_top1_node": 17,
+      "verified_node": 17,
+      "verify_inliers": 313,
+      "time_s": 0.11944985389709473
+    },
+    {
+      "key": "seq/000106.color.jpg",
+      "id": "house_open_development_dec11:00106",
+      "source_sha256": "9dcf04246e7b447974d76fc8298df974429ba084b832e2c9388b38293a6580f2",
+      "place": "kitchen",
+      "vpr_top1_node": 17,
+      "verified_node": 17,
+      "verify_inliers": 392,
+      "time_s": 0.12019014358520508
+    },
+    {
+      "key": "seq/000107.color.jpg",
+      "id": "house_open_development_dec11:00107",
+      "source_sha256": "e84a4574d9799e05aaf48cd762c7abd7360b0a5bb236333731f276dffb9fe737",
+      "place": "kitchen",
+      "vpr_top1_node": 18,
+      "verified_node": 18,
+      "verify_inliers": 190,
+      "time_s": 0.11902976036071777
+    },
+    {
+      "key": "seq/000108.color.jpg",
+      "id": "house_open_development_dec11:00108",
+      "source_sha256": "7f7192ddecb22df764ab95499a31b384afe04a61a0ee18e48f5b7bb110e4982a",
+      "place": "kitchen",
+      "vpr_top1_node": 18,
+      "verified_node": 18,
+      "verify_inliers": 349,
+      "time_s": 0.11918497085571289
+    },
+    {
+      "key": "seq/000109.color.jpg",
+      "id": "house_open_development_dec11:00109",
+      "source_sha256": "b44f60c9c89d03599af77371ed9f414420bba81f74dc793305ae1a215e1effbb",
+      "place": "kitchen",
+      "vpr_top1_node": 18,
+      "verified_node": 18,
+      "verify_inliers": 268,
+      "time_s": 0.11937952041625977
+    },
+    {
+      "key": "seq/000110.color.jpg",
+      "id": "house_open_development_dec11:00110",
+      "source_sha256": "9613c8ccd9f85f20b5a160492a02a2e09a4847249c29f75c64aaaafc0bf1a326",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 226,
+      "time_s": 0.12497115135192871
+    },
+    {
+      "key": "seq/000111.color.jpg",
+      "id": "house_open_development_dec11:00111",
+      "source_sha256": "9c51089cf360431c1d335491b4a9e0126c93eae7250b2bb033d665151981a157",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 550,
+      "time_s": 0.12493491172790527
+    },
+    {
+      "key": "seq/000112.color.jpg",
+      "id": "house_open_development_dec11:00112",
+      "source_sha256": "738b964f8a1fb72e42645dff14593593b742ed3f8d33e6b50ba03cbc86a44b86",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 327,
+      "time_s": 0.12301087379455566
+    },
+    {
+      "key": "seq/000113.color.jpg",
+      "id": "house_open_development_dec11:00113",
+      "source_sha256": "5cf0810c71f1d889a770f257786606e230ae68e9b726e2801d5a55ac074f1479",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 262,
+      "time_s": 0.1273365020751953
+    },
+    {
+      "key": "seq/000114.color.jpg",
+      "id": "house_open_development_dec11:00114",
+      "source_sha256": "91ebe836436b1e883821dfb64faedeffba0e0c8bd8b53aaf0d9f4c6bd9918735",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 115,
+      "time_s": 0.12503790855407715
+    },
+    {
+      "key": "seq/000115.color.jpg",
+      "id": "house_open_development_dec11:00115",
+      "source_sha256": "a6c48629c277482bc6d713245af5970e257810393143b45b085062c9b7b337c1",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 103,
+      "time_s": 0.12107419967651367
+    },
+    {
+      "key": "seq/000116.color.jpg",
+      "id": "house_open_development_dec11:00116",
+      "source_sha256": "6b21ed1855af65799c105ce9344c54e2541443c0ca035037abad996e38df8bcf",
+      "place": "kitchen",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 77,
+      "time_s": 0.2920491695404053
+    },
+    {
+      "key": "seq/000117.color.jpg",
+      "id": "house_open_development_dec11:00117",
+      "source_sha256": "e84086757dd424853636306eb4d86e75692f41be5001b47ffe2c3f0b1c556331",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 69,
+      "time_s": 0.28925395011901855
+    },
+    {
+      "key": "seq/000118.color.jpg",
+      "id": "house_open_development_dec11:00118",
+      "source_sha256": "28e620f72efde0062aef5b89945712e53a0fb7b1f3af2f3d665313f94fde9caf",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 72,
+      "time_s": 0.27958130836486816
+    },
+    {
+      "key": "seq/000119.color.jpg",
+      "id": "house_open_development_dec11:00119",
+      "source_sha256": "380e67ea95432e5236f04badb14c898ca53c094e1acd54384e9d3af9452f6beb",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 65,
+      "time_s": 0.28073883056640625
+    },
+    {
+      "key": "seq/000120.color.jpg",
+      "id": "house_open_development_dec11:00120",
+      "source_sha256": "db35770cbea6531ed9c83d4a4f3415c7a0701859d252c51d763828589114c587",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 56,
+      "time_s": 0.2764112949371338
+    },
+    {
+      "key": "seq/000121.color.jpg",
+      "id": "house_open_development_dec11:00121",
+      "source_sha256": "f1ed13bada671f7557411f4c2714136b9f4f4d6de8723c3815e6f2a7f8dfeac4",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 59,
+      "time_s": 0.2773885726928711
+    },
+    {
+      "key": "seq/000122.color.jpg",
+      "id": "house_open_development_dec11:00122",
+      "source_sha256": "eff74955374ebcbab3706ccb56a0e362e2dedb27400f19a3adc22c781c20ce5e",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 49,
+      "time_s": 0.28418874740600586
+    },
+    {
+      "key": "seq/000123.color.jpg",
+      "id": "house_open_development_dec11:00123",
+      "source_sha256": "4f4c2e40f25decbb2f9d90bd0055a744e5f3060779abdd4f5e85a9ca3d61c4b0",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 48,
+      "time_s": 0.2782249450683594
+    },
+    {
+      "key": "seq/000124.color.jpg",
+      "id": "house_open_development_dec11:00124",
+      "source_sha256": "fbf1234a485c22e9b1426099f9cee27bc84f74ab9392ec8f5b62a475cf7d2e5d",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 40,
+      "time_s": 0.27828121185302734
+    },
+    {
+      "key": "seq/000125.color.jpg",
+      "id": "house_open_development_dec11:00125",
+      "source_sha256": "3603e2b55f11db0185f7bc8f7cf0d173f67db794eb2762bb226b7d8222bb39d6",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 40,
+      "time_s": 0.2776479721069336
+    },
+    {
+      "key": "seq/000126.color.jpg",
+      "id": "house_open_development_dec11:00126",
+      "source_sha256": "f5430af4b5b842f3401aa74a3da2f6d5bc9a9b35c504a56749d3ebd960cd770c",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 29,
+      "time_s": 0.282642126083374
+    },
+    {
+      "key": "seq/000127.color.jpg",
+      "id": "house_open_development_dec11:00127",
+      "source_sha256": "f6ef73afadb4c423b1639088a36dc68d532fd9452f772039787bd028d5471456",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 27,
+      "time_s": 0.2814009189605713
+    },
+    {
+      "key": "seq/000128.color.jpg",
+      "id": "house_open_development_dec11:00128",
+      "source_sha256": "33d9db6a7182e4a3fd07f1c4357f14e42a6aa8fa282fb5a594a9fdbb9b9b6d22",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 27,
+      "time_s": 0.28354501724243164
+    },
+    {
+      "key": "seq/000129.color.jpg",
+      "id": "house_open_development_dec11:00129",
+      "source_sha256": "c68dfb3fadc950ca6bd8c50d8b133f5aaca02038663e5543066d1b2114bc0d22",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 23,
+      "time_s": 0.2816274166107178
+    },
+    {
+      "key": "seq/000130.color.jpg",
+      "id": "house_open_development_dec11:00130",
+      "source_sha256": "db822dcb6ff44d5bc7cdd70559a6092f6951e543a0c99b928e222fc50e513132",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 18,
+      "time_s": 0.285747766494751
+    },
+    {
+      "key": "seq/000131.color.jpg",
+      "id": "house_open_development_dec11:00131",
+      "source_sha256": "55030cb6af57077b34d4997dd688dec6dd2ab452eb036f29ac04672bd6fefd03",
+      "place": "unknown",
+      "vpr_top1_node": 15,
+      "verified_node": null,
+      "verify_inliers": 16,
+      "time_s": 0.28409624099731445
+    },
+    {
+      "key": "seq/000132.color.jpg",
+      "id": "house_open_development_dec11:00132",
+      "source_sha256": "7d8aa00cbd8afa258e5e51e1dab53faf02413f66aa4756ae1a9d40c77fa44e0d",
+      "place": "unknown",
+      "vpr_top1_node": 15,
+      "verified_node": null,
+      "verify_inliers": 14,
+      "time_s": 0.284771203994751
+    },
+    {
+      "key": "seq/000133.color.jpg",
+      "id": "house_open_development_dec11:00133",
+      "source_sha256": "0879a11e3ecd34ca25ec5283ea2e1f809444ff08ba7f4f028730973386782cac",
+      "place": "unknown",
+      "vpr_top1_node": 15,
+      "verified_node": null,
+      "verify_inliers": 18,
+      "time_s": 0.2859463691711426
+    },
+    {
+      "key": "seq/000134.color.jpg",
+      "id": "house_open_development_dec11:00134",
+      "source_sha256": "c15daedc047ebd3d83e03da8219148d0a764a28ddad3cd55b28ecd94047b433a",
+      "place": "unknown",
+      "vpr_top1_node": 15,
+      "verified_node": null,
+      "verify_inliers": 20,
+      "time_s": 0.2820570468902588
+    },
+    {
+      "key": "seq/000135.color.jpg",
+      "id": "house_open_development_dec11:00135",
+      "source_sha256": "25875bbe4db05dd2ef740340401bd290d649aba3213589d45813648fd2e9a421",
+      "place": "unknown",
+      "vpr_top1_node": 15,
+      "verified_node": null,
+      "verify_inliers": 19,
+      "time_s": 0.2821836471557617
+    },
+    {
+      "key": "seq/000136.color.jpg",
+      "id": "house_open_development_dec11:00136",
+      "source_sha256": "a84a60bdb58687dc57ad16fd30fa8b7957c32c3867437a6d79c0dd9cbc88f8cd",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 19,
+      "time_s": 0.28307390213012695
+    },
+    {
+      "key": "seq/000137.color.jpg",
+      "id": "house_open_development_dec11:00137",
+      "source_sha256": "ef09b1a0153f882ebfaed4a5039f981cad2f956a56640b3012f225d94f1c9d4e",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 20,
+      "time_s": 0.28740549087524414
+    },
+    {
+      "key": "seq/000138.color.jpg",
+      "id": "house_open_development_dec11:00138",
+      "source_sha256": "a1a1b7d89f07f5b6d52200d53d1792518abd2665bfe07b3044ce72d7708f79c6",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 25,
+      "time_s": 0.28504419326782227
+    },
+    {
+      "key": "seq/000139.color.jpg",
+      "id": "house_open_development_dec11:00139",
+      "source_sha256": "f8c004038aeb936e3106ba9026d706bf3558d1db7782d2b833f1c77a673e83dc",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 20,
+      "time_s": 0.2815999984741211
+    },
+    {
+      "key": "seq/000140.color.jpg",
+      "id": "house_open_development_dec11:00140",
+      "source_sha256": "e19b890bd623befc04653d5d451b50206ff5ae5060c070d217695f3a8f4dae79",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 31,
+      "time_s": 0.28003525733947754
+    },
+    {
+      "key": "seq/000141.color.jpg",
+      "id": "house_open_development_dec11:00141",
+      "source_sha256": "69a011373043017fee0255ffc0b6b40b410d38d104761919b90a2508f9db9ae5",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 38,
+      "time_s": 0.2820906639099121
+    },
+    {
+      "key": "seq/000142.color.jpg",
+      "id": "house_open_development_dec11:00142",
+      "source_sha256": "a1740dbe7002ddf05fec1e2474ac96440a804c2e23c419b02779244de5cf4266",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 40,
+      "time_s": 0.2753903865814209
+    },
+    {
+      "key": "seq/000143.color.jpg",
+      "id": "house_open_development_dec11:00143",
+      "source_sha256": "c451ad731ac47da35b0920b4d7e537400288d1e2f4d10b36025cb00f7a172f47",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 48,
+      "time_s": 0.27989625930786133
+    },
+    {
+      "key": "seq/000144.color.jpg",
+      "id": "house_open_development_dec11:00144",
+      "source_sha256": "37ff4bb33b74ca1867c42cd4743db3c728021c7d5b8917f378845195b46de639",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 55,
+      "time_s": 0.2767636775970459
+    },
+    {
+      "key": "seq/000145.color.jpg",
+      "id": "house_open_development_dec11:00145",
+      "source_sha256": "cc1943d1c30a6f08e969746b86d500ed6cbde959d6fe8d779a995817d6d1702e",
+      "place": "unknown",
+      "vpr_top1_node": 17,
+      "verified_node": null,
+      "verify_inliers": 60,
+      "time_s": 0.2816753387451172
+    },
+    {
+      "key": "seq/000146.color.jpg",
+      "id": "house_open_development_dec11:00146",
+      "source_sha256": "193fc078d65be5b2a3c2daacf73be874a926dcca1eec443cb2b4574238e008f1",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 55,
+      "time_s": 0.2803964614868164
+    },
+    {
+      "key": "seq/000147.color.jpg",
+      "id": "house_open_development_dec11:00147",
+      "source_sha256": "7ad722bae88cc210edac69f09677d234ddfe693dfc7f76c860b278cc681474be",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 76,
+      "time_s": 0.28502678871154785
+    },
+    {
+      "key": "seq/000148.color.jpg",
+      "id": "house_open_development_dec11:00148",
+      "source_sha256": "7e8c49bcc60efae2a19ac576be3d5f90126ad0e5423d307dcbd445cccf00e602",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 70,
+      "time_s": 0.28852224349975586
+    },
+    {
+      "key": "seq/000149.color.jpg",
+      "id": "house_open_development_dec11:00149",
+      "source_sha256": "ae90a741809f00fdab08a7cceb3f17d0f72ea26249927d29199bf0af64be8690",
+      "place": "unknown",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 80,
+      "time_s": 0.2802083492279053
+    },
+    {
+      "key": "seq/000150.color.jpg",
+      "id": "house_open_development_dec11:00150",
+      "source_sha256": "879fc1fef1a932406d0d211bcb75309f6d49096638528d2fc2d0cd370dd96701",
+      "place": "kitchen",
+      "vpr_top1_node": 18,
+      "verified_node": null,
+      "verify_inliers": 80,
+      "time_s": 0.28891730308532715
+    },
+    {
+      "key": "seq/000151.color.jpg",
+      "id": "house_open_development_dec11:00151",
+      "source_sha256": "a91283e38842a9828f9594237c973918af310d4a1b65cf9dbdcfff7aa5632f09",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 103,
+      "time_s": 0.12352752685546875
+    },
+    {
+      "key": "seq/000152.color.jpg",
+      "id": "house_open_development_dec11:00152",
+      "source_sha256": "5f63c371a9a5a8277c855765bd5607d3e34f363c8ac4ecb8b09095dbeb6b115a",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 151,
+      "time_s": 0.13121342658996582
+    },
+    {
+      "key": "seq/000153.color.jpg",
+      "id": "house_open_development_dec11:00153",
+      "source_sha256": "e2d598375a2f9a1c559aa6b71d3905b8a7239a5f5663e259968d1a350ac3613a",
+      "place": "kitchen",
+      "vpr_top1_node": 19,
+      "verified_node": 19,
+      "verify_inliers": 184,
+      "time_s": 0.12539100646972656
+    }
+  ],
+  "rgbd_frames": [
+    {
+      "key": "seq/000000.color.jpg",
+      "localized": false,
+      "ref_node": null,
+      "gt_trans": [
+        -3.1199999905962357,
+        -0.25000003072164195,
+        1.1400000157348702
+      ],
+      "est_trans": null,
+      "t_err": null,
+      "r_err": null,
+      "verify_inliers": 83,
+      "time_s": 0.30304670333862305
+    },
+    {
+      "key": "seq/000001.color.jpg",
+      "localized": true,
+      "ref_node": 3,
+      "gt_trans": [
+        -3.1200000080955412,
+        -0.2500000192481951,
+        1.139999978460856
+      ],
+      "est_trans": [
+        -3.1272563510695526,
+        -0.2525516240067601,
+        1.1469200940927806
+      ],
+      "t_err": 0.010346651659334988,
+      "r_err": 0.35499391369410516,
+      "verify_inliers": 141,
+      "time_s": 0.06106376647949219
+    },
+    {
+      "key": "seq/000002.color.jpg",
+      "localized": true,
+      "ref_node": 5,
+      "gt_trans": [
+        -3.1200000050595884,
+        -0.2500000212140755,
+        1.1399999774698872
+      ],
+      "est_trans": [
+        -3.119604057165578,
+        -0.24652158031095492,
+        1.1327242328286955
+      ],
+      "t_err": 0.008074204972324268,
+      "r_err": 0.14547819315396932,
+      "verify_inliers": 156,
+      "time_s": 0.07592344284057617
+    },
+    {
+      "key": "seq/000003.color.jpg",
+      "localized": true,
+      "ref_node": 7,
+      "gt_trans": [
+        -3.119999991272004,
+        -0.2500000296565858,
+        1.140000024693944
+      ],
+      "est_trans": [
+        -3.1365731040587845,
+        -0.2557794136184636,
+        1.1406096366563543
+      ],
+      "t_err": 0.017562487670226792,
+      "r_err": 0.22217757235373706,
+      "verify_inliers": 168,
+      "time_s": 0.06670331954956055
+    },
+    {
+      "key": "seq/000004.color.jpg",
+      "localized": true,
+      "ref_node": 9,
+      "gt_trans": [
+        -1.3199999900059591,
+        0.19999998749053083,
+        1.1400000114711737
+      ],
+      "est_trans": [
+        -1.327024292122325,
+        0.22777091225456203,
+        1.1192049969312934
+      ],
+      "t_err": 0.035397707725010844,
+      "r_err": 0.3771792782312574,
+      "verify_inliers": 185,
+      "time_s": 0.071319580078125
+    },
+    {
+      "key": "seq/000005.color.jpg",
+      "localized": true,
+      "ref_node": 11,
+      "gt_trans": [
+        -1.3200000082838863,
+        0.19999998888900697,
+        1.1399999876664046
+      ],
+      "est_trans": [
+        -1.3285846140282875,
+        0.20431980221936213,
+        1.1384401859458966
+      ],
+      "t_err": 0.009735975780743106,
+      "r_err": 0.27760039152446764,
+      "verify_inliers": 144,
+      "time_s": 0.060791969299316406
+    },
+    {
+      "key": "seq/000006.color.jpg",
+      "localized": true,
+      "ref_node": 13,
+      "gt_trans": [
+        -1.32000000511657,
+        0.1999999962380122,
+        1.1399999916836252
+      ],
+      "est_trans": [
+        -1.3263969431234328,
+        0.19986687703325026,
+        1.1293747153856253
+      ],
+      "t_err": 0.012403025154983937,
+      "r_err": 0.07967104272262704,
+      "verify_inliers": 157,
+      "time_s": 0.06764411926269531
+    },
+    {
+      "key": "seq/000007.color.jpg",
+      "localized": true,
+      "ref_node": 15,
+      "gt_trans": [
+        -1.3199999922204348,
+        0.19999997912787346,
+        1.1400000055383537
+      ],
+      "est_trans": [
+        -1.321296202277334,
+        0.19439900845100624,
+        1.135555953262032
+      ],
+      "t_err": 0.00726640445264472,
+      "r_err": 0.09475479627827918,
+      "verify_inliers": 133,
+      "time_s": 0.06673049926757812
+    },
+    {
+      "key": "seq/000008.color.jpg",
+      "localized": true,
+      "ref_node": 17,
+      "gt_trans": [
+        1.2800000041098636,
+        0.7000000085964906,
+        1.1399999966084293
+      ],
+      "est_trans": [
+        1.273790140851421,
+        0.7072506801275342,
+        1.1398859550121119
+      ],
+      "t_err": 0.009547127569344241,
+      "r_err": 0.3087370273888727,
+      "verify_inliers": 190,
+      "time_s": 0.06686282157897949
+    },
+    {
+      "key": "seq/000009.color.jpg",
+      "localized": true,
+      "ref_node": 19,
+      "gt_trans": [
+        1.2799999833364997,
+        0.7000000206661146,
+        1.140000010254943
+      ],
+      "est_trans": [
+        1.2734009263700135,
+        0.6999795495391725,
+        1.1423711742230476
+      ],
+      "t_err": 0.007012160186248399,
+      "r_err": 0.2571115279967496,
+      "verify_inliers": 181,
+      "time_s": 0.0630648136138916
+    },
+    {
+      "key": "seq/000010.color.jpg",
+      "localized": true,
+      "ref_node": 21,
+      "gt_trans": [
+        1.2799999889992524,
+        0.7000000173439721,
+        1.1400000065463698
+      ],
+      "est_trans": [
+        1.2737112446292371,
+        0.7010847698814874,
+        1.1343166324278953
+      ],
+      "t_err": 0.00854550965066406,
+      "r_err": 0.10153178884099176,
+      "verify_inliers": 140,
+      "time_s": 0.06434130668640137
+    },
+    {
+      "key": "seq/000011.color.jpg",
+      "localized": true,
+      "ref_node": 23,
+      "gt_trans": [
+        1.2800000001600362,
+        0.700000010257724,
+        1.1399999928998572
+      ],
+      "est_trans": [
+        1.2739745962837414,
+        0.6938895360681907,
+        1.143476801991185
+      ],
+      "t_err": 0.009259135388952804,
+      "r_err": 0.2534762387072044,
+      "verify_inliers": 159,
+      "time_s": 0.06229233741760254
+    },
+    {
+      "key": "seq/000012.color.jpg",
+      "localized": true,
+      "ref_node": 25,
+      "gt_trans": [
+        4.280000008730848,
+        0.2000000235365005,
+        1.1399999734813075
+      ],
+      "est_trans": [
+        4.264639536677956,
+        0.2149690914760932,
+        1.1048104067802536
+      ],
+      "t_err": 0.04121071100182206,
+      "r_err": 0.8775576548070596,
+      "verify_inliers": 117,
+      "time_s": 0.05963325500488281
+    },
+    {
+      "key": "seq/000013.color.jpg",
+      "localized": true,
+      "ref_node": 27,
+      "gt_trans": [
+        4.279999993043693,
+        0.20000004648585984,
+        1.1400000289318952
+      ],
+      "est_trans": [
+        4.267031620661926,
+        0.19476814457024505,
+        1.1361234387471608
+      ],
+      "t_err": 0.014511355255357322,
+      "r_err": 0.33784652268054016,
+      "verify_inliers": 171,
+      "time_s": 0.06650972366333008
+    },
+    {
+      "key": "seq/000014.color.jpg",
+      "localized": true,
+      "ref_node": 29,
+      "gt_trans": [
+        4.279999993620238,
+        0.2000000322839824,
+        1.1400000296734916
+      ],
+      "est_trans": [
+        4.256646340108124,
+        0.1898244080505451,
+        1.1174036764173692
+      ],
+      "t_err": 0.034051896296380654,
+      "r_err": 0.18056872257883524,
+      "verify_inliers": 163,
+      "time_s": 0.06592178344726562
+    },
+    {
+      "key": "seq/000015.color.jpg",
+      "localized": true,
+      "ref_node": 31,
+      "gt_trans": [
+        4.28000000986723,
+        0.20000003607746952,
+        1.1399999742229048
+      ],
+      "est_trans": [
+        4.2669629724834275,
+        0.17921196652704943,
+        1.1268528682212064
+      ],
+      "t_err": 0.027838005955880877,
+      "r_err": 0.12940011378026375,
+      "verify_inliers": 136,
+      "time_s": 0.05853271484375
+    }
+  ]
+}

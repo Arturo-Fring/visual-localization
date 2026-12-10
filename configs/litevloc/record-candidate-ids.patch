@@ -1,0 +1,16 @@
+diff --git a/python/run_vloc_offline_rerun.py b/python/run_vloc_offline_rerun.py
+index e6fc688..536e648 100755
+--- a/python/run_vloc_offline_rerun.py
++++ b/python/run_vloc_offline_rerun.py
+@@ -177,0 +178 @@ class _ProfilingImgMatcher:
++        self.last_match = result
+@@ -475,0 +477 @@ def main() -> None:
++            rec["vpr_top1_node"] = int(candidate_ids[0]) if candidate_ids else None
+@@ -487,0 +490 @@ def main() -> None:
++                rec["verified_global_node"] = int(result.map_id)
+@@ -503,0 +507,5 @@ def main() -> None:
++                    if args.gv_early_exit:
++                        pair = loc.img_matcher.last_match
++                        ref_rgb = (np.transpose(to_numpy(ref_map_node.rgb_image), (1, 2, 0)) * 255).astype(np.uint8)
++                        log_image_matching(ref_rgb, rgb_np, pair["inlier_kpts0"], pair["inlier_kpts1"],
++                                           node_id=ref_map_node.id)

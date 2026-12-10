@@ -1,0 +1,25 @@
+diff --git a/vpr_models/__init__.py b/vpr_models/__init__.py
+index f7d14ee..f630d97 100644
+--- a/vpr_models/__init__.py
++++ b/vpr_models/__init__.py
+@@ -5,8 +5,12 @@ from vpr_models.resizing_wrapper import ResizingWrapper
+-try:
+-    from vpr_models import apgem, clique_mining, convap, mixvpr, netvlad, sfrs, boq, dinomix, supervlad, qaa
+-except ModuleNotFoundError:
+-    raise ModuleNotFoundError(
+-        "\n\nIf you're getting this error it's almost certainly because you ran "
+-        "`git clone` without `--recursive`. You can either re-clone it or run "
+-        "`git submodule update --init --recursive`\n"
+-    )
++# The LiteVLoc CPU environment installs CosPlace only.
++import os
++
++if os.environ.get("UIRS_LITEVLOC_COSPLACE_ONLY") != "1":
++    try:
++        from vpr_models import apgem, clique_mining, convap, mixvpr, netvlad, sfrs, boq, dinomix, supervlad, qaa
++    except ModuleNotFoundError:
++        raise ModuleNotFoundError(
++            "\n\nIf you're getting this error it's almost certainly because you ran "
++            "`git clone` without `--recursive`. You can either re-clone it or run "
++            "`git submodule update --init --recursive`\n"
++        )
