@@ -4,7 +4,7 @@ import numpy as np
 
 from uirs.maps.free_space import FreeSpacePlan
 from uirs.maps.place_partition import (boundary_graph, clearance_partition,
-                                       normalized_cut)
+                                       normalized_cut, assign_positions_to_regions)
 
 
 def test_clearance_partition_separates_rooms_across_narrow_passage() -> None:
@@ -43,3 +43,16 @@ def test_unknown_cells_never_become_places() -> None:
     result = clearance_partition(plan)
     assert result.labels[0, 0] == 0
     assert result.labels[3, 3] > 0
+
+
+def test_distant_camera_position_remains_unassigned() -> None:
+    """Кадр вдали от известной свободной области не получает выдуманный узел."""
+    mask = np.zeros((5, 5), dtype=bool)
+    mask[2, 2] = True
+    plan = FreeSpacePlan(.25, (0, 0), mask.astype(np.uint8), mask)
+    labels = mask.astype(np.int32)
+    assignments, distances = assign_positions_to_regions(
+        plan, labels, np.array([[.625, .625], [2., 2.]]), max_distance_m=.5)
+    assert assignments.tolist() == [1, 0]
+    assert distances[0] == 0
+    assert distances[1] > .5

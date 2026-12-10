@@ -300,3 +300,8 @@ Assimp из ROS-контейнера, `scripts/lab_prepare_bookstore_collision.s
 `scripts/lab_topometric_route_pilot.py` сравнивает обратный development-
 проход с дискретной квантизацией того же совпадения. Отрицательный
 результат и источники GT: `docs/TOPOMETRIC_TRANSITION_PILOT_2026-12-10.md`.
+
+`uirs/maps/place_partition.py:assign_positions_to_regions` отказывается
+присваивать наблюдению далёкую геометрическую область; сценарий
+`scripts/lab_assign_observations_to_regions.py` показывает расстояния,
+неизвестные позиции и отдельный collision-скрининг исходных камер.

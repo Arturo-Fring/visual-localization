@@ -102,5 +102,44 @@ PYTHONPATH=. .lab/envs/cpu-geometry/bin/python \
 
 Следующий проверяемый шаг: увеличить плотность допустимых камерных поз,
 сравнить сегментацию с collision-контролем и оценить локализацию на
-новых независимых проходах. Сейчас collision mesh DAE в наших мирах
-не читается Open3D напрямую; подменять его RGB-D картой нельзя.
+новых независимых проходах. Open3D не читает DAE напрямую; отдельный
+экспорт оригинальных collision-мешей через Assimp описан ниже.
+
+## Проверка привязки reference-наблюдений к найденным областям
+
+После отдельного [collision-контроля](COLLISION_FREE_SPACE_CONTROL_2026-12-10.md)
+проверена возможность автоматически связать 16 исходных камер Bookstore с
+ближайшей допустимой областью. Привязка разрешается только на расстоянии
+≤0,5 м от клетки области; это диагностический предел, а не оптимизированный
+порог локализации. Все четыре направления одной точки имеют одинаковую XY.
+
+| Исходная точка | Расстояние до ближайшей области | Привязка | Пересечение расширенной collision-маски |
+|---|---:|---|---|
+| `desk` | 0,177 м | область 1 | да |
+| `south` | 0,177 м | область 1 | нет |
+| `east` | 0,637 м | отказ | да |
+| `west` | 0,884 м | отказ | да |
+
+Назначены только 8/16 кадров, причём все одной области. Следовательно,
+текущая автоматическая карта **не может** служить честной основой для
+совместного отбора ракурсов по пространственному представительству:
+принудительное назначение `east`/`west` создало бы фиктивные места.
+Collision-конфликт — статический скрининг, а не доказанное столкновение
+youBot. При отборе новых позиций нужны дополнительные наблюдения и
+физическая проверка, прежде чем сравнивать качество локализации.
+
+![Bookstore: назначенные и неизвестные reference-позиции](lab_evidence/2026-12-10/scenes/aws-bookstore-reference/observation-region-assignment/observation-assignment.png)
+
+[`observation-assignment.json`](lab_evidence/2026-12-10/scenes/aws-bookstore-reference/observation-region-assignment/observation-assignment.json)
+хранит отдельные расстояния и статусы всех камер. Импортируемая операция
+`assign_positions_to_regions()` возвращает нулевой ID при отказе.
+
+```bash
+PYTHONPATH=. MPLCONFIGDIR=.lab/cache/matplotlib \
+  .lab/envs/cpu-geometry/bin/python scripts/lab_assign_observations_to_regions.py \
+  .lab/queue/aws-bookstore-reference-pilot/attempt-1796837299753735673/capture \
+  docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/free-space/free_space2d.npz \
+  docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/place-partition/regions.npz \
+  docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/observation-region-assignment \
+  --collision docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/collision-control/collision-comparison.npz
+```

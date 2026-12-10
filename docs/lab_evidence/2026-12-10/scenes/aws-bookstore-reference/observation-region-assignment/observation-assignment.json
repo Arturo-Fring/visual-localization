@@ -1,0 +1,184 @@
+{
+  "source": "reference capture evaluation GT poses",
+  "max_distance_m": 0.5,
+  "assigned": 8,
+  "unassigned": 8,
+  "rows": [
+    {
+      "id": "desk_yaw000",
+      "xy_m": [
+        0.5,
+        1.0
+      ],
+      "yaw_rad": 0.0,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "desk_yaw090",
+      "xy_m": [
+        0.5,
+        1.0
+      ],
+      "yaw_rad": 1.5707963267948966,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "desk_yaw180",
+      "xy_m": [
+        0.5,
+        1.0
+      ],
+      "yaw_rad": 3.141592653589793,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "desk_yaw270",
+      "xy_m": [
+        0.5,
+        1.0
+      ],
+      "yaw_rad": -1.570796326794897,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "west_yaw000",
+      "xy_m": [
+        -2.0,
+        1.0
+      ],
+      "yaw_rad": 0.0,
+      "region_id": null,
+      "nearest_region_distance_m": 0.8838834764831844,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "west_yaw090",
+      "xy_m": [
+        -2.0,
+        1.0
+      ],
+      "yaw_rad": 1.5707963267948966,
+      "region_id": null,
+      "nearest_region_distance_m": 0.8838834764831844,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "west_yaw180",
+      "xy_m": [
+        -2.0,
+        1.0
+      ],
+      "yaw_rad": 3.141592653589793,
+      "region_id": null,
+      "nearest_region_distance_m": 0.8838834764831844,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "west_yaw270",
+      "xy_m": [
+        -2.0,
+        1.0
+      ],
+      "yaw_rad": -1.570796326794897,
+      "region_id": null,
+      "nearest_region_distance_m": 0.8838834764831844,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "east_yaw000",
+      "xy_m": [
+        2.0,
+        1.0
+      ],
+      "yaw_rad": 0.0,
+      "region_id": null,
+      "nearest_region_distance_m": 0.6373774391990981,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "east_yaw090",
+      "xy_m": [
+        2.0,
+        1.0
+      ],
+      "yaw_rad": 1.5707963267948966,
+      "region_id": null,
+      "nearest_region_distance_m": 0.6373774391990981,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "east_yaw180",
+      "xy_m": [
+        2.0,
+        1.0
+      ],
+      "yaw_rad": 3.141592653589793,
+      "region_id": null,
+      "nearest_region_distance_m": 0.6373774391990981,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "east_yaw270",
+      "xy_m": [
+        2.0,
+        1.0
+      ],
+      "yaw_rad": -1.570796326794897,
+      "region_id": null,
+      "nearest_region_distance_m": 0.6373774391990981,
+      "robot_footprint_collision_conflict": true
+    },
+    {
+      "id": "south_yaw000",
+      "xy_m": [
+        0.5,
+        -2.0
+      ],
+      "yaw_rad": 0.0,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": false
+    },
+    {
+      "id": "south_yaw090",
+      "xy_m": [
+        0.5,
+        -2.0
+      ],
+      "yaw_rad": 1.5707963267948966,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": false
+    },
+    {
+      "id": "south_yaw180",
+      "xy_m": [
+        0.5,
+        -2.0
+      ],
+      "yaw_rad": 3.141592653589793,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": false
+    },
+    {
+      "id": "south_yaw270",
+      "xy_m": [
+        0.5,
+        -2.0
+      ],
+      "yaw_rad": -1.570796326794897,
+      "region_id": 1,
+      "nearest_region_distance_m": 0.1767766952966369,
+      "robot_footprint_collision_conflict": false
+    }
+  ]
+}

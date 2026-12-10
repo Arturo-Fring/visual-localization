@@ -10,6 +10,7 @@ import networkx as nx
 from scipy.linalg import eigh
 from scipy.ndimage import distance_transform_edt, label
 from scipy.sparse.csgraph import connected_components
+from scipy.spatial import cKDTree
 
 from uirs.maps.free_space import FreeSpacePlan
 
@@ -157,3 +158,29 @@ def boundary_graph(labels: np.ndarray, resolution_m: float) -> nx.Graph:
                                    verification="candidate_shared_grid_boundary")
                 graph[a][b]["boundary_m"] += resolution_m
     return graph
+
+
+def assign_positions_to_regions(plan: FreeSpacePlan, labels: np.ndarray,
+                                xy_m: np.ndarray, *, max_distance_m: float = .5
+                                ) -> tuple[np.ndarray, np.ndarray]:
+    """Связать XY-позиции наблюдений с близкими допустимыми областями.
+
+    Вход: XY формы N×2 в метрах системы мира; labels — H×W.
+    Выход: ID областей (0 при отсутствии надёжной привязки) и евклидово
+    расстояние до ближайшего центра допустимой клетки в метрах.
+    Близость не доказывает физический путь через стену; это только
+    диагностика полноты карты перед совместным отбором наблюдений.
+    """
+    points = np.asarray(xy_m, dtype=float)
+    if (points.ndim != 2 or points.shape[1] != 2
+            or not np.isfinite(points).all() or labels.shape != plan.state.shape
+            or max_distance_m < 0):
+        raise ValueError("Некорректные позиции, метки или порог расстояния")
+    cells = np.argwhere(labels > 0)
+    if len(cells) == 0:
+        return np.zeros(len(points), dtype=np.int32), np.full(len(points), np.inf)
+    centers = np.asarray([plan.world_xy(int(row), int(col)) for row, col in cells])
+    distances, indices = cKDTree(centers).query(points)
+    assigned = labels[cells[indices, 0], cells[indices, 1]].astype(np.int32)
+    assigned[distances > max_distance_m] = 0
+    return assigned, distances
