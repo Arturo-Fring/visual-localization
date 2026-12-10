@@ -74,12 +74,17 @@ def camera_sdf(settings: CameraSettings) -> str:
 <frameName>%s</frameName><imageTopicName>rgb</imageTopicName>
 <cameraInfoTopicName>camera_info</cameraInfoTopicName><depthImageTopicName>depth</depthImageTopicName>
 <depthImageCameraInfoTopicName>depth_info</depthImageCameraInfoTopicName>
+<Cx>%s</Cx><Cy>%s</Cy><CxPrime>%s</CxPrime>
 <pointCloudTopicName>points</pointCloudTopicName><pointCloudCutoff>%s</pointCloudCutoff>
 <pointCloudCutoffMax>%s</pointCloudCutoffMax><updateRate>0</updateRate>
 </plugin></sensor></link></model></sdf>""" % (
         settings.model_name, settings.update_hz, settings.horizontal_fov,
         settings.width, settings.height, settings.near_m, settings.far_m,
-        settings.namespace, settings.optical_frame, settings.near_m, settings.far_m,
+        settings.namespace, settings.optical_frame,
+        # ROS-плагин по умолчанию использует (размер+1)/2. Рендер Gazebo
+        # требует (размер-1)/2 для нумерации центров пикселей с нуля.
+        (settings.width - 1) / 2, (settings.height - 1) / 2,
+        (settings.width - 1) / 2, settings.near_m, settings.far_m,
     )
 
 

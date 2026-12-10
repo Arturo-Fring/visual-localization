@@ -1,0 +1,39 @@
+{
+  "expected_m": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "actual_m": [
+    [
+      1.0,
+      -0.0,
+      0.0
+    ],
+    [
+      2.0,
+      -0.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "passed": true,
+  "dae_sha256": "57f260fd0fe31acdf30767b3a273ee4d7ef3e947a4b66a0033168fcef712e994",
+  "converter_source_sha256": "a7c99324bf50a4f4920cf2b9f91085294effe22f6efb608dfa5eabdcc2dd0f30"
+}

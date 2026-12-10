@@ -1,0 +1,42 @@
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>2026-12-10T15:33:18.253297</created>
+    <modified>2026-12-10T15:33:18.253307</modified>
+    <unit name="centimeter" meter="0.01" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_geometries>
+    <geometry id="geometry" name="triangle">
+      <mesh>
+        <source id="vertices">
+          <float_array count="9" id="vertices-array">0 0 0 100 0 0 0 100 100</float_array>
+          <technique_common>
+            <accessor count="3" source="#vertices-array" stride="3">
+              <param type="float" name="X" />
+              <param type="float" name="Y" />
+              <param type="float" name="Z" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="vertices-vertices">
+          <input semantic="POSITION" source="#vertices" />
+        </vertices>
+        <triangles count="1">
+          <input offset="0" semantic="VERTEX" source="#vertices-vertices" />
+          <p>0 1 2</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="scene">
+      <node id="node" name="node">
+        <translate>100 0 0</translate>
+        <instance_geometry url="#geometry" />
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#scene" />
+  </scene>
+</COLLADA>

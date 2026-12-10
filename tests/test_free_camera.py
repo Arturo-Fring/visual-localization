@@ -39,6 +39,9 @@ class CameraControlTests(unittest.TestCase):
         self.assertEqual(root.findtext(".//pointCloudCutoffMax"), "8.0")
         self.assertEqual(root.findtext(".//robotNamespace"), "/test_cam")
         self.assertEqual(root.findtext(".//frameName"), "test_cam_optical")
+        self.assertEqual(root.findtext(".//Cx"), "199.5")
+        self.assertEqual(root.findtext(".//Cy"), "149.5")
+        self.assertEqual(root.findtext(".//CxPrime"), "199.5")
 
     def test_invalid_sensor_settings_are_rejected_before_spawn(self):
         for kwargs in (

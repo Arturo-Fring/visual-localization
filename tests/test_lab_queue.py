@@ -13,6 +13,26 @@ spec.loader.exec_module(queue)
 
 
 class QueueTests(unittest.TestCase):
+    def test_imported_library_change_invalidates_resume(self):
+        """Исправление камеры учитывается даже без её файла в inputs задания."""
+        with tempfile.TemporaryDirectory() as temp, \
+                patch.object(queue, 'disk_preflight', return_value={}), \
+                patch('uirs.research.lab.disk_preflight', return_value={}):
+            repo = Path(temp) / 'repo'
+            (repo / 'scripts').mkdir(parents=True)
+            (repo / 'scripts/lab_queue.py').write_text('queue')
+            (repo / 'uirs').mkdir()
+            module = repo / 'uirs/camera.py'
+            module.write_text('old calibration')
+            config = {'jobs': [{'id': 'job', 'argv': [sys.executable, '-c', 'pass'],
+                                'timeout_s': 5}]}
+            with patch.object(queue, 'ROOT', repo):
+                root = Path(temp) / 'lab'
+                self.assertEqual(queue.run_queue(config, root, True)[0]['status'], 'passed')
+                self.assertEqual(queue.run_queue(config, root, True)[0]['status'], 'already_passed')
+                module.write_text('corrected calibration')
+                self.assertEqual(queue.run_queue(config, root, True)[0]['status'], 'passed')
+
     def test_resume_skips_success_but_retries_failure_in_fresh_attempt(self):
         with tempfile.TemporaryDirectory() as temp, patch.object(queue,'disk_preflight',return_value={}), \
                 patch('uirs.research.lab.disk_preflight',return_value={}):

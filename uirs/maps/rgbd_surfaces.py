@@ -19,10 +19,19 @@ class RgbdView:
 
     def __post_init__(self) -> None:
         """Проверить синхронные размеры и геометрический контракт входа."""
+        if self.depth_m.ndim != 2:
+            raise ValueError("Expected H×W optical depth")
         height, width = self.depth_m.shape
         if (self.rgb.shape != (height, width, 3) or self.K.shape != (3, 3)
                 or self.T_world_optical.shape != (4, 4)
                 or self.K[0, 0] <= 0 or self.K[1, 1] <= 0
+                or not np.isfinite(self.K).all()
+                or not np.isfinite(self.T_world_optical).all()
+                or not np.allclose(self.K[2], [0, 0, 1])
+                or not np.allclose([self.K[0, 1], self.K[1, 0]], 0)
+                or not np.allclose(self.T_world_optical[:3, :3].T @
+                                   self.T_world_optical[:3, :3], np.eye(3), atol=1e-6)
+                or not np.isclose(np.linalg.det(self.T_world_optical[:3, :3]), 1, atol=1e-6)
                 or not np.allclose(self.T_world_optical[3], [0, 0, 0, 1])):
             raise ValueError("Invalid aligned RGB-D view")
 

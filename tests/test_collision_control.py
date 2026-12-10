@@ -48,3 +48,16 @@ def test_world_translation_moves_collision_cells(tmp_path: Path) -> None:
     second = collision_surface_cells([moved], ply_dir)
     assert first
     assert {x + 4 for x, _ in first} == {x for x, _ in second}
+
+
+@pytest.mark.parametrize('content', [
+    "<model name='parent'><pose>10 0 0 0 0 0</pose><model name='child'/></model>",
+    "<model><pose relative_to='other'>0 0 0 0 0 0</pose></model>",
+    "<model><pose>nan 0 0 0 0 0</pose></model>",
+])
+def test_unsupported_frames_and_nonfinite_pose_rejected(tmp_path, content):
+    """Нельзя терять родительский перенос или молча принимать NaN-позу."""
+    sdf = tmp_path / 'world.sdf'
+    sdf.write_text('<sdf><world>' + content + '</world></sdf>')
+    with pytest.raises(ValueError):
+        instances_from_expanded_sdf(sdf, tmp_path)

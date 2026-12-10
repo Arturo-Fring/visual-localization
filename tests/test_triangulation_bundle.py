@@ -43,6 +43,20 @@ def test_tracks_detect_conflicting_features():
         build_tracks([(a, b), (b, FeatureId('a', 4))])
 
 
+def test_zero_baseline_cannot_triangulate_a_finite_point():
+    """Повтор одного пикселя не определяет глубину, даже при конечном DLT."""
+    view = View(np.eye(3), np.eye(4))
+    with pytest.raises(ValueError, match="Degenerate"):
+        triangulate([(view, np.zeros(2)), (view, np.zeros(2))])
+
+
+def test_repeated_view_does_not_invalidate_other_baseline():
+    """Дублирующий ракурс допустим, если другие камеры определяют точку."""
+    views, points = scene()
+    obs = [(v, project(points[:1], v)[0][0]) for v in views]
+    assert np.allclose(triangulate([obs[0], *obs]).point_world, points[0])
+
+
 def test_bundle_reduces_noise_and_preserves_gauge():
     """BA уменьшает шум репроекции, фиксируя базу безмасштабной сцены."""
     views, points = scene()

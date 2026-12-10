@@ -31,6 +31,10 @@ def instances_from_expanded_sdf(sdf: Path, source_root: Path) -> list[CollisionI
     как измеренный дефект исходной сцены.
     """
     root = ET.parse(sdf).getroot()
+    if root.findall(".//model/model"):
+        raise ValueError("Вложенные модели требуют композиции родительских поз")
+    if any(pose.get("relative_to") or pose.get("frame") for pose in root.findall(".//pose")):
+        raise ValueError("Именованные системы отсчёта SDF не поддерживаются")
     result = []
     for model in root.findall(".//model"):
         model_pose = _pose(model.findtext("pose"))
@@ -47,7 +51,7 @@ def instances_from_expanded_sdf(sdf: Path, source_root: Path) -> list[CollisionI
                     raise ValueError(f"Неизвестный URI: {uri}")
                 scale = tuple(float(part) for part in
                               collision.findtext("./geometry/mesh/scale", "1 1 1").split())
-                if len(scale) != 3 or any(value <= 0 for value in scale):
+                if len(scale) != 3 or not np.isfinite(scale).all() or any(value <= 0 for value in scale):
                     raise ValueError(f"Некорректный масштаб меша: {uri}")
                 result.append(CollisionInstance(model.get("name", ""),
                                                 source_root / uri.removeprefix("file://"),
@@ -58,7 +62,7 @@ def instances_from_expanded_sdf(sdf: Path, source_root: Path) -> list[CollisionI
 def _pose(text: str | None) -> tuple[float, float, float, float, float, float]:
     """Прочитать SDF-позу XYZ RPY, считая отсутствие позы тождеством."""
     values = tuple(map(float, text.split())) if text else (0.,) * 6
-    if len(values) != 6:
+    if len(values) != 6 or not np.isfinite(values).all():
         raise ValueError("Ожидается поза XYZ RPY")
     return values
 

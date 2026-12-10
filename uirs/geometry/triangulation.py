@@ -96,7 +96,12 @@ def triangulate(observations: list[tuple[View, np.ndarray]]) -> Triangulation:
         normalized = np.linalg.solve(view.K, [*np.asarray(xy, dtype=float), 1.0])
         p = view.T_camera_world[:3]
         rows.extend((normalized[0] * p[2] - p[0], normalized[1] * p[2] - p[1]))
-    singular = np.linalg.svd(np.asarray(rows), full_matrices=False)[2][-1]
+    _, values, vectors = np.linalg.svd(np.asarray(rows), full_matrices=False)
+    # Единственная точка требует ранга ≥3. При чистом вращении или нулевой
+    # базе SVD может вернуть конечный центр камеры вместо точки сцены.
+    if values[0] == 0 or values[-2] <= values[0] * 1e-10:
+        raise ValueError("Degenerate triangulation without independent rays")
+    singular = vectors[-1]
     if abs(singular[3]) < 1e-10:
         raise ValueError("Degenerate triangulation at infinity")
     point = singular[:3] / singular[3]

@@ -43,7 +43,9 @@ def run_queue(config: dict, root: Path, execute: bool) -> list[dict]:
         argv = [part.replace('{repo}',str(ROOT)).replace('{lab}',str(root)) for part in job['argv']]
         inputs = [Path(p.replace('{repo}',str(ROOT)).replace('{lab}',str(root)))
                   for p in job.get('inputs', [])]
-        hashes = file_manifest(inputs + [ROOT/'scripts/lab_queue.py',ROOT/'uirs/research/lab.py'])
+        # Импортируемая библиотека тоже влияет на результат. Иначе изменение
+        # FreeCamera/геометрии незаметно повторно использует старый passed.
+        hashes = file_manifest(inputs + [ROOT/'scripts/lab_queue.py', ROOT/'uirs'])
         signature = hashlib.sha256(json.dumps([job,hashes],sort_keys=True).encode()).hexdigest()
         checkpoint = root/'queue'/job['id']/'checkpoint.json'
         prior = json.loads(checkpoint.read_text()) if checkpoint.exists() else {}
