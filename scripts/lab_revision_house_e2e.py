@@ -2,6 +2,7 @@
 """Сквозной Small House: новая RGB-D карта, RGB query и проверенный физический путь."""
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 import sys
@@ -14,7 +15,11 @@ from uirs.research.layered_map import LayeredMap,write_reference_observations
 from uirs.workflows.sequence_localization import reference_visual_graph,node_scores
 
 
-def run() -> dict:
+from scripts.lab_replay_layered_map import load_descriptors, validation_rejection_threshold
+from uirs.workflows.recognized_route import recognized_route
+
+
+def run(goal: str = "kitchen") -> dict:
     """Использовать GT только для authoring и после сохранения RGB-предсказаний."""
     dataset=ROOT/'.lab/revision/house-dataset'
     features=ROOT/'.lab/revision/house-features'
@@ -52,7 +57,18 @@ def run() -> dict:
     queries=json.loads((dataset/'query.json').read_text())['frames']
     query=np.load(features/'query.npy')
     scores=node_scores(query@vectors.T,[r['place'] for r in labels],nodes)
-    predicted=[nodes[i] for i in scores.argmax(axis=1)]
+    sequence_dir = ROOT / ".lab/datasets/house-sequences-v1"
+    val_frames, val = load_descriptors(sequence_dir, ROOT / ".lab/features/house-sequences-v1/eigenplaces", "validation")
+    val_truth = json.loads((sequence_dir / "evaluation/validation.json").read_text())["labels"]
+    if [r["id"] for r in val_truth] != [r["id"] for r in val_frames]:
+        raise ValueError("Нарушен порядок validation")
+    threshold = validation_rejection_threshold(val, vectors, [r["place"] for r in labels],
+                                               nodes, [r["place"] in nodes for r in val_truth])
+    predicted = [nodes[int(row.argmax())] if row.max() >= threshold else "unknown" for row in scores]
+    graph = model.physical_graph
+    routes = [{"id": frame["id"], **recognized_route(graph, start, goal)}
+              for frame, start in zip(queries, predicted)]
+    write_json(out/"routes.json", routes)
     write_json(out/'predictions.json',{'ids':[r['id'] for r in queries],'places':predicted,
                                      'query_pose_or_depth_used':False})
     # Только после фиксированных предсказаний читается оценочная query-поза.
@@ -64,12 +80,11 @@ def run() -> dict:
                and a['bounds_xy'][1] <= y < a['bounds_xy'][3]]
         if len(areas)!=1:raise ValueError('Неоднозначная область query')
         expected.append(areas[0])
-    route=model.physical_graph.shortest_path('west','kitchen')
     result={'map':str(out/'map.json'),'reference_count':len(reference),'query_count':len(query),
             'correct':sum(a==b for a,b in zip(predicted,expected)),
             'nodes':nodes,'physical_edges':len(model.physical_edges),
             'visual_edges':int((visual>0).sum()//2),
-            'route':list(route.node_ids),'route_cost_m':route.total_cost,
+            'routes':routes,'threshold':threshold,
             'source_geometry_hashes_checked':len(proof['source_hashes']),
             'pose_source_for_map':'explicit reference GT authoring',
             'query_GT_used_for_inference':False,
@@ -90,9 +105,11 @@ def run() -> dict:
             u=np.clip((np.array([s['x'],s['y']])-a)@d/(d@d),0,1) if d@d else 0
             deviations.append(float(np.linalg.norm(np.array([s['x'],s['y']])-a-u*d)))
         result['max_cross_track_error_m']=max(deviations)
-    write_json(ROOT/'docs/lab_evidence/2026-12-10/revision/house-e2e.json',result)
+    write_json(out/'result.json',result)
     return result
 
 
 if __name__=='__main__':
-    print(json.dumps(run(),indent=2))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--goal", default="kitchen")
+    print(json.dumps(run(parser.parse_args().goal), indent=2))

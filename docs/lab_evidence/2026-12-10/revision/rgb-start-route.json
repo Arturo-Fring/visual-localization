@@ -1,0 +1,115 @@
+{
+  "counts": [
+    {
+      "truth_unknown": false,
+      "prediction_unknown": false,
+      "correct_start": true,
+      "frames": 106
+    },
+    {
+      "truth_unknown": false,
+      "prediction_unknown": false,
+      "correct_start": false,
+      "frames": 1
+    },
+    {
+      "truth_unknown": false,
+      "prediction_unknown": true,
+      "correct_start": false,
+      "frames": 10
+    },
+    {
+      "truth_unknown": true,
+      "prediction_unknown": false,
+      "correct_start": false,
+      "frames": 1
+    },
+    {
+      "truth_unknown": true,
+      "prediction_unknown": true,
+      "correct_start": true,
+      "frames": 32
+    }
+  ],
+  "goal": "kitchen",
+  "samples": {
+    "doorway": {
+      "id": "house_sequence_query:00008",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture/recordings/house_sequence_query/derived/images/frame_000011.png",
+      "start": "doorway",
+      "goal": "kitchen",
+      "route": [
+        "doorway",
+        "living",
+        "kitchen"
+      ],
+      "cost_m": 6.091861989938279,
+      "status": "planned"
+    },
+    "kitchen": {
+      "id": "house_sequence_query:00100",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture/recordings/house_sequence_query/derived/images/frame_000103.png",
+      "start": "kitchen",
+      "goal": "kitchen",
+      "route": [
+        "kitchen"
+      ],
+      "cost_m": 0.0,
+      "status": "at_goal"
+    },
+    "living": {
+      "id": "house_sequence_query:00000",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture/recordings/house_sequence_query/derived/images/frame_000003.png",
+      "start": "living",
+      "goal": "kitchen",
+      "route": [
+        "living",
+        "kitchen"
+      ],
+      "cost_m": 3.0413812651491097,
+      "status": "planned"
+    },
+    "unknown": {
+      "id": "house_sequence_query:00040",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture/recordings/house_sequence_query/derived/images/frame_000043.png",
+      "start": "unknown",
+      "goal": "kitchen",
+      "route": [],
+      "cost_m": null,
+      "status": "unknown"
+    },
+    "west": {
+      "id": "house_sequence_query:00028",
+      "rgb": "/home/arthur-u/uirs/research-lab/.lab/queue/house-route-query/attempt-1796025515526909504/capture/recordings/house_sequence_query/derived/images/frame_000031.png",
+      "start": "west",
+      "goal": "kitchen",
+      "route": [
+        "west",
+        "doorway",
+        "living",
+        "kitchen"
+      ],
+      "cost_m": 8.341861989938279,
+      "status": "planned"
+    }
+  },
+  "inputs": {
+    "map": "/home/arthur-u/uirs/research-lab/.lab/datasets/house-sequences-v1/layered-map.json",
+    "map_sha256": "7e95c42446cde75857f1c4b978297bbeefaac5068cd80c642254ba8523130d0f",
+    "dataset": "/home/arthur-u/uirs/research-lab/.lab/datasets/house-sequences-v1",
+    "features": "/home/arthur-u/uirs/research-lab/.lab/features/house-sequences-v1/eigenplaces",
+    "visual_graph": "manifest_default",
+    "feature_model_sha256": "28d83b1d9dc9d0ba8921913a1795e56887202448f01c6d27a4e53a62cd6d1219",
+    "query_limit": 0,
+    "reference_count": 143,
+    "validation_count": 177,
+    "query_count": 150,
+    "rejection_threshold": 0.7912924289703369,
+    "known_validation_count": 177,
+    "temperature": 0.07,
+    "rate_per_second": 0.2,
+    "recovery": 0.02,
+    "query_GT_used_for_inference": false
+  },
+  "query_pixel_overlap_with_reference_or_validation": 0
+}

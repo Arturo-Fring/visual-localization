@@ -12,6 +12,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from uirs.workflows.recognized_route import recognized_route
 from uirs.research.evaluation import place_metrics
 from uirs.research.lab import hash_file, write_json
 from uirs.research.layered_map import LayeredMap
@@ -68,6 +69,7 @@ def main() -> None:
     parser.add_argument("--visual-graph", type=str,
                         help="Named graph in a v2 map; defaults to manifest selection")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--goal", help="Цель маршрута от места, распознанного по RGB")
     parser.add_argument("--query-limit", type=int, default=0,
                         help="Positive count for a bounded regression; 0 means complete query")
     args = parser.parse_args()
@@ -115,6 +117,12 @@ def main() -> None:
             "causal": result["causal"],
             "posterior": None if result["posterior"] is None else result["posterior"].tolist(),
         }
+    if args.goal is not None:
+        graph = place_map.physical_graph
+        route_rows = [{"id": frame["id"], "rgb": frame["rgb"],
+                       **recognized_route(graph, start, args.goal)}
+                      for frame, start in zip(query_frames, predictions["image"]["prediction"])]
+        write_json(args.output / "routes.json", route_rows)
     write_json(args.output / "predictions.json", predictions)
     write_json(args.output / "inputs.json", {
         "map": str(args.map.resolve()), "map_sha256": hash_file(args.map),
