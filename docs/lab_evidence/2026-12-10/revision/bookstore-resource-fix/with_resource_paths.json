@@ -1,0 +1,386 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-coverage-dev/attempt-1796876897077299321/capture",
+  "status": "passed",
+  "completed_views": 32,
+  "error": null,
+  "config": {
+    "scene_id": "aws_bookstore_coverage_development",
+    "world_path": "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/worlds/bookstore.world",
+    "world_sha256": "5213f8039c89b5d273f21ec376408808e29d259adbc8f509d855dfae000d0de2",
+    "model_paths": [
+      "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore/models"
+    ],
+    "minimum_world_models": 139,
+    "require_nonblank_rgbd": true,
+    "width": 320,
+    "height": 240,
+    "horizontal_fov": 1.2217304764,
+    "camera_xy_limit_m": 15,
+    "camera_height_limit_m": 2,
+    "views": [
+      {
+        "id": "candidate_00_yaw00",
+        "pose": [
+          -0.875,
+          -0.875,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_00_yaw01",
+        "pose": [
+          -0.875,
+          -0.875,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_00_yaw02",
+        "pose": [
+          -0.875,
+          -0.875,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_00_yaw03",
+        "pose": [
+          -0.875,
+          -0.875,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_01_yaw00",
+        "pose": [
+          -4.875,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_01_yaw01",
+        "pose": [
+          -4.875,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_01_yaw02",
+        "pose": [
+          -4.875,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_01_yaw03",
+        "pose": [
+          -4.875,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_02_yaw00",
+        "pose": [
+          1.625,
+          2.625,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_02_yaw01",
+        "pose": [
+          1.625,
+          2.625,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_02_yaw02",
+        "pose": [
+          1.625,
+          2.625,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_02_yaw03",
+        "pose": [
+          1.625,
+          2.625,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_03_yaw00",
+        "pose": [
+          0.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_03_yaw01",
+        "pose": [
+          0.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_03_yaw02",
+        "pose": [
+          0.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_03_yaw03",
+        "pose": [
+          0.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_04_yaw00",
+        "pose": [
+          -2.625,
+          5.375,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_04_yaw01",
+        "pose": [
+          -2.625,
+          5.375,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_04_yaw02",
+        "pose": [
+          -2.625,
+          5.375,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_04_yaw03",
+        "pose": [
+          -2.625,
+          5.375,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_05_yaw00",
+        "pose": [
+          -5.125,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_05_yaw01",
+        "pose": [
+          -5.125,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_05_yaw02",
+        "pose": [
+          -5.125,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_05_yaw03",
+        "pose": [
+          -5.125,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_06_yaw00",
+        "pose": [
+          -0.625,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_06_yaw01",
+        "pose": [
+          -0.625,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_06_yaw02",
+        "pose": [
+          -0.625,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_06_yaw03",
+        "pose": [
+          -0.625,
+          6.375,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      },
+      {
+        "id": "candidate_07_yaw00",
+        "pose": [
+          3.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "id": "candidate_07_yaw01",
+        "pose": [
+          3.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "candidate_07_yaw02",
+        "pose": [
+          3.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          3.141592653589793
+        ]
+      },
+      {
+        "id": "candidate_07_yaw03",
+        "pose": [
+          3.625,
+          -3.625,
+          1.1,
+          0.0,
+          0.1,
+          4.71238898038469
+        ]
+      }
+    ],
+    "resource_paths": [
+      "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore"
+    ]
+  },
+  "provenance": {
+    "house_commit": null,
+    "scene_id": "aws_bookstore_coverage_development",
+    "world_sha256": "5213f8039c89b5d273f21ec376408808e29d259adbc8f509d855dfae000d0de2",
+    "runner_sha256": "c943d983cf1039470cbcccea94df12d84585a02d6cebf06c7470e0e520fad7a8",
+    "camera_sdf_sha256": "bb309b9e60da6cf9eeca724b5354babcda77adfc8e3ee7887abc18d5a7f9e33e",
+    "scenario": "independent camera teleport survey, no robot traversability claim"
+  }
+}

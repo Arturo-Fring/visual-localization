@@ -365,5 +365,8 @@
         4.71238898038469
       ]
     }
+  ],
+  "resource_paths": [
+    "/home/arthur-u/uirs/research-lab/.lab/sources/worlds/aws-bookstore"
   ]
 }

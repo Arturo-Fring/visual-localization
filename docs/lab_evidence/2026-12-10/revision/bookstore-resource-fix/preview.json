@@ -1,0 +1,198 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-coverage-dev/attempt-1796876897077299321/capture",
+  "views": [
+    {
+      "id": "candidate_00_yaw00",
+      "rgb_std": 81.80370018490153,
+      "valid_depth_fraction": 0.9618880208333334,
+      "median_valid_depth_m": 2.11806583404541
+    },
+    {
+      "id": "candidate_00_yaw01",
+      "rgb_std": 73.47142387842044,
+      "valid_depth_fraction": 0.8997786458333333,
+      "median_valid_depth_m": 2.5684690475463867
+    },
+    {
+      "id": "candidate_00_yaw02",
+      "rgb_std": 68.44951353805837,
+      "valid_depth_fraction": 0.831484375,
+      "median_valid_depth_m": 1.531264066696167
+    },
+    {
+      "id": "candidate_00_yaw03",
+      "rgb_std": 51.79139764907826,
+      "valid_depth_fraction": 0.9666666666666667,
+      "median_valid_depth_m": 3.195413112640381
+    },
+    {
+      "id": "candidate_01_yaw00",
+      "rgb_std": 76.59395056927994,
+      "valid_depth_fraction": 0.8861458333333333,
+      "median_valid_depth_m": 2.1403419971466064
+    },
+    {
+      "id": "candidate_01_yaw01",
+      "rgb_std": 47.50127024828143,
+      "valid_depth_fraction": 0.7204817708333333,
+      "median_valid_depth_m": 3.182898759841919
+    },
+    {
+      "id": "candidate_01_yaw02",
+      "rgb_std": 74.21717806591464,
+      "valid_depth_fraction": 0.6454947916666667,
+      "median_valid_depth_m": 1.1107094287872314
+    },
+    {
+      "id": "candidate_01_yaw03",
+      "rgb_std": 64.84403520123348,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 2.9999852180480957
+    },
+    {
+      "id": "candidate_02_yaw00",
+      "rgb_std": 32.863656978781115,
+      "valid_depth_fraction": 0.9973958333333334,
+      "median_valid_depth_m": 0.8006057143211365
+    },
+    {
+      "id": "candidate_02_yaw01",
+      "rgb_std": 62.56479807726108,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 1.1353263854980469
+    },
+    {
+      "id": "candidate_02_yaw02",
+      "rgb_std": 50.94207156085893,
+      "valid_depth_fraction": 0.6676302083333333,
+      "median_valid_depth_m": 2.6772966384887695
+    },
+    {
+      "id": "candidate_02_yaw03",
+      "rgb_std": 75.89175178562235,
+      "valid_depth_fraction": 0.8389713541666667,
+      "median_valid_depth_m": 1.5181231498718262
+    },
+    {
+      "id": "candidate_03_yaw00",
+      "rgb_std": 41.25307313670359,
+      "valid_depth_fraction": 0.9413020833333333,
+      "median_valid_depth_m": 3.396653652191162
+    },
+    {
+      "id": "candidate_03_yaw01",
+      "rgb_std": 57.098412278201394,
+      "valid_depth_fraction": 0.8767317708333333,
+      "median_valid_depth_m": 2.3979361057281494
+    },
+    {
+      "id": "candidate_03_yaw02",
+      "rgb_std": 81.99885553479392,
+      "valid_depth_fraction": 0.8291276041666666,
+      "median_valid_depth_m": 1.0803033113479614
+    },
+    {
+      "id": "candidate_03_yaw03",
+      "rgb_std": 78.1335423800604,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 2.2486321926116943
+    },
+    {
+      "id": "candidate_04_yaw00",
+      "rgb_std": 71.03158110119115,
+      "valid_depth_fraction": 0.9940885416666667,
+      "median_valid_depth_m": 3.138186454772949
+    },
+    {
+      "id": "candidate_04_yaw01",
+      "rgb_std": 68.70542348441559,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 1.8046890497207642
+    },
+    {
+      "id": "candidate_04_yaw02",
+      "rgb_std": 41.15511586173758,
+      "valid_depth_fraction": 0.64453125,
+      "median_valid_depth_m": 2.959354877471924
+    },
+    {
+      "id": "candidate_04_yaw03",
+      "rgb_std": 85.48030478430287,
+      "valid_depth_fraction": 0.7511588541666666,
+      "median_valid_depth_m": 1.9471771717071533
+    },
+    {
+      "id": "candidate_05_yaw00",
+      "rgb_std": 70.47330914062195,
+      "valid_depth_fraction": 0.9311848958333333,
+      "median_valid_depth_m": 2.8916232585906982
+    },
+    {
+      "id": "candidate_05_yaw01",
+      "rgb_std": 67.81705712171873,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.8312140703201294
+    },
+    {
+      "id": "candidate_05_yaw02",
+      "rgb_std": 35.41353637646441,
+      "valid_depth_fraction": 0.5212760416666666,
+      "median_valid_depth_m": 2.0317652225494385
+    },
+    {
+      "id": "candidate_05_yaw03",
+      "rgb_std": 64.11091121355197,
+      "valid_depth_fraction": 0.6837760416666666,
+      "median_valid_depth_m": 2.7059388160705566
+    },
+    {
+      "id": "candidate_06_yaw00",
+      "rgb_std": 92.70024669557145,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 1.8806368112564087
+    },
+    {
+      "id": "candidate_06_yaw01",
+      "rgb_std": 65.90704377612558,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 0.8040547966957092
+    },
+    {
+      "id": "candidate_06_yaw02",
+      "rgb_std": 53.74445804585593,
+      "valid_depth_fraction": 0.754375,
+      "median_valid_depth_m": 2.397918462753296
+    },
+    {
+      "id": "candidate_06_yaw03",
+      "rgb_std": 74.71281804314269,
+      "valid_depth_fraction": 0.768046875,
+      "median_valid_depth_m": 2.88728928565979
+    },
+    {
+      "id": "candidate_07_yaw00",
+      "rgb_std": 61.291629402661016,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 3.7039971351623535
+    },
+    {
+      "id": "candidate_07_yaw01",
+      "rgb_std": 49.41059770832957,
+      "valid_depth_fraction": 0.931875,
+      "median_valid_depth_m": 4.155548572540283
+    },
+    {
+      "id": "candidate_07_yaw02",
+      "rgb_std": 65.93901669610224,
+      "valid_depth_fraction": 0.8454166666666667,
+      "median_valid_depth_m": 2.1059603691101074
+    },
+    {
+      "id": "candidate_07_yaw03",
+      "rgb_std": 49.265768864918115,
+      "valid_depth_fraction": 1.0,
+      "median_valid_depth_m": 3.2152345180511475
+    }
+  ],
+  "all_views_nonblank": true
+}

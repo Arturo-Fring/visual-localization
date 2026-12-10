@@ -31,3 +31,4 @@ def test_selected_centres_avoid_collision_and_keep_four_headings(tmp_path: Path)
     assert all(not collision[tuple(row["cell"])] for row in result["selected"])
     assert config["minimum_world_models"] == 139
     assert config["require_nonblank_rgbd"] is True
+    assert config["resource_paths"] == [str(world.parents[1].resolve())]
