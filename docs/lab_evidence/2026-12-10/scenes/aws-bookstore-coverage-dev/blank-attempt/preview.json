@@ -1,0 +1,198 @@
+{
+  "capture": "/home/arthur-u/uirs/research-lab/.lab/queue/aws-bookstore-coverage-dev/attempt-1796874755591167981/capture",
+  "views": [
+    {
+      "id": "candidate_00_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_00_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_00_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_00_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_01_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_01_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_01_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_01_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_02_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_02_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_02_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_02_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_03_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_03_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_03_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_03_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_04_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_04_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_04_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_04_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_05_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_05_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_05_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_05_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_06_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_06_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_06_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_06_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_07_yaw00",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_07_yaw01",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_07_yaw02",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    },
+    {
+      "id": "candidate_07_yaw03",
+      "rgb_std": 0.0,
+      "valid_depth_fraction": 0.0,
+      "median_valid_depth_m": null
+    }
+  ],
+  "all_views_nonblank": false
+}

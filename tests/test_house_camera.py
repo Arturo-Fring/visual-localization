@@ -13,6 +13,12 @@ spec.loader.exec_module(m)
 
 
 class CameraGeometryTests(unittest.TestCase):
+    def test_blank_rgbd_gate_requires_both_missing_visual_and_depth(self):
+        """Пустое изображение при подготовке данных не даёт ложный passed."""
+        self.assertTrue(m.blank_rgbd_record({"rgb_std": 0., "valid_depth_fraction": 0.}))
+        self.assertFalse(m.blank_rgbd_record({"rgb_std": 30., "valid_depth_fraction": 0.}))
+        self.assertFalse(m.blank_rgbd_record({"rgb_std": 0., "valid_depth_fraction": .8}))
+
     def test_resume_keeps_only_unsaved_views_and_checks_existing_files(self):
         import json, tempfile
         from uirs.research.lab import hash_file

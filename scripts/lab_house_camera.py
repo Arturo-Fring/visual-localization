@@ -66,6 +66,11 @@ def camera_sdf(config: dict) -> str:
     return render_camera_sdf(CameraSettings.from_mapping(config))
 
 
+def blank_rgbd_record(record: dict) -> bool:
+    """Определить кадр с одноцветным RGB и практически отсутствующей глубиной."""
+    return record["rgb_std"] <= 1 and record["valid_depth_fraction"] <= .1
+
+
 def remaining_config(capture: Path) -> dict:
     """Продолжить съёмку в новом каталоге, сохранив готовые виды в прежней записи."""
     config = json.loads((capture / "config.json").read_text())
@@ -250,6 +255,8 @@ def execute(config: dict, output: Path) -> None:
                 bridge,
                 settings,
             )
+            if config.get("require_nonblank_rgbd", False) and blank_rgbd_record(record):
+                raise RuntimeError(f"Пустой RGB-D кадр при загруженном мире: {view['id']}")
             state["completed_views"].append(record)
             write_json(output / "observations.json", state["completed_views"])
             write_json(output / "status.json", state)

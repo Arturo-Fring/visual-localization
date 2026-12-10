@@ -1,0 +1,117 @@
+{
+  "selection": "RGB-D admissible AND NOT inflated collision surface",
+  "physical_robot_traversal_verified": false,
+  "min_margin_in_screened_mask_m": 0.5,
+  "component_sizes": [
+    322,
+    195,
+    27,
+    16,
+    8,
+    2,
+    2,
+    1,
+    1,
+    1
+  ],
+  "selected": [
+    {
+      "component_rank": 1,
+      "cell": [
+        25,
+        27
+      ],
+      "xy_m": [
+        -0.875,
+        -0.875
+      ],
+      "clearance_in_screened_mask_m": 1.0
+    },
+    {
+      "component_rank": 1,
+      "cell": [
+        14,
+        11
+      ],
+      "xy_m": [
+        -4.875,
+        -3.625
+      ],
+      "clearance_in_screened_mask_m": 0.5
+    },
+    {
+      "component_rank": 1,
+      "cell": [
+        39,
+        37
+      ],
+      "xy_m": [
+        1.625,
+        2.625
+      ],
+      "clearance_in_screened_mask_m": 0.5
+    },
+    {
+      "component_rank": 1,
+      "cell": [
+        14,
+        33
+      ],
+      "xy_m": [
+        0.625,
+        -3.625
+      ],
+      "clearance_in_screened_mask_m": 0.5
+    },
+    {
+      "component_rank": 2,
+      "cell": [
+        50,
+        20
+      ],
+      "xy_m": [
+        -2.625,
+        5.375
+      ],
+      "clearance_in_screened_mask_m": 1.5
+    },
+    {
+      "component_rank": 2,
+      "cell": [
+        54,
+        10
+      ],
+      "xy_m": [
+        -5.125,
+        6.375
+      ],
+      "clearance_in_screened_mask_m": 0.5
+    },
+    {
+      "component_rank": 2,
+      "cell": [
+        54,
+        28
+      ],
+      "xy_m": [
+        -0.625,
+        6.375
+      ],
+      "clearance_in_screened_mask_m": 0.5
+    },
+    {
+      "component_rank": 3,
+      "cell": [
+        14,
+        45
+      ],
+      "xy_m": [
+        3.625,
+        -3.625
+      ],
+      "clearance_in_screened_mask_m": 0.5
+    }
+  ],
+  "views": 32,
+  "world_sha256": "5213f8039c89b5d273f21ec376408808e29d259adbc8f509d855dfae000d0de2"
+}

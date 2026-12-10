@@ -305,3 +305,10 @@ Assimp из ROS-контейнера, `scripts/lab_prepare_bookstore_collision.s
 присваивать наблюдению далёкую геометрическую область; сценарий
 `scripts/lab_assign_observations_to_regions.py` показывает расстояния,
 неизвестные позиции и отдельный collision-скрининг исходных камер.
+
+`scripts/lab_select_bookstore_coverage_views.py` выбирает новые XY из
+RGB-D/collision-пересечения, сохраняет конфигурацию четырёх направлений
+и диагностический план. `configs/lab/aws-bookstore-coverage-dev.json`
+запускает ограниченную сессию; опциональный gate `require_nonblank_rgbd`
+находится в `scripts/lab_house_camera.py`. Пустые пилотные кадры и
+условия проверки: `docs/BOOKSTORE_COVERAGE_CAPTURE_2026-12-10.md`.
