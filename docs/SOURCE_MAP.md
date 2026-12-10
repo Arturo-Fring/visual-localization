@@ -276,3 +276,10 @@ FP32/FP16/INT8/PCA для глобальных дескрипторов.
 простых признаков качества reference-кадров с правильными top-1
 попаданиями независимых query; ограничения в
 `docs/QUALITY_VS_RETRIEVAL_2026-12-06.md`.
+
+`uirs/maps/place_partition.py` содержит два независимых способа получить
+гипотезы областей: ядра свободного пространства по просвету и recursive
+Normalized Cut графа наблюдений. `scripts/lab_partition_places.py`
+сохраняет планы, метки, контакты и группы; самостоятельное начало —
+`examples/library/partition_observed_space.py`. Проверка пяти сцен и
+ограничения: `docs/AUTOMATIC_PLACE_PARTITION_2026-12-10.md`.

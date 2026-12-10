@@ -1,0 +1,144 @@
+{
+  "input": "docs/lab_evidence/2026-12-10/scenes/clearpath-office-camera-pilot/free-space/free_space2d.npz",
+  "core_clearance_m": 0.75,
+  "min_core_cells": 10,
+  "source": "sensor RGB-D occupancy + evaluation GT poses",
+  "physical_transitions_verified": false,
+  "regions": [
+    {
+      "id": 1,
+      "cells": 189,
+      "area_m2": 11.8125,
+      "center_xy_m": [
+        -1.2334656084656084,
+        -3.5363756613756614
+      ],
+      "bbox_xy_m": [
+        [
+          -3.625,
+          -6.375
+        ],
+        [
+          1.125,
+          -0.375
+        ]
+      ],
+      "has_clearance_core": true
+    },
+    {
+      "id": 2,
+      "cells": 269,
+      "area_m2": 16.8125,
+      "center_xy_m": [
+        -3.3536245353159853,
+        0.016263940520446097
+      ],
+      "bbox_xy_m": [
+        [
+          -5.375,
+          -3.625
+        ],
+        [
+          -0.125,
+          3.375
+        ]
+      ],
+      "has_clearance_core": true
+    },
+    {
+      "id": 3,
+      "cells": 136,
+      "area_m2": 8.5,
+      "center_xy_m": [
+        2.3400735294117645,
+        0.1323529411764706
+      ],
+      "bbox_xy_m": [
+        [
+          0.125,
+          -1.625
+        ],
+        [
+          5.375,
+          1.625
+        ]
+      ],
+      "has_clearance_core": true
+    },
+    {
+      "id": 4,
+      "cells": 385,
+      "area_m2": 24.0625,
+      "center_xy_m": [
+        -0.20941558441558442,
+        4.039935064935065
+      ],
+      "bbox_xy_m": [
+        [
+          -3.375,
+          0.375
+        ],
+        [
+          2.875,
+          6.375
+        ]
+      ],
+      "has_clearance_core": true
+    },
+    {
+      "id": 5,
+      "cells": 2,
+      "area_m2": 0.125,
+      "center_xy_m": [
+        -5.0,
+        -0.875
+      ],
+      "bbox_xy_m": [
+        [
+          -5.125,
+          -0.875
+        ],
+        [
+          -4.875,
+          -0.875
+        ]
+      ],
+      "has_clearance_core": false
+    }
+  ],
+  "candidate_edges": [
+    {
+      "source": 1,
+      "target": 3,
+      "boundary_m": 1.0,
+      "verification": "candidate_shared_grid_boundary"
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "boundary_m": 1.0,
+      "verification": "candidate_shared_grid_boundary"
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "boundary_m": 0.5,
+      "verification": "candidate_shared_grid_boundary"
+    },
+    {
+      "source": 2,
+      "target": 4,
+      "boundary_m": 1.0,
+      "verification": "candidate_shared_grid_boundary"
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "boundary_m": 1.0,
+      "verification": "candidate_shared_grid_boundary"
+    }
+  ],
+  "region_count": 5,
+  "boundary_count": 5,
+  "unseeded_fragments": 1
+}

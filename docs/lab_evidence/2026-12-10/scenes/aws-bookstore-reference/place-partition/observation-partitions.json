@@ -1,0 +1,135 @@
+{
+  "source": "reference RGB-D IoU + evaluation GT poses",
+  "input": "docs/lab_evidence/2026-12-10/scenes/aws-bookstore-reference/dominating-views/voxel_iou.npz",
+  "weight": "pairwise observed voxel IoU",
+  "n_observations": 16,
+  "cases": [
+    {
+      "threshold": 0.2,
+      "groups": [
+        {
+          "id": 1,
+          "observation_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw090"
+          ]
+        },
+        {
+          "id": 2,
+          "observation_ids": [
+            "desk_yaw180",
+            "desk_yaw270",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw180",
+            "south_yaw270",
+            "west_yaw180",
+            "west_yaw270"
+          ]
+        }
+      ],
+      "accepted_ncuts": [
+        0.1543661812972893
+      ]
+    },
+    {
+      "threshold": 0.35,
+      "groups": [
+        {
+          "id": 1,
+          "observation_ids": [
+            "desk_yaw000",
+            "desk_yaw090",
+            "east_yaw000",
+            "east_yaw090",
+            "east_yaw180",
+            "south_yaw090",
+            "west_yaw000",
+            "west_yaw090"
+          ]
+        },
+        {
+          "id": 2,
+          "observation_ids": [
+            "desk_yaw180",
+            "south_yaw180",
+            "west_yaw180"
+          ]
+        },
+        {
+          "id": 3,
+          "observation_ids": [
+            "desk_yaw270",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw270",
+            "west_yaw270"
+          ]
+        }
+      ],
+      "accepted_ncuts": [
+        0.1543661812972893,
+        0.25784656224596164
+      ]
+    },
+    {
+      "threshold": 0.5,
+      "groups": [
+        {
+          "id": 1,
+          "observation_ids": [
+            "desk_yaw000",
+            "south_yaw090",
+            "west_yaw000"
+          ]
+        },
+        {
+          "id": 2,
+          "observation_ids": [
+            "desk_yaw090",
+            "east_yaw090",
+            "west_yaw090"
+          ]
+        },
+        {
+          "id": 3,
+          "observation_ids": [
+            "desk_yaw180",
+            "south_yaw180",
+            "west_yaw180"
+          ]
+        },
+        {
+          "id": 4,
+          "observation_ids": [
+            "desk_yaw270",
+            "east_yaw270",
+            "south_yaw000",
+            "south_yaw270",
+            "west_yaw270"
+          ]
+        },
+        {
+          "id": 5,
+          "observation_ids": [
+            "east_yaw000",
+            "east_yaw180"
+          ]
+        }
+      ],
+      "accepted_ncuts": [
+        0.1543661812972893,
+        0.25784656224596164,
+        0.3740361409924569,
+        0.40917066978602173
+      ]
+    }
+  ],
+  "note": "\u0413\u0440\u0443\u043f\u043f\u044b \u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u044f\u0432\u043b\u044f\u044e\u0442\u0441\u044f \u0444\u0438\u0437\u0438\u0447\u0435\u0441\u043a\u0438\u043c\u0438 \u043e\u0431\u043b\u0430\u0441\u0442\u044f\u043c\u0438 \u0438\u043b\u0438 \u043f\u0435\u0440\u0435\u0445\u043e\u0434\u0430\u043c\u0438"
+}
