@@ -1,0 +1,8 @@
+{
+  "run_id": "house_open_development_dec11",
+  "route_id": "query",
+  "certificate": "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+  "certificate_sha256": "7b4f8347b0a7979219834a08cc05297db6bb648ffece068d3c4bcd9e79925ec9",
+  "speed": 0.16,
+  "record_seconds": 235
+}

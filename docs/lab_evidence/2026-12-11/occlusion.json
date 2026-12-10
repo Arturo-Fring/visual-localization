@@ -1,0 +1,27 @@
+{
+  "mask": "bottom 25%, RGB (128,128,128)",
+  "threshold": 0.511074423789978,
+  "encoder_p50_ms": 96.1779685003421,
+  "independent": {
+    "frames": 154,
+    "known_frames": 121,
+    "unknown_frames": 33,
+    "known_accuracy": 0.6528925619834711,
+    "known_macro_accuracy": 0.5615750528541227,
+    "accepted_known_accuracy": 0.9186046511627907,
+    "known_reject_rate": 0.2892561983471074,
+    "unknown_recall": 1.0,
+    "unknown_precision": 0.4852941176470588
+  },
+  "tracker": {
+    "frames": 154,
+    "known_frames": 121,
+    "unknown_frames": 33,
+    "known_accuracy": 0.6528925619834711,
+    "known_macro_accuracy": 0.5615750528541227,
+    "accepted_known_accuracy": 0.9186046511627907,
+    "known_reject_rate": 0.2892561983471074,
+    "unknown_recall": 1.0,
+    "unknown_precision": 0.4852941176470588
+  }
+}

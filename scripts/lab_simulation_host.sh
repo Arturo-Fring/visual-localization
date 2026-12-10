@@ -34,10 +34,14 @@ cleanup_lab() {
 trap cleanup_lab EXIT
 trap 'exit 130' INT
 trap 'exit 143' TERM
+renderer=(--env __NV_PRIME_RENDER_OFFLOAD=1 --env __GLX_VENDOR_LIBRARY_NAME=nvidia)
+if [[ "${UIRS_GAZEBO_RENDERER:-nvidia}" == mesa ]]; then
+  renderer=(--env LIBGL_ALWAYS_SOFTWARE=1 --env __GLX_VENDOR_LIBRARY_NAME=mesa --env LP_NUM_THREADS=2)
+fi
 podman exec --user arthur-u --env USER=arthur-u --env LOGNAME=arthur-u \
   --env UIRS_LAB_RUNNER="$LAB_RUNNER" \
   --env DISPLAY="$DISPLAY" --env XAUTHORITY="$XAUTHORITY" \
-  --env __NV_PRIME_RENDER_OFFLOAD=1 --env __GLX_VENDOR_LIBRARY_NAME=nvidia \
+  "${renderer[@]}" \
   ros1-nvidia timeout --signal=INT --kill-after=30 660 \
   bash "$LAB_REPO/scripts/lab_ros_entry.sh" "$@" &
 wait $!

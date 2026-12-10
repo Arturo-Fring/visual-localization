@@ -1,0 +1,313 @@
+{
+  "scene": "AWS Small House",
+  "model": "EigenPlaces",
+  "summary": {
+    "frame_count": 154,
+    "reference_count": 32,
+    "validation_count": 177,
+    "rejection_threshold": 0.511074423789978,
+    "engine_ms": {
+      "total": 68.2615900223027,
+      "per_frame_mean": 0.4432570780669006,
+      "p95": 0.6892819003041949
+    },
+    "rejected_count": 33
+  },
+  "provenance": {
+    "reference_session": "revision-house-reference",
+    "validation_session": "house-route-validation",
+    "query_session": "house_open_development_dec11",
+    "map_sha256": "af522d092dadc8b16dd64b6766223d6bcde31d80f9420be1fe4b14789eacca85",
+    "reference_index_sha256": "6f25007ff531a746970d9ff735e8f09950c88337f061f266f0759b4e960aae8f",
+    "validation_index_sha256": "5de3eb911c7403edc90c11a5bbf544cd906e7ebc46f27aa32700d6f42e12a0e1",
+    "query_index_sha256": "7e3874b4477ff801a23648b4b61f2f493d9ca92b872405607761b24ac02d7900",
+    "query_features_sha256": "30dd0d9903973a3a25475c1bba584acd61d06bc954b643c1191282319622d2aa",
+    "reference_features_sha256": "14b40b43c463b7b17d4463b7b1c29a2a13ba05b1ae1e8245a167e3f44bd7d803",
+    "checkpoint_sha256": "b47ea1efb51041604e9c135508764175bbaa98dece47b47da664517317d0aff3",
+    "reference_adapter_sha256": "95ae1accba636c1f110b45b89d7550466269a285e58a316c6ea553d0679e7283",
+    "query_adapter_sha256": "95ae1accba636c1f110b45b89d7550466269a285e58a316c6ea553d0679e7283",
+    "query_GT_used_for_inference": false,
+    "query_depth_or_odometry_used": false,
+    "cross_split_RGB_duplicates": 0,
+    "selection_applied_to_localizer": false,
+    "timing_scope": "Поиск по готовому RGB-дескриптору, фильтр и Дейкстра; без кодирования RGB и I/O."
+  },
+  "settings": {
+    "temperature": 0.07,
+    "rate_per_second": 0.2,
+    "recovery": 0.02,
+    "validation_quantile": 0.05
+  },
+  "evaluation": {
+    "metrics": {
+      "independent": {
+        "frames": 154,
+        "known_frames": 121,
+        "unknown_frames": 33,
+        "known_accuracy": 0.859504132231405,
+        "known_macro_accuracy": 0.8454359288202618,
+        "accepted_known_accuracy": 0.896551724137931,
+        "known_reject_rate": 0.04132231404958678,
+        "unknown_recall": 0.8484848484848485,
+        "unknown_precision": 0.8484848484848485,
+        "known_correct": 104,
+        "unknown_rejected": 28
+      },
+      "tracker": {
+        "frames": 154,
+        "known_frames": 121,
+        "unknown_frames": 33,
+        "known_accuracy": 0.8512396694214877,
+        "known_macro_accuracy": 0.8284766029564071,
+        "accepted_known_accuracy": 0.8879310344827587,
+        "known_reject_rate": 0.04132231404958678,
+        "unknown_recall": 0.8484848484848485,
+        "unknown_precision": 0.8484848484848485,
+        "known_correct": 103,
+        "unknown_rejected": 28
+      }
+    },
+    "selection": {
+      "uniform-2": {
+        "reference_ids": [
+          "reference_00000",
+          "reference_00004",
+          "reference_00008",
+          "reference_00012",
+          "reference_00016",
+          "reference_00020",
+          "reference_00024",
+          "reference_00028"
+        ],
+        "threshold": 0.46744030714035034,
+        "independent": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.8429752066115702,
+          "known_macro_accuracy": 0.8364221967343142,
+          "accepted_known_accuracy": 0.8869565217391304,
+          "known_reject_rate": 0.049586776859504134,
+          "unknown_recall": 0.6666666666666666,
+          "unknown_precision": 0.7857142857142857,
+          "known_correct": 102,
+          "unknown_rejected": 22
+        },
+        "tracker": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.8181818181818182,
+          "known_macro_accuracy": 0.8004910226452455,
+          "accepted_known_accuracy": 0.8608695652173913,
+          "known_reject_rate": 0.049586776859504134,
+          "unknown_recall": 0.6666666666666666,
+          "unknown_precision": 0.7857142857142857,
+          "known_correct": 99,
+          "unknown_rejected": 22
+        }
+      },
+      "facility-2": {
+        "reference_ids": [
+          "reference_00001",
+          "reference_00004",
+          "reference_00009",
+          "reference_00011",
+          "reference_00017",
+          "reference_00021",
+          "reference_00029",
+          "reference_00027"
+        ],
+        "threshold": 0.332664430141449,
+        "independent": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.4049586776859504,
+          "known_macro_accuracy": 0.36193554507507997,
+          "accepted_known_accuracy": 0.4188034188034188,
+          "known_reject_rate": 0.03305785123966942,
+          "unknown_recall": 0.030303030303030304,
+          "unknown_precision": 0.2,
+          "known_correct": 49,
+          "unknown_rejected": 1
+        },
+        "tracker": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.5041322314049587,
+          "known_macro_accuracy": 0.45219412370575157,
+          "accepted_known_accuracy": 0.5213675213675214,
+          "known_reject_rate": 0.03305785123966942,
+          "unknown_recall": 0.030303030303030304,
+          "unknown_precision": 0.2,
+          "known_correct": 61,
+          "unknown_rejected": 1
+        }
+      },
+      "uniform-4": {
+        "reference_ids": [
+          "reference_00000",
+          "reference_00002",
+          "reference_00004",
+          "reference_00006",
+          "reference_00008",
+          "reference_00010",
+          "reference_00012",
+          "reference_00014",
+          "reference_00016",
+          "reference_00018",
+          "reference_00020",
+          "reference_00022",
+          "reference_00024",
+          "reference_00026",
+          "reference_00028",
+          "reference_00030"
+        ],
+        "threshold": 0.5024099946022034,
+        "independent": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.8429752066115702,
+          "known_macro_accuracy": 0.8358665508298311,
+          "accepted_known_accuracy": 0.8869565217391304,
+          "known_reject_rate": 0.049586776859504134,
+          "unknown_recall": 0.7575757575757576,
+          "unknown_precision": 0.8064516129032258,
+          "known_correct": 102,
+          "unknown_rejected": 25
+        },
+        "tracker": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.8347107438016529,
+          "known_macro_accuracy": 0.813325087804892,
+          "accepted_known_accuracy": 0.8782608695652174,
+          "known_reject_rate": 0.049586776859504134,
+          "unknown_recall": 0.7575757575757576,
+          "unknown_precision": 0.8064516129032258,
+          "known_correct": 101,
+          "unknown_rejected": 25
+        }
+      },
+      "facility-4": {
+        "reference_ids": [
+          "reference_00001",
+          "reference_00004",
+          "reference_00007",
+          "reference_00006",
+          "reference_00009",
+          "reference_00011",
+          "reference_00014",
+          "reference_00012",
+          "reference_00017",
+          "reference_00021",
+          "reference_00023",
+          "reference_00022",
+          "reference_00029",
+          "reference_00027",
+          "reference_00025",
+          "reference_00030"
+        ],
+        "threshold": 0.3700715899467468,
+        "independent": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.4132231404958678,
+          "known_macro_accuracy": 0.38722385325812503,
+          "accepted_known_accuracy": 0.43478260869565216,
+          "known_reject_rate": 0.049586776859504134,
+          "unknown_recall": 0.36363636363636365,
+          "unknown_precision": 0.6666666666666666,
+          "known_correct": 50,
+          "unknown_rejected": 12
+        },
+        "tracker": {
+          "frames": 154,
+          "known_frames": 121,
+          "unknown_frames": 33,
+          "known_accuracy": 0.4793388429752066,
+          "known_macro_accuracy": 0.45574840296382524,
+          "accepted_known_accuracy": 0.5043478260869565,
+          "known_reject_rate": 0.049586776859504134,
+          "unknown_recall": 0.36363636363636365,
+          "unknown_precision": 0.6666666666666666,
+          "known_correct": 58,
+          "unknown_rejected": 12
+        }
+      }
+    },
+    "groups": {
+      "shift_<1m": {
+        "count": 102,
+        "independent": 100,
+        "tracker": 97
+      },
+      "angle_<45deg": {
+        "count": 121,
+        "independent": 104,
+        "tracker": 103
+      },
+      "x_decreasing": {
+        "count": 31,
+        "independent": 22,
+        "tracker": 24
+      },
+      "shift_>=1m": {
+        "count": 19,
+        "independent": 4,
+        "tracker": 6
+      },
+      "x_stationary": {
+        "count": 37,
+        "independent": 37,
+        "tracker": 37
+      },
+      "x_increasing": {
+        "count": 52,
+        "independent": 44,
+        "tracker": 41
+      }
+    }
+  },
+  "geometry": {
+    "known": 121,
+    "correct": {
+      "vpr": 109,
+      "matches": 78,
+      "pnp": 100
+    },
+    "pnp_fixed": 0,
+    "pnp_broke": 9,
+    "frames": 154,
+    "median_geometry_ms": 76.21828250012186
+  },
+  "dust2": {
+    "glb_sha256": "77de8d4815005de52eaa84d8bf5fe909323456e8f492453fae9c0684bf69ab98",
+    "scale": 1.0,
+    "visual_meshes": 35,
+    "collision_meshes": 32,
+    "triangles": 64881,
+    "gazebo_capture": [
+      {
+        "id": "site_north",
+        "rgb_std": 69.83026185360403,
+        "valid_depth_fraction": 0.3722265625
+      },
+      {
+        "id": "long_east",
+        "rgb_std": 59.61518052037764,
+        "valid_depth_fraction": 0.21256510416666666
+      },
+      {
+        "id": "ramp_south",
+        "rgb_std": 68.27974546367423,
+        "valid_depth_fraction": 0.18075520833333333
+      }
+    ]
+  }
+}

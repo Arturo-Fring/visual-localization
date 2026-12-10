@@ -1,0 +1,37 @@
+{
+  "jobs": [
+    {
+      "id": "house-open-development-dec11",
+      "argv": [
+        "bash",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "--house-route",
+        "--execute",
+        "--config",
+        "{repo}/configs/scenarios/house-route-open-development.json",
+        "--output",
+        "{attempt}/capture"
+      ],
+      "inputs": [
+        "{repo}/configs/scenarios/house-route-open-development.json",
+        "/home/arthur-u/uirs/research-lab/configs/scenarios/house-route-certificate.json",
+        "{repo}/scripts/lab_house_route.py",
+        "{repo}/uirs/research/route_control.py",
+        "{repo}/scripts/lab_simulation_host.sh",
+        "{repo}/scripts/lab_ros_entry.sh",
+        "{repo}/robot/ros1/uirs_youbot_sim",
+        "{repo}/scripts/lab_simulation.py",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_description",
+        "/home/arthur-u/youbot_sim_ws/src/youbot_simulation/youbot_gazebo_control",
+        "/home/arthur-u/youbot_sim_ws/src/mecanum_drive_controller",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libmecanum_drive_controller.so",
+        "/home/arthur-u/youbot_sim_ws/devel/lib/libuirs_mecanum_friction_plugin.so"
+      ],
+      "timeout_s": 640,
+      "reserve_bytes": 6000000000,
+      "env": {
+        "UIRS_GAZEBO_RENDERER": "mesa"
+      }
+    }
+  ]
+}
