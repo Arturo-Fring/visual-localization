@@ -1,0 +1,30 @@
+{
+  "reference": "route_forward",
+  "query": "route_reverse development, not closed test",
+  "features": "saved CosPlace RGB descriptors",
+  "reference_metric_source": "evaluation GT poses, map authoring only",
+  "query_metric_source": "evaluation GT poses, metrics only",
+  "inference": "single-frame cosine nearest reference, no temporal/graph filter",
+  "cases": [
+    {
+      "budget": 16,
+      "reference_count": 16,
+      "query_count": 71,
+      "edge_median_absolute_error_m": 2.044350320805073,
+      "edge_p90_absolute_error_m": 6.766261665317623,
+      "node_median_absolute_error_m": 1.7908534475179376,
+      "node_p90_absolute_error_m": 7.2090141686808975,
+      "mean_similarity": 0.7752537022052581
+    },
+    {
+      "budget": 74,
+      "reference_count": 74,
+      "query_count": 71,
+      "edge_median_absolute_error_m": 2.824690984035535,
+      "edge_p90_absolute_error_m": 6.410490224768813,
+      "node_median_absolute_error_m": 2.1410139939069337,
+      "node_p90_absolute_error_m": 7.2090141686808975,
+      "mean_similarity": 0.7955926024588837
+    }
+  ]
+}

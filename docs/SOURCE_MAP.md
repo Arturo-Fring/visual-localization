@@ -293,3 +293,10 @@ Assimp из ROS-контейнера, `scripts/lab_prepare_bookstore_collision.s
 `examples/library/check_collision_geometry.py`. Чувствительность к
 высоте/числу свободных уровней — `scripts/lab_free_space_sensitivity.py`.
 Проверка и ограничения: `docs/COLLISION_FREE_SPACE_CONTROL_2026-12-10.md`.
+
+`uirs/maps/topometric_route.py` хранит направленные участки маршрута,
+промежуточные RGB-дескрипторы и метрическую координату вдоль ребра.
+Самостоятельный пример — `examples/library/localize_on_transition.py`;
+`scripts/lab_topometric_route_pilot.py` сравнивает обратный development-
+проход с дискретной квантизацией того же совпадения. Отрицательный
+результат и источники GT: `docs/TOPOMETRIC_TRANSITION_PILOT_2026-12-10.md`.

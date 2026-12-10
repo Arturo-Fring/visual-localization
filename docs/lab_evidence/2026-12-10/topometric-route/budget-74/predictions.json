@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "route_reverse_000000",
+    "reference_id": "route_forward_000003",
+    "similarity": 0.9048469654363164,
+    "s_m": 0.0946561068781051,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.023664026719526277,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000001",
+    "reference_id": "route_forward_000003",
+    "similarity": 0.9052401276812405,
+    "s_m": 0.0946561068781051,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.023664026719526277,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000002",
+    "reference_id": "route_forward_000003",
+    "similarity": 0.9044962170941124,
+    "s_m": 0.0946561068781051,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.023664026719526277,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000003",
+    "reference_id": "route_forward_000003",
+    "similarity": 0.9117984443030017,
+    "s_m": 0.0946561068781051,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.023664026719526277,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000004",
+    "reference_id": "route_forward_000004",
+    "similarity": 0.9064869020655753,
+    "s_m": 0.2110245636077659,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.05275614090194147,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000005",
+    "reference_id": "route_forward_000003",
+    "similarity": 0.9064144019799222,
+    "s_m": 0.0946561068781051,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.023664026719526277,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000006",
+    "reference_id": "route_forward_000006",
+    "similarity": 0.8969993032907723,
+    "s_m": 0.44275250336327465,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.11068812584081866,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000007",
+    "reference_id": "route_forward_000007",
+    "similarity": 0.8990036762527084,
+    "s_m": 0.5695275162755324,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.1423818790688831,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000008",
+    "reference_id": "route_forward_000007",
+    "similarity": 0.8923477713484886,
+    "s_m": 0.5695275162755324,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.1423818790688831,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000009",
+    "reference_id": "route_forward_000009",
+    "similarity": 0.8796534088983202,
+    "s_m": 0.7985239439120853,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.1996309859780213,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000010",
+    "reference_id": "route_forward_000010",
+    "similarity": 0.8719577908503626,
+    "s_m": 0.9142566434344919,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.22856416085862297,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000011",
+    "reference_id": "route_forward_000013",
+    "similarity": 0.8622427307880611,
+    "s_m": 1.2639277158099906,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.31598192895249766,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000012",
+    "reference_id": "route_forward_000013",
+    "similarity": 0.8441242405211872,
+    "s_m": 1.2639277158099906,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.31598192895249766,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000013",
+    "reference_id": "route_forward_000013",
+    "similarity": 0.8455768120040054,
+    "s_m": 1.2639277158099906,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.31598192895249766,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000014",
+    "reference_id": "route_forward_000014",
+    "similarity": 0.8400813555929805,
+    "s_m": 1.3876878737600764,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.3469219684400191,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000015",
+    "reference_id": "route_forward_000017",
+    "similarity": 0.8138823681112292,
+    "s_m": 1.762158338248189,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.4405395845620472,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000016",
+    "reference_id": "route_forward_000017",
+    "similarity": 0.8092532733706836,
+    "s_m": 1.762158338248189,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.4405395845620472,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000017",
+    "reference_id": "route_forward_000017",
+    "similarity": 0.7817582078286966,
+    "s_m": 1.762158338248189,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.4405395845620472,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000018",
+    "reference_id": "route_forward_000017",
+    "similarity": 0.8048284176698591,
+    "s_m": 1.762158338248189,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.4405395845620472,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000019",
+    "reference_id": "route_forward_000017",
+    "similarity": 0.8156538129183389,
+    "s_m": 1.762158338248189,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.4405395845620472,
+    "nearest_node_s_m": 0.0
+  },
+  {
+    "id": "route_reverse_000020",
+    "reference_id": "route_forward_000021",
+    "similarity": 0.8035725666226698,
+    "s_m": 2.231595360310589,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.5578988400776472,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000021",
+    "reference_id": "route_forward_000021",
+    "similarity": 0.8064182119531997,
+    "s_m": 2.231595360310589,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.5578988400776472,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000022",
+    "reference_id": "route_forward_000024",
+    "similarity": 0.8156967969951145,
+    "s_m": 2.5805416041078217,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.6451354010269554,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000023",
+    "reference_id": "route_forward_000024",
+    "similarity": 0.8410125003109689,
+    "s_m": 2.5805416041078217,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.6451354010269554,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000024",
+    "reference_id": "route_forward_000024",
+    "similarity": 0.8316727085148666,
+    "s_m": 2.5805416041078217,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.6451354010269554,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000025",
+    "reference_id": "route_forward_000025",
+    "similarity": 0.8339196289062817,
+    "s_m": 2.6976268977505473,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.6744067244376368,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000026",
+    "reference_id": "route_forward_000025",
+    "similarity": 0.8361405881598909,
+    "s_m": 2.6976268977505473,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.6744067244376368,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000027",
+    "reference_id": "route_forward_000028",
+    "similarity": 0.8446345137726153,
+    "s_m": 3.0666912906457062,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.7666728226614266,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000028",
+    "reference_id": "route_forward_000028",
+    "similarity": 0.8621357493439533,
+    "s_m": 3.0666912906457062,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.7666728226614266,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000029",
+    "reference_id": "route_forward_000028",
+    "similarity": 0.8656365648217501,
+    "s_m": 3.0666912906457062,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.7666728226614266,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000030",
+    "reference_id": "route_forward_000030",
+    "similarity": 0.8743320622784743,
+    "s_m": 3.2989854332290602,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8247463583072651,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000031",
+    "reference_id": "route_forward_000031",
+    "similarity": 0.8869871920805001,
+    "s_m": 3.429217323588378,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8573043308970945,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000032",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.8893280140304867,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000033",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.8899835261777937,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000034",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.884787199872328,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000035",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8869401638767238,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000036",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8862232578636784,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000037",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8820850618011769,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000038",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.889249776575828,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000039",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8772061197848623,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000040",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8732550847392266,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000041",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8541415723073464,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000042",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8271145862396645,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000043",
+    "reference_id": "route_forward_000037",
+    "similarity": 0.8399597309653526,
+    "s_m": 3.979641076721166,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.9949102691802915,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000044",
+    "reference_id": "route_forward_000038",
+    "similarity": 0.8384894146131128,
+    "s_m": 4.0931575019608495,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.023289375490212372,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000045",
+    "reference_id": "route_forward_000038",
+    "similarity": 0.8153202495721643,
+    "s_m": 4.0931575019608495,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.023289375490212372,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000046",
+    "reference_id": "route_forward_000038",
+    "similarity": 0.7799101000138235,
+    "s_m": 4.0931575019608495,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.023289375490212372,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000047",
+    "reference_id": "route_forward_000038",
+    "similarity": 0.7936406304799609,
+    "s_m": 4.0931575019608495,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.023289375490212372,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000048",
+    "reference_id": "route_forward_000038",
+    "similarity": 0.7823602352999152,
+    "s_m": 4.0931575019608495,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.023289375490212372,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000049",
+    "reference_id": "route_forward_000038",
+    "similarity": 0.7566001351466461,
+    "s_m": 4.0931575019608495,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.023289375490212372,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000050",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.748535494841263,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000051",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.7144948388393928,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000052",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.6664749177009242,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000053",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.6287514020944098,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000054",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.657295108349759,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000055",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.6602748487936023,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000056",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.6603386982687771,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000057",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.6782722295131138,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000058",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.6922880486740117,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000059",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.6784913796147389,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000060",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.6732544948524644,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000061",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.669852165270069,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000062",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.566323304857762,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000063",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.5192693443915306,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000064",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.5108343887935864,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000065",
+    "reference_id": "route_forward_000039",
+    "similarity": 0.40838716871502734,
+    "s_m": 4.20955798681884,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.05238949670471005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000066",
+    "reference_id": "route_forward_000032",
+    "similarity": 0.3785300666186714,
+    "s_m": 3.543219521087202,
+    "edge": [
+      "W0",
+      "C0"
+    ],
+    "edge_fraction": 0.8858048802718005,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000067",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.45230816319763184,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000068",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9234219118518645,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000069",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9306113740659387,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000070",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9383798804543433,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000071",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9466815665897932,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000072",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9486909002233753,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000073",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9486137058355961,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000074",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9489505802662197,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000075",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9483673550276515,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000076",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9480162267424119,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000077",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9470447059953147,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000078",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.946702283092641,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000079",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9463054597245407,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000080",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9473091355974439,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000081",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9475443484150702,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000082",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9482984350520256,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000083",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9488909513843055,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000084",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9488611265104495,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000085",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9487252522763515,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000086",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9482594913419727,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000087",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9482495009649368,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000088",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9485633834869978,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000089",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9483093851905946,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000090",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9479293731542351,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000091",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9479216352827217,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000092",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9476521695997578,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000093",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9474605344174352,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000094",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9476668519965059,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  },
+  {
+    "id": "route_reverse_000095",
+    "reference_id": "route_forward_000049",
+    "similarity": 0.9479278298933984,
+    "s_m": 5.300239004654156,
+    "edge": [
+      "C0",
+      "E0"
+    ],
+    "edge_fraction": 0.3250597511635389,
+    "nearest_node_s_m": 4.0
+  }
+]
