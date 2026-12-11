@@ -9,11 +9,16 @@ from uirs.maps.collision_control import (CollisionInstance, collision_surface_ce
                                          instances_from_expanded_sdf)
 
 
-def test_sdf_model_pose_and_mesh_path(tmp_path: Path) -> None:
+@pytest.mark.parametrize("frame, link_pose", [
+    ("", ""),
+    ("<frame name='asset::__model__'><pose relative_to='__model__'>0 0 0 0 0 0</pose></frame>",
+     "<pose relative_to='asset::__model__'>0 0 0 0 0 0</pose>"),
+])
+def test_sdf_model_pose_and_mesh_path(tmp_path: Path, frame: str, link_pose: str) -> None:
     """Поза модели и ссылка на mesh остаются разными входными данными."""
     sdf = tmp_path / "world.sdf"
-    sdf.write_text("""<sdf><world><model name='box'><pose>1 2 0 0 0 0</pose>
-      <link><collision><geometry><mesh><uri>file://models/box/meshes/a.DAE</uri>
+    sdf.write_text(f"""<sdf><world><model name='box'><pose>1 2 0 0 0 0</pose>{frame}
+      <link>{link_pose}<collision><geometry><mesh><uri>file://models/box/meshes/a.DAE</uri>
       <scale>2 1 1</scale></mesh></geometry></collision></link>
       </model></world></sdf>""")
     rows = instances_from_expanded_sdf(sdf, tmp_path)

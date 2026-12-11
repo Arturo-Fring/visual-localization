@@ -7,7 +7,6 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 import numpy as np
-from scipy.spatial.transform import Rotation
 
 
 @dataclass(frozen=True)
@@ -33,15 +32,26 @@ def instances_from_expanded_sdf(sdf: Path, source_root: Path) -> list[CollisionI
     root = ET.parse(sdf).getroot()
     if root.findall(".//model/model"):
         raise ValueError("Вложенные модели требуют композиции родительских поз")
-    if any(pose.get("relative_to") or pose.get("frame") for pose in root.findall(".//pose")):
-        raise ValueError("Именованные системы отсчёта SDF не поддерживаются")
+    def relative(pose):
+        return (pose.get("relative_to") or pose.get("frame")) if pose is not None else None
+
     result = []
     for model in root.findall(".//model"):
+        if relative(model.find("pose")):
+            raise ValueError("Поза модели должна быть задана в мире")
         model_pose = _pose(model.findtext("pose"))
+        aliases = {
+            frame.get("name") for frame in model.findall("./frame")
+            if relative(frame.find("pose")) == "__model__" and not any(_pose(frame.findtext("pose")))
+        }
         for link in model.findall("./link"):
+            if relative(link.find("pose")) not in ("", None, "__model__", *aliases):
+                raise ValueError(f"Неподдерживаемая система отсчёта звена: {model.get('name')}")
             if any(abs(value) > 1e-5 for value in _pose(link.findtext("pose"))):
                 raise ValueError(f"Неподдерживаемая поза звена: {model.get('name')}")
             for collision in link.findall("./collision"):
+                if relative(collision.find("pose")):
+                    raise ValueError(f"Неподдерживаемая система отсчёта collision: {model.get('name')}")
                 if any(abs(value) > 1e-5 for value in _pose(collision.findtext("pose"))):
                     raise ValueError(f"Неподдерживаемая поза collision: {model.get('name')}")
                 uri = collision.findtext("./geometry/mesh/uri")
@@ -81,6 +91,7 @@ def collision_surface_cells(instances: list[CollisionInstance], ply_dir: Path,
     if voxel_m <= 0 or z_min_m < 0 or z_max_m <= z_min_m:
         raise ValueError("Некорректное разрешение или высота корпуса")
     import open3d as o3d
+    from scipy.spatial.transform import Rotation
 
     cached = {}
     cells: set[tuple[int, int]] = set()

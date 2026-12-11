@@ -211,14 +211,14 @@ def adapt_mecanum_model(urdf, friction_mode="static"):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", help="our xacro, including upstream youBot and camera")
-    for field in ("x", "y", "z", "roll", "pitch", "yaw"):
+    for field in ("x", "y", "z", "roll", "pitch", "yaw", "depth"):
         parser.add_argument("--camera-" + field, default=None)
     parser.add_argument("--friction-mode", choices=("static", "dynamic", "rollers"),
                         default="dynamic", help="rollers adds physical passive roller joints (experimental)")
     options = parser.parse_args(argv)
 
     args = ["xacro", options.source]
-    for field in ("x", "y", "z", "roll", "pitch", "yaw"):
+    for field in ("x", "y", "z", "roll", "pitch", "yaw", "depth"):
         value = getattr(options, "camera_" + field)
         if value is not None:
             args.append("camera_" + field + ":=" + str(value))

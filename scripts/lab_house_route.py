@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Пройти заранее проверенный маршрут Small House виртуальным youBot и записать RGB/odom/GT."""
+"""Проехать проверенный маршрут в Gazebo, записать сенсоры и отдельные истинные позы."""
 
 from __future__ import annotations
 import argparse, json, math, os, signal, subprocess, sys, time
@@ -50,9 +50,20 @@ def execute(config: dict, output: Path) -> None:
         GAZEBO_MODEL_DATABASE_URI="",
     )
     source = Path.home() / "youbot_sim_ws/src/aws-robomaker-small-house-world"
-    os.environ["GAZEBO_MODEL_PATH"] = (
-        str(source / "models") + ":" + os.environ.get("GAZEBO_MODEL_PATH", "")
+    models = [Path(path) for path in config.get("model_paths", [str(source / "models")])]
+    if any(not path.is_dir() for path in models):
+        raise ValueError(f"Missing Gazebo model directory: {models}")
+    os.environ["GAZEBO_MODEL_PATH"] = os.pathsep.join(
+        [*map(str, models), os.environ.get("GAZEBO_MODEL_PATH", "")]
     )
+    resources = [Path(path) for path in config.get("resource_paths", [])]
+    if any(not path.is_dir() for path in resources):
+        raise ValueError(f"Missing Gazebo resource directory: {resources}")
+    if resources:
+        os.environ["GAZEBO_RESOURCE_PATH"] = os.pathsep.join(
+            [*map(str, resources), os.environ.get("GAZEBO_RESOURCE_PATH", "")]
+        )
+
     os.environ["ROS_PACKAGE_PATH"] = (
         str(ROOT / "robot/ros1") + ":" + os.environ.get("ROS_PACKAGE_PATH", "")
     )
@@ -63,6 +74,7 @@ def execute(config: dict, output: Path) -> None:
     resources = []
     status = {"status": "running"}
     deadline = time.monotonic() + 600
+    rgbd = bool(config.get("rgbd", False))
 
     def start(argv, name):
         stream = (output / name).open("wb")
@@ -110,7 +122,12 @@ def execute(config: dict, output: Path) -> None:
                 "spawn_x:=" + str(spawn[0]),
                 "spawn_y:=" + str(spawn[1]),
                 "spawn_yaw:=" + str(spawn[2]),
-            ] + (["world_name:=" + str(loop_world)] if loop_world else []),
+            ] + (["world_name:=" + str(loop_world)] if loop_world else [])
+            + ([
+                "camera_depth:=true",
+                "model_builder:=" + str(ROS_SCRIPTS / "build_mecanum_model.py"),
+                "robot_xacro:=" + str(launch.parent.parent / "urdf/youbot_with_camera.urdf.xacro"),
+            ] if rgbd else []),
             "gazebo.log",
         )
         ready = time.monotonic() + 90
@@ -120,6 +137,8 @@ def execute(config: dict, output: Path) -> None:
                     break
             except Exception:
                 pass
+            if processes[0].poll() is not None:
+                raise RuntimeError("Gazebo launch exited before the sim clock")
             if time.monotonic() > ready:
                 raise RuntimeError("No isolated sim clock parameter")
             time.sleep(0.1)
@@ -167,7 +186,7 @@ def execute(config: dict, output: Path) -> None:
                 str(config["record_seconds"]),
                 "--output-root",
                 str(output / "recordings"),
-            ],
+            ] + (["--depth"] if rgbd else []),
             "record.log",
         )
         while "RECORDING " not in (output / "record.log").read_text(errors="replace"):
@@ -197,7 +216,8 @@ def execute(config: dict, output: Path) -> None:
                 p, q = pose.pose.position, pose.pose.orientation
                 roll, pitch, yaw = euler_from_quaternion([q.x, q.y, q.z, q.w])
                 if abs(roll) > 0.15 or abs(pitch) > 0.15 or not -0.05 < p.z < 0.5:
-                    raise RuntimeError("Robot tipped/fell")
+                    raise RuntimeError(f"Robot tipped/fell: xyz=({p.x:.3f}, {p.y:.3f}, {p.z:.3f}), "
+                                       f"roll={roll:.3f}, pitch={pitch:.3f}")
                 # Distance to certified segment; keep the physical swept disk within the extra corridor margin.
                 ax, ay = points[index - 1][:2]
                 dx, dy = gx - ax, gy - ay
@@ -246,6 +266,8 @@ def execute(config: dict, output: Path) -> None:
             )
         stop()
         status["route_completed"] = True
+        if rgbd and recorder.poll() is None:
+            recorder.send_signal(signal.SIGINT)
         while recorder.poll() is None:
             check()
             time.sleep(0.1)
@@ -272,6 +294,8 @@ def execute(config: dict, output: Path) -> None:
 
         with rosbag.Bag(str(session / "sensors.bag")) as bag:
             topics = bag.get_type_and_topic_info().topics
+            if rgbd and "/uirs/front_camera/depth" not in topics:
+                raise RuntimeError("Missing depth in sensors")
             if any("ground_truth" in t or t.startswith("/gazebo/") for t in topics):
                 raise RuntimeError("GT leaked into sensors")
         status.update(status="passed", session=str(session))

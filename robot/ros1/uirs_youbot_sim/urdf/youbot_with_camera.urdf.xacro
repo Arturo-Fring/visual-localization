@@ -11,6 +11,9 @@
   <xacro:arg name="camera_pitch" default="-0.10"/>
   <xacro:arg name="camera_yaw" default="0.0"/>
 
+  <xacro:arg name="camera_depth" default="false"/>
+  <xacro:property name="rgbd" value="$(arg camera_depth)"/>
+
   <link name="uirs_camera_link">
     <inertial>
       <origin xyz="0 0 0"/>
@@ -39,19 +42,20 @@
   </joint>
 
   <gazebo reference="uirs_camera_link">
-    <sensor type="camera" name="uirs_front_camera">
+    <sensor type="${'depth' if rgbd else 'camera'}" name="uirs_front_camera">
       <always_on>true</always_on>
       <update_rate>10</update_rate>
       <visualize>false</visualize>
       <camera name="uirs_camera">
         <horizontal_fov>1.2217304764</horizontal_fov>
         <image>
-          <width>640</width>
-          <height>480</height>
+          <width>${320 if rgbd else 640}</width>
+          <height>${240 if rgbd else 480}</height>
           <format>R8G8B8</format>
         </image>
         <clip><near>0.05</near><far>30.0</far></clip>
       </camera>
+      <xacro:unless value="${rgbd}">
       <plugin name="uirs_ros_camera" filename="libgazebo_ros_camera.so">
         <alwaysOn>true</alwaysOn>
         <updateRate>0.0</updateRate>
@@ -61,6 +65,23 @@
         <cameraInfoTopicName>camera_info</cameraInfoTopicName>
         <frameName>uirs_camera_optical_frame</frameName>
       </plugin>
+      </xacro:unless>
+      <xacro:if value="${rgbd}">
+        <plugin name="uirs_ros_rgbd" filename="libgazebo_ros_openni_kinect.so">
+          <robotNamespace>/uirs</robotNamespace>
+          <cameraName>front_camera</cameraName>
+          <frameName>uirs_camera_optical_frame</frameName>
+          <imageTopicName>image_raw</imageTopicName>
+          <cameraInfoTopicName>camera_info</cameraInfoTopicName>
+          <depthImageTopicName>depth</depthImageTopicName>
+          <depthImageCameraInfoTopicName>depth_info</depthImageCameraInfoTopicName>
+          <pointCloudTopicName>points</pointCloudTopicName>
+          <pointCloudCutoff>0.05</pointCloudCutoff>
+          <pointCloudCutoffMax>30.0</pointCloudCutoffMax>
+          <Cx>159.5</Cx><Cy>119.5</Cy><CxPrime>159.5</CxPrime>
+          <updateRate>0</updateRate>
+        </plugin>
+      </xacro:if>
     </sensor>
   </gazebo>
 </robot>

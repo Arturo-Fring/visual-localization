@@ -26,6 +26,7 @@ SENSOR_TOPICS = (
     "/tf", "/tf_static",
     "/uirs/front_camera/image_raw", "/uirs/front_camera/camera_info",
 )
+DEPTH_TOPIC = "/uirs/front_camera/depth"
 GT_TOPIC = "/uirs/evaluation/ground_truth"
 
 
@@ -47,6 +48,7 @@ def main():
                         help="simulated seconds; issue motion commands in another terminal")
     parser.add_argument("--output-root", type=Path,
                         default=Path.home() / "workbench/visual-localization/data/recordings")
+    parser.add_argument("--depth", action="store_true")
     args = parser.parse_args(rospy.myargv(argv=sys.argv)[1:])
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", args.run_id):
         parser.error("run-id must be a safe single directory name")
@@ -63,6 +65,10 @@ def main():
     camera_info = rospy.wait_for_message(
         "/uirs/front_camera/camera_info", CameraInfo, timeout=15)
     rospy.wait_for_message("/odom", Odometry, timeout=10)
+    topics = SENSOR_TOPICS
+    if args.depth:
+        rospy.wait_for_message(DEPTH_TOPIC, Image, timeout=20)
+        topics += (DEPTH_TOPIC,)
 
     robot_xml = ET.fromstring(rospy.get_param("/robot_description"))
     camera_mount = robot_xml.find("./joint[@name='uirs_camera_mount']/origin")
@@ -93,7 +99,7 @@ def main():
         start([sys.executable, str(Path(__file__).resolve().with_name("publish_ground_truth.py")),
                "--hz", "10"], "ground_truth_publisher.log")
         rospy.wait_for_message(GT_TOPIC, PoseStamped, timeout=15)
-        start(["rosbag", "record", "-O", str(sensor_file), *SENSOR_TOPICS],
+        start(["rosbag", "record", "-O", str(sensor_file), *topics],
               "sensors_recorder.log")
         start(["rosbag", "record", "-O", str(truth_file), GT_TOPIC],
               "truth_recorder.log")
@@ -146,7 +152,7 @@ def main():
              "file": "ground_truth.bag", "frame_id": "world"}
         ],
         "simulated_duration_requested_s": args.seconds,
-        "sensor_topics": list(SENSOR_TOPICS),
+        "sensor_topics": list(topics),
         "evaluation_topic": GT_TOPIC,
     }
     (session / "recording.json").write_text(

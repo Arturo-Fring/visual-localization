@@ -1,0 +1,7 @@
+diff --git a/python/rosbag_convert/bag_reader.py b/python/rosbag_convert/bag_reader.py
+index 48d8db1..13a86e9 100644
+--- a/python/rosbag_convert/bag_reader.py
++++ b/python/rosbag_convert/bag_reader.py
+@@ -70 +70 @@ def typestore_for(reader: Reader):
+-            typestore.register(get_types_from_msg(conn.msgdef, conn.msgtype))
++            typestore.register(get_types_from_msg(getattr(conn.msgdef, "data", conn.msgdef), conn.msgtype))

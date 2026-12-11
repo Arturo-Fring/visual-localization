@@ -9,6 +9,10 @@
   <arg name="spawn_y" default="0"/>
   <arg name="spawn_z" default="0.15"/>
   <arg name="spawn_yaw" default="0"/>
+  <arg name="camera_depth" default="false"/>
+  <arg name="depth_option" value="$(eval '--camera-depth true' if arg('camera_depth') else '')"/>
+  <arg name="model_builder" default="$(find uirs_youbot_sim)/scripts/build_mecanum_model.py"/>
+  <arg name="robot_xacro" default="$(find uirs_youbot_sim)/urdf/youbot_with_camera.urdf.xacro"/>
   <arg name="camera_x" default="0.24"/>
   <arg name="camera_y" default="0.0"/>
   <arg name="camera_z" default="0.30"/>
@@ -27,7 +31,7 @@
 
   <!-- Expand upstream youBot plus our RGB camera, then transform only base. -->
   <param name="robot_description"
-         command="$(find uirs_youbot_sim)/scripts/build_mecanum_model.py $(find uirs_youbot_sim)/urdf/youbot_with_camera.urdf.xacro --camera-x $(arg camera_x) --camera-y $(arg camera_y) --camera-z $(arg camera_z) --camera-roll $(arg camera_roll) --camera-pitch $(arg camera_pitch) --camera-yaw $(arg camera_yaw) --friction-mode $(arg friction_mode)"/>
+         command="$(arg model_builder) $(arg robot_xacro) $(arg depth_option) --camera-x $(arg camera_x) --camera-y $(arg camera_y) --camera-z $(arg camera_z) --camera-roll $(arg camera_roll) --camera-pitch $(arg camera_pitch) --camera-yaw $(arg camera_yaw) --friction-mode $(arg friction_mode)"/>
 
   <node pkg="gazebo_ros" type="spawn_model" name="spawn_uirs_mecanum_youbot"
         output="screen" args="-urdf -param robot_description -model youbot -x $(arg spawn_x) -y $(arg spawn_y) -z $(arg spawn_z) -Y $(arg spawn_yaw)"/>
