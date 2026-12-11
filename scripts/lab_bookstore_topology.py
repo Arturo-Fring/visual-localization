@@ -83,7 +83,7 @@ def make_map():
     return maps, optical, rig, paths
 
 
-def load_observations(phase, mapping, optical, rig):
+def load_observations(phase, mapping, optical, rig, *, support_radius=SUPPORT_RADIUS):
     with np.load(DATA / phase / 'inputs.npz') as sensed, np.load(DATA / f'pairs-{phase}.npz') as cached:
         stamps = sensed['stamps']
         odom = planar(sensed['body'])
@@ -102,7 +102,7 @@ def load_observations(phase, mapping, optical, rig):
                 estimate = planar(optical[i] @ np.linalg.inv(relative) @ inv_rig)
                 d = np.linalg.norm(positions - estimate[:2, 2], axis=1)
                 anchor = d.argmin()
-                if d[anchor] <= SUPPORT_RADIUS:
+                if d[anchor] <= support_radius:
                     row.append(Hypothesis(int(i), int(anchor), int(labels[anchor]), float(score[t, i]),
                                           int(inliers[t, i]), estimate))
             candidates.append(row)

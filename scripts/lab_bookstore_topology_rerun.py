@@ -26,7 +26,7 @@ def layers(name, origin, contents='$origin/**', bounds=None):
     return bp.Spatial2DView(name=name, origin=origin, contents=contents, background=WHITE, visual_bounds=bounds)
 
 
-def blueprint(active_tab=0):
+def blueprint(active_tab=0, place_evidence=False):
     def detection(name, mode):
         return bp.Horizontal(
             layers('Bookstore places', '/places', ['+ /places/map/**', f'+ /places/{mode}/**']),
@@ -43,8 +43,18 @@ def blueprint(active_tab=0):
         bp.TimeSeriesView(name='Correct on covered observations', origin='/scoring'),
         column_shares=[1, 1], name='Evaluation',
     )
-    return bp.Blueprint(bp.Tabs(detection('RGB + route', 'rgb_route'), detection('RGB + wheel', 'joint'), evaluation,
-                                active_tab=active_tab),
+    tabs = [detection('RGB + route', 'rgb_route'), detection('RGB + wheel', 'joint'), evaluation]
+    if place_evidence:
+        tabs.append(bp.Horizontal(
+            layers('Place hypotheses', '/places', ['+ /places/map/**', '+ /places/place_evidence/**']),
+            bp.Vertical(canvas('Current RGB', '/inspection/rgb'),
+                        bp.BarChartView(name='Probability by place index', origin='/place_evidence/scores',
+                                        plot_legend=bp.PlotLegend(visible=False)),
+                        row_shares=[1, 1]),
+            bp.TextDocumentView(name='Frame evidence', origin='/place_evidence/report'),
+            column_shares=[1.28, 1.25, 1], name='Place evidence',
+        ))
+    return bp.Blueprint(bp.Tabs(*tabs, active_tab=active_tab),
                         bp.TimePanel(timeline='localization_s', expanded=False),
                         bp.BlueprintPanel(expanded=False), bp.SelectionPanel(expanded=False),
                         auto_layout=False, auto_views=False)
@@ -178,20 +188,79 @@ def plot_decision(row, index, centers, mode):
     rr.log(f'decision/{mode}', rr.TextDocument('\n'.join(report), media_type=rr.MediaType.MARKDOWN))
 
 
+def log_place_evidence(row, centers, mapping):
+    predictions = row['predictions']
+    path = 'places/place_evidence'
+    rr.log(path, rr.Clear(recursive=True))
+    variants = [('RGB', 'rgb', 'rgb_probabilities', FRAME, 8.),
+                ('RGB_PnP', 'rgb_optional', 'fused_probabilities', CONSENSUS, 6.),
+                ('RGB_PnP_covis', 'rgb_optional_covis', 'covis_probabilities', SEQUENCE, 4.)]
+    shown = set()
+    for rank, (name, method, scores, color, size) in enumerate(variants):
+        p = predictions[method]
+        rr.log(f'{path}/{name}', rr.Points2D([centers[p]], colors=color, radii=rr.Radius.ui_points(size),
+               labels=[f'P{p:02d}'], show_labels=p not in shown, draw_order=7+rank))
+        shown.add(p)
+        values = row[scores]
+        abscissa = np.arange(len(centers), dtype=np.float32) + (rank-1)*.25
+        rr.log(f'place_evidence/scores/{name}', rr.BarChart(np.asarray(values, dtype=np.float32), color=color,
+               abscissa=abscissa, widths=np.full(len(values), .22, dtype=np.float32)))
+    vis_place = predictions['rgb_optional_covis']
+    incident = [e for e in mapping['place_covis'] if vis_place in e]
+    strokes(f'{path}/Covis_contributors', [(centers[a], centers[b]) for a,b in incident], SEQUENCE, 1.2, 6,
+            pattern=(.15,.06))
+    fusion_place = predictions['rgb_optional']
+    if fusion_place != vis_place:
+        competing = [e for e in mapping['place_covis'] if fusion_place in e]
+        strokes(f'{path}/Covis_competing', [(centers[a], centers[b]) for a,b in competing], FRAME, .95, 6,
+                pattern=(.15,.06))
+    status = lambda x: f'P{x:02d}' if x >= 0 else '—'
+    report = [f'**{row["time_s"]:.2f} s**', '',
+              f'RGB **{status(predictions["rgb"])}** · +PnP **{status(predictions["rgb_optional"])}** · '
+              f'+Covis **{status(vis_place)}**', '', 'Orange RGB · green +PnP · purple +Covis', '',
+              f'PnP gate **{status(predictions["frame_pnp"])}** · '
+              f'Previous route consensus **{status(predictions["prior_rgb_route"])}**', '']
+    if 'rgb_survey_optional_covis' in predictions:
+        report.extend([f'All survey views +PnP +Covis **{status(predictions["rgb_survey_optional_covis"])}**', ''])
+    if fusion_place != vis_place:
+        delta = row['covis_delta_logit']
+        neutral = predictions['rgb_optional_covis_neutral']
+        report.extend([f'Graph neutralized **{status(neutral)}** · '
+                       f'logit adjustment {status(fusion_place)} **{delta[fusion_place]:+.2f}**, '
+                       f'{status(vis_place)} **{delta[vis_place]:+.2f}**', ''])
+    table = list(dict.fromkeys([predictions[k] for k in ('rgb', 'rgb_optional', 'rgb_optional_covis')] +
+                              np.argsort(-np.asarray(row['covis_probabilities']), kind='stable')[:3].tolist()))[:5]
+    report.extend(['| Place | RGB | +PnP | +Covis |', '|:--|--:|--:|--:|'])
+    for p in table:
+        report.append(f'| P{p:02d} | {row["rgb_probabilities"][p]:.2f} | {row["fused_probabilities"][p]:.2f} | '
+                      f'{row["covis_probabilities"][p]:.2f} |')
+    report.extend(['', '**Geometry supporting these places**', ''])
+    confirmed = [h for h in row['ranked_geometry'] if h['place'] in table]
+    detail = [f'P{h["place"]:02d} via K{h["reference"]:02d} ({h["inliers"]} inliers)' for h in confirmed[:3]]
+    report.append(' · '.join(detail) if detail else 'Appearance evidence only for the displayed places.')
+    rr.log('place_evidence/report', rr.TextDocument('\n'.join(report), media_type=rr.MediaType.MARKDOWN))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--phase', choices=('dev', 'eval', 'graph'), default='graph')
-    p.add_argument('--out', type=Path, default=OUT/'bookstore-topology.rrd')
+    p.add_argument('--out', type=Path)
     p.add_argument('--frame', type=int, help='Focus the recording on a single measured decision')
-    p.add_argument('--tab', choices=('route', 'wheel', 'evaluation'), default='route')
+    tabs = ('route', 'wheel', 'evaluation', 'evidence')
+    p.add_argument('--tab', choices=tabs)
+    p.add_argument('--place-evidence', action='store_true', help='Add the place-evidence view to the same recording')
     args = p.parse_args()
     mapping = read(OUT/'map.json')
     rows = read(OUT/f'{args.phase}-hypotheses.json')
     labels = read(OUT/f'{args.phase}-labels.json')
+    extended = args.place_evidence or args.tab == 'evidence'
+    observations = read(OUT/'place-evidence'/f'{args.phase}-decisions.json') if extended else None
+    output = args.out or (OUT/'place-evidence/bookstore-place-evidence.rrd' if extended else OUT/'bookstore-topology.rrd')
+    tab = args.tab or ('evidence' if extended else 'route')
     if args.frame is not None and not 0 <= args.frame < len(rows):
         p.error('--frame does not identify a recorded frame')
     rr.init('bookstore_topological_localization', spawn=False)
-    rr.save(args.out, default_blueprint=blueprint(('route', 'wheel', 'evaluation').index(args.tab)))
+    rr.save(output, default_blueprint=blueprint(tabs.index(tab), extended))
     centers = base_map(mapping, read(OUT/'development_ambiguity.json'))
     for key, name, color in (('frame','Frame PnP',FRAME), ('consensus','Consensus',CONSENSUS), ('sequence','View sequence',SEQUENCE)):
         rr.log(f'scoring/{key}', rr.SeriesLines(names=name, colors=color), static=True)
@@ -201,6 +270,10 @@ def main():
         rr.set_time('localization_s', duration=row['time_s'])
         for mode in ('rgb_route', 'joint'):
             plot_decision(row, i, centers, mode)
+        if observations is not None:
+            if observations[i]['stamp'] != row['stamp']:
+                raise ValueError(f'Stamp mismatch in place evidence at frame {i}')
+            log_place_evidence(observations[i], centers, mapping)
         rr.log('inspection/rgb', rgb(DATA/args.phase/f'{row["stamp"]}.png'))
         rr.log('scoring_map/Measured_label', rr.Clear(recursive=False))
         if label['inside']:
@@ -209,7 +282,7 @@ def main():
             for key, result in (('frame',row['frame_only']), ('consensus',row['chosen']), ('sequence',row['view_sequence'][0]['place'])):
                 rr.log(f'scoring/{key}', rr.Scalars(int(result == label['place'])))
     rr.get_data_recording().flush()
-    print(args.out)
+    print(output)
 
 
 if __name__ == '__main__':

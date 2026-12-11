@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "survey": {
+      "cached": 75,
+      "encoded": 303
+    },
+    "dev": {
+      "cached": 0,
+      "encoded": 115,
+      "max_abs_error": 0.0
+    },
+    "eval": {
+      "cached": 127,
+      "encoded": 0,
+      "max_abs_error": 0.0
+    },
+    "graph": {
+      "cached": 0,
+      "encoded": 131,
+      "max_abs_error": 0.0
+    }
+  },
+  "elapsed_s": 71.0227884800006,
+  "sha256": "dca065c19a18d34916b01ace8d4732e6db0d6a754c554efbd38864f67ddc28b3"
+}
