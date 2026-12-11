@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Подготовить раздельные маршруты youBot через проходы Bookstore."""
+import argparse
 import hashlib
 import json
 from itertools import pairwise
@@ -34,6 +35,8 @@ ROUTES = {
              (WEST_AISLE, math.pi), (HUB, -math.pi / 2), (SOUTH, math.pi),
              (HUB, math.pi / 2), (SOUTH_EAST, 0)],
 }
+GRAPH_PASS = [(NORTH2, math.pi), (EAST_AISLE, math.pi), (HUB, 0), (SOUTH_WEST, 0),
+              (WEST_AISLE, -math.pi / 2), (HUB, 0), (SOUTH_EAST, math.pi)]
 
 
 def sha(path):
@@ -41,7 +44,7 @@ def sha(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def prepare():
+def prepare(graph_pass=False):
     grid = np.load(GRID)
     valid = grid["rgbd_candidate"] & ~grid["collision_inflated"]
     scale = float(grid["resolution_m"])
@@ -69,7 +72,8 @@ def prepare():
     component = max(nx.connected_components(adjacency), key=len)
     OUT.mkdir(parents=True, exist_ok=True)
     by_name = {}
-    for name, goals in ROUTES.items():
+    routes = {"graph": GRAPH_PASS} if graph_pass else ROUTES
+    for name, goals in routes.items():
         resolved = [(min(component, key=lambda a: (math.dist(center(a), xy), a)), yaw) for xy, yaw in goals]
         points = [[*center(resolved[0][0]), resolved[0][1]]]
         for (prev, _), (target, yaw) in pairwise(resolved):
@@ -81,13 +85,14 @@ def prepare():
         length = sum(math.dist(a[:2], b[:2]) for a, b in pairwise(points))
         by_name[name] = {"waypoints": points, "length_m": length}
         print(name, round(length, 2), len(points), points)
-    proof = OUT / "routes.json"
+    proof = OUT / ("routes-graph.json" if graph_pass else "routes.json")
     proof.write_text(json.dumps({"source_hashes": {str(p): sha(p) for p in (WORLD, GRID)},
                                  "routes": by_name}, indent=2) + "\n")
     for name, route in by_name.items():
-        duration = min(295, math.ceil(route["length_m"] / .2 + 5.1 * (len(route["waypoints"]) - 1) + 32))
+        speed = .2
+        duration = min(295, math.ceil(route["length_m"] / speed + 5.1 * (len(route["waypoints"]) - 1) + 32))
         config = {"run_id": f"bookstore_{name}", "route_id": name, "certificate": str(proof),
-                  "certificate_sha256": sha(proof), "speed": .2, "record_seconds": duration,
+                  "certificate_sha256": sha(proof), "speed": speed, "record_seconds": duration,
                   "world_path": str(WORLD), "world_sha256": sha(WORLD),
                   "model_paths": [str(WORLD.parent.parent / "models")],
                   "resource_paths": [str(WORLD.parent.parent)], "rgbd": True}
@@ -95,4 +100,6 @@ def prepare():
 
 
 if __name__ == "__main__":
-    prepare()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--graph-pass", action="store_true", help="отдельный оценочный проезд для графовой локализации")
+    prepare(parser.parse_args().graph_pass)

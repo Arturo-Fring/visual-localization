@@ -1,0 +1,739 @@
+{
+  "frames": 131,
+  "duration_s": 200.69600000000003,
+  "inference_and_scoring_s": 0.9511553120009921,
+  "pairs_sha256": "cadf239a938ddcdd83d9cf912922b76e53a8c1e312110116708b13e3506b6338",
+  "frozen_sha256": "e7bf97f82b6ef9bd277ba23f24f98e07d30e15d987bd82f9b46b7de6c7baa2a6",
+  "methods": {
+    "cosplace": {
+      "known": {
+        "frames": 131,
+        "correct": 39,
+        "wrong": 92,
+        "rejected": 0
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 31,
+        "wrong": 54,
+        "rejected": 0
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 8,
+        "wrong": 38,
+        "rejected": 0
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 12,
+        "wrong": 35,
+        "rejected": 0
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "hmm_physical": {
+      "known": {
+        "frames": 131,
+        "correct": 42,
+        "wrong": 89,
+        "rejected": 0
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 31,
+        "wrong": 54,
+        "rejected": 0
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 11,
+        "wrong": 35,
+        "rejected": 0
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 13,
+        "wrong": 34,
+        "rejected": 0
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "frame_pnp": {
+      "known": {
+        "frames": 131,
+        "correct": 42,
+        "wrong": 74,
+        "rejected": 15
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 30,
+        "wrong": 43,
+        "rejected": 12
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 12,
+        "wrong": 31,
+        "rejected": 3
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 12,
+        "wrong": 30,
+        "rejected": 5
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "route": {
+      "known": {
+        "frames": 131,
+        "correct": 20,
+        "wrong": 39,
+        "rejected": 72
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 18,
+        "wrong": 29,
+        "rejected": 38
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 2,
+        "wrong": 10,
+        "rejected": 34
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 10,
+        "wrong": 18,
+        "rejected": 19
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "motion": {
+      "known": {
+        "frames": 131,
+        "correct": 23,
+        "wrong": 39,
+        "rejected": 69
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 17,
+        "wrong": 26,
+        "rejected": 42
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 6,
+        "wrong": 13,
+        "rejected": 27
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 6,
+        "wrong": 18,
+        "rejected": 23
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "joint_unsigned": {
+      "known": {
+        "frames": 131,
+        "correct": 22,
+        "wrong": 37,
+        "rejected": 72
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 18,
+        "wrong": 27,
+        "rejected": 40
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 4,
+        "wrong": 10,
+        "rejected": 32
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 8,
+        "wrong": 17,
+        "rejected": 22
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "joint": {
+      "known": {
+        "frames": 131,
+        "correct": 25,
+        "wrong": 42,
+        "rejected": 64
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 19,
+        "wrong": 28,
+        "rejected": 38
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 6,
+        "wrong": 14,
+        "rejected": 26
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 7,
+        "wrong": 18,
+        "rejected": 22
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "rgb_time": {
+      "known": {
+        "frames": 131,
+        "correct": 11,
+        "wrong": 23,
+        "rejected": 97
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 9,
+        "wrong": 17,
+        "rejected": 59
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 2,
+        "wrong": 6,
+        "rejected": 38
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 6,
+        "wrong": 16,
+        "rejected": 25
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "rgb_euclidean": {
+      "known": {
+        "frames": 131,
+        "correct": 15,
+        "wrong": 31,
+        "rejected": 85
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 13,
+        "wrong": 23,
+        "rejected": 49
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 2,
+        "wrong": 8,
+        "rejected": 36
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 6,
+        "wrong": 17,
+        "rejected": 24
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "rgb_route": {
+      "known": {
+        "frames": 131,
+        "correct": 20,
+        "wrong": 39,
+        "rejected": 72
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 18,
+        "wrong": 28,
+        "rejected": 39
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 2,
+        "wrong": 11,
+        "rejected": 33
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 10,
+        "wrong": 18,
+        "rejected": 19
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "joint_coast_no_graph": {
+      "known": {
+        "frames": 131,
+        "correct": 25,
+        "wrong": 50,
+        "rejected": 56
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 19,
+        "wrong": 36,
+        "rejected": 30
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 6,
+        "wrong": 14,
+        "rejected": 26
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 7,
+        "wrong": 20,
+        "rejected": 20
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "joint_coast": {
+      "known": {
+        "frames": 131,
+        "correct": 25,
+        "wrong": 49,
+        "rejected": 57
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 19,
+        "wrong": 35,
+        "rejected": 31
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 6,
+        "wrong": 14,
+        "rejected": 26
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 7,
+        "wrong": 20,
+        "rejected": 20
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "view_sequence_no_route": {
+      "known": {
+        "frames": 131,
+        "correct": 30,
+        "wrong": 101,
+        "rejected": 0
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 23,
+        "wrong": 62,
+        "rejected": 0
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 7,
+        "wrong": 39,
+        "rejected": 0
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 5,
+        "wrong": 42,
+        "rejected": 0
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "view_sequence": {
+      "known": {
+        "frames": 131,
+        "correct": 27,
+        "wrong": 104,
+        "rejected": 0
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 21,
+        "wrong": 64,
+        "rejected": 0
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 6,
+        "wrong": 40,
+        "rejected": 0
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 5,
+        "wrong": 42,
+        "rejected": 0
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "frame_at_joint_coverage_score": {
+      "known": {
+        "frames": 131,
+        "correct": 32,
+        "wrong": 35,
+        "rejected": 64
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 22,
+        "wrong": 15,
+        "rejected": 48
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 10,
+        "wrong": 20,
+        "rejected": 16
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 6,
+        "wrong": 11,
+        "rejected": 30
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "frame_at_joint_coverage_inliers": {
+      "known": {
+        "frames": 131,
+        "correct": 31,
+        "wrong": 36,
+        "rejected": 64
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 20,
+        "wrong": 18,
+        "rejected": 47
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 11,
+        "wrong": 18,
+        "rejected": 17
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 6,
+        "wrong": 7,
+        "rejected": 34
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "frame_at_rgb_route_coverage_score": {
+      "known": {
+        "frames": 131,
+        "correct": 28,
+        "wrong": 31,
+        "rejected": 72
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 19,
+        "wrong": 12,
+        "rejected": 54
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 9,
+        "wrong": 19,
+        "rejected": 18
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 5,
+        "wrong": 8,
+        "rejected": 34
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    },
+    "frame_at_rgb_route_coverage_inliers": {
+      "known": {
+        "frames": 131,
+        "correct": 27,
+        "wrong": 32,
+        "rejected": 72
+      },
+      "interior": {
+        "frames": 85,
+        "correct": 16,
+        "wrong": 14,
+        "rejected": 55
+      },
+      "boundary": {
+        "frames": 46,
+        "correct": 11,
+        "wrong": 18,
+        "rejected": 17
+      },
+      "opposite_view": {
+        "frames": 47,
+        "correct": 3,
+        "wrong": 5,
+        "rejected": 39
+      },
+      "outside_support": 0,
+      "outside_rejected": 0
+    }
+  },
+  "changes": {
+    "joint": {
+      "wrong_to_rejected": 32,
+      "correct_to_rejected": 17,
+      "wrong_to_correct": 4,
+      "wrong_to_wrong": 6,
+      "correct_to_wrong": 4
+    },
+    "joint_unsigned": {
+      "wrong_to_rejected": 36,
+      "wrong_to_correct": 3,
+      "correct_to_rejected": 21,
+      "wrong_to_wrong": 5,
+      "correct_to_wrong": 2
+    },
+    "rgb_route": {
+      "wrong_to_rejected": 38,
+      "correct_to_rejected": 19,
+      "wrong_to_correct": 1,
+      "correct_to_wrong": 4,
+      "wrong_to_wrong": 4
+    },
+    "view_sequence": {
+      "rejected_to_wrong": 15,
+      "correct_to_wrong": 19,
+      "wrong_to_wrong": 47,
+      "wrong_to_correct": 4
+    }
+  },
+  "sideways": {
+    "cosplace": {
+      "frames": 55,
+      "correct": 17,
+      "wrong": 38,
+      "rejected": 0
+    },
+    "hmm_physical": {
+      "frames": 55,
+      "correct": 19,
+      "wrong": 36,
+      "rejected": 0
+    },
+    "frame_pnp": {
+      "frames": 55,
+      "correct": 13,
+      "wrong": 33,
+      "rejected": 9
+    },
+    "route": {
+      "frames": 55,
+      "correct": 8,
+      "wrong": 15,
+      "rejected": 32
+    },
+    "motion": {
+      "frames": 55,
+      "correct": 9,
+      "wrong": 15,
+      "rejected": 31
+    },
+    "joint_unsigned": {
+      "frames": 55,
+      "correct": 8,
+      "wrong": 16,
+      "rejected": 31
+    },
+    "joint": {
+      "frames": 55,
+      "correct": 9,
+      "wrong": 15,
+      "rejected": 31
+    },
+    "rgb_time": {
+      "frames": 55,
+      "correct": 6,
+      "wrong": 12,
+      "rejected": 37
+    },
+    "rgb_euclidean": {
+      "frames": 55,
+      "correct": 8,
+      "wrong": 14,
+      "rejected": 33
+    },
+    "rgb_route": {
+      "frames": 55,
+      "correct": 8,
+      "wrong": 14,
+      "rejected": 33
+    },
+    "joint_coast_no_graph": {
+      "frames": 55,
+      "correct": 9,
+      "wrong": 21,
+      "rejected": 25
+    },
+    "joint_coast": {
+      "frames": 55,
+      "correct": 9,
+      "wrong": 20,
+      "rejected": 26
+    },
+    "view_sequence_no_route": {
+      "frames": 55,
+      "correct": 12,
+      "wrong": 43,
+      "rejected": 0
+    },
+    "view_sequence": {
+      "frames": 55,
+      "correct": 11,
+      "wrong": 44,
+      "rejected": 0
+    },
+    "frame_at_joint_coverage_score": {
+      "frames": 55,
+      "correct": 13,
+      "wrong": 16,
+      "rejected": 26
+    },
+    "frame_at_joint_coverage_inliers": {
+      "frames": 55,
+      "correct": 10,
+      "wrong": 15,
+      "rejected": 30
+    },
+    "frame_at_rgb_route_coverage_score": {
+      "frames": 55,
+      "correct": 11,
+      "wrong": 15,
+      "rejected": 29
+    },
+    "frame_at_rgb_route_coverage_inliers": {
+      "frames": 55,
+      "correct": 8,
+      "wrong": 11,
+      "rejected": 36
+    }
+  },
+  "cases": {
+    "joint": [
+      {
+        "frame": 11,
+        "time_s": 16.801000000000002,
+        "from": 12,
+        "to": 10
+      },
+      {
+        "frame": 13,
+        "time_s": 19.900000000000002,
+        "from": 11,
+        "to": 10
+      },
+      {
+        "frame": 32,
+        "time_s": 48.707,
+        "from": 5,
+        "to": 3
+      },
+      {
+        "frame": 82,
+        "time_s": 126.31,
+        "from": 13,
+        "to": 12
+      }
+    ],
+    "joint_unsigned": [
+      {
+        "frame": 11,
+        "time_s": 16.801000000000002,
+        "from": 12,
+        "to": 10
+      },
+      {
+        "frame": 13,
+        "time_s": 19.900000000000002,
+        "from": 11,
+        "to": 10
+      },
+      {
+        "frame": 32,
+        "time_s": 48.707,
+        "from": 5,
+        "to": 3
+      }
+    ],
+    "rgb_route": [
+      {
+        "frame": 32,
+        "time_s": 48.707,
+        "from": 5,
+        "to": 3
+      }
+    ],
+    "view_sequence": [
+      {
+        "frame": 13,
+        "time_s": 19.900000000000002,
+        "from": 11,
+        "to": 10
+      },
+      {
+        "frame": 50,
+        "time_s": 76.671,
+        "from": 5,
+        "to": 0
+      },
+      {
+        "frame": 93,
+        "time_s": 143.67000000000002,
+        "from": 6,
+        "to": 13
+      },
+      {
+        "frame": 97,
+        "time_s": 149.859,
+        "from": 14,
+        "to": 12
+      }
+    ]
+  },
+  "coast_sources": {
+    "rejected": 57,
+    "visual": 67,
+    "odometry": 7
+  }
+}

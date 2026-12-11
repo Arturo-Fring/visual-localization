@@ -1,0 +1,935 @@
+{
+  "inputs": {
+    "map-poses.npz": "2e16db5a99efddc43526b6b73f6b0e0db03e8632e65a0e10317124da020e7354",
+    "map/edges_trav.txt": "e1c23da90d010c9e55d602762c3fc3f2a685712caf86bef3fe65826d73f632f2",
+    "map/edges_covis.txt": "aaa31da9be958eb66d3f55f8d5f8fe9a068e42b88741a8a6ef267756c035fb54",
+    "map/database_descriptors.txt": "3f9b9feeeda2c7a2963daa4dc09f54757a831c0a7c36d7be6ee50216552e52a1",
+    "pairs-dev.npz": "680569007d5f643ecdc517ebc15e91b377ad07e71110a8ddb699f82e22f2751b"
+  },
+  "chosen": {
+    "position_m": 0.8,
+    "angle_deg": 20.0,
+    "route_slack_m": 1.2,
+    "window_s": 6.2,
+    "threshold": 12,
+    "minimum": 2,
+    "known": {
+      "frames": 115,
+      "correct": 38,
+      "wrong": 38,
+      "rejected": 39
+    }
+  },
+  "trials": [
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 38,
+        "rejected": 41
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 28,
+        "rejected": 57
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 37,
+        "wrong": 38,
+        "rejected": 40
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 28,
+        "rejected": 56
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 38,
+        "rejected": 41
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 27,
+        "rejected": 58
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 37,
+        "wrong": 38,
+        "rejected": 40
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 27,
+        "rejected": 57
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 37,
+        "wrong": 40,
+        "rejected": 38
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 33,
+        "wrong": 32,
+        "rejected": 50
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 38,
+        "wrong": 39,
+        "rejected": 38
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 35,
+        "wrong": 31,
+        "rejected": 49
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 38,
+        "rejected": 41
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 32,
+        "wrong": 31,
+        "rejected": 52
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 37,
+        "wrong": 38,
+        "rejected": 40
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 34,
+        "wrong": 31,
+        "rejected": 50
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 37,
+        "wrong": 40,
+        "rejected": 38
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 34,
+        "wrong": 34,
+        "rejected": 47
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 38,
+        "wrong": 38,
+        "rejected": 39
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 33,
+        "rejected": 46
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 35,
+        "wrong": 39,
+        "rejected": 41
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 32,
+        "wrong": 33,
+        "rejected": 50
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 35,
+        "wrong": 37,
+        "rejected": 43
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 12,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 33,
+        "wrong": 32,
+        "rejected": 50
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 29,
+        "rejected": 55
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 22,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 29,
+        "rejected": 55
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 22,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 29,
+        "rejected": 55
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 22,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 29,
+        "rejected": 55
+      }
+    },
+    {
+      "position_m": 0.32,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 22,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 31,
+        "rejected": 53
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 23,
+        "rejected": 62
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 31,
+        "rejected": 53
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 23,
+        "rejected": 62
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 31,
+        "rejected": 54
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 29,
+        "wrong": 23,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 31,
+        "rejected": 54
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 29,
+        "wrong": 23,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 29,
+        "rejected": 55
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 22,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 31,
+        "wrong": 29,
+        "rejected": 55
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 20.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 30,
+        "wrong": 22,
+        "rejected": 63
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 28,
+        "wrong": 29,
+        "rejected": 58
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 0.65,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 27,
+        "wrong": 22,
+        "rejected": 66
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 2,
+      "known": {
+        "frames": 115,
+        "correct": 28,
+        "wrong": 29,
+        "rejected": 58
+      }
+    },
+    {
+      "position_m": 0.8,
+      "angle_deg": 35.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "threshold": 30,
+      "minimum": 3,
+      "known": {
+        "frames": 115,
+        "correct": 27,
+        "wrong": 22,
+        "rejected": 66
+      }
+    }
+  ],
+  "view_sequence": {
+    "position_m": 1.15,
+    "angle_deg": 30.0,
+    "route_slack_m": 1.2,
+    "window_s": 6.2,
+    "known": {
+      "frames": 115,
+      "correct": 35,
+      "wrong": 80,
+      "rejected": 0
+    }
+  },
+  "view_trials": [
+    {
+      "position_m": 0.55,
+      "angle_deg": 30.0,
+      "route_slack_m": 1.2,
+      "window_s": 3.3,
+      "known": {
+        "frames": 115,
+        "correct": 32,
+        "wrong": 83,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 30.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 32,
+        "wrong": 83,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 50.0,
+      "route_slack_m": 1.2,
+      "window_s": 3.3,
+      "known": {
+        "frames": 115,
+        "correct": 32,
+        "wrong": 83,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.55,
+      "angle_deg": 50.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 34,
+        "wrong": 81,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.85,
+      "angle_deg": 30.0,
+      "route_slack_m": 1.2,
+      "window_s": 3.3,
+      "known": {
+        "frames": 115,
+        "correct": 34,
+        "wrong": 81,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.85,
+      "angle_deg": 30.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 33,
+        "wrong": 82,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.85,
+      "angle_deg": 50.0,
+      "route_slack_m": 1.2,
+      "window_s": 3.3,
+      "known": {
+        "frames": 115,
+        "correct": 34,
+        "wrong": 81,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 0.85,
+      "angle_deg": 50.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 34,
+        "wrong": 81,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 1.15,
+      "angle_deg": 30.0,
+      "route_slack_m": 1.2,
+      "window_s": 3.3,
+      "known": {
+        "frames": 115,
+        "correct": 33,
+        "wrong": 82,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 1.15,
+      "angle_deg": 30.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 35,
+        "wrong": 80,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 1.15,
+      "angle_deg": 50.0,
+      "route_slack_m": 1.2,
+      "window_s": 3.3,
+      "known": {
+        "frames": 115,
+        "correct": 33,
+        "wrong": 82,
+        "rejected": 0
+      }
+    },
+    {
+      "position_m": 1.15,
+      "angle_deg": 50.0,
+      "route_slack_m": 1.2,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 35,
+        "wrong": 80,
+        "rejected": 0
+      }
+    }
+  ],
+  "rgb": {
+    "speed_mps": 0.65,
+    "route_slack_m": 0.4,
+    "window_s": 6.2,
+    "known": {
+      "frames": 115,
+      "correct": 40,
+      "wrong": 32,
+      "rejected": 43
+    }
+  },
+  "rgb_trials": [
+    {
+      "speed_mps": 0.25,
+      "route_slack_m": 0.4,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 30,
+        "rejected": 49
+      }
+    },
+    {
+      "speed_mps": 0.25,
+      "route_slack_m": 0.8,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 32,
+        "rejected": 47
+      }
+    },
+    {
+      "speed_mps": 0.4,
+      "route_slack_m": 0.4,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 36,
+        "wrong": 33,
+        "rejected": 46
+      }
+    },
+    {
+      "speed_mps": 0.4,
+      "route_slack_m": 0.8,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 39,
+        "wrong": 32,
+        "rejected": 44
+      }
+    },
+    {
+      "speed_mps": 0.65,
+      "route_slack_m": 0.4,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 40,
+        "wrong": 32,
+        "rejected": 43
+      }
+    },
+    {
+      "speed_mps": 0.65,
+      "route_slack_m": 0.8,
+      "window_s": 6.2,
+      "known": {
+        "frames": 115,
+        "correct": 40,
+        "wrong": 35,
+        "rejected": 40
+      }
+    }
+  ],
+  "map_sha256": "a0178e2950c03cd892ae7a1c00d0ccf42378150cf38fdeccc6a649bec12fbb26"
+}

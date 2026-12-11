@@ -63,7 +63,7 @@ def capture_data(phase):
         raise RuntimeError(f"Незавершённый проезд: {path}")
     sensor = path / "sensors.bag"
     intr = read_camera_info(sensor, "/uirs/front_camera/camera_info")
-    measure_depth = phase != "dev"
+    measure_depth = phase in ("survey", "eval")
     stride_ns = 600_000_000 if phase == "survey" else 1_500_000_000
     motions = read(path.parent.parent / "motion-evaluation-only.json")
     # Время работы контроллера задаёт интервал съёмки, позы контроллера не используются.
@@ -292,7 +292,7 @@ def pair_pose(model, geometry, reference, current, depth, k_ref, k_query):
     return a, b, count, metric_pose(R, t) if count else None
 
 
-def audit_pairs(phase):
+def audit_pairs(phase, candidate_limit=None):
     """Сохранить измерения PnP по всем парам для исследования Top-K и ложных поз."""
     model, global_model = models()
     geometry = solver()
@@ -300,6 +300,8 @@ def audit_pairs(phase):
         selected, ref_pose = src["keyframes"], src["poses"]
     reference = observations("survey", model, global_model, selected)
     query = observations(phase, model, global_model)
+    similarities = query["descriptors"] @ reference["descriptors"].T
+    candidates = np.argsort(-similarities, axis=1, kind="stable")[:, :candidate_limit]
     stamps = reference["stamps"]
     for phase1, data in (("survey", reference), (phase, query)):
         ids = data["stamps"]
@@ -318,7 +320,8 @@ def audit_pairs(phase):
     relative = np.full((*inliers.shape, 4, 4), np.nan, dtype=np.float32)
     started = time.monotonic()
     for i, feature in enumerate(query["features"]):
-        for j, ref in enumerate(selected):
+        for j in candidates[i] if candidate_limit is not None else range(len(selected)):
+            ref = selected[j]
             _, _, count, transform = pair_pose(model, geometry, reference["features"][j], feature,
                                              depths[j], reference["k"], query["k"])
             inliers[i, j] = count
@@ -328,7 +331,7 @@ def audit_pairs(phase):
                 world[i, j] = errors(ref_pose[ref] @ np.linalg.inv(transform), align @ query_truth[i])
         if (i + 1) % 25 == 0:
             print(phase, i + 1, len(query_truth), flush=True)
-    np.savez_compressed(OUT / f"pairs-{phase}.npz", similarities=query["descriptors"] @ reference["descriptors"].T,
+    np.savez_compressed(OUT / f"pairs-{phase}.npz", similarities=similarities,
                         inliers=inliers, relative_error=metric, absolute_error=world, relative_pose=relative,
                         seconds=time.monotonic() - started)
     return reference, query
@@ -604,7 +607,7 @@ def main():
     import cv2
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("survey", "dev", "eval", "map", "select", "localize", "native", "summary"))
+    parser.add_argument("stage", choices=("survey", "dev", "eval", "graph", "map", "select", "localize", "native", "summary"))
     parser.add_argument("--sensor", choices=("rgb", "rgbd"), default="rgb")
     args = parser.parse_args()
     stage = args.stage
@@ -614,9 +617,11 @@ def main():
     cv2.setRNGSeed(42)
     upstream_paths()
     sys.path.insert(0, str(UPSTREAM / "litevloc_code/topo"))
-    if stage in ("survey", "dev", "eval"):
+    if stage in ("survey", "dev", "eval", "graph"):
         apply_author_patch("OpenNavMap", "author-rosbags.patch")
         capture_data(stage)
+        if stage == "graph":
+            audit_pairs(stage, candidate_limit=5)
     elif stage == "map":
         apply_author_patch("OpenNavMap", "author-graph.patch")
         build_map()
