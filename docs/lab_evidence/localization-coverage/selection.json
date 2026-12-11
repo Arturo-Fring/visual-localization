@@ -1,0 +1,382 @@
+{
+  "development_id": "house_sequence_validation:00000",
+  "development_inputs_sha256": "ed00e59506d8b66d12d9e0c3f29957929f32e7d8d148ce00e29b0dd9bf19079a",
+  "reference_ids": [
+    "reference_00000",
+    "reference_00001",
+    "reference_00002",
+    "reference_00003",
+    "reference_00004",
+    "reference_00005",
+    "reference_00006",
+    "reference_00007",
+    "reference_00008",
+    "reference_00009",
+    "reference_00010",
+    "reference_00011",
+    "reference_00012",
+    "reference_00013",
+    "reference_00014",
+    "reference_00015",
+    "reference_00016",
+    "reference_00017",
+    "reference_00018",
+    "reference_00019",
+    "reference_00020",
+    "reference_00021",
+    "reference_00022",
+    "reference_00023",
+    "reference_00024",
+    "reference_00025",
+    "reference_00026",
+    "reference_00027",
+    "reference_00028",
+    "reference_00029",
+    "reference_00030",
+    "reference_00031"
+  ],
+  "budgets": {
+    "4": {
+      "uniform-index": [
+        0,
+        10,
+        21,
+        31
+      ],
+      "surface-iou": [
+        9,
+        14,
+        4,
+        23
+      ],
+      "site-heading-balanced": [
+        0,
+        8,
+        16,
+        24
+      ],
+      "geometry-cover": [
+        0,
+        4,
+        16,
+        20
+      ],
+      "fixed-topk-cover": [
+        8,
+        12,
+        20,
+        24
+      ],
+      "retrieval-greedy": [
+        8,
+        12,
+        20,
+        16
+      ]
+    },
+    "8": {
+      "uniform-index": [
+        0,
+        4,
+        9,
+        13,
+        18,
+        22,
+        27,
+        31
+      ],
+      "surface-iou": [
+        9,
+        14,
+        4,
+        23,
+        16,
+        19,
+        2,
+        20
+      ],
+      "site-heading-balanced": [
+        0,
+        8,
+        16,
+        24,
+        4,
+        12,
+        20,
+        28
+      ],
+      "geometry-cover": [
+        0,
+        4,
+        5,
+        7,
+        16,
+        20,
+        24,
+        28
+      ],
+      "fixed-topk-cover": [
+        0,
+        4,
+        7,
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "retrieval-greedy": [
+        8,
+        12,
+        20,
+        16,
+        4,
+        0,
+        7,
+        6
+      ]
+    },
+    "12": {
+      "uniform-index": [
+        0,
+        3,
+        6,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23,
+        25,
+        28,
+        31
+      ],
+      "surface-iou": [
+        9,
+        14,
+        4,
+        23,
+        16,
+        19,
+        2,
+        20,
+        0,
+        1,
+        3,
+        5
+      ],
+      "site-heading-balanced": [
+        0,
+        8,
+        16,
+        24,
+        4,
+        12,
+        20,
+        28,
+        2,
+        10,
+        18,
+        26
+      ],
+      "geometry-cover": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        16,
+        20,
+        24,
+        28,
+        30,
+        31
+      ],
+      "fixed-topk-cover": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "retrieval-greedy": [
+        8,
+        12,
+        20,
+        16,
+        4,
+        0,
+        7,
+        6,
+        28,
+        5,
+        1,
+        2
+      ]
+    },
+    "16": {
+      "uniform-index": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "surface-iou": [
+        9,
+        14,
+        4,
+        23,
+        16,
+        19,
+        2,
+        20,
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "site-heading-balanced": [
+        0,
+        8,
+        16,
+        24,
+        4,
+        12,
+        20,
+        28,
+        2,
+        10,
+        18,
+        26,
+        6,
+        14,
+        22,
+        30
+      ],
+      "geometry-cover": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        16,
+        20,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "fixed-topk-cover": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        15,
+        16,
+        20,
+        24,
+        28,
+        29,
+        30,
+        31
+      ],
+      "retrieval-greedy": [
+        8,
+        12,
+        20,
+        16,
+        4,
+        0,
+        7,
+        6,
+        28,
+        5,
+        1,
+        2,
+        3,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "set_cover": {
+    "geometry": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      16,
+      20,
+      24,
+      28
+    ],
+    "fixed_topk": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ]
+  },
+  "coverage": {
+    "geometry": 174,
+    "fixed_topk": 173,
+    "total": 177
+  },
+  "multi_view": {
+    "same_heading": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "opposite_headings_two_sites": [
+      0,
+      4,
+      24,
+      28
+    ]
+  }
+}

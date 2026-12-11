@@ -1,0 +1,5646 @@
+{
+  "min_inliers": 12,
+  "pose_tolerance_m_deg": [
+    0.3,
+    15.0
+  ],
+  "top_k": 3,
+  "dev": {
+    "n": 177,
+    "pair_seconds": 125.73,
+    "pairs_accepted": 891,
+    "pairs_correct": 420,
+    "pairs_wrong": 471,
+    "pairs_wrong_with_20_inliers": 124,
+    "pair_strata": [
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          0,
+          30
+        ],
+        "n": 115,
+        "correct": 113,
+        "wrong": 2
+      },
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          30,
+          60
+        ],
+        "n": 222,
+        "correct": 29,
+        "wrong": 49
+      },
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          60,
+          120
+        ],
+        "n": 230,
+        "correct": 0,
+        "wrong": 9
+      },
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          120,
+          180
+        ],
+        "n": 337,
+        "correct": 0,
+        "wrong": 21
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          0,
+          30
+        ],
+        "n": 87,
+        "correct": 78,
+        "wrong": 7
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          30,
+          60
+        ],
+        "n": 172,
+        "correct": 17,
+        "wrong": 34
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          60,
+          120
+        ],
+        "n": 178,
+        "correct": 0,
+        "wrong": 3
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          120,
+          180
+        ],
+        "n": 259,
+        "correct": 0,
+        "wrong": 10
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          0,
+          30
+        ],
+        "n": 514,
+        "correct": 171,
+        "wrong": 108
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          30,
+          60
+        ],
+        "n": 998,
+        "correct": 12,
+        "wrong": 100
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          60,
+          120
+        ],
+        "n": 1040,
+        "correct": 0,
+        "wrong": 66
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          120,
+          180
+        ],
+        "n": 1512,
+        "correct": 0,
+        "wrong": 62
+      }
+    ],
+    "full_bank": {
+      "overall": {
+        "n": 177,
+        "correct": 165,
+        "wrong": 11,
+        "reject": 1,
+        "geometry": 174,
+        "correct_in_topk": 173
+      },
+      "strata": {
+        "xy<=0.75m": {
+          "n": 113,
+          "correct": 111,
+          "wrong": 2,
+          "reject": 0,
+          "geometry": 113,
+          "correct_in_topk": 112
+        },
+        "0.75m<xy<=1.5m": {
+          "n": 62,
+          "correct": 52,
+          "wrong": 9,
+          "reject": 1,
+          "geometry": 59,
+          "correct_in_topk": 59
+        },
+        "xy>1.5m": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "reject": 0,
+          "geometry": 2,
+          "correct_in_topk": 2
+        },
+        "axis<=30deg": {
+          "n": 177,
+          "correct": 165,
+          "wrong": 11,
+          "reject": 1,
+          "geometry": 174,
+          "correct_in_topk": 173
+        },
+        "axis>30deg": {
+          "n": 0,
+          "correct": 0,
+          "wrong": 0,
+          "reject": 0,
+          "geometry": 0,
+          "correct_in_topk": 0
+        },
+        "east": {
+          "n": 87,
+          "correct": 80,
+          "wrong": 7,
+          "reject": 0,
+          "geometry": 87,
+          "correct_in_topk": 87
+        },
+        "west": {
+          "n": 86,
+          "correct": 84,
+          "wrong": 2,
+          "reject": 0,
+          "geometry": 86,
+          "correct_in_topk": 85
+        },
+        "other_heading": {
+          "n": 4,
+          "correct": 1,
+          "wrong": 2,
+          "reject": 1,
+          "geometry": 1,
+          "correct_in_topk": 1
+        },
+        "outside_labeled_areas": {
+          "n": 0,
+          "correct": 0,
+          "wrong": 0,
+          "reject": 0,
+          "geometry": 0,
+          "correct_in_topk": 0
+        }
+      },
+      "correct_at_k": {
+        "1": 165,
+        "3": 165,
+        "5": 165
+      },
+      "relaxed_pose_correct": 174,
+      "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+    },
+    "methods": {
+      "4": {
+        "uniform-index": {
+          "overall": {
+            "n": 177,
+            "correct": 54,
+            "wrong": 23,
+            "reject": 100,
+            "geometry": 54,
+            "correct_in_topk": 54
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 42,
+              "wrong": 12,
+              "reject": 59,
+              "geometry": 42,
+              "correct_in_topk": 42
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 12,
+              "wrong": 11,
+              "reject": 39,
+              "geometry": 12,
+              "correct_in_topk": 12
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 54,
+              "wrong": 23,
+              "reject": 100,
+              "geometry": 54,
+              "correct_in_topk": 54
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 52,
+              "wrong": 14,
+              "reject": 21,
+              "geometry": 52,
+              "correct_in_topk": 52
+            },
+            "west": {
+              "n": 86,
+              "correct": 2,
+              "wrong": 8,
+              "reject": 76,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 51,
+            "3": 54,
+            "5": 54
+          },
+          "relaxed_pose_correct": 60,
+          "frames": "011100120002001000000000000000011000000000000000000000000000000000000000000000000010000010022222222222222222222222222222222222222221222221121221211221121100000000001000100000100"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 177,
+            "correct": 50,
+            "wrong": 20,
+            "reject": 107,
+            "geometry": 51,
+            "correct_in_topk": 50
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 35,
+              "wrong": 12,
+              "reject": 66,
+              "geometry": 35,
+              "correct_in_topk": 35
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 39,
+              "geometry": 16,
+              "correct_in_topk": 15
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 50,
+              "wrong": 20,
+              "reject": 107,
+              "geometry": 51,
+              "correct_in_topk": 50
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 2,
+              "wrong": 15,
+              "reject": 70,
+              "geometry": 3,
+              "correct_in_topk": 2
+            },
+            "west": {
+              "n": 86,
+              "correct": 48,
+              "wrong": 4,
+              "reject": 34,
+              "geometry": 48,
+              "correct_in_topk": 48
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 47,
+            "3": 50,
+            "5": 51
+          },
+          "relaxed_pose_correct": 58,
+          "frames": "000000000000000000000000000000000212122122212222222222222222222222222222222222222222200001100000000112101101111200000000100000000000100000000000000000001110000000000000000000000"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 177,
+            "correct": 78,
+            "wrong": 14,
+            "reject": 85,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 57,
+              "wrong": 8,
+              "reject": 48,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 20,
+              "wrong": 6,
+              "reject": 36,
+              "geometry": 26,
+              "correct_in_topk": 26
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 1,
+              "wrong": 0,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 78,
+              "wrong": 14,
+              "reject": 85,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 78,
+              "wrong": 8,
+              "reject": 1,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 86,
+              "correct": 0,
+              "wrong": 6,
+              "reject": 80,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 4,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 77,
+            "3": 78,
+            "5": 78
+          },
+          "relaxed_pose_correct": 84,
+          "frames": "011000000000000000001101000000000000000000000000000000000000000000000000100000000000000000021212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 152,
+            "wrong": 20,
+            "reject": 5,
+            "geometry": 166,
+            "correct_in_topk": 166
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 97,
+              "wrong": 14,
+              "reject": 2,
+              "geometry": 108,
+              "correct_in_topk": 108
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 53,
+              "wrong": 6,
+              "reject": 3,
+              "geometry": 56,
+              "correct_in_topk": 56
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 152,
+              "wrong": 20,
+              "reject": 5,
+              "geometry": 166,
+              "correct_in_topk": 166
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 69,
+              "wrong": 17,
+              "reject": 1,
+              "geometry": 83,
+              "correct_in_topk": 83
+            },
+            "west": {
+              "n": 86,
+              "correct": 83,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 83,
+              "correct_in_topk": 83
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 146,
+            "3": 152,
+            "5": 152
+          },
+          "relaxed_pose_correct": 167,
+          "frames": "221222222122222222222222222222222222222222222222222222222222222222222222222222222222200010022222222222222222222222211221122111111212121122122222222222222222222222222222221212222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 150,
+            "wrong": 20,
+            "reject": 7,
+            "geometry": 155,
+            "correct_in_topk": 155
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 99,
+              "wrong": 11,
+              "reject": 3,
+              "geometry": 103,
+              "correct_in_topk": 103
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 49,
+              "wrong": 9,
+              "reject": 4,
+              "geometry": 50,
+              "correct_in_topk": 50
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 150,
+              "wrong": 20,
+              "reject": 7,
+              "geometry": 155,
+              "correct_in_topk": 155
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 72,
+              "wrong": 13,
+              "reject": 2,
+              "geometry": 76,
+              "correct_in_topk": 76
+            },
+            "west": {
+              "n": 86,
+              "correct": 78,
+              "wrong": 6,
+              "reject": 2,
+              "geometry": 79,
+              "correct_in_topk": 79
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 149,
+            "3": 150,
+            "5": 150
+          },
+          "relaxed_pose_correct": 166,
+          "frames": "221222222122222222222222222222222222222222222221222222222222222222222222222122212221000010001212221122222221122222222222222222222222222222222222111122222222221222221122222222222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 177,
+            "correct": 154,
+            "wrong": 16,
+            "reject": 7,
+            "geometry": 156,
+            "correct_in_topk": 156
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 101,
+              "wrong": 9,
+              "reject": 3,
+              "geometry": 102,
+              "correct_in_topk": 102
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 51,
+              "wrong": 7,
+              "reject": 4,
+              "geometry": 52,
+              "correct_in_topk": 52
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 154,
+              "wrong": 16,
+              "reject": 7,
+              "geometry": 156,
+              "correct_in_topk": 156
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 76,
+              "wrong": 9,
+              "reject": 2,
+              "geometry": 77,
+              "correct_in_topk": 77
+            },
+            "west": {
+              "n": 86,
+              "correct": 78,
+              "wrong": 6,
+              "reject": 2,
+              "geometry": 79,
+              "correct_in_topk": 79
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 150,
+            "3": 154,
+            "5": 154
+          },
+          "relaxed_pose_correct": 166,
+          "frames": "221222222122222222222222222222222222222222222221222222222222222222222222222122212221000010001212221122222221122222222222222222222222222222122222222222222222222222222222221212222"
+        }
+      },
+      "8": {
+        "uniform-index": {
+          "overall": {
+            "n": 177,
+            "correct": 99,
+            "wrong": 23,
+            "reject": 55,
+            "geometry": 101,
+            "correct_in_topk": 99
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 74,
+              "wrong": 15,
+              "reject": 24,
+              "geometry": 75,
+              "correct_in_topk": 74
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 25,
+              "wrong": 8,
+              "reject": 29,
+              "geometry": 26,
+              "correct_in_topk": 25
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 99,
+              "wrong": 23,
+              "reject": 55,
+              "geometry": 101,
+              "correct_in_topk": 99
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 51,
+              "wrong": 13,
+              "reject": 23,
+              "geometry": 53,
+              "correct_in_topk": 51
+            },
+            "west": {
+              "n": 86,
+              "correct": 48,
+              "wrong": 10,
+              "reject": 28,
+              "geometry": 48,
+              "correct_in_topk": 48
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 4,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 94,
+            "3": 99,
+            "5": 100
+          },
+          "relaxed_pose_correct": 106,
+          "frames": "011100000000000000000100000011000212122122212222222222222222222222222222222222222222200000002222222222222222222222222222222222222221222221121221211220021110000000001000100000100"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 177,
+            "correct": 124,
+            "wrong": 44,
+            "reject": 9,
+            "geometry": 131,
+            "correct_in_topk": 129
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 72,
+              "wrong": 35,
+              "reject": 6,
+              "geometry": 79,
+              "correct_in_topk": 77
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 50,
+              "wrong": 9,
+              "reject": 3,
+              "geometry": 50,
+              "correct_in_topk": 50
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 124,
+              "wrong": 44,
+              "reject": 9,
+              "geometry": 131,
+              "correct_in_topk": 129
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 46,
+              "wrong": 35,
+              "reject": 6,
+              "geometry": 48,
+              "correct_in_topk": 46
+            },
+            "west": {
+              "n": 86,
+              "correct": 78,
+              "wrong": 7,
+              "reject": 1,
+              "geometry": 83,
+              "correct_in_topk": 83
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 2,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 118,
+            "3": 124,
+            "5": 124
+          },
+          "relaxed_pose_correct": 145,
+          "frames": "221222222122222222222222222222222222222222212211112222222222222222222222222222222222200011100000011111111111121111111221122111111212121122122222222222222222222222222222221212222"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 177,
+            "correct": 161,
+            "wrong": 11,
+            "reject": 5,
+            "geometry": 171,
+            "correct_in_topk": 171
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 108,
+              "wrong": 3,
+              "reject": 2,
+              "geometry": 111,
+              "correct_in_topk": 111
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 51,
+              "wrong": 8,
+              "reject": 3,
+              "geometry": 58,
+              "correct_in_topk": 58
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 161,
+              "wrong": 11,
+              "reject": 5,
+              "geometry": 171,
+              "correct_in_topk": 171
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 78,
+              "wrong": 8,
+              "reject": 1,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 86,
+              "correct": 83,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 85,
+              "correct_in_topk": 85
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 160,
+            "3": 161,
+            "5": 161
+          },
+          "relaxed_pose_correct": 169,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222200010021212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 154,
+            "wrong": 22,
+            "reject": 1,
+            "geometry": 172,
+            "correct_in_topk": 172
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 101,
+              "wrong": 12,
+              "reject": 0,
+              "geometry": 112,
+              "correct_in_topk": 112
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 51,
+              "wrong": 10,
+              "reject": 1,
+              "geometry": 58,
+              "correct_in_topk": 58
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 154,
+              "wrong": 22,
+              "reject": 1,
+              "geometry": 172,
+              "correct_in_topk": 172
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 69,
+              "wrong": 18,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 86,
+              "correct": 85,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 3,
+              "reject": 1,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 152,
+            "3": 154,
+            "5": 154
+          },
+          "relaxed_pose_correct": 170,
+          "frames": "222222222122222222222222222222222222222222222222222222222222222222222222222222222222220111222222222222222222222222211221122111111212121122122222222222222222221222221122222222222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 162,
+            "wrong": 12,
+            "reject": 3,
+            "geometry": 170,
+            "correct_in_topk": 170
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 109,
+              "wrong": 4,
+              "reject": 0,
+              "geometry": 111,
+              "correct_in_topk": 111
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 51,
+              "wrong": 8,
+              "reject": 3,
+              "geometry": 57,
+              "correct_in_topk": 57
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 162,
+              "wrong": 12,
+              "reject": 3,
+              "geometry": 170,
+              "correct_in_topk": 170
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 80,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 86,
+              "correct": 82,
+              "wrong": 3,
+              "reject": 1,
+              "geometry": 83,
+              "correct_in_topk": 83
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 2,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 162,
+            "3": 162,
+            "5": 162
+          },
+          "relaxed_pose_correct": 172,
+          "frames": "221222222122222222222222222222222222222222222221222222222222222222222222222222222222200011222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 177,
+            "correct": 164,
+            "wrong": 10,
+            "reject": 3,
+            "geometry": 169,
+            "correct_in_topk": 169
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 108,
+              "wrong": 5,
+              "reject": 0,
+              "geometry": 110,
+              "correct_in_topk": 110
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 54,
+              "wrong": 5,
+              "reject": 3,
+              "geometry": 57,
+              "correct_in_topk": 57
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 164,
+              "wrong": 10,
+              "reject": 3,
+              "geometry": 169,
+              "correct_in_topk": 169
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 81,
+              "wrong": 6,
+              "reject": 0,
+              "geometry": 85,
+              "correct_in_topk": 85
+            },
+            "west": {
+              "n": 86,
+              "correct": 82,
+              "wrong": 3,
+              "reject": 1,
+              "geometry": 83,
+              "correct_in_topk": 83
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 1,
+              "reject": 2,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 160,
+            "3": 164,
+            "5": 164
+          },
+          "relaxed_pose_correct": 173,
+          "frames": "221222222122222222222222222222222222222222222221222222222222222222222222222222222222200012222212222222222221122222222222222222222222222222122222222222222222222222222222221212222"
+        }
+      },
+      "12": {
+        "uniform-index": {
+          "overall": {
+            "n": 177,
+            "correct": 102,
+            "wrong": 33,
+            "reject": 42,
+            "geometry": 121,
+            "correct_in_topk": 113
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 66,
+              "wrong": 17,
+              "reject": 30,
+              "geometry": 79,
+              "correct_in_topk": 72
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 34,
+              "wrong": 16,
+              "reject": 12,
+              "geometry": 40,
+              "correct_in_topk": 39
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 102,
+              "wrong": 33,
+              "reject": 42,
+              "geometry": 121,
+              "correct_in_topk": 113
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 57,
+              "wrong": 20,
+              "reject": 10,
+              "geometry": 66,
+              "correct_in_topk": 64
+            },
+            "west": {
+              "n": 86,
+              "correct": 44,
+              "wrong": 12,
+              "reject": 30,
+              "geometry": 54,
+              "correct_in_topk": 48
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 1,
+              "reject": 2,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 95,
+            "3": 102,
+            "5": 104
+          },
+          "relaxed_pose_correct": 113,
+          "frames": "222222222122222222222222222222222222222212211222001000000000001000111000100000000001100012011212222222222221122222222222222222222222222222222222222112221212111112111100100000100"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 177,
+            "correct": 147,
+            "wrong": 28,
+            "reject": 2,
+            "geometry": 167,
+            "correct_in_topk": 166
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 91,
+              "wrong": 21,
+              "reject": 1,
+              "geometry": 108,
+              "correct_in_topk": 107
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 54,
+              "wrong": 7,
+              "reject": 1,
+              "geometry": 57,
+              "correct_in_topk": 57
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 147,
+              "wrong": 28,
+              "reject": 2,
+              "geometry": 167,
+              "correct_in_topk": 166
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 68,
+              "wrong": 18,
+              "reject": 1,
+              "geometry": 83,
+              "correct_in_topk": 82
+            },
+            "west": {
+              "n": 86,
+              "correct": 79,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 84,
+              "correct_in_topk": 84
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 3,
+              "reject": 1,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 141,
+            "3": 147,
+            "5": 147
+          },
+          "relaxed_pose_correct": 163,
+          "frames": "221222222122222222222222222222222222222222212211112222222222222222222222222222222222220111102222222222222222222222211221122111111212121122122222222222222222222222222222221212222"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 177,
+            "correct": 161,
+            "wrong": 11,
+            "reject": 5,
+            "geometry": 171,
+            "correct_in_topk": 170
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 108,
+              "wrong": 3,
+              "reject": 2,
+              "geometry": 111,
+              "correct_in_topk": 110
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 51,
+              "wrong": 8,
+              "reject": 3,
+              "geometry": 58,
+              "correct_in_topk": 58
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 161,
+              "wrong": 11,
+              "reject": 5,
+              "geometry": 171,
+              "correct_in_topk": 170
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 78,
+              "wrong": 8,
+              "reject": 1,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 86,
+              "correct": 83,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 85,
+              "correct_in_topk": 84
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 160,
+            "3": 161,
+            "5": 161
+          },
+          "relaxed_pose_correct": 169,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222200010021212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 166,
+            "wrong": 10,
+            "reject": 1,
+            "geometry": 174,
+            "correct_in_topk": 174
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 112,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 113,
+              "correct_in_topk": 113
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 52,
+              "wrong": 9,
+              "reject": 1,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 166,
+              "wrong": 10,
+              "reject": 1,
+              "geometry": 174,
+              "correct_in_topk": 174
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 80,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 86,
+              "correct": 85,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 162,
+            "3": 166,
+            "5": 166
+          },
+          "relaxed_pose_correct": 174,
+          "frames": "222222222122222222222222222222222222222222222222222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 165,
+            "wrong": 11,
+            "reject": 1,
+            "geometry": 174,
+            "correct_in_topk": 173
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 111,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 113,
+              "correct_in_topk": 112
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 52,
+              "wrong": 9,
+              "reject": 1,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 165,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 174,
+              "correct_in_topk": 173
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 80,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 86,
+              "correct": 84,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 85
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 165,
+            "3": 165,
+            "5": 165
+          },
+          "relaxed_pose_correct": 174,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 177,
+            "correct": 166,
+            "wrong": 10,
+            "reject": 1,
+            "geometry": 172,
+            "correct_in_topk": 171
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 109,
+              "wrong": 4,
+              "reject": 0,
+              "geometry": 111,
+              "correct_in_topk": 110
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 55,
+              "wrong": 6,
+              "reject": 1,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 166,
+              "wrong": 10,
+              "reject": 1,
+              "geometry": 172,
+              "correct_in_topk": 171
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 81,
+              "wrong": 6,
+              "reject": 0,
+              "geometry": 85,
+              "correct_in_topk": 85
+            },
+            "west": {
+              "n": 86,
+              "correct": 84,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 85
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 162,
+            "3": 166,
+            "5": 166
+          },
+          "relaxed_pose_correct": 174,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222222222222222221212222"
+        }
+      },
+      "16": {
+        "uniform-index": {
+          "overall": {
+            "n": 177,
+            "correct": 114,
+            "wrong": 34,
+            "reject": 29,
+            "geometry": 133,
+            "correct_in_topk": 121
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 84,
+              "wrong": 17,
+              "reject": 12,
+              "geometry": 92,
+              "correct_in_topk": 87
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 30,
+              "wrong": 17,
+              "reject": 15,
+              "geometry": 40,
+              "correct_in_topk": 34
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 2,
+              "geometry": 1,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 114,
+              "wrong": 34,
+              "reject": 29,
+              "geometry": 133,
+              "correct_in_topk": 121
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 56,
+              "wrong": 19,
+              "reject": 12,
+              "geometry": 66,
+              "correct_in_topk": 62
+            },
+            "west": {
+              "n": 86,
+              "correct": 57,
+              "wrong": 14,
+              "reject": 15,
+              "geometry": 66,
+              "correct_in_topk": 58
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 1,
+              "reject": 2,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 108,
+            "3": 114,
+            "5": 116
+          },
+          "relaxed_pose_correct": 130,
+          "frames": "001000000000100101111111222222211222222222222221222222222222222222222222222222222222100012001212222222222221122222222222222222222222222222222222222112221212111110111100100000100"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 177,
+            "correct": 161,
+            "wrong": 15,
+            "reject": 1,
+            "geometry": 170,
+            "correct_in_topk": 166
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 104,
+              "wrong": 9,
+              "reject": 0,
+              "geometry": 110,
+              "correct_in_topk": 106
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 55,
+              "wrong": 6,
+              "reject": 1,
+              "geometry": 58,
+              "correct_in_topk": 58
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 161,
+              "wrong": 15,
+              "reject": 1,
+              "geometry": 170,
+              "correct_in_topk": 166
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 81,
+              "wrong": 6,
+              "reject": 0,
+              "geometry": 85,
+              "correct_in_topk": 85
+            },
+            "west": {
+              "n": 86,
+              "correct": 79,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 84,
+              "correct_in_topk": 80
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 156,
+            "3": 161,
+            "5": 161
+          },
+          "relaxed_pose_correct": 169,
+          "frames": "221222222122222222222222222222222222222222212211112222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222222222222222221212222"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 177,
+            "correct": 161,
+            "wrong": 12,
+            "reject": 4,
+            "geometry": 172,
+            "correct_in_topk": 170
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 108,
+              "wrong": 4,
+              "reject": 1,
+              "geometry": 112,
+              "correct_in_topk": 110
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 51,
+              "wrong": 8,
+              "reject": 3,
+              "geometry": 58,
+              "correct_in_topk": 58
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 161,
+              "wrong": 12,
+              "reject": 4,
+              "geometry": 172,
+              "correct_in_topk": 170
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 77,
+              "wrong": 9,
+              "reject": 1,
+              "geometry": 86,
+              "correct_in_topk": 85
+            },
+            "west": {
+              "n": 86,
+              "correct": 83,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 85,
+              "correct_in_topk": 84
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 1,
+              "reject": 2,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 161,
+            "3": 161,
+            "5": 161
+          },
+          "relaxed_pose_correct": 171,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222200012101212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 166,
+            "wrong": 10,
+            "reject": 1,
+            "geometry": 174,
+            "correct_in_topk": 174
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 112,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 113,
+              "correct_in_topk": 113
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 52,
+              "wrong": 9,
+              "reject": 1,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 166,
+              "wrong": 10,
+              "reject": 1,
+              "geometry": 174,
+              "correct_in_topk": 174
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 80,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 86,
+              "correct": 85,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 162,
+            "3": 166,
+            "5": 166
+          },
+          "relaxed_pose_correct": 174,
+          "frames": "222222222122222222222222222222222222222222222222222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 177,
+            "correct": 165,
+            "wrong": 11,
+            "reject": 1,
+            "geometry": 174,
+            "correct_in_topk": 173
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 111,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 113,
+              "correct_in_topk": 112
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 52,
+              "wrong": 9,
+              "reject": 1,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 165,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 174,
+              "correct_in_topk": 173
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 80,
+              "wrong": 7,
+              "reject": 0,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 86,
+              "correct": 84,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 85
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 165,
+            "3": 165,
+            "5": 165
+          },
+          "relaxed_pose_correct": 174,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 177,
+            "correct": 166,
+            "wrong": 10,
+            "reject": 1,
+            "geometry": 172,
+            "correct_in_topk": 171
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 113,
+              "correct": 109,
+              "wrong": 4,
+              "reject": 0,
+              "geometry": 111,
+              "correct_in_topk": 110
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 62,
+              "correct": 55,
+              "wrong": 6,
+              "reject": 1,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "xy>1.5m": {
+              "n": 2,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "axis<=30deg": {
+              "n": 177,
+              "correct": 166,
+              "wrong": 10,
+              "reject": 1,
+              "geometry": 172,
+              "correct_in_topk": 171
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 87,
+              "correct": 81,
+              "wrong": 6,
+              "reject": 0,
+              "geometry": 85,
+              "correct_in_topk": 85
+            },
+            "west": {
+              "n": 86,
+              "correct": 84,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 86,
+              "correct_in_topk": 85
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 1,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 1,
+              "correct_in_topk": 1
+            },
+            "outside_labeled_areas": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 162,
+            "3": 166,
+            "5": 166
+          },
+          "relaxed_pose_correct": 174,
+          "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222222222222222221212222"
+        }
+      }
+    },
+    "multi_view": {
+      "same_heading": {
+        "overall": {
+          "n": 177,
+          "correct": 78,
+          "wrong": 14,
+          "reject": 85,
+          "geometry": 86,
+          "correct_in_topk": 86
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 113,
+            "correct": 57,
+            "wrong": 8,
+            "reject": 48,
+            "geometry": 59,
+            "correct_in_topk": 59
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 62,
+            "correct": 20,
+            "wrong": 6,
+            "reject": 36,
+            "geometry": 26,
+            "correct_in_topk": 26
+          },
+          "xy>1.5m": {
+            "n": 2,
+            "correct": 1,
+            "wrong": 0,
+            "reject": 1,
+            "geometry": 1,
+            "correct_in_topk": 1
+          },
+          "axis<=30deg": {
+            "n": 177,
+            "correct": 78,
+            "wrong": 14,
+            "reject": 85,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 87,
+            "correct": 78,
+            "wrong": 8,
+            "reject": 1,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "west": {
+            "n": 86,
+            "correct": 0,
+            "wrong": 6,
+            "reject": 80,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 4,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "outside_labeled_areas": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          }
+        },
+        "correct_at_k": {
+          "1": 77,
+          "3": 78,
+          "5": 78
+        },
+        "relaxed_pose_correct": 84,
+        "frames": "011000000000000000001101000000000000000000000000000000000000000000000000100000000000000000021212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+      },
+      "opposite_headings_two_sites": {
+        "overall": {
+          "n": 177,
+          "correct": 139,
+          "wrong": 22,
+          "reject": 16,
+          "geometry": 146,
+          "correct_in_topk": 146
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 113,
+            "correct": 94,
+            "wrong": 9,
+            "reject": 10,
+            "geometry": 98,
+            "correct_in_topk": 98
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 62,
+            "correct": 43,
+            "wrong": 13,
+            "reject": 6,
+            "geometry": 46,
+            "correct_in_topk": 46
+          },
+          "xy>1.5m": {
+            "n": 2,
+            "correct": 2,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 2,
+            "correct_in_topk": 2
+          },
+          "axis<=30deg": {
+            "n": 177,
+            "correct": 139,
+            "wrong": 22,
+            "reject": 16,
+            "geometry": 146,
+            "correct_in_topk": 146
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 87,
+            "correct": 70,
+            "wrong": 16,
+            "reject": 1,
+            "geometry": 77,
+            "correct_in_topk": 77
+          },
+          "west": {
+            "n": 86,
+            "correct": 69,
+            "wrong": 6,
+            "reject": 11,
+            "geometry": 69,
+            "correct_in_topk": 69
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 4,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "outside_labeled_areas": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          }
+        },
+        "correct_at_k": {
+          "1": 127,
+          "3": 139,
+          "5": 139
+        },
+        "relaxed_pose_correct": 149,
+        "frames": "222222222222222222222100000100000212122122212222222222222222222222222222222222222222200000022222222222222222222222222222222222222121222111111122111122222222221222221122222222222"
+      }
+    },
+    "set_cover": {
+      "geometry": {
+        "overall": {
+          "n": 177,
+          "correct": 166,
+          "wrong": 10,
+          "reject": 1,
+          "geometry": 174,
+          "correct_in_topk": 174
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 113,
+            "correct": 112,
+            "wrong": 1,
+            "reject": 0,
+            "geometry": 113,
+            "correct_in_topk": 113
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 62,
+            "correct": 52,
+            "wrong": 9,
+            "reject": 1,
+            "geometry": 59,
+            "correct_in_topk": 59
+          },
+          "xy>1.5m": {
+            "n": 2,
+            "correct": 2,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 2,
+            "correct_in_topk": 2
+          },
+          "axis<=30deg": {
+            "n": 177,
+            "correct": 166,
+            "wrong": 10,
+            "reject": 1,
+            "geometry": 174,
+            "correct_in_topk": 174
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 87,
+            "correct": 80,
+            "wrong": 7,
+            "reject": 0,
+            "geometry": 87,
+            "correct_in_topk": 87
+          },
+          "west": {
+            "n": 86,
+            "correct": 85,
+            "wrong": 1,
+            "reject": 0,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 1,
+            "wrong": 2,
+            "reject": 1,
+            "geometry": 1,
+            "correct_in_topk": 1
+          },
+          "outside_labeled_areas": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          }
+        },
+        "correct_at_k": {
+          "1": 162,
+          "3": 166,
+          "5": 166
+        },
+        "relaxed_pose_correct": 174,
+        "frames": "222222222122222222222222222222222222222222222222222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+      },
+      "fixed_topk": {
+        "overall": {
+          "n": 177,
+          "correct": 165,
+          "wrong": 11,
+          "reject": 1,
+          "geometry": 174,
+          "correct_in_topk": 174
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 113,
+            "correct": 111,
+            "wrong": 2,
+            "reject": 0,
+            "geometry": 113,
+            "correct_in_topk": 113
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 62,
+            "correct": 52,
+            "wrong": 9,
+            "reject": 1,
+            "geometry": 59,
+            "correct_in_topk": 59
+          },
+          "xy>1.5m": {
+            "n": 2,
+            "correct": 2,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 2,
+            "correct_in_topk": 2
+          },
+          "axis<=30deg": {
+            "n": 177,
+            "correct": 165,
+            "wrong": 11,
+            "reject": 1,
+            "geometry": 174,
+            "correct_in_topk": 174
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 87,
+            "correct": 80,
+            "wrong": 7,
+            "reject": 0,
+            "geometry": 87,
+            "correct_in_topk": 87
+          },
+          "west": {
+            "n": 86,
+            "correct": 84,
+            "wrong": 2,
+            "reject": 0,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 1,
+            "wrong": 2,
+            "reject": 1,
+            "geometry": 1,
+            "correct_in_topk": 1
+          },
+          "outside_labeled_areas": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          }
+        },
+        "correct_at_k": {
+          "1": 165,
+          "3": 165,
+          "5": 165
+        },
+        "relaxed_pose_correct": 174,
+        "frames": "222222222122222222222222222222222222222222222221222222222222222222222222222222222222220112222212222222222221122222222222222222222222222222122222222222222222221222221122222222222"
+      }
+    }
+  },
+  "eval": {
+    "n": 154,
+    "pair_seconds": 86.47,
+    "pairs_accepted": 698,
+    "pairs_correct": 306,
+    "pairs_wrong": 392,
+    "pairs_wrong_with_20_inliers": 114,
+    "pair_strata": [
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          0,
+          30
+        ],
+        "n": 87,
+        "correct": 81,
+        "wrong": 5
+      },
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          30,
+          60
+        ],
+        "n": 169,
+        "correct": 22,
+        "wrong": 26
+      },
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          60,
+          120
+        ],
+        "n": 176,
+        "correct": 0,
+        "wrong": 5
+      },
+      {
+        "xy_m": [
+          0,
+          0.75
+        ],
+        "axis_deg": [
+          120,
+          180
+        ],
+        "n": 256,
+        "correct": 0,
+        "wrong": 15
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          0,
+          30
+        ],
+        "n": 65,
+        "correct": 55,
+        "wrong": 9
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          30,
+          60
+        ],
+        "n": 125,
+        "correct": 17,
+        "wrong": 25
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          60,
+          120
+        ],
+        "n": 132,
+        "correct": 0,
+        "wrong": 3
+      },
+      {
+        "xy_m": [
+          0.75,
+          1.5
+        ],
+        "axis_deg": [
+          120,
+          180
+        ],
+        "n": 190,
+        "correct": 0,
+        "wrong": 8
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          0,
+          30
+        ],
+        "n": 472,
+        "correct": 111,
+        "wrong": 109
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          30,
+          60
+        ],
+        "n": 914,
+        "correct": 20,
+        "wrong": 80
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          60,
+          120
+        ],
+        "n": 956,
+        "correct": 0,
+        "wrong": 53
+      },
+      {
+        "xy_m": [
+          1.5,
+          null
+        ],
+        "axis_deg": [
+          120,
+          180
+        ],
+        "n": 1386,
+        "correct": 0,
+        "wrong": 54
+      }
+    ],
+    "full_bank": {
+      "overall": {
+        "n": 154,
+        "correct": 123,
+        "wrong": 27,
+        "reject": 4,
+        "geometry": 144,
+        "correct_in_topk": 136
+      },
+      "strata": {
+        "xy<=0.75m": {
+          "n": 86,
+          "correct": 77,
+          "wrong": 9,
+          "reject": 0,
+          "geometry": 85,
+          "correct_in_topk": 85
+        },
+        "0.75m<xy<=1.5m": {
+          "n": 47,
+          "correct": 41,
+          "wrong": 6,
+          "reject": 0,
+          "geometry": 47,
+          "correct_in_topk": 46
+        },
+        "xy>1.5m": {
+          "n": 21,
+          "correct": 5,
+          "wrong": 12,
+          "reject": 4,
+          "geometry": 12,
+          "correct_in_topk": 5
+        },
+        "axis<=30deg": {
+          "n": 154,
+          "correct": 123,
+          "wrong": 27,
+          "reject": 4,
+          "geometry": 144,
+          "correct_in_topk": 136
+        },
+        "axis>30deg": {
+          "n": 0,
+          "correct": 0,
+          "wrong": 0,
+          "reject": 0,
+          "geometry": 0,
+          "correct_in_topk": 0
+        },
+        "east": {
+          "n": 106,
+          "correct": 78,
+          "wrong": 24,
+          "reject": 4,
+          "geometry": 96,
+          "correct_in_topk": 88
+        },
+        "west": {
+          "n": 44,
+          "correct": 42,
+          "wrong": 2,
+          "reject": 0,
+          "geometry": 44,
+          "correct_in_topk": 44
+        },
+        "other_heading": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 1,
+          "reject": 0,
+          "geometry": 4,
+          "correct_in_topk": 4
+        },
+        "outside_labeled_areas": {
+          "n": 33,
+          "correct": 15,
+          "wrong": 14,
+          "reject": 4,
+          "geometry": 23,
+          "correct_in_topk": 15
+        }
+      },
+      "correct_at_k": {
+        "1": 123,
+        "3": 123,
+        "5": 123
+      },
+      "relaxed_pose_correct": 138,
+      "frames": "2222222222122222222222212222222222222222222221222212222212221212222222222122222212212222122222222222222122222122222222222222221111110010110111221222212222"
+    },
+    "methods": {
+      "4": {
+        "uniform-index": {
+          "overall": {
+            "n": 154,
+            "correct": 53,
+            "wrong": 37,
+            "reject": 64,
+            "geometry": 54,
+            "correct_in_topk": 54
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 30,
+              "wrong": 15,
+              "reject": 41,
+              "geometry": 30,
+              "correct_in_topk": 30
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 16,
+              "wrong": 8,
+              "reject": 23,
+              "geometry": 16,
+              "correct_in_topk": 16
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 7,
+              "wrong": 14,
+              "reject": 0,
+              "geometry": 8,
+              "correct_in_topk": 8
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 53,
+              "wrong": 37,
+              "reject": 64,
+              "geometry": 54,
+              "correct_in_topk": 54
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 53,
+              "wrong": 32,
+              "reject": 21,
+              "geometry": 54,
+              "correct_in_topk": 54
+            },
+            "west": {
+              "n": 44,
+              "correct": 0,
+              "wrong": 4,
+              "reject": 40,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 18,
+              "reject": 0,
+              "geometry": 16,
+              "correct_in_topk": 16
+            }
+          },
+          "correct_at_k": {
+            "1": 36,
+            "3": 53,
+            "5": 53
+          },
+          "relaxed_pose_correct": 69,
+          "frames": "1000000100000000000000000010000100000000000010000122222222222222112222222221222122222211121211022000001200000010000102212221122211112121211211112121210200"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 154,
+            "correct": 37,
+            "wrong": 32,
+            "reject": 85,
+            "geometry": 43,
+            "correct_in_topk": 37
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 25,
+              "wrong": 6,
+              "reject": 55,
+              "geometry": 31,
+              "correct_in_topk": 25
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 12,
+              "wrong": 7,
+              "reject": 28,
+              "geometry": 12,
+              "correct_in_topk": 12
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 19,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 37,
+              "wrong": 32,
+              "reject": 85,
+              "geometry": 43,
+              "correct_in_topk": 37
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 3,
+              "wrong": 27,
+              "reject": 76,
+              "geometry": 9,
+              "correct_in_topk": 3
+            },
+            "west": {
+              "n": 44,
+              "correct": 34,
+              "wrong": 5,
+              "reject": 5,
+              "geometry": 34,
+              "correct_in_topk": 34
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 4,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 0,
+              "wrong": 20,
+              "reject": 13,
+              "geometry": 0,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 34,
+            "3": 37,
+            "5": 42
+          },
+          "relaxed_pose_correct": 41,
+          "frames": "0000112212221222222222212222222222222222222000000000000212000121000000000000001000000000000000010010010000000000000000000101111111101111111111100000000000"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 154,
+            "correct": 76,
+            "wrong": 22,
+            "reject": 56,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 48,
+              "wrong": 9,
+              "reject": 29,
+              "geometry": 54,
+              "correct_in_topk": 54
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 23,
+              "wrong": 7,
+              "reject": 17,
+              "geometry": 27,
+              "correct_in_topk": 27
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 6,
+              "reject": 10,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 76,
+              "wrong": 22,
+              "reject": 56,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 19,
+              "reject": 11,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 0,
+              "wrong": 3,
+              "reject": 41,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 4,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 10,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 76,
+            "3": 76,
+            "5": 76
+          },
+          "relaxed_pose_correct": 89,
+          "frames": "0000000000000000000000000000000100000000011000000112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 94,
+            "wrong": 51,
+            "reject": 9,
+            "geometry": 104,
+            "correct_in_topk": 104
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 62,
+              "wrong": 22,
+              "reject": 2,
+              "geometry": 70,
+              "correct_in_topk": 70
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 32,
+              "wrong": 10,
+              "reject": 5,
+              "geometry": 34,
+              "correct_in_topk": 34
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 19,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 94,
+              "wrong": 51,
+              "reject": 9,
+              "geometry": 104,
+              "correct_in_topk": 104
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 53,
+              "wrong": 49,
+              "reject": 4,
+              "geometry": 63,
+              "correct_in_topk": 63
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 41,
+              "correct_in_topk": 41
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 4,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 28,
+              "reject": 3,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 87,
+            "3": 94,
+            "5": 94
+          },
+          "relaxed_pose_correct": 122,
+          "frames": "2222222222221222222222212222222222222222222000000122222222222222112112211112112222112222122222222222222222121222111122111101111111101011111111111112112122"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 110,
+            "wrong": 29,
+            "reject": 15,
+            "geometry": 115,
+            "correct_in_topk": 115
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 70,
+              "wrong": 15,
+              "reject": 1,
+              "geometry": 74,
+              "correct_in_topk": 74
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 35,
+              "wrong": 8,
+              "reject": 4,
+              "geometry": 36,
+              "correct_in_topk": 36
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 6,
+              "reject": 10,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 110,
+              "wrong": 29,
+              "reject": 15,
+              "geometry": 115,
+              "correct_in_topk": 115
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 72,
+              "wrong": 23,
+              "reject": 11,
+              "geometry": 76,
+              "correct_in_topk": 76
+            },
+            "west": {
+              "n": 44,
+              "correct": 38,
+              "wrong": 5,
+              "reject": 1,
+              "geometry": 39,
+              "correct_in_topk": 39
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 10,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 110,
+            "3": 110,
+            "5": 110
+          },
+          "relaxed_pose_correct": 130,
+          "frames": "2222222222122222222222222222222222222112121000010112122212221212222222222122222212222122222111212222222122222122222222222222221110000000000111221222212222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 154,
+            "correct": 95,
+            "wrong": 41,
+            "reject": 18,
+            "geometry": 98,
+            "correct_in_topk": 98
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 67,
+              "wrong": 18,
+              "reject": 1,
+              "geometry": 68,
+              "correct_in_topk": 68
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 28,
+              "wrong": 14,
+              "reject": 5,
+              "geometry": 30,
+              "correct_in_topk": 30
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 9,
+              "reject": 12,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 95,
+              "wrong": 41,
+              "reject": 18,
+              "geometry": 98,
+              "correct_in_topk": 98
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 57,
+              "wrong": 35,
+              "reject": 14,
+              "geometry": 59,
+              "correct_in_topk": 59
+            },
+            "west": {
+              "n": 44,
+              "correct": 38,
+              "wrong": 5,
+              "reject": 1,
+              "geometry": 39,
+              "correct_in_topk": 39
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 18,
+              "reject": 13,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 91,
+            "3": 95,
+            "5": 95
+          },
+          "relaxed_pose_correct": 125,
+          "frames": "2222222222122222222222222222222222222112121000010112122212221212222222222122222212212222122222222222222222121222111122111101110100000000000111111112112122"
+        }
+      },
+      "8": {
+        "uniform-index": {
+          "overall": {
+            "n": 154,
+            "correct": 71,
+            "wrong": 41,
+            "reject": 42,
+            "geometry": 88,
+            "correct_in_topk": 71
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 51,
+              "wrong": 14,
+              "reject": 21,
+              "geometry": 53,
+              "correct_in_topk": 51
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 20,
+              "wrong": 9,
+              "reject": 18,
+              "geometry": 27,
+              "correct_in_topk": 20
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 18,
+              "reject": 3,
+              "geometry": 8,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 71,
+              "wrong": 41,
+              "reject": 42,
+              "geometry": 88,
+              "correct_in_topk": 71
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 37,
+              "wrong": 34,
+              "reject": 35,
+              "geometry": 54,
+              "correct_in_topk": 37
+            },
+            "west": {
+              "n": 44,
+              "correct": 34,
+              "wrong": 6,
+              "reject": 4,
+              "geometry": 34,
+              "correct_in_topk": 34
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 0,
+              "wrong": 20,
+              "reject": 13,
+              "geometry": 16,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 67,
+            "3": 71,
+            "5": 78
+          },
+          "relaxed_pose_correct": 81,
+          "frames": "0100112212221222222222212222222222222222222010000122222222222222112222222221222122222211121211022010001200000010000000010101111111101111111101100000000000"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 154,
+            "correct": 82,
+            "wrong": 54,
+            "reject": 18,
+            "geometry": 91,
+            "correct_in_topk": 84
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 51,
+              "wrong": 27,
+              "reject": 8,
+              "geometry": 59,
+              "correct_in_topk": 53
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 31,
+              "wrong": 13,
+              "reject": 3,
+              "geometry": 32,
+              "correct_in_topk": 31
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 14,
+              "reject": 7,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 82,
+              "wrong": 54,
+              "reject": 18,
+              "geometry": 91,
+              "correct_in_topk": 84
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 41,
+              "wrong": 49,
+              "reject": 16,
+              "geometry": 48,
+              "correct_in_topk": 41
+            },
+            "west": {
+              "n": 44,
+              "correct": 39,
+              "wrong": 4,
+              "reject": 1,
+              "geometry": 41,
+              "correct_in_topk": 41
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 2,
+              "wrong": 1,
+              "reject": 1,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 23,
+              "reject": 8,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 76,
+            "3": 82,
+            "5": 83
+          },
+          "relaxed_pose_correct": 112,
+          "frames": "2222222222221221122222212222222222222222222001222000000011011112112112211112112222112222122222222222222222121222111122111101111111000001001111111112112122"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 22,
+            "reject": 15,
+            "geometry": 129,
+            "correct_in_topk": 129
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 74,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 82,
+              "correct_in_topk": 82
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 38,
+              "wrong": 5,
+              "reject": 4,
+              "geometry": 42,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 6,
+              "reject": 10,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 117,
+              "wrong": 22,
+              "reject": 15,
+              "geometry": 129,
+              "correct_in_topk": 129
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 19,
+              "reject": 11,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 10,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 117,
+            "3": 117,
+            "5": 117
+          },
+          "relaxed_pose_correct": 132,
+          "frames": "2222222222122222222222212222222222222222222000010112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 112,
+            "wrong": 27,
+            "reject": 15,
+            "geometry": 125,
+            "correct_in_topk": 125
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 68,
+              "wrong": 16,
+              "reject": 2,
+              "geometry": 78,
+              "correct_in_topk": 78
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 39,
+              "wrong": 4,
+              "reject": 4,
+              "geometry": 42,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 7,
+              "reject": 9,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 112,
+              "wrong": 27,
+              "reject": 15,
+              "geometry": 125,
+              "correct_in_topk": 125
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 71,
+              "wrong": 25,
+              "reject": 10,
+              "geometry": 84,
+              "correct_in_topk": 84
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 41,
+              "correct_in_topk": 41
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 4,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 9,
+              "reject": 9,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 109,
+            "3": 112,
+            "5": 112
+          },
+          "relaxed_pose_correct": 130,
+          "frames": "2222222222221222222222212222222222222222222000000122222222222222112112211112112222112222122222222222222122222122222222222222221110000001000111221222212222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 22,
+            "reject": 15,
+            "geometry": 129,
+            "correct_in_topk": 129
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 74,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 82,
+              "correct_in_topk": 82
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 38,
+              "wrong": 5,
+              "reject": 4,
+              "geometry": 42,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 6,
+              "reject": 10,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 117,
+              "wrong": 22,
+              "reject": 15,
+              "geometry": 129,
+              "correct_in_topk": 129
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 19,
+              "reject": 11,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 10,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 117,
+            "3": 117,
+            "5": 117
+          },
+          "relaxed_pose_correct": 132,
+          "frames": "2222222222122222222222212222222222222222222000010112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 154,
+            "correct": 99,
+            "wrong": 40,
+            "reject": 15,
+            "geometry": 108,
+            "correct_in_topk": 108
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 68,
+              "wrong": 17,
+              "reject": 1,
+              "geometry": 74,
+              "correct_in_topk": 74
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 31,
+              "wrong": 11,
+              "reject": 5,
+              "geometry": 34,
+              "correct_in_topk": 34
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 12,
+              "reject": 9,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 99,
+              "wrong": 40,
+              "reject": 15,
+              "geometry": 108,
+              "correct_in_topk": 108
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 58,
+              "wrong": 37,
+              "reject": 11,
+              "geometry": 65,
+              "correct_in_topk": 65
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 21,
+              "reject": 10,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 95,
+            "3": 99,
+            "5": 99
+          },
+          "relaxed_pose_correct": 124,
+          "frames": "2222222222122222222222212222222222222222222000010112222212221212222222222122222212212222122222222222222222121222111122111101111110000000001111111112112122"
+        }
+      },
+      "12": {
+        "uniform-index": {
+          "overall": {
+            "n": 154,
+            "correct": 52,
+            "wrong": 34,
+            "reject": 68,
+            "geometry": 89,
+            "correct_in_topk": 64
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 35,
+              "wrong": 16,
+              "reject": 35,
+              "geometry": 50,
+              "correct_in_topk": 43
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 17,
+              "wrong": 15,
+              "reject": 15,
+              "geometry": 31,
+              "correct_in_topk": 21
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 3,
+              "reject": 18,
+              "geometry": 8,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 52,
+              "wrong": 34,
+              "reject": 68,
+              "geometry": 89,
+              "correct_in_topk": 64
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 36,
+              "wrong": 26,
+              "reject": 44,
+              "geometry": 67,
+              "correct_in_topk": 47
+            },
+            "west": {
+              "n": 44,
+              "correct": 14,
+              "wrong": 8,
+              "reject": 22,
+              "geometry": 20,
+              "correct_in_topk": 15
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 2,
+              "wrong": 0,
+              "reject": 2,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 0,
+              "wrong": 4,
+              "reject": 29,
+              "geometry": 16,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 50,
+            "3": 52,
+            "5": 57
+          },
+          "relaxed_pose_correct": 68,
+          "frames": "2222222222121200000000000100111100000000012222000112222212221212222222222122222212222122112122221111111111000010000000000000010010000000000100001000000000"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 154,
+            "correct": 97,
+            "wrong": 48,
+            "reject": 9,
+            "geometry": 111,
+            "correct_in_topk": 109
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 62,
+              "wrong": 23,
+              "reject": 1,
+              "geometry": 73,
+              "correct_in_topk": 71
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 35,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 38,
+              "correct_in_topk": 38
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 14,
+              "reject": 7,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 97,
+              "wrong": 48,
+              "reject": 9,
+              "geometry": 111,
+              "correct_in_topk": 109
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 55,
+              "wrong": 43,
+              "reject": 8,
+              "geometry": 65,
+              "correct_in_topk": 65
+            },
+            "west": {
+              "n": 44,
+              "correct": 39,
+              "wrong": 4,
+              "reject": 1,
+              "geometry": 42,
+              "correct_in_topk": 40
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 3,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 4,
+              "correct_in_topk": 4
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 23,
+              "reject": 8,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 92,
+            "3": 97,
+            "5": 98
+          },
+          "relaxed_pose_correct": 125,
+          "frames": "2222222222221201122222212222222222222222222221222222222222222222112112211112112222112222122222222222222222121222111122111101111111000001001111111112112122"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 154,
+            "correct": 120,
+            "wrong": 22,
+            "reject": 12,
+            "geometry": 132,
+            "correct_in_topk": 132
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 76,
+              "wrong": 10,
+              "reject": 0,
+              "geometry": 84,
+              "correct_in_topk": 84
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 39,
+              "wrong": 6,
+              "reject": 2,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 6,
+              "reject": 10,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 120,
+              "wrong": 22,
+              "reject": 12,
+              "geometry": 132,
+              "correct_in_topk": 132
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 77,
+              "wrong": 19,
+              "reject": 10,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 2,
+              "wrong": 1,
+              "reject": 1,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 10,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 120,
+            "3": 120,
+            "5": 120
+          },
+          "relaxed_pose_correct": 136,
+          "frames": "2222222222122222222222212222222222222222222001222112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 28,
+            "reject": 9,
+            "geometry": 135,
+            "correct_in_topk": 127
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 74,
+              "wrong": 10,
+              "reject": 2,
+              "geometry": 80,
+              "correct_in_topk": 80
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 38,
+              "wrong": 6,
+              "reject": 3,
+              "geometry": 43,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 12,
+              "reject": 4,
+              "geometry": 12,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 117,
+              "wrong": 28,
+              "reject": 9,
+              "geometry": 135,
+              "correct_in_topk": 127
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 25,
+              "reject": 5,
+              "geometry": 94,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 41,
+              "correct_in_topk": 41
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 14,
+              "reject": 4,
+              "geometry": 23,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 113,
+            "3": 117,
+            "5": 117
+          },
+          "relaxed_pose_correct": 132,
+          "frames": "2222222222221222222222212222222222222222222010000112222212221212222222222122222212212222122222222222222122222122222222222222221111110010110111221222212222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 22,
+            "reject": 15,
+            "geometry": 129,
+            "correct_in_topk": 129
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 74,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 82,
+              "correct_in_topk": 82
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 38,
+              "wrong": 5,
+              "reject": 4,
+              "geometry": 42,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 6,
+              "reject": 10,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 117,
+              "wrong": 22,
+              "reject": 15,
+              "geometry": 129,
+              "correct_in_topk": 129
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 19,
+              "reject": 11,
+              "geometry": 86,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 8,
+              "reject": 10,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 117,
+            "3": 117,
+            "5": 117
+          },
+          "relaxed_pose_correct": 132,
+          "frames": "2222222222122222222222212222222222222222222000010112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 154,
+            "correct": 103,
+            "wrong": 37,
+            "reject": 14,
+            "geometry": 112,
+            "correct_in_topk": 112
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 71,
+              "wrong": 15,
+              "reject": 0,
+              "geometry": 77,
+              "correct_in_topk": 77
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 32,
+              "wrong": 12,
+              "reject": 3,
+              "geometry": 35,
+              "correct_in_topk": 35
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 10,
+              "reject": 11,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 103,
+              "wrong": 37,
+              "reject": 14,
+              "geometry": 112,
+              "correct_in_topk": 112
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 60,
+              "wrong": 34,
+              "reject": 12,
+              "geometry": 67,
+              "correct_in_topk": 67
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 2,
+              "wrong": 1,
+              "reject": 1,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 19,
+              "reject": 12,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 99,
+            "3": 103,
+            "5": 103
+          },
+          "relaxed_pose_correct": 128,
+          "frames": "2222222222122222222222212222222222222222222001222212222212221212222222222122222212212222122222222222222222121222111122111101111100000000000111111112112122"
+        }
+      },
+      "16": {
+        "uniform-index": {
+          "overall": {
+            "n": 154,
+            "correct": 75,
+            "wrong": 45,
+            "reject": 34,
+            "geometry": 109,
+            "correct_in_topk": 88
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 55,
+              "wrong": 15,
+              "reject": 16,
+              "geometry": 66,
+              "correct_in_topk": 64
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 20,
+              "wrong": 17,
+              "reject": 10,
+              "geometry": 35,
+              "correct_in_topk": 24
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 13,
+              "reject": 8,
+              "geometry": 8,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 75,
+              "wrong": 45,
+              "reject": 34,
+              "geometry": 109,
+              "correct_in_topk": 88
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 37,
+              "wrong": 37,
+              "reject": 32,
+              "geometry": 68,
+              "correct_in_topk": 47
+            },
+            "west": {
+              "n": 44,
+              "correct": 36,
+              "wrong": 7,
+              "reject": 1,
+              "geometry": 39,
+              "correct_in_topk": 39
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 2,
+              "wrong": 1,
+              "reject": 1,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 0,
+              "wrong": 15,
+              "reject": 18,
+              "geometry": 16,
+              "correct_in_topk": 0
+            }
+          },
+          "correct_at_k": {
+            "1": 75,
+            "3": 75,
+            "5": 75
+          },
+          "relaxed_pose_correct": 97,
+          "frames": "1111222222122222222222212222222222222222221001222112222212221212222222222122222212222122112122221111111111000010000000000101111111001001001101101000000000"
+        },
+        "surface-iou": {
+          "overall": {
+            "n": 154,
+            "correct": 101,
+            "wrong": 42,
+            "reject": 11,
+            "geometry": 113,
+            "correct_in_topk": 109
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 67,
+              "wrong": 17,
+              "reject": 2,
+              "geometry": 75,
+              "correct_in_topk": 71
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 34,
+              "wrong": 12,
+              "reject": 1,
+              "geometry": 38,
+              "correct_in_topk": 38
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 13,
+              "reject": 8,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 101,
+              "wrong": 42,
+              "reject": 11,
+              "geometry": 113,
+              "correct_in_topk": 109
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 60,
+              "wrong": 37,
+              "reject": 9,
+              "geometry": 67,
+              "correct_in_topk": 67
+            },
+            "west": {
+              "n": 44,
+              "correct": 38,
+              "wrong": 4,
+              "reject": 2,
+              "geometry": 42,
+              "correct_in_topk": 38
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 3,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 4,
+              "correct_in_topk": 4
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 22,
+              "reject": 9,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 97,
+            "3": 101,
+            "5": 102
+          },
+          "relaxed_pose_correct": 126,
+          "frames": "2222222222221001122222212222222222222222222221222212222212221212222222222122222212212222122222222222222222121222111122111101111110000001001111111112112122"
+        },
+        "site-heading-balanced": {
+          "overall": {
+            "n": 154,
+            "correct": 120,
+            "wrong": 28,
+            "reject": 6,
+            "geometry": 132,
+            "correct_in_topk": 132
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 76,
+              "wrong": 10,
+              "reject": 0,
+              "geometry": 84,
+              "correct_in_topk": 84
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 39,
+              "wrong": 6,
+              "reject": 2,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 12,
+              "reject": 4,
+              "geometry": 5,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 120,
+              "wrong": 28,
+              "reject": 6,
+              "geometry": 132,
+              "correct_in_topk": 132
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 77,
+              "wrong": 25,
+              "reject": 4,
+              "geometry": 87,
+              "correct_in_topk": 87
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 2,
+              "wrong": 1,
+              "reject": 1,
+              "geometry": 2,
+              "correct_in_topk": 2
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 14,
+              "reject": 4,
+              "geometry": 15,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 120,
+            "3": 120,
+            "5": 120
+          },
+          "relaxed_pose_correct": 136,
+          "frames": "2222222222122222222222212222222222222222222001222112222212221212222222222122222212212222122222222222222122222122222222222222221111110010110111221222212222"
+        },
+        "geometry-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 28,
+            "reject": 9,
+            "geometry": 135,
+            "correct_in_topk": 127
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 74,
+              "wrong": 10,
+              "reject": 2,
+              "geometry": 80,
+              "correct_in_topk": 80
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 38,
+              "wrong": 6,
+              "reject": 3,
+              "geometry": 43,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 12,
+              "reject": 4,
+              "geometry": 12,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 117,
+              "wrong": 28,
+              "reject": 9,
+              "geometry": 135,
+              "correct_in_topk": 127
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 25,
+              "reject": 5,
+              "geometry": 94,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 41,
+              "correct_in_topk": 41
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 1,
+              "reject": 3,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 14,
+              "reject": 4,
+              "geometry": 23,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 113,
+            "3": 117,
+            "5": 117
+          },
+          "relaxed_pose_correct": 132,
+          "frames": "2222222222221222222222212222222222222222222010000112222212221212222222222122222212212222122222222222222122222122222222222222221111110010110111221222212222"
+        },
+        "fixed-topk-cover": {
+          "overall": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 29,
+            "reject": 8,
+            "geometry": 137,
+            "correct_in_topk": 129
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 74,
+              "wrong": 11,
+              "reject": 1,
+              "geometry": 82,
+              "correct_in_topk": 82
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 38,
+              "wrong": 6,
+              "reject": 3,
+              "geometry": 43,
+              "correct_in_topk": 42
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 5,
+              "wrong": 12,
+              "reject": 4,
+              "geometry": 12,
+              "correct_in_topk": 5
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 117,
+              "wrong": 29,
+              "reject": 8,
+              "geometry": 137,
+              "correct_in_topk": 129
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 76,
+              "wrong": 25,
+              "reject": 5,
+              "geometry": 94,
+              "correct_in_topk": 86
+            },
+            "west": {
+              "n": 44,
+              "correct": 41,
+              "wrong": 2,
+              "reject": 1,
+              "geometry": 43,
+              "correct_in_topk": 43
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 0,
+              "wrong": 2,
+              "reject": 2,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 15,
+              "wrong": 14,
+              "reject": 4,
+              "geometry": 23,
+              "correct_in_topk": 15
+            }
+          },
+          "correct_at_k": {
+            "1": 117,
+            "3": 117,
+            "5": 117
+          },
+          "relaxed_pose_correct": 132,
+          "frames": "2222222222122222222222212222222222222222222010010112222212221212222222222122222212212222122222222222222122222122222222222222221111110010110111221222212222"
+        },
+        "retrieval-greedy": {
+          "overall": {
+            "n": 154,
+            "correct": 105,
+            "wrong": 37,
+            "reject": 12,
+            "geometry": 115,
+            "correct_in_topk": 115
+          },
+          "strata": {
+            "xy<=0.75m": {
+              "n": 86,
+              "correct": 71,
+              "wrong": 15,
+              "reject": 0,
+              "geometry": 77,
+              "correct_in_topk": 77
+            },
+            "0.75m<xy<=1.5m": {
+              "n": 47,
+              "correct": 34,
+              "wrong": 12,
+              "reject": 1,
+              "geometry": 38,
+              "correct_in_topk": 38
+            },
+            "xy>1.5m": {
+              "n": 21,
+              "correct": 0,
+              "wrong": 10,
+              "reject": 11,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "axis<=30deg": {
+              "n": 154,
+              "correct": 105,
+              "wrong": 37,
+              "reject": 12,
+              "geometry": 115,
+              "correct_in_topk": 115
+            },
+            "axis>30deg": {
+              "n": 0,
+              "correct": 0,
+              "wrong": 0,
+              "reject": 0,
+              "geometry": 0,
+              "correct_in_topk": 0
+            },
+            "east": {
+              "n": 106,
+              "correct": 60,
+              "wrong": 34,
+              "reject": 12,
+              "geometry": 67,
+              "correct_in_topk": 67
+            },
+            "west": {
+              "n": 44,
+              "correct": 42,
+              "wrong": 2,
+              "reject": 0,
+              "geometry": 44,
+              "correct_in_topk": 44
+            },
+            "other_heading": {
+              "n": 4,
+              "correct": 3,
+              "wrong": 1,
+              "reject": 0,
+              "geometry": 4,
+              "correct_in_topk": 4
+            },
+            "outside_labeled_areas": {
+              "n": 33,
+              "correct": 2,
+              "wrong": 19,
+              "reject": 12,
+              "geometry": 2,
+              "correct_in_topk": 2
+            }
+          },
+          "correct_at_k": {
+            "1": 101,
+            "3": 105,
+            "5": 105
+          },
+          "relaxed_pose_correct": 130,
+          "frames": "2222222222122222222222212222222222222222222221222212222212221212222222222122222212212222122222222222222222121222111122111101111100000000000111111112112122"
+        }
+      }
+    },
+    "multi_view": {
+      "same_heading": {
+        "overall": {
+          "n": 154,
+          "correct": 76,
+          "wrong": 22,
+          "reject": 56,
+          "geometry": 86,
+          "correct_in_topk": 86
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 86,
+            "correct": 48,
+            "wrong": 9,
+            "reject": 29,
+            "geometry": 54,
+            "correct_in_topk": 54
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 47,
+            "correct": 23,
+            "wrong": 7,
+            "reject": 17,
+            "geometry": 27,
+            "correct_in_topk": 27
+          },
+          "xy>1.5m": {
+            "n": 21,
+            "correct": 5,
+            "wrong": 6,
+            "reject": 10,
+            "geometry": 5,
+            "correct_in_topk": 5
+          },
+          "axis<=30deg": {
+            "n": 154,
+            "correct": 76,
+            "wrong": 22,
+            "reject": 56,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 106,
+            "correct": 76,
+            "wrong": 19,
+            "reject": 11,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "west": {
+            "n": 44,
+            "correct": 0,
+            "wrong": 3,
+            "reject": 41,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 4,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "outside_labeled_areas": {
+            "n": 33,
+            "correct": 15,
+            "wrong": 8,
+            "reject": 10,
+            "geometry": 15,
+            "correct_in_topk": 15
+          }
+        },
+        "correct_at_k": {
+          "1": 76,
+          "3": 76,
+          "5": 76
+        },
+        "relaxed_pose_correct": 89,
+        "frames": "0000000000000000000000000000000100000000011000000112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+      },
+      "opposite_headings_two_sites": {
+        "overall": {
+          "n": 154,
+          "correct": 107,
+          "wrong": 36,
+          "reject": 11,
+          "geometry": 111,
+          "correct_in_topk": 111
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 86,
+            "correct": 68,
+            "wrong": 13,
+            "reject": 5,
+            "geometry": 70,
+            "correct_in_topk": 70
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 47,
+            "correct": 34,
+            "wrong": 8,
+            "reject": 5,
+            "geometry": 36,
+            "correct_in_topk": 36
+          },
+          "xy>1.5m": {
+            "n": 21,
+            "correct": 5,
+            "wrong": 15,
+            "reject": 1,
+            "geometry": 5,
+            "correct_in_topk": 5
+          },
+          "axis<=30deg": {
+            "n": 154,
+            "correct": 107,
+            "wrong": 36,
+            "reject": 11,
+            "geometry": 111,
+            "correct_in_topk": 111
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 106,
+            "correct": 73,
+            "wrong": 31,
+            "reject": 2,
+            "geometry": 77,
+            "correct_in_topk": 77
+          },
+          "west": {
+            "n": 44,
+            "correct": 34,
+            "wrong": 5,
+            "reject": 5,
+            "geometry": 34,
+            "correct_in_topk": 34
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 4,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "outside_labeled_areas": {
+            "n": 33,
+            "correct": 15,
+            "wrong": 17,
+            "reject": 1,
+            "geometry": 15,
+            "correct_in_topk": 15
+          }
+        },
+        "correct_at_k": {
+          "1": 99,
+          "3": 107,
+          "5": 107
+        },
+        "relaxed_pose_correct": 123,
+        "frames": "0000112212221222222222212222222222222222222000000122222222222222112222222221222112221212222111212222222122222122222222222222221111101111111111221222212222"
+      }
+    },
+    "set_cover": {
+      "geometry": {
+        "overall": {
+          "n": 154,
+          "correct": 117,
+          "wrong": 21,
+          "reject": 16,
+          "geometry": 127,
+          "correct_in_topk": 127
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 86,
+            "correct": 74,
+            "wrong": 10,
+            "reject": 2,
+            "geometry": 80,
+            "correct_in_topk": 80
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 47,
+            "correct": 38,
+            "wrong": 5,
+            "reject": 4,
+            "geometry": 42,
+            "correct_in_topk": 42
+          },
+          "xy>1.5m": {
+            "n": 21,
+            "correct": 5,
+            "wrong": 6,
+            "reject": 10,
+            "geometry": 5,
+            "correct_in_topk": 5
+          },
+          "axis<=30deg": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 21,
+            "reject": 16,
+            "geometry": 127,
+            "correct_in_topk": 127
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 106,
+            "correct": 76,
+            "wrong": 19,
+            "reject": 11,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "west": {
+            "n": 44,
+            "correct": 41,
+            "wrong": 2,
+            "reject": 1,
+            "geometry": 41,
+            "correct_in_topk": 41
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 4,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "outside_labeled_areas": {
+            "n": 33,
+            "correct": 15,
+            "wrong": 8,
+            "reject": 10,
+            "geometry": 15,
+            "correct_in_topk": 15
+          }
+        },
+        "correct_at_k": {
+          "1": 113,
+          "3": 117,
+          "5": 117
+        },
+        "relaxed_pose_correct": 132,
+        "frames": "2222222222221222222222212222222222222222222000000112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+      },
+      "fixed_topk": {
+        "overall": {
+          "n": 154,
+          "correct": 117,
+          "wrong": 22,
+          "reject": 15,
+          "geometry": 129,
+          "correct_in_topk": 129
+        },
+        "strata": {
+          "xy<=0.75m": {
+            "n": 86,
+            "correct": 74,
+            "wrong": 11,
+            "reject": 1,
+            "geometry": 82,
+            "correct_in_topk": 82
+          },
+          "0.75m<xy<=1.5m": {
+            "n": 47,
+            "correct": 38,
+            "wrong": 5,
+            "reject": 4,
+            "geometry": 42,
+            "correct_in_topk": 42
+          },
+          "xy>1.5m": {
+            "n": 21,
+            "correct": 5,
+            "wrong": 6,
+            "reject": 10,
+            "geometry": 5,
+            "correct_in_topk": 5
+          },
+          "axis<=30deg": {
+            "n": 154,
+            "correct": 117,
+            "wrong": 22,
+            "reject": 15,
+            "geometry": 129,
+            "correct_in_topk": 129
+          },
+          "axis>30deg": {
+            "n": 0,
+            "correct": 0,
+            "wrong": 0,
+            "reject": 0,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "east": {
+            "n": 106,
+            "correct": 76,
+            "wrong": 19,
+            "reject": 11,
+            "geometry": 86,
+            "correct_in_topk": 86
+          },
+          "west": {
+            "n": 44,
+            "correct": 41,
+            "wrong": 2,
+            "reject": 1,
+            "geometry": 43,
+            "correct_in_topk": 43
+          },
+          "other_heading": {
+            "n": 4,
+            "correct": 0,
+            "wrong": 1,
+            "reject": 3,
+            "geometry": 0,
+            "correct_in_topk": 0
+          },
+          "outside_labeled_areas": {
+            "n": 33,
+            "correct": 15,
+            "wrong": 8,
+            "reject": 10,
+            "geometry": 15,
+            "correct_in_topk": 15
+          }
+        },
+        "correct_at_k": {
+          "1": 117,
+          "3": 117,
+          "5": 117
+        },
+        "relaxed_pose_correct": 132,
+        "frames": "2222222222122222222222212222222222222222222000010112222212221212222222222122222212212222122222222222222122222122222222222222221110000000000111221222212222"
+      }
+    }
+  }
+}
