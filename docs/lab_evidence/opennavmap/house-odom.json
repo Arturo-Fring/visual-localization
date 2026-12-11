@@ -1,0 +1,97 @@
+{
+  "nodes": 44,
+  "pairs": 362,
+  "author_covis": 59,
+  "verified": 53,
+  "verified_nonadjacent": 16,
+  "author_trav": 171,
+  "recorded_trav": 43,
+  "between_visits": {
+    "tested": 157,
+    "verified": []
+  },
+  "by_optical_angle": {
+    "0–45°": {
+      "tested": 161,
+      "verified": 53
+    },
+    "45–120°": {
+      "tested": 28,
+      "verified": 0
+    },
+    "120–180°": {
+      "tested": 173,
+      "verified": 0
+    }
+  },
+  "by_optical_angle_within_0.6m": {
+    "0–45°": {
+      "tested": 44,
+      "verified": 37
+    },
+    "45–120°": {
+      "tested": 10,
+      "verified": 0
+    },
+    "120–180°": {
+      "tested": 48,
+      "verified": 0
+    }
+  },
+  "max_odom_time_error_s": 0.0,
+  "wall_time_s": 20.48,
+  "matcher": "xfeat",
+  "keypoint_limit": 2048,
+  "resized_wh": [
+    320,
+    240
+  ],
+  "faiss_sq_distance_limit_m2": 5.0,
+  "strict_inliers_threshold": 150,
+  "observation_ids": [
+    "house_sequence_reference:00000",
+    "house_sequence_reference:00003",
+    "house_sequence_reference:00006",
+    "house_sequence_reference:00009",
+    "house_sequence_reference:00012",
+    "house_sequence_reference:00015",
+    "house_sequence_reference:00020",
+    "house_sequence_reference:00023",
+    "house_sequence_reference:00028",
+    "house_sequence_reference:00031",
+    "house_sequence_reference:00034",
+    "house_sequence_reference:00037",
+    "house_sequence_reference:00040",
+    "house_sequence_reference:00044",
+    "house_sequence_reference:00047",
+    "house_sequence_reference:00050",
+    "house_sequence_reference:00053",
+    "house_sequence_reference:00056",
+    "house_sequence_reference:00059",
+    "house_sequence_reference:00062",
+    "house_sequence_reference:00066",
+    "house_sequence_reference:00068",
+    "house_sequence_reference:00070",
+    "house_sequence_reference:00072",
+    "house_sequence_reference:00074",
+    "house_sequence_reference:00080",
+    "house_sequence_reference:00083",
+    "house_sequence_reference:00086",
+    "house_sequence_reference:00089",
+    "house_sequence_reference:00092",
+    "house_sequence_reference:00095",
+    "house_sequence_reference:00099",
+    "house_sequence_reference:00102",
+    "house_sequence_reference:00105",
+    "house_sequence_reference:00108",
+    "house_sequence_reference:00111",
+    "house_sequence_reference:00114",
+    "house_sequence_reference:00119",
+    "house_sequence_reference:00122",
+    "house_sequence_reference:00127",
+    "house_sequence_reference:00130",
+    "house_sequence_reference:00133",
+    "house_sequence_reference:00136",
+    "house_sequence_reference:00139"
+  ]
+}

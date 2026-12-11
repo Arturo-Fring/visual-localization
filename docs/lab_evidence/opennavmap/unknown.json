@@ -1,0 +1,357 @@
+{
+  "total": 154,
+  "unknown": 33,
+  "intervals": [
+    {
+      "start": 117,
+      "end": 149,
+      "place_before": "kitchen",
+      "place_after": "kitchen",
+      "between_distinct_places": false
+    }
+  ],
+  "cell_counts": {
+    "0": 0,
+    "1": 33,
+    "2": 0,
+    "None": 0
+  },
+  "nearest_reference_track_m": [
+    0.5568,
+    1.8509,
+    2.9443
+  ],
+  "grid_resolution_m": 0.25,
+  "frames": [
+    {
+      "frame": 117,
+      "id": "house_open_development_dec11:00117",
+      "xy_m": [
+        4.175893283384689,
+        -0.44294127912916154
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 0.6428
+    },
+    {
+      "frame": 118,
+      "id": "house_open_development_dec11:00118",
+      "xy_m": [
+        4.177556501719948,
+        -0.5993673894274502
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 0.7991
+    },
+    {
+      "frame": 119,
+      "id": "house_open_development_dec11:00119",
+      "xy_m": [
+        4.1813733828056785,
+        -0.7412629511814552
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 0.9409
+    },
+    {
+      "frame": 120,
+      "id": "house_open_development_dec11:00120",
+      "xy_m": [
+        4.183046323882327,
+        -0.897435223189055
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.097
+    },
+    {
+      "frame": 121,
+      "id": "house_open_development_dec11:00121",
+      "xy_m": [
+        4.1834123845901825,
+        -1.0529534012947104
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.2525
+    },
+    {
+      "frame": 122,
+      "id": "house_open_development_dec11:00122",
+      "xy_m": [
+        4.184633787295001,
+        -1.2090777072588503
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.4086
+    },
+    {
+      "frame": 123,
+      "id": "house_open_development_dec11:00123",
+      "xy_m": [
+        4.187959399648635,
+        -1.351281992025237
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.5508
+    },
+    {
+      "frame": 124,
+      "id": "house_open_development_dec11:00124",
+      "xy_m": [
+        4.190012537098358,
+        -1.5063845424286684
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.7059
+    },
+    {
+      "frame": 125,
+      "id": "house_open_development_dec11:00125",
+      "xy_m": [
+        4.19168034957245,
+        -1.662736856567448
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.8622
+    },
+    {
+      "frame": 126,
+      "id": "house_open_development_dec11:00126",
+      "xy_m": [
+        4.193132780980425,
+        -1.8050618675005996
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.0045
+    },
+    {
+      "frame": 127,
+      "id": "house_open_development_dec11:00127",
+      "xy_m": [
+        4.194158146442214,
+        -1.9479607902535425
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.1474
+    },
+    {
+      "frame": 128,
+      "id": "house_open_development_dec11:00128",
+      "xy_m": [
+        4.197629713416219,
+        -2.10461605642579
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.3041
+    },
+    {
+      "frame": 129,
+      "id": "house_open_development_dec11:00129",
+      "xy_m": [
+        4.199112059473535,
+        -2.2607970282733816
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.4603
+    },
+    {
+      "frame": 130,
+      "id": "house_open_development_dec11:00130",
+      "xy_m": [
+        4.20015601221375,
+        -2.416735070230065
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.6162
+    },
+    {
+      "frame": 131,
+      "id": "house_open_development_dec11:00131",
+      "xy_m": [
+        4.200953907663183,
+        -2.5730106864894533
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.7725
+    },
+    {
+      "frame": 132,
+      "id": "house_open_development_dec11:00132",
+      "xy_m": [
+        4.200472304049661,
+        -2.688025449387678
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.8875
+    },
+    {
+      "frame": 133,
+      "id": "house_open_development_dec11:00133",
+      "xy_m": [
+        4.200018068214897,
+        -2.744850996217536
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.9443
+    },
+    {
+      "frame": 134,
+      "id": "house_open_development_dec11:00134",
+      "xy_m": [
+        4.19997643352223,
+        -2.7159063829715766
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.9154
+    },
+    {
+      "frame": 135,
+      "id": "house_open_development_dec11:00135",
+      "xy_m": [
+        4.200139470528778,
+        -2.5731581512858424
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.7726
+    },
+    {
+      "frame": 136,
+      "id": "house_open_development_dec11:00136",
+      "xy_m": [
+        4.200502153336151,
+        -2.431519032269261
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.631
+    },
+    {
+      "frame": 137,
+      "id": "house_open_development_dec11:00137",
+      "xy_m": [
+        4.199661276803673,
+        -2.2620243306594374
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.4615
+    },
+    {
+      "frame": 138,
+      "id": "house_open_development_dec11:00138",
+      "xy_m": [
+        4.199827133312707,
+        -2.106728776608386
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.3062
+    },
+    {
+      "frame": 139,
+      "id": "house_open_development_dec11:00139",
+      "xy_m": [
+        4.201987137000238,
+        -1.9501517519103622
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.1496
+    },
+    {
+      "frame": 140,
+      "id": "house_open_development_dec11:00140",
+      "xy_m": [
+        4.204133025661792,
+        -1.8079779488144498
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 2.0075
+    },
+    {
+      "frame": 141,
+      "id": "house_open_development_dec11:00141",
+      "xy_m": [
+        4.204639558869306,
+        -1.651440597382337
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.8509
+    },
+    {
+      "frame": 142,
+      "id": "house_open_development_dec11:00142",
+      "xy_m": [
+        4.204670356475171,
+        -1.4950615359417905
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.6945
+    },
+    {
+      "frame": 143,
+      "id": "house_open_development_dec11:00143",
+      "xy_m": [
+        4.204307562798723,
+        -1.3544717632450052
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.554
+    },
+    {
+      "frame": 144,
+      "id": "house_open_development_dec11:00144",
+      "xy_m": [
+        4.203279573330221,
+        -1.1839497790206357
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.3834
+    },
+    {
+      "frame": 145,
+      "id": "house_open_development_dec11:00145",
+      "xy_m": [
+        4.202679107113082,
+        -1.0267994980246011
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.2263
+    },
+    {
+      "frame": 146,
+      "id": "house_open_development_dec11:00146",
+      "xy_m": [
+        4.202357226694219,
+        -0.8569391590234554
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 1.0564
+    },
+    {
+      "frame": 147,
+      "id": "house_open_development_dec11:00147",
+      "xy_m": [
+        4.202132794115541,
+        -0.6864835146870067
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 0.886
+    },
+    {
+      "frame": 148,
+      "id": "house_open_development_dec11:00148",
+      "xy_m": [
+        4.200358058820433,
+        -0.5290821011737327
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 0.7286
+    },
+    {
+      "frame": 149,
+      "id": "house_open_development_dec11:00149",
+      "xy_m": [
+        4.199132866031633,
+        -0.3573532152496975
+      ],
+      "cell_state": 1,
+      "nearest_reference_track_m": 0.5568
+    }
+  ]
+}

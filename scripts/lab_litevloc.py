@@ -49,6 +49,25 @@ def upstream_paths():
     torch.hub.set_dir(str(WORK / "torch/hub"))
 
 
+def camera_extrinsic(session):
+    """Получить позу оптической системы в системе базы из URDF записи."""
+    import numpy as np
+    from scipy.spatial.transform import Rotation
+
+    urdf = ET.parse(session.parent.parent / "robot.urdf")
+    joints = {joint.find("child").get("link"): joint for joint in urdf.getroot().findall("joint")}
+    body_link = joints["uirs_camera_link"]
+    optical_link = joints["uirs_camera_optical_frame"]
+    extrinsic = np.eye(4)
+    for joint in (body_link, optical_link):
+        origin = joint.find("origin")
+        offset = np.eye(4)
+        offset[:3, 3] = np.fromstring(origin.get("xyz"), sep=" ")
+        offset[:3, :3] = Rotation.from_euler("xyz", np.fromstring(origin.get("rpy"), sep=" ")).as_matrix()
+        extrinsic = extrinsic @ offset
+    return extrinsic
+
+
 def route(dataset, split):
     """Загрузить открытый RGB-индекс и выровненные оценочные метки проезда."""
     import numpy as np
@@ -65,23 +84,11 @@ def route(dataset, split):
         raise ValueError("Экспорт рассчитан на RGB без дисторсии")
     camera = calib["K"]
     intr = Intrinsics(camera[0], camera[4], camera[2], camera[5], calib["width"], calib["height"])
-    # Записанная URDF конкретной сессии, а не значения по умолчанию другой камеры.
-    urdf = ET.parse(session.parent.parent / "robot.urdf")
-    joints = {joint.find("child").get("link"): joint for joint in urdf.getroot().findall("joint")}
-    body_link = joints["uirs_camera_link"]
-    optical_link = joints["uirs_camera_optical_frame"]
-    extrinsic = np.eye(4)
-    for joint in (body_link, optical_link):
-        origin = joint.find("origin")
-        offset = np.eye(4)
-        offset[:3, 3] = np.fromstring(origin.get("xyz"), sep=" ")
-        offset[:3, :3] = Rotation.from_euler("xyz", np.fromstring(origin.get("rpy"), sep=" ")).as_matrix()
-        extrinsic = extrinsic @ offset
     body_poses = np.repeat(np.eye(4)[None], len(truth), axis=0)
     for i, row in enumerate(truth):
         body_poses[i, :2, 3] = row["x"], row["y"]
         body_poses[i, :3, :3] = Rotation.from_euler("z", row["yaw"]).as_matrix()
-    return index["frames"], truth, body_poses, body_poses @ extrinsic, intr
+    return index["frames"], truth, body_poses, body_poses @ camera_extrinsic(session), intr
 
 
 def write_query_metadata(path, frames, intr):

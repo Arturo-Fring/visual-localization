@@ -1,0 +1,26 @@
+diff --git a/python/gen_covis_trav_edges.py b/python/gen_covis_trav_edges.py
+index 05f89f7..c4ecc4e 100755
+--- a/python/gen_covis_trav_edges.py
++++ b/python/gen_covis_trav_edges.py
+@@ -9,0 +10 @@ import logging
++import json
+@@ -14 +15 @@ from tqdm import tqdm
+-from utils_image_matching_method import initialize_img_matcher
++from utils.utils_image_matching_method import initialize_img_matcher
+@@ -17 +18 @@ from map_manager import MapManager
+-from matching import available_models
++from vismatch import available_models
+@@ -54 +54,0 @@ def process_map(args):
+-            'color_correct': False,
+@@ -78,0 +79 @@ def process_map(args):
++        pair_results = []
+@@ -96 +97,2 @@ def process_map(args):
+-                except:
++                except Exception as error:
++                    pair_results.append([int(node.id), int(neighbor.id), None, repr(error)])
+@@ -100,0 +103 @@ def process_map(args):
++                pair_results.append([int(node.id), int(neighbor.id), int(num_inliers)])
+@@ -150,0 +154,3 @@ def process_map(args):
++        with (output_path / "pair_results.json").open("w") as report:
++            json.dump(pair_results, report)
++

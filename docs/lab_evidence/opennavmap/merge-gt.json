@@ -1,0 +1,547 @@
+{
+  "vpr_candidate": [
+    {
+      "db_node_id": 31,
+      "db_row": 31,
+      "query_node_id": 0,
+      "query_row": 0,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 32,
+      "db_row": 32,
+      "query_node_id": 1,
+      "query_row": 1,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 33,
+      "db_row": 33,
+      "query_node_id": 2,
+      "query_row": 2,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 34,
+      "db_row": 34,
+      "query_node_id": 3,
+      "query_row": 3,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 35,
+      "db_row": 35,
+      "query_node_id": 4,
+      "query_row": 4,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 36,
+      "db_row": 36,
+      "query_node_id": 5,
+      "query_row": 5,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 37,
+      "db_row": 37,
+      "query_node_id": 6,
+      "query_row": 6,
+      "score": 0.8504845649003983
+    },
+    {
+      "db_node_id": 38,
+      "db_row": 38,
+      "query_node_id": 7,
+      "query_row": 7,
+      "score": 0.8504845649003983
+    }
+  ],
+  "gv_candidate": [
+    {
+      "accepted": true,
+      "db_node_id": 31,
+      "num_inliers": 1039,
+      "query_node_id": 0,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 32,
+      "num_inliers": 635,
+      "query_node_id": 1,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 33,
+      "num_inliers": 416,
+      "query_node_id": 2,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 34,
+      "num_inliers": 280,
+      "query_node_id": 3,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 35,
+      "num_inliers": 206,
+      "query_node_id": 4,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 36,
+      "num_inliers": 310,
+      "query_node_id": 5,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 37,
+      "num_inliers": 263,
+      "query_node_id": 6,
+      "threshold": 100.0
+    },
+    {
+      "accepted": true,
+      "db_node_id": 38,
+      "num_inliers": 303,
+      "query_node_id": 7,
+      "threshold": 100.0
+    }
+  ],
+  "metric_localization_result": [
+    {
+      "accepted": true,
+      "conf": 1.553816556930542,
+      "db_node_id": 31,
+      "query_node_id": 0,
+      "relative_pose": [
+        [
+          0.9999453755774357,
+          -0.007469834721286851,
+          -0.007310119586941418,
+          0.004701556398233442
+        ],
+        [
+          0.007482079505011476,
+          0.9999707047011592,
+          0.0016462374527871344,
+          0.013478104433179094
+        ],
+        [
+          0.007297598003082807,
+          -0.0017008665009569032,
+          0.9999720102502165,
+          0.1436916166642943
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.5746763860200969,
+      "trans_err": 0.07197790286994822
+    },
+    {
+      "accepted": true,
+      "conf": 1.6909493207931519,
+      "db_node_id": 32,
+      "query_node_id": 1,
+      "relative_pose": [
+        [
+          0.99994703583617,
+          0.008823755490559948,
+          0.00532484490640611,
+          -0.015245369796001329
+        ],
+        [
+          -0.008657299355270825,
+          0.999496888227263,
+          -0.030516793549439265,
+          0.050743477380390145
+        ],
+        [
+          -0.005591406443481707,
+          0.03046910310577691,
+          0.9995202177107347,
+          0.28937772221790914
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 1.832409305274402,
+      "trans_err": 0.03064682792049579
+    },
+    {
+      "accepted": true,
+      "conf": 1.3747670650482178,
+      "db_node_id": 33,
+      "query_node_id": 2,
+      "relative_pose": [
+        [
+          0.9999945514690072,
+          0.0029762062961863566,
+          -0.0014496820736827462,
+          -0.012883055805725463
+        ],
+        [
+          -0.002983931795905041,
+          0.9999815197419722,
+          -0.00532003980212966,
+          0.0529046838683426
+        ],
+        [
+          0.001433829489362393,
+          0.005324293078813143,
+          0.9999848908269526,
+          0.49614252887912247
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.3940207976276817,
+      "trans_err": 0.030522620627339268
+    },
+    {
+      "accepted": true,
+      "conf": 1.3029998540878296,
+      "db_node_id": 34,
+      "query_node_id": 3,
+      "relative_pose": [
+        [
+          0.9999816632099877,
+          0.005602891700527375,
+          0.002305204962313922,
+          -0.013388308967457796
+        ],
+        [
+          -0.005605498592173539,
+          0.9999837168881925,
+          0.0011122155797284353,
+          0.052999279373207975
+        ],
+        [
+          -0.002298950819104805,
+          -0.0011251027323720209,
+          0.999996765503006,
+          0.6443218441478366
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.3514313383300361,
+      "trans_err": 0.02668641841508168
+    },
+    {
+      "accepted": true,
+      "conf": 1.1593384742736816,
+      "db_node_id": 35,
+      "query_node_id": 4,
+      "relative_pose": [
+        [
+          0.9999453796237808,
+          0.006829684378886693,
+          -0.007903557584344075,
+          -0.012681549067139364
+        ],
+        [
+          -0.006787207729840338,
+          0.9999623467882925,
+          0.005388023645681314,
+          0.05027983980655637
+        ],
+        [
+          0.007940070414262163,
+          -0.005334090600745349,
+          0.9999542039932175,
+          0.5437564050120642
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.595794299764656,
+      "trans_err": 0.1024040341286586
+    },
+    {
+      "accepted": true,
+      "conf": 1.2841116189956665,
+      "db_node_id": 36,
+      "query_node_id": 5,
+      "relative_pose": [
+        [
+          0.9999708904329437,
+          0.004391644371529324,
+          0.006254386398273756,
+          -0.6006015480114009
+        ],
+        [
+          -0.00433735369870179,
+          0.9999531404378729,
+          -0.00866425160682024,
+          0.019260891782716005
+        ],
+        [
+          -0.0062921509286518445,
+          0.008636874095395979,
+          0.9999430442335336,
+          0.21860155588901242
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.5512905525775651,
+      "trans_err": 0.04461940267751097
+    },
+    {
+      "accepted": true,
+      "conf": 1.3326539993286133,
+      "db_node_id": 37,
+      "query_node_id": 6,
+      "relative_pose": [
+        [
+          0.9999900552054364,
+          -0.0015718557711304443,
+          -0.004165218747013118,
+          -0.4820641811557588
+        ],
+        [
+          0.001574111311300048,
+          0.9999985769907886,
+          0.000532166129933375,
+          0.04305174957956863
+        ],
+        [
+          0.00416440148746216,
+          -0.0005386891690246665,
+          0.9999911841325148,
+          0.22239834591086605
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.10473377217784834,
+      "trans_err": 0.08647045179599853
+    },
+    {
+      "accepted": true,
+      "conf": 1.3521171808242798,
+      "db_node_id": 38,
+      "query_node_id": 7,
+      "relative_pose": [
+        [
+          0.9999768239295881,
+          0.003456482882420957,
+          -0.005835439839140278,
+          -0.12388154434036143
+        ],
+        [
+          -0.0034368526840589443,
+          0.9999882779743399,
+          0.0033702303112759474,
+          0.06147636430494573
+        ],
+        [
+          0.00584698134681015,
+          -0.0033500959489389847,
+          0.9999771098577472,
+          0.7014689588663618
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reliable": true,
+      "rot_err": 0.30277849749786384,
+      "trans_err": 0.08238215480381698
+    }
+  ],
+  "pgo_before": [
+    {
+      "error": 2.78015242898976e-31,
+      "g2o_path": "merge_000_map/preds/initial_pose_graph.g2o"
+    },
+    {
+      "error": 274046.0475494992,
+      "g2o_path": "merge_001_map/preds/initial_pose_graph.g2o"
+    }
+  ],
+  "pgo_after": [
+    {
+      "error": 227110.2879945359,
+      "g2o_path": "merge_001_map/preds/refine_pose_graph.g2o"
+    }
+  ],
+  "reference_ids": [
+    "house_sequence_reference:00000",
+    "house_sequence_reference:00003",
+    "house_sequence_reference:00006",
+    "house_sequence_reference:00009",
+    "house_sequence_reference:00012",
+    "house_sequence_reference:00015",
+    "house_sequence_reference:00020",
+    "house_sequence_reference:00023",
+    "house_sequence_reference:00028",
+    "house_sequence_reference:00031",
+    "house_sequence_reference:00034",
+    "house_sequence_reference:00037",
+    "house_sequence_reference:00040",
+    "house_sequence_reference:00044",
+    "house_sequence_reference:00047",
+    "house_sequence_reference:00050",
+    "house_sequence_reference:00053",
+    "house_sequence_reference:00056",
+    "house_sequence_reference:00059",
+    "house_sequence_reference:00062",
+    "house_sequence_reference:00066",
+    "house_sequence_reference:00068",
+    "house_sequence_reference:00070",
+    "house_sequence_reference:00072",
+    "house_sequence_reference:00074",
+    "house_sequence_reference:00080",
+    "house_sequence_reference:00083",
+    "house_sequence_reference:00086",
+    "house_sequence_reference:00089",
+    "house_sequence_reference:00092",
+    "house_sequence_reference:00095",
+    "house_sequence_reference:00099",
+    "house_sequence_reference:00102",
+    "house_sequence_reference:00105",
+    "house_sequence_reference:00108",
+    "house_sequence_reference:00111",
+    "house_sequence_reference:00114",
+    "house_sequence_reference:00119",
+    "house_sequence_reference:00122",
+    "house_sequence_reference:00127",
+    "house_sequence_reference:00130",
+    "house_sequence_reference:00133",
+    "house_sequence_reference:00136",
+    "house_sequence_reference:00139"
+  ],
+  "query_ids": [
+    "house_open_development_dec11:00000",
+    "house_open_development_dec11:00004",
+    "house_open_development_dec11:00008",
+    "house_open_development_dec11:00012",
+    "house_open_development_dec11:00016",
+    "house_open_development_dec11:00020",
+    "house_open_development_dec11:00024",
+    "house_open_development_dec11:00028"
+  ],
+  "final_nodes": 52,
+  "edges": {
+    "covis": 68,
+    "odom": 58,
+    "trav": 58
+  },
+  "retained_loop_pairs": [
+    [
+      31,
+      44
+    ],
+    [
+      32,
+      45
+    ],
+    [
+      33,
+      46
+    ],
+    [
+      34,
+      47
+    ],
+    [
+      35,
+      48
+    ],
+    [
+      36,
+      49
+    ],
+    [
+      37,
+      50
+    ],
+    [
+      38,
+      51
+    ]
+  ],
+  "query_pose_errors_after_reference_anchor_alignment": [
+    {
+      "translation_m": 2.0189017806841982,
+      "rotation_deg": 131.83943618948967
+    },
+    {
+      "translation_m": 2.3244648696498857,
+      "rotation_deg": 134.2678743220299
+    },
+    {
+      "translation_m": 3.10184881340565,
+      "rotation_deg": 138.6354183078399
+    },
+    {
+      "translation_m": 4.187206767257385,
+      "rotation_deg": 145.51478399469934
+    },
+    {
+      "translation_m": 5.067897327309343,
+      "rotation_deg": 154.7742886437922
+    },
+    {
+      "translation_m": 4.856955252194368,
+      "rotation_deg": 162.1077628193397
+    },
+    {
+      "translation_m": 5.123865045404113,
+      "rotation_deg": 166.82367421996105
+    },
+    {
+      "translation_m": 6.40217444877288,
+      "rotation_deg": 169.10667131369533
+    }
+  ],
+  "recorded_trav": 50
+}

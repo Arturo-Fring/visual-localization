@@ -1,0 +1,145 @@
+{
+  "nodes": 36,
+  "pairs": 90,
+  "author_covis": 35,
+  "verified": 11,
+  "verified_nonadjacent": 11,
+  "author_trav": 90,
+  "recorded_trav": 0,
+  "between_visits": {
+    "tested": 48,
+    "verified": [
+      [
+        0,
+        24,
+        192
+      ],
+      [
+        2,
+        25,
+        331
+      ],
+      [
+        4,
+        26,
+        292
+      ],
+      [
+        6,
+        27,
+        348
+      ],
+      [
+        8,
+        28,
+        418
+      ],
+      [
+        10,
+        29,
+        342
+      ],
+      [
+        12,
+        30,
+        168
+      ],
+      [
+        14,
+        31,
+        321
+      ],
+      [
+        16,
+        32,
+        306
+      ],
+      [
+        18,
+        33,
+        357
+      ],
+      [
+        20,
+        34,
+        184
+      ]
+    ]
+  },
+  "by_optical_angle": {
+    "0–45°": {
+      "tested": 12,
+      "verified": 11
+    },
+    "45–120°": {
+      "tested": 48,
+      "verified": 0
+    },
+    "120–180°": {
+      "tested": 30,
+      "verified": 0
+    }
+  },
+  "by_optical_angle_within_0.6m": {
+    "0–45°": {
+      "tested": 12,
+      "verified": 11
+    },
+    "45–120°": {
+      "tested": 48,
+      "verified": 0
+    },
+    "120–180°": {
+      "tested": 30,
+      "verified": 0
+    }
+  },
+  "max_odom_time_error_s": null,
+  "wall_time_s": 9.39,
+  "matcher": "xfeat",
+  "keypoint_limit": 2048,
+  "resized_wh": [
+    320,
+    240
+  ],
+  "faiss_sq_distance_limit_m2": 5.0,
+  "strict_inliers_threshold": 150,
+  "observation_ids": [
+    "reference_00001",
+    "reference_00003",
+    "reference_00005",
+    "reference_00007",
+    "reference_00009",
+    "reference_00011",
+    "reference_00013",
+    "reference_00015",
+    "reference_00017",
+    "reference_00019",
+    "reference_00021",
+    "reference_00023",
+    "reference_00025",
+    "reference_00027",
+    "reference_00029",
+    "reference_00031",
+    "reference_00033",
+    "reference_00035",
+    "reference_00037",
+    "reference_00039",
+    "reference_00041",
+    "reference_00043",
+    "reference_00045",
+    "reference_00047",
+    "query_00000",
+    "query_00001",
+    "query_00002",
+    "query_00003",
+    "query_00004",
+    "query_00005",
+    "query_00006",
+    "query_00007",
+    "query_00008",
+    "query_00009",
+    "query_00010",
+    "query_00011"
+  ]
+}

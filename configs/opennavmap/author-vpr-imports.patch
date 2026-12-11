@@ -1,0 +1,14 @@
+diff --git a/python/utils/utils_vpr_method.py b/python/utils/utils_vpr_method.py
+index 8a3d93f..edd83a4 100755
+--- a/python/utils/utils_vpr_method.py
++++ b/python/utils/utils_vpr_method.py
+@@ -11,3 +10,0 @@ import numpy as np
+-import vpr_models
+-from visualizations import build_prediction_image, save_file_with_paths
+-
+@@ -59,0 +57,2 @@ def initialize_vpr_model(model_name, backbone, descriptors_dimension, device):
++	import vpr_models
++
+@@ -104,0 +104,2 @@ def save_visualization(pred_dir, query_index, list_of_images_paths, preds_correc
++	from visualizations import build_prediction_image, save_file_with_paths
++
