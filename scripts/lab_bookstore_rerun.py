@@ -21,6 +21,7 @@ ORANGE = (208, 98, 36)
 GRAY = (151, 160, 170)
 INK = (41, 52, 62)
 WHITE = (255, 255, 255)
+GRAPH_AXES = (70, -70)
 
 
 def read(path):
@@ -137,12 +138,22 @@ def canvas(name, origin):
     return bp.Spatial2DView(name=name, origin=origin, background=WHITE)
 
 
-def blueprint(active_tab=0):
+def blueprint(active_tab=0, graph_positions=None):
     eye = bp.EyeControls3D(position=[8, -7, 15], look_target=[3, 1, .2], eye_up=[0, 0, 1])
 
     def space(name, *contents):
         return bp.Spatial3DView(name=name, origin="/world", contents=list(contents),
                                 background=WHITE, line_grid=False, eye_controls=eye)
+
+    def graph_view(name, layer):
+        bounds = None
+        if graph_positions is not None:
+            xy = graph_positions[:, :2] * GRAPH_AXES
+            pad = .12 * np.ptp(xy, axis=0).max()
+            x, y = zip(xy.min(axis=0) - pad, xy.max(axis=0) + pad, strict=True)
+            bounds = bp.VisualBounds2D(x_range=x, y_range=y)
+        return bp.GraphView(name=name, origin=f"/graphs/{layer}", visual_bounds=bounds,
+                            background=bp.archetypes.GraphBackground(color=WHITE))
 
     observed = "+ /world/observed"
     survey = "+ /world/survey/**"
@@ -160,15 +171,13 @@ def blueprint(active_tab=0):
     static = bp.Horizontal(
         space("Survey and reference cameras", observed, survey, "+ /world/keyframes/**"),
         bp.Vertical(canvas("Survey RGB · survey_s", "/inspection/survey"),
-                    bp.GraphView(name="Verified covisibility", origin="/graphs/covis",
-                                 background=bp.archetypes.GraphBackground(color=WHITE))),
+                    graph_view("Verified covisibility", "covis")),
         column_shares=[1.8, 1], name="Map")
     diagnostic = bp.Horizontal(
         space("Evaluation trajectories", observed, "+ /world/localization/**",
               "+ /world/evaluation/**"),
         bp.Vertical(bp.TimeSeriesView(name="Position error · m", origin="/diagnostics/eval"),
-                    bp.GraphView(name="Recorded traversals", origin="/graphs/physical",
-                                 background=bp.archetypes.GraphBackground(color=WHITE))),
+                    graph_view("Recorded traversals", "physical")),
         column_shares=[1.8, 1], name="Evaluation")
     gazebo = bp.Tabs(
         space("Collision", "+ /world/gazebo/**", "+ /world/evaluation/**", "+ /world/localization/**"),
@@ -186,10 +195,11 @@ def graph(layer, positions, color, selected):
     basename = {"physical": "trav", "covis": "covis"}[layer]
     edges = [line.split() for line in (OUT / f"map/edges_{basename}.txt").read_text().splitlines()]
     names = [str(i) for i in range(len(positions))]
-    xy = positions[:, :2] * [1, -1]
+    # GraphView uses diagram units, while the keyframes are in metres.
+    xy = positions[:, :2] * GRAPH_AXES
     rr.log(f"graphs/{layer}", rr.GraphNodes(names, positions=xy,
            colors=[color if i in selected else GRAY for i in range(len(names))],
-           radii=[.055 if i in selected else .026 for i in range(len(names))]),
+           show_labels=False, radii=[4. if i in selected else 2.5 for i in range(len(names))]),
            rr.GraphEdges([(a, b) for a, b, _ in edges], graph_type="undirected"), static=True)
 
 
@@ -209,10 +219,11 @@ def main():
     rgb_path = OUT / "native-litevloc-rgb.json"
     native_rgb = read(rgb_path)["records"] if rgb_path.exists() else None
     selection = set(read(OUT / "selection.json")["maps"]["max-top3"])
+    poses = p["poses"][p["keyframes"]]
 
     rr.init("bookstore_mapping_and_localization", spawn=False)
     first_tab = ("localization", "map", "evaluation", "gazebo").index(args.start_tab)
-    rr.save(args.out, default_blueprint=blueprint(first_tab))
+    rr.save(args.out, default_blueprint=blueprint(first_tab, poses[:, :3, 3]))
     rr.log("world", rr.ViewCoordinates.RFU, static=True)
     count = observed_cloud(survey, p["poses"])
     # Истинная траектория привязана по первой позе только в диагностическом слое.
@@ -223,7 +234,6 @@ def main():
     rr.log("world/survey/estimated_path", rr.LineStrips3D([p["poses"][:, :3, 3]], colors=BLUE,
            radii=rr.Radius.ui_points(1.5)), static=True)
     num_meshes, textured = gazebo_assets(p["poses"])
-    poses = p["poses"][p["keyframes"]]
     for layer, color in (("physical", BLUE), ("covis", CYAN)):
         graph(layer, poses[:, :3, 3], color, selection)
     for i, index in enumerate(p["keyframes"]):
