@@ -1,0 +1,13 @@
+{
+  "keyframes": 75,
+  "places": 15,
+  "map_sha256": "a0178e2950c03cd892ae7a1c00d0ccf42378150cf38fdeccc6a649bec12fbb26",
+  "physical_graph_sha256": "e1c23da90d010c9e55d602762c3fc3f2a685712caf86bef3fe65826d73f632f2",
+  "covisibility_sha256": "aaa31da9be958eb66d3f55f8d5f8fe9a068e42b88741a8a6ef267756c035fb54",
+  "rgb_index_sha256": {
+    "reference": "68fede06dbf73b7d558ec73d46174875f883c502b2c2af39abe10eb06579e818",
+    "dev": "8ff67a5d02d4daabcfe07a71d6e697212c8c04f1bbba7958a6a594fb52fe588f",
+    "eval": "1bfe066b0f5a5d822656be84b2be1426edd137677691878e942a00cf9df83d1c",
+    "graph": "4a56f0dbb7090da2968698bc8e1313273fb63b3388b65bd16acc87e969209bb5"
+  }
+}

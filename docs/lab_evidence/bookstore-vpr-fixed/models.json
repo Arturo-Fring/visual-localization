@@ -1,0 +1,93 @@
+{
+  "eigenplaces": {
+    "model": "eigenplaces",
+    "weights_sha256": "b47ea1efb51041604e9c135508764175bbaa98dece47b47da664517317d0aff3",
+    "source_sha256": {
+      "layers.py": "f11faa403f384a7e68c7abe24cdd2460727c9c89eceb00d2dfe107c312fe9005"
+    },
+    "resize_hw": [
+      240,
+      320
+    ],
+    "device": "cuda",
+    "torch": "2.10.0+cu128",
+    "adapter_sha256": "63cf3ed99cad5d1aa6f459a796d0c95d4416a89e83169ba7fec088a3fdd5aa0b",
+    "transform": "Compose(\n    Resize(size=(240, 320), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)"
+  },
+  "mixvpr": {
+    "model": "mixvpr",
+    "weights_sha256": "7e1180f77d04ece604f2d12f8b6b9b323a99d6e43863c879028bfa17b34807cf",
+    "source_sha256": {
+      "mixvpr.py": "f4de72322eaa3873f506753319e2e406f3b27550733c1ec7e3987596809943dd"
+    },
+    "resize_hw": [
+      320,
+      320
+    ],
+    "device": "cpu",
+    "torch": "2.14.1+cpu",
+    "adapter_sha256": "099f09ceeaf827a71a93a28d34f3b79e0d7632162ae6106538a6883b6369af0d",
+    "transform": "Compose(\n    Resize(size=(320, 320), interpolation=bicubic, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)"
+  },
+  "boq": {
+    "model": "boq",
+    "weights_sha256": "4691d1545db847da2c0ba911f34e6c520a5da63f8b94c6415fe87d0d8800ebaa",
+    "source_sha256": {
+      "boq.py": "289343f5f7d41c47b6a3b604af61479b384f0edd223f85d3bef6ea3929c75c1c",
+      "hubconf.py": "26d1cd9f1bd12b1f407b2441b7dae37223e7d0e59435ad88abebef813d7b1d2b"
+    },
+    "resize_hw": [
+      384,
+      384
+    ],
+    "device": "cuda",
+    "torch": "2.10.0+cu128",
+    "adapter_sha256": "099f09ceeaf827a71a93a28d34f3b79e0d7632162ae6106538a6883b6369af0d",
+    "transform": "Compose(\n    ToTensor()\n    Resize(size=(384, 384), interpolation=bicubic, max_size=None, antialias=True)\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)"
+  },
+  "salad": {
+    "model": "salad",
+    "weights_sha256": "6b3f1720954293e83da6966c5cfcfc6713200d7fefadcca76fc51aeb80b3cada",
+    "source_sha256": {
+      "salad.py": "7c24560a1653a167aeea248f4566b445aa5a39dacc252f13adbac2f1a4f68726"
+    },
+    "resize_hw": [
+      322,
+      322
+    ],
+    "device": "cuda",
+    "torch": "2.10.0+cu128",
+    "adapter_sha256": "271ac6bf27d017f7e2db2c516fb9a6913a0181d862a93347d61bff7d9ac52167",
+    "transform": "Compose(\n    Resize(size=(322, 322), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)"
+  },
+  "megaloc": {
+    "model": "megaloc",
+    "weights_sha256": "d4f9f2bcb60018f91eb6a8e061ed054fd55654e10c2569cf13841ea986ffb4f8",
+    "source_sha256": {
+      "megaloc_model.py": "e3a66ae823abbbbc5e7975c649419a33036400eaa9fa5a955dd97eaa37f46c75"
+    },
+    "resize_hw": [
+      322,
+      322
+    ],
+    "device": "cuda",
+    "torch": "2.10.0+cu128",
+    "adapter_sha256": "271ac6bf27d017f7e2db2c516fb9a6913a0181d862a93347d61bff7d9ac52167",
+    "transform": "Compose(\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n    Resize(size=(322, 322), interpolation=bilinear, max_size=None, antialias=True)\n)"
+  },
+  "dino-layout": {
+    "model": "dino-layout",
+    "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "source_sha256": {
+      "vision_transformer.py": "7799a260f2d7d0fe197331d08502fb8c542f9b7424723650f6a39b64fa2639ea"
+    },
+    "resize_hw": [
+      238,
+      322
+    ],
+    "device": "cuda",
+    "torch": "2.10.0+cu128",
+    "adapter_sha256": "84fedc7c826a66e8278929c31d263b7e9f9ee6f737d444e79259d4a1d613fdca",
+    "transform": "Compose(\n    Resize(size=(238, 322), interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.485, 0.456, 0.406), std=(0.229, 0.224, 0.225))\n)"
+  }
+}

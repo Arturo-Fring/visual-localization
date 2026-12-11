@@ -1,0 +1,148 @@
+{
+  "inputs": {
+    "keyframes": 75,
+    "places": 15,
+    "map_sha256": "a0178e2950c03cd892ae7a1c00d0ccf42378150cf38fdeccc6a649bec12fbb26",
+    "physical_graph_sha256": "e1c23da90d010c9e55d602762c3fc3f2a685712caf86bef3fe65826d73f632f2",
+    "covisibility_sha256": "aaa31da9be958eb66d3f55f8d5f8fe9a068e42b88741a8a6ef267756c035fb54",
+    "rgb_index_sha256": {
+      "reference": "68fede06dbf73b7d558ec73d46174875f883c502b2c2af39abe10eb06579e818",
+      "dev": "8ff67a5d02d4daabcfe07a71d6e697212c8c04f1bbba7958a6a594fb52fe588f",
+      "eval": "1bfe066b0f5a5d822656be84b2be1426edd137677691878e942a00cf9df83d1c",
+      "graph": "4a56f0dbb7090da2968698bc8e1313273fb63b3388b65bd16acc87e969209bb5"
+    }
+  },
+  "models": [
+    "cosplace",
+    "eigenplaces",
+    "mixvpr",
+    "boq",
+    "salad",
+    "megaloc",
+    "dino-layout"
+  ],
+  "model_sha256": {
+    "eigenplaces": "a68da032e93e193d05f067df53a40184fac3e25d26463ceca242f0cff778cebe",
+    "mixvpr": "1747cd91ea3657f5731fb63c9e58097bb40e4e889071471fddeb9d7f5671267f",
+    "boq": "81167e91af502007da4525c4b159921a9da1c40cd6e526ba844e3ad417624c4c",
+    "salad": "af4cf10e913fd648ecbd1f0d477d4d72337b3c0f251140e0ea234982718372e2",
+    "megaloc": "ec948a22ebce89914329b6a46663a37143e205aa4b4d097d384a3b4233749a79",
+    "dino-layout": "588261e3e8bb6c166eff859e1c5035dd09e82266d223cba7597c9a9fd99ca8e2"
+  },
+  "chosen": {
+    "partner": "eigenplaces",
+    "weights": [
+      1.5895563731401485,
+      1.0061487256014983
+    ],
+    "development": {
+      "frames": 115,
+      "top1": 37,
+      "top3": 59,
+      "top5": 81,
+      "at_least_three_hops": 34,
+      "mean_hops": 1.6956521739130435,
+      "balanced_top1": 0.26728509585652444
+    }
+  },
+  "candidates": [
+    {
+      "partner": "eigenplaces",
+      "weights": [
+        1.5895563731401485,
+        1.0061487256014983
+      ],
+      "development": {
+        "frames": 115,
+        "top1": 37,
+        "top3": 59,
+        "top5": 81,
+        "at_least_three_hops": 34,
+        "mean_hops": 1.6956521739130435,
+        "balanced_top1": 0.26728509585652444
+      }
+    },
+    {
+      "partner": "mixvpr",
+      "weights": [
+        1.991562566080832,
+        0.5330621334512629
+      ],
+      "development": {
+        "frames": 115,
+        "top1": 37,
+        "top3": 59,
+        "top5": 75,
+        "at_least_three_hops": 33,
+        "mean_hops": 1.6869565217391305,
+        "balanced_top1": 0.26728509585652444
+      }
+    },
+    {
+      "partner": "boq",
+      "weights": [
+        2.1447919027750744,
+        0.30480134566988903
+      ],
+      "development": {
+        "frames": 115,
+        "top1": 37,
+        "top3": 58,
+        "top5": 72,
+        "at_least_three_hops": 33,
+        "mean_hops": 1.6869565217391305,
+        "balanced_top1": 0.26728509585652444
+      }
+    },
+    {
+      "partner": "salad",
+      "weights": [
+        1.9256061637694653,
+        0.6328053931892955
+      ],
+      "development": {
+        "frames": 115,
+        "top1": 37,
+        "top3": 59,
+        "top5": 72,
+        "at_least_three_hops": 33,
+        "mean_hops": 1.6869565217391305,
+        "balanced_top1": 0.26728509585652444
+      }
+    },
+    {
+      "partner": "megaloc",
+      "weights": [
+        1.7386880944939547,
+        0.8778099616293853
+      ],
+      "development": {
+        "frames": 115,
+        "top1": 37,
+        "top3": 58,
+        "top5": 70,
+        "at_least_three_hops": 33,
+        "mean_hops": 1.6869565217391305,
+        "balanced_top1": 0.26728509585652444
+      }
+    },
+    {
+      "partner": "dino-layout",
+      "weights": [
+        1.8942238532427766,
+        0.7886676821451241
+      ],
+      "development": {
+        "frames": 115,
+        "top1": 37,
+        "top3": 57,
+        "top5": 68,
+        "at_least_three_hops": 33,
+        "mean_hops": 1.6869565217391305,
+        "balanced_top1": 0.26728509585652444
+      }
+    }
+  ],
+  "baseline_development_top1": 37,
+  "cosplace_development_sha256": "680569007d5f643ecdc517ebc15e91b377ad07e71110a8ddb699f82e22f2751b"
+}

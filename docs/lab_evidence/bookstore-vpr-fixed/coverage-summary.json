@@ -1,0 +1,166 @@
+{
+  "policy_sha256": "2e588c8bb1c3fd368e6136b1acf28d26acf557a654ed0282dc218fec063c1675",
+  "models": [
+    "cosplace",
+    "eigenplaces"
+  ],
+  "results": {
+    "eval": {
+      "selected": {
+        "known": {
+          "frames": 127,
+          "top1": 29,
+          "top3": 52,
+          "top5": 72,
+          "at_least_three_hops": 56,
+          "mean_hops": 2.52755905511811,
+          "balanced_top1": 0.2213445645263827
+        },
+        "interior": {
+          "frames": 70,
+          "top1": 18,
+          "top3": 25,
+          "top5": 37,
+          "at_least_three_hops": 34,
+          "mean_hops": 2.6857142857142855,
+          "balanced_top1": 0.28143939393939393
+        },
+        "opposite_view": {
+          "frames": 36,
+          "top1": 3,
+          "top3": 7,
+          "top5": 11,
+          "at_least_three_hops": 24,
+          "mean_hops": 3.9722222222222223,
+          "balanced_top1": 0.05454545454545454
+        }
+      },
+      "encoder_agreement": {
+        "accepted": 87,
+        "correct": 27,
+        "cosplace_margin_at_same_count": 23,
+        "disagreement_correct": 2
+      },
+      "dino_layout": {
+        "known": {
+          "frames": 127,
+          "top1": 27,
+          "top3": 52,
+          "top5": 64,
+          "at_least_three_hops": 64,
+          "mean_hops": 2.826771653543307,
+          "balanced_top1": 0.208709472345836
+        },
+        "interior": {
+          "frames": 70,
+          "top1": 17,
+          "top3": 26,
+          "top5": 33,
+          "at_least_three_hops": 44,
+          "mean_hops": 3.057142857142857,
+          "balanced_top1": 0.2741341991341991
+        },
+        "opposite_view": {
+          "frames": 36,
+          "top1": 3,
+          "top3": 7,
+          "top5": 8,
+          "at_least_three_hops": 27,
+          "mean_hops": 4.416666666666667,
+          "balanced_top1": 0.05454545454545454
+        }
+      },
+      "newly_covered_top5": [
+        41,
+        42,
+        66,
+        70
+      ],
+      "lost_from_top5": [
+        9,
+        29
+      ]
+    },
+    "graph": {
+      "selected": {
+        "known": {
+          "frames": 131,
+          "top1": 39,
+          "top3": 65,
+          "top5": 73,
+          "at_least_three_hops": 53,
+          "mean_hops": 1.9541984732824427,
+          "balanced_top1": 0.3096942567439462
+        },
+        "interior": {
+          "frames": 85,
+          "top1": 31,
+          "top3": 40,
+          "top5": 46,
+          "at_least_three_hops": 42,
+          "mean_hops": 2.023529411764706,
+          "balanced_top1": 0.37023809523809526
+        },
+        "opposite_view": {
+          "frames": 47,
+          "top1": 12,
+          "top3": 15,
+          "top5": 17,
+          "at_least_three_hops": 29,
+          "mean_hops": 2.617021276595745,
+          "balanced_top1": 0.1728395061728395
+        }
+      },
+      "encoder_agreement": {
+        "accepted": 84,
+        "correct": 33,
+        "cosplace_margin_at_same_count": 30,
+        "disagreement_correct": 6
+      },
+      "dino_layout": {
+        "known": {
+          "frames": 131,
+          "top1": 30,
+          "top3": 63,
+          "top5": 73,
+          "at_least_three_hops": 44,
+          "mean_hops": 2.099236641221374,
+          "balanced_top1": 0.28280871992052115
+        },
+        "interior": {
+          "frames": 85,
+          "top1": 21,
+          "top3": 39,
+          "top5": 47,
+          "at_least_three_hops": 34,
+          "mean_hops": 2.235294117647059,
+          "balanced_top1": 0.29345238095238096
+        },
+        "opposite_view": {
+          "frames": 47,
+          "top1": 5,
+          "top3": 20,
+          "top5": 22,
+          "at_least_three_hops": 19,
+          "mean_hops": 2.425531914893617,
+          "balanced_top1": 0.0617283950617284
+        }
+      },
+      "newly_covered_top5": [
+        2,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "lost_from_top5": [
+        3,
+        35,
+        57,
+        76
+      ]
+    }
+  }
+}
