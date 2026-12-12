@@ -1,9 +1,13 @@
 """Общие адреса, шкалы и конвенция поворота камеры. Без контрольной разметки."""
+import os
 from pathlib import Path
 import numpy as np
 from frame import D,H,Map
 
-ROOT=Path(".lab/dust2/field")
+BASE=Path(".lab/dust2/field")
+SECOND=os.getenv("FIELD_ROUND","1")=="2"
+ROOT=BASE.with_name("field-second") if SECOND else BASE
+METHODS=("rotate","turn_random","turn_cover","risk","guard") if SECOND else ("rotate","random","cover","risk")
 SITES=("mid","court","vault")
 P=ROOT/D.name
 RINGS=96

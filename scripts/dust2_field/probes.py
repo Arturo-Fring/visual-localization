@@ -3,11 +3,11 @@ import numpy as np
 from scipy import ndimage as nd
 from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
-from field_data import P,D,H,Map,RINGS,N_DIR,RUNS,SITES
+from field_data import SECOND,BASE,P,D,H,Map,RINGS,N_DIR,RUNS,SITES
 from regions import RasterGraph
 
 def plan():
-    rng=np.random.default_rng(815411+SITES.index(D.name))
+    rng=np.random.default_rng(815411+SECOND*224648+SITES.index(D.name))
     m=Map()
     b=np.load(H/'eval/physical.npz')
     world=m.xy@b['rot']*b['scale']+b['translation']
@@ -15,6 +15,9 @@ def plan():
     ref=np.load(D/'eval/plan.npz')['poses']
     dist=cKDTree(ref[:,:2]).query(world)[0]
     free=(b['code']==4)&(dist>=.35)&(dist<=2.25)
+    if SECOND:
+        first=np.load(BASE/D.name/"eval/probes.npz")["poses"]
+        free&=cKDTree(first[:,:2]).query(world)[0]>=.2
     comp,n=nd.label(free)
     keys=np.argsort(np.bincount(comp[free]))[::-1][:RUNS]
     assert len(keys)==RUNS

@@ -4,14 +4,14 @@ import json
 import cv2
 import numpy as np
 from scipy.spatial import cKDTree
-from field_data import ROOT,P,H,D,N,Map
+from field_data import SECOND,BASE,P,H,D,N,Map
 from strategy import METHODS
 from cache_guard import numbered
 
 def validate():
     all_hash=set()
     out={}
-    for folder in [P/'probes',P/'survey',D/'rgb',D/'queries',*[H/k for k in ('shots','sight','passes','offset','reserve')]]:
+    for folder in [P/'probes',P/'survey',*([BASE/D.name/'probes',BASE/D.name/'survey'] if SECOND else []),D/'rgb',D/'queries',*[H/k for k in ('shots','sight','passes','offset','reserve')]]:
         files=numbered(folder,N) if folder==P/'probes' else sorted(folder.glob('*.png'))
         seen=set()
         h=hashlib.sha256()
@@ -25,7 +25,7 @@ def validate():
             assert len(seen)==N
             all_hash=seen
         else:assert not seen.intersection(all_hash)
-        out[folder.name]=[len(files),len(seen),h.hexdigest()]
+        out[("first_" if SECOND and BASE in folder.parents else "")+folder.name]=[len(files),len(seen),h.hexdigest()]
     queries=np.load(P/'eval/probes.npz')['poses']
     extra=np.load(P/'eval/survey.npz')['poses']
     ref=np.load(D/'eval/plan.npz')['poses']

@@ -3,9 +3,9 @@ import heapq
 import numpy as np
 from scipy.spatial.distance import cdist
 from scipy.spatial import cKDTree
-from field_data import H,P,Map
+from field_data import H,P,Map,METHODS,SECOND
 
-METHODS=('rotate','random','cover','risk')
+
 def select(utility,base,n):
     # Верхние оценки предельного выигрыша устаревают только в сторону завышения.
     chosen=[]
@@ -44,13 +44,13 @@ def design(version,model):
     rng=np.random.default_rng(12871)
     store={}
     for mode in METHODS:
-        rows=np.arange(n,len(pose)) if mode=='rotate' else available
+        rows=np.arange(n,len(pose)) if mode in ('rotate','turn_cover','turn_random') else available
         at=np.repeat(rows,8)
         aim=np.tile(np.arange(8),len(rows))
         candidates=np.broadcast_to(probability[at],(len(at),32)).copy()
         candidates[np.cos(az[aim,None]-tab['angles'])>.5]=-1
         auxiliary=candidates.argmax(1)
-        if mode=='random':
+        if mode in ('random','turn_random'):
             take=rng.choice(len(rows),budget,replace=False)*8+rng.integers(8,size=budget)
             gain=np.full(budget,np.nan)
         else:
@@ -59,12 +59,20 @@ def design(version,model):
             dw=np.exp2(-(1-np.cos(tab['angles'][:,None]-az))/(1-np.cos(np.deg2rad(40)))).astype('f')
             angular=np.maximum(dw[aim*4],dw[auxiliary])
             kernel=(dist[:,None,:,None]*angular.reshape(-1,8,1,8)).reshape(len(at),-1)
-            weight=np.ones_like(deficit) if mode=='cover' else deficit
+            weight=np.ones_like(deficit) if mode in ('cover','turn_cover') else deficit
             kernel*=weight
+            if mode=="guard":
+                # Вероятность получить зарегистрированную станцию по наблюдаемым признакам Mid.
+                alpha=np.load(P/"feasibility.npy")[at]
+                kernel=prior*weight+alpha[:,None]*np.maximum(kernel-prior*weight,0)
             take,gain=select(kernel,prior*weight,budget)
             del kernel
         store[mode]=np.c_[at[take],aim[take]*4,auxiliary[take]].astype(int)
         store[mode+'_gain']=gain
+    if SECOND:
+        from field_data import BASE,D
+        original=np.load(BASE/D.name/'actions.npz')
+        for k in ('rotate','risk'):np.testing.assert_array_equal(original[k],store[k])
     np.savez(P/'actions.npz',**store)
     print(P,len(available),budget)
 

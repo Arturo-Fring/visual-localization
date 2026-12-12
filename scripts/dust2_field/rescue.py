@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 import torch
 from locate import CameraMap
-from field_data import P,N
+from field_data import P,N,METHODS
 
 def run():
     base=json.loads((P/'base.json').read_text())
@@ -16,7 +16,7 @@ def run():
     model=CameraMap('clean','safe')
     print(P,len(missed),flush=True)
     for divisor in [1,2,4]:
-        for mode in ('risk','cover','random','rotate'):
+        for mode in METHODS:
             file=P/f'new_{mode}_{divisor}.npz'
             out=P/f'rescue_{mode}_{divisor}.json'
             data=np.load(file)
