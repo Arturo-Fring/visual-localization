@@ -75,7 +75,7 @@ def accessor(doc, buffers, key):
     acc = doc["accessors"][key]
     view = doc["bufferViews"][acc["bufferView"]]
     dtype = np.dtype({5121: "u1", 5123: "<u2", 5125: "<u4", 5126: "<f4"}[acc["componentType"]])
-    dim = {"VEC3": 3, "SCALAR": 1}[acc["type"]]
+    dim = {"VEC3": 3, "VEC2": 2, "SCALAR": 1}[acc["type"]]
     step = view.get("byteStride", dim * dtype.itemsize)
     offset = acc.get("byteOffset", 0)
     if ("sparse" in acc or acc["count"] < 1 or offset < 0 or step < dim * dtype.itemsize
