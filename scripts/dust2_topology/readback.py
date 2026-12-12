@@ -43,20 +43,20 @@ def analyse():
         ]
         near = np.linalg.norm(hit[:, None] - m.xyz[None, :, :2], axis=2).argmin(1)
         faults.append(
-            dict(
-                cells=len(hit),
-                cameras=m.ids[near].tolist(),
-                anchor=m.anchor[near].tolist(),
-            )
+            {
+                "cells": len(hit),
+                "cameras": m.ids[near].tolist(),
+                "anchor": m.anchor[near].tolist(),
+            }
         )
-    summary = dict(
-        steps=rows["/query"],
-        nodes=len(data["/map/nodes"]),
-        conflicts=len(d),
-        median_anchor_m=float(np.median(d)),
-        near_30cm=int((d <= 0.30).sum()),
-        bad=faults,
-    )
+    summary = {
+        "steps": rows["/query"],
+        "nodes": len(data["/map/nodes"]),
+        "conflicts": len(d),
+        "median_anchor_m": float(np.median(d)),
+        "near_30cm": int((d <= 0.30).sum()),
+        "bad": faults,
+    }
     print(H, summary)
     (H / "eval/readback.json").write_text(json.dumps(summary, indent=2) + "\n")
 

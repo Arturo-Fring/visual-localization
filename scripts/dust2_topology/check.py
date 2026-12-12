@@ -73,6 +73,14 @@ def extra(offset):
     np.testing.assert_allclose(
         m.fuse(rows[:83], "graph"), pred["graph"][:83], equal_nan=True
     )
+    if offset:
+        replay = [
+            json.loads(line).get("xy", [np.nan, np.nan])
+            for line in (H / "online.jsonl").read_text().splitlines()
+        ]
+        np.testing.assert_allclose(
+            replay, pred["graph"][:150], atol=1e-5, equal_nan=True
+        )
     for strategy in ("directed", "random"):
         f = H / f"{prefix}new_{strategy}.json"
         if not f.exists():
@@ -124,6 +132,18 @@ def extra(offset):
 
 
 if __name__ == "__main__":
+    from confirm import combine
+
+    m = AtlasPlaces()
+    a, b = [
+        json.loads((H / f"reserve_{key}.json").read_text())
+        for key in ["pnp", "new_directed"]
+    ]
+    trace = [
+        json.loads(line).get("xy", [np.nan, np.nan])
+        for line in (H / "confirmed.jsonl").read_text().splitlines()
+    ]
+    np.testing.assert_allclose(trace, combine(m, a, b)[:150], atol=1e-5, equal_nan=True)
     results = {"routes": risks(), "passes": extra(False), "offset": extra(True)}
     (H / "eval/check.json").write_text(
         json.dumps(results, indent=2, allow_nan=False) + "\n"

@@ -98,7 +98,7 @@ def build(strategy):
     np.savez(H / f"new_{strategy}.npz", **data)
 
 
-def test(strategy, reserve=False):
+def extended_bank(strategy):
     import torch
     from locate import CameraMap
 
@@ -114,6 +114,11 @@ def test(strategy, reserve=False):
     model.bank = torch.cat(
         [model.bank, torch.as_tensor(f["d"], device="cuda", dtype=torch.float16).T], 1
     )
+    return model
+
+
+def test(strategy, reserve=False):
+    model = extended_bank(strategy)
     for prefix, count in (
         [("reserve_", 900)] if reserve else [("", 1200), ("offset_", 600)]
     ):

@@ -1,5 +1,8 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+[Dust II · топология и досъёмка](docs/DUST2_TOPOLOGY.md) — 8 100 новых RGB, 214 мест, 600 маршрутов.
+Сводка через `python3 scripts/dust2_topology/summary.py`, запись Rerun через `bash scripts/dust2_topology/run.sh show court`.
+
 [Dust II Atlas · перенос на Court и Vault](docs/DUST2_ATLAS.md) — 142/149 новых RGB, сравнение нейросетевых реконструкций, три записи Rerun.
 Проверка на подготовленном стенде через `bash scripts/dust2_atlas/run.sh check`.
 

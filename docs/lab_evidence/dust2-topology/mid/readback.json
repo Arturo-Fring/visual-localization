@@ -1,0 +1,18 @@
+{
+  "steps": 228,
+  "nodes": 111,
+  "conflicts": 19,
+  "median_anchor_m": 0.26697626598741364,
+  "near_30cm": 14,
+  "bad": [
+    {
+      "cells": 1,
+      "cameras": [
+        5952
+      ],
+      "anchor": [
+        true
+      ]
+    }
+  ]
+}

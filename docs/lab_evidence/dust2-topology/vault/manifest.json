@@ -1,0 +1,30 @@
+{
+  "site": "vault",
+  "origin": [
+    -9.0,
+    -8.0
+  ],
+  "cell": 0.1,
+  "shape": [
+    177,
+    188
+  ],
+  "anchors": 223,
+  "all": 232,
+  "extra": {
+    "directed": 10598,
+    "random": 11264
+  },
+  "sha256": {
+    "frame.npz": "56855f5b06a1cfdc0c270242660b2bb3fbfffafc558a07a7a1e7fa82187fc1ef",
+    "terrain.npz": "63ac6c41bff5547619295053a0308141e04b80f6cda3b156839499fe433fba71",
+    "regions.npz": "16366b5c9f357aac90ef0ddb8b1fd6f7c03ec95bdb86b35d4769e7fb62efb734",
+    "topology.rrd": "9ed2e1b21c26ec76cdf8fc91cfd2b115dfacb944351f83f53cddf076bf0ca3b3",
+    "shots.npz": "c0e7d7a396f87a0ba35d7b3cd5dc219f6f50c59573f556e7db0b9a2a97dc85ef",
+    "ref_salad.npy": "370b2d736cd1e20d705c9991ab12f1665a765cc1fc037ea3701637e25ae77890",
+    "eval/physical.npz": "01b5a27cddf83f85fd49500c72421d61bf96ac2143a25517d8bdf30e8b1cff83",
+    "eval/passes.npy": "9a7a31cec05c7e2629659d03d8eed6a039af626e0e7797e798caf1527ce70745",
+    "eval/offset.npy": "a953d7314df63577c9a2af14e9d7bc70a302d97989b9e7348fef31e3dbfcfdde",
+    "eval/reserve.npy": "6bd926eae27d3396565c13142f64b834beb51a93d4382b11e18315394bce3102"
+  }
+}

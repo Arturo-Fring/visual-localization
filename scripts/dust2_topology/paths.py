@@ -51,7 +51,20 @@ def route(s, t, graph):
 
 if __name__ == "__main__":
     data = routes()
-    if len(sys.argv) > 1:
+    if "--places" in sys.argv:
+        start, goal = map(int, sys.argv[2:])
+        owners = data[0]["parts"]
+        candidates = [
+            (data[1][a, b], a, b)
+            for a, x in enumerate(owners)
+            if x == start
+            for b, y in enumerate(owners)
+            if y == goal
+        ]
+        if not candidates:
+            raise SystemExit("Для одного из мест нет компоненты движения")
+        _, s, t = min(candidates)
+    elif len(sys.argv) > 1:
         s, t = map(int, sys.argv[1:])
     else:
         s, t = map(int, np.unravel_index(data[1].argmax(), data[1].shape))

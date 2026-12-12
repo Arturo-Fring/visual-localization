@@ -20,6 +20,7 @@ def audit():
         ("sight", H / "sight"),
         ("test", H / "passes"),
         ("offset", H / "offset"),
+        ("reserve", H / "reserve"),
     ]:
         h = hashlib.sha256()
         seen = set()
@@ -32,6 +33,10 @@ def audit():
             h.update(digest)
         sets[key] = seen
         info[key] = {"n": len(files), "unique": len(seen), "sha256": h.hexdigest()}
+    assert len(sets["reserve"]) == 900
+    assert not sets["reserve"].intersection(
+        set.union(*(v for k, v in sets.items() if k != "reserve"))
+    )
     assert len(sets["offset"]) == 600
     assert not sets["offset"].intersection(
         set.union(*(v for k, v in sets.items() if k != "offset"))
@@ -43,6 +48,12 @@ def audit():
     p = np.load(H / "eval/passes.npy").reshape(-1, 5)
     ref = np.load(D / "eval/plan.npz")["poses"]
     q = np.load(H / "eval/offset.npy").reshape(-1, 5)
+    reserve = np.load(H / "eval/reserve.npy").reshape(-1, 5)
+    extra = cKDTree(ref[:, :2]).query(reserve[:, :2])[0]
+    gap = cKDTree(q[:, :2]).query(reserve[:, :2])[0]
+    assert min(extra) >= 0.4 and max(extra) <= 2.5 and min(gap) >= 0.18
+    info["distance_reserve"] = np.percentile(extra, [0, 25, 50, 75, 100]).tolist()
+    info["gap_offset"] = float(min(gap))
     distances = cKDTree(ref[:, :2]).query(q[:, :2])[0]
     assert min(distances) >= 0.5 and max(distances) <= 2
     info["distance_offset"] = np.percentile(distances, [0, 25, 50, 75, 100]).tolist()

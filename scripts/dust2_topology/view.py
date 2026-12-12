@@ -89,6 +89,12 @@ def layout():
                 note("planning", "Аудит физической модели"),
             ),
             tab(
+                "Проверка ребра",
+                closeup(),
+                panel("witness", "Ближайшая камера Atlas"),
+                note("conflict", "Источник риска"),
+            ),
+            tab(
                 "04  Обследование",
                 scene("Направления досъёмки", "base anchors suggestions current"),
                 panel("before", "До поворота"),
@@ -110,7 +116,89 @@ def layout():
                 ),
                 note("confidence", "Диагностика неоднозначности"),
             ),
+            bp.Horizontal(
+                note("physical_report", "Проходимость и маршруты"),
+                note("visual_report", "Распознавание и досъёмка"),
+                name="07  Проверки",
+            ),
         )
+    )
+
+
+def focus():
+    stats = json.loads((H / "eval/swept.json").read_text())["graph"]
+    fails = stats["failures"]
+    a, b, n = (
+        max(fails, key=lambda item: item[2])
+        if fails
+        else (g["links"][0]["a"], g["links"][0]["b"], 0)
+    )
+    edge = next(t for t in g["links"] if (t["a"], t["b"]) == (a, b))
+    p = at(edge["path"], 0.25)
+    code = np.load(H / "eval/physical.npz")["code"]
+    ix = np.flatnonzero(code[tuple(np.array(edge["path"]).T)] != 4)
+    center = p[ix[len(ix) // 2] if len(ix) else len(p) // 2]
+    targets = np.linalg.norm(m.xyz[:, :2] - center[:2], axis=1)
+    j = targets.argmin()
+    return a, b, n, p, ix, center, targets, j
+
+
+def closeup():
+    a, b, _, _, _, center, _, _ = focus()
+    eye = bp.EyeControls3D(
+        position=center + [0, 0, 4], look_target=center, eye_up=[0, 1, 0]
+    )
+    return bp.Spatial3DView(
+        name=f"Компоненты {a} и {b}",
+        origin="/map",
+        contents=["+ /map/validation/**", "+ /map/focus/**"],
+        eye_controls=eye,
+        background=snow,
+        line_grid=False,
+    )
+
+
+def reports():
+    swept = json.loads((H / "eval/swept.json").read_text())
+    a, b, n, p, ix, _, targets, j = focus()
+    lines("focus/edge", [p], ink, 0.032)
+    dots("focus/near", flat(m.xyz[targets < 2, :2], 0.18), blue, 0.054)
+    dots("focus/selected", flat([m.xyz[j, :2]], 0.36), amber, 0.085)
+    dots("focus/error", p[ix] + [0, 0, 0.2], red, 0.091)
+    rr.log("witness", rr.EncodedImage(path=D / "rgb" / name(m.ids[j])), static=True)
+    text(
+        "conflict",
+        f"Ребро {a} → {b}  ·  конфликтных клеток {len(ix)}\nЗатронуто маршрутов {n} из 200\n\nОпорная камера {m.ids[j]} · "
+        + ("SfM" if m.anchor[j] else "мост Pi3X")
+        + f"\nРасстояние до центра {targets[j]:.2f} м\n\nТёмная линия — реальный путь по сетке. Синие точки — камеры. Золотая — показанный кадр. Красные точки на линии не прошли проверку. При отсутствии конфликтов показано первое ребро.",
+    )
+    stats = json.loads((H / "eval/space.json").read_text())
+    paths = [
+        f"{t}   {swept[t]['valid']} / 200"
+        for t in ["short", "graph", "strict", "band_0.426"]
+    ]
+    cells = [
+        f"{k}    {stats['cells'][k]['precision']:.1%}   ·   {stats['cells'][k]['recall']:.1%}"
+        for k in ["slice", "contact", "tube0.3"]
+    ]
+    text(
+        "physical_report",
+        D.name.upper()
+        + "\n\nТочность и полнота центров\n"
+        + "\n".join(cells)
+        + "\n\nПути, прошедшие проверку объёма\n"
+        + "\n".join(paths),
+    )
+    results = json.loads((H / "eval/confirm.json").read_text())
+    msg = ["Верное место   /   ошибки больше 2 м"]
+    for folder, r in results.items():
+        msg.append(f"\n{folder}  ·  {150 * len(r['pnp']['pass'])} кадров")
+        for t in ("pnp", "speed", "graph", "directed", "random"):
+            msg.append(f"{t}    {r[t]['correct']} / {r[t]['gross']}")
+    text(
+        "visual_report",
+        "\n".join(msg)
+        + "\n\ndirected и random используют резервную карту после двух согласованных наблюдений.",
     )
 
 
@@ -360,7 +448,9 @@ def samples():
 
 if __name__ == "__main__":
     rr.init("topology_" + D.name, strict=True)
-    rr.save(H / "topology.rrd", default_blueprint=layout())
+    rr.save(H / "topology.tmp.rrd", default_blueprint=layout())
+    reports()
     samples()
     cloud()
     rr.disconnect()
+    (H / "topology.tmp.rrd").replace(H / "topology.rrd")

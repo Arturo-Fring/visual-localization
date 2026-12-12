@@ -8,7 +8,7 @@ from frame import H
 from localize import AtlasPlaces
 
 
-def combine(model, base, extra, confirm=True):
+def combine(model, base, extra, confirm=True, cold=False):
     rows = []
     previous = None
     for i, (a, b) in enumerate(zip(base, extra, strict=True)):
@@ -22,6 +22,28 @@ def combine(model, base, extra, confirm=True):
         )
         rows.append(a if a["n"] or (confirm and not agree) else b)
         previous = x
+    if cold:
+        # После потери трека подтверждаем и основную карту вторым сырым измерением.
+        last = raw = None
+        then = 0
+        output = []
+        for i, row in enumerate(rows):
+            if i % 150 == 0:
+                last = raw = None
+            if last is not None and i - then > 3:
+                last = None
+            now = model.m.metric(row["center"])[:2] if row["n"] else None
+            if now is not None:
+                if last is None:
+                    good = raw is not None and np.linalg.norm(raw - now) <= 0.4
+                else:
+                    good = np.linalg.norm(last - now) <= 0.4 * (i - then)
+                if good:
+                    last = now
+                    then = i
+            raw = now
+            output.append(last if last is not None else [np.nan, np.nan])
+        return np.array(output)
     return model.fuse(rows, "speed")
 
 
@@ -40,6 +62,8 @@ def score(folder):
     for key in ["directed", "random"]:
         extra = json.loads((H / f"{prefix}new_{key}.json").read_text())
         pred[key] = combine(m, base, extra)
+        if key == "directed":
+            pred["cold"] = combine(m, base, extra, cold=True)
         pred[key + "_unguarded"] = combine(m, base, extra, False)
         np.testing.assert_allclose(
             pred[key][:93], combine(m, base[:93], extra[:93]), equal_nan=True

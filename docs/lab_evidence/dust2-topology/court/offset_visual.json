@@ -1,0 +1,1241 @@
+{
+  "result": {
+    "salad": {
+      "correct": 100,
+      "accepted": 600,
+      "gross": 392,
+      "near": 0,
+      "median": 2.6347353991252804,
+      "pass": [
+        39,
+        8,
+        36,
+        17
+      ],
+      "far_pass": [
+        82,
+        117,
+        75,
+        118
+      ],
+      "offset_correct": 100,
+      "offset_n": 600
+    },
+    "uniform8": {
+      "correct": 40,
+      "accepted": 600,
+      "gross": 563,
+      "near": 0,
+      "median": 4.112215677145567,
+      "pass": [
+        28,
+        4,
+        5,
+        3
+      ],
+      "far_pass": [
+        131,
+        133,
+        149,
+        150
+      ],
+      "offset_correct": 40,
+      "offset_n": 600
+    },
+    "random8": {
+      "correct": 28,
+      "accepted": 600,
+      "gross": 507,
+      "near": 0,
+      "median": 4.564056387565128,
+      "pass": [
+        11,
+        1,
+        16,
+        0
+      ],
+      "far_pass": [
+        113,
+        143,
+        127,
+        124
+      ],
+      "offset_correct": 28,
+      "offset_n": 600
+    },
+    "cover8": {
+      "correct": 39,
+      "accepted": 600,
+      "gross": 506,
+      "near": 0,
+      "median": 4.172510477655679,
+      "pass": [
+        20,
+        8,
+        11,
+        0
+      ],
+      "far_pass": [
+        96,
+        117,
+        143,
+        150
+      ],
+      "offset_correct": 39,
+      "offset_n": 600
+    },
+    "uniform4": {
+      "correct": 62,
+      "accepted": 600,
+      "gross": 486,
+      "near": 0,
+      "median": 3.4782924423025854,
+      "pass": [
+        24,
+        10,
+        25,
+        3
+      ],
+      "far_pass": [
+        114,
+        131,
+        104,
+        137
+      ],
+      "offset_correct": 62,
+      "offset_n": 600
+    },
+    "random4": {
+      "correct": 34,
+      "accepted": 600,
+      "gross": 505,
+      "near": 0,
+      "median": 4.7049989207366885,
+      "pass": [
+        16,
+        15,
+        1,
+        2
+      ],
+      "far_pass": [
+        102,
+        114,
+        149,
+        140
+      ],
+      "offset_correct": 34,
+      "offset_n": 600
+    },
+    "cover4": {
+      "correct": 61,
+      "accepted": 600,
+      "gross": 457,
+      "near": 0,
+      "median": 3.131143642881059,
+      "pass": [
+        29,
+        8,
+        21,
+        3
+      ],
+      "far_pass": [
+        93,
+        117,
+        102,
+        145
+      ],
+      "offset_correct": 61,
+      "offset_n": 600
+    },
+    "uniform2": {
+      "correct": 68,
+      "accepted": 600,
+      "gross": 452,
+      "near": 0,
+      "median": 2.8711888016631755,
+      "pass": [
+        15,
+        7,
+        27,
+        19
+      ],
+      "far_pass": [
+        110,
+        125,
+        93,
+        124
+      ],
+      "offset_correct": 68,
+      "offset_n": 600
+    },
+    "random2": {
+      "correct": 71,
+      "accepted": 600,
+      "gross": 447,
+      "near": 0,
+      "median": 2.849324677524353,
+      "pass": [
+        29,
+        4,
+        27,
+        11
+      ],
+      "far_pass": [
+        99,
+        133,
+        97,
+        118
+      ],
+      "offset_correct": 71,
+      "offset_n": 600
+    },
+    "cover2": {
+      "correct": 105,
+      "accepted": 600,
+      "gross": 416,
+      "near": 0,
+      "median": 2.798510633883673,
+      "pass": [
+        42,
+        9,
+        34,
+        20
+      ],
+      "far_pass": [
+        86,
+        121,
+        89,
+        120
+      ],
+      "offset_correct": 105,
+      "offset_n": 600
+    },
+    "add_directed_2": {
+      "correct": 125,
+      "accepted": 600,
+      "gross": 357,
+      "near": 0,
+      "median": 2.208786809094601,
+      "pass": [
+        53,
+        8,
+        40,
+        24
+      ],
+      "far_pass": [
+        70,
+        117,
+        63,
+        107
+      ],
+      "offset_correct": 125,
+      "offset_n": 600
+    },
+    "add_directed_1": {
+      "correct": 143,
+      "accepted": 600,
+      "gross": 353,
+      "near": 0,
+      "median": 2.209984740183682,
+      "pass": [
+        50,
+        18,
+        42,
+        33
+      ],
+      "far_pass": [
+        72,
+        114,
+        65,
+        102
+      ],
+      "offset_correct": 143,
+      "offset_n": 600
+    },
+    "add_random_2": {
+      "correct": 102,
+      "accepted": 600,
+      "gross": 391,
+      "near": 0,
+      "median": 2.6072777391977797,
+      "pass": [
+        39,
+        7,
+        39,
+        17
+      ],
+      "far_pass": [
+        85,
+        112,
+        76,
+        118
+      ],
+      "offset_correct": 102,
+      "offset_n": 600
+    },
+    "add_random_1": {
+      "correct": 100,
+      "accepted": 600,
+      "gross": 383,
+      "near": 0,
+      "median": 2.4968298860680482,
+      "pass": [
+        37,
+        7,
+        39,
+        17
+      ],
+      "far_pass": [
+        77,
+        112,
+        76,
+        118
+      ],
+      "offset_correct": 100,
+      "offset_n": 600
+    },
+    "add_weak_2": {
+      "correct": 124,
+      "accepted": 600,
+      "gross": 342,
+      "near": 0,
+      "median": 2.134311863401433,
+      "pass": [
+        44,
+        8,
+        46,
+        26
+      ],
+      "far_pass": [
+        64,
+        112,
+        58,
+        108
+      ],
+      "offset_correct": 124,
+      "offset_n": 600
+    },
+    "add_weak_1": {
+      "correct": 128,
+      "accepted": 600,
+      "gross": 333,
+      "near": 0,
+      "median": 2.147896227308931,
+      "pass": [
+        50,
+        7,
+        45,
+        26
+      ],
+      "far_pass": [
+        60,
+        112,
+        53,
+        108
+      ],
+      "offset_correct": 128,
+      "offset_n": 600
+    },
+    "add_sight_1": {
+      "correct": 120,
+      "accepted": 600,
+      "gross": 375,
+      "near": 0,
+      "median": 2.2793613325262365,
+      "pass": [
+        43,
+        15,
+        36,
+        26
+      ],
+      "far_pass": [
+        83,
+        114,
+        70,
+        108
+      ],
+      "offset_correct": 120,
+      "offset_n": 600
+    },
+    "add_sight_2": {
+      "correct": 108,
+      "accepted": 600,
+      "gross": 387,
+      "near": 0,
+      "median": 2.3213350579752485,
+      "pass": [
+        38,
+        18,
+        35,
+        17
+      ],
+      "far_pass": [
+        83,
+        118,
+        72,
+        114
+      ],
+      "offset_correct": 108,
+      "offset_n": 600
+    },
+    "xy_0.6_0.03": {
+      "correct": 109,
+      "accepted": 600,
+      "gross": 358,
+      "near": 0,
+      "median": 2.316998698782248,
+      "pass": [
+        51,
+        9,
+        32,
+        17
+      ],
+      "far_pass": [
+        66,
+        106,
+        70,
+        116
+      ],
+      "offset_correct": 109,
+      "offset_n": 600,
+      "mass": 109,
+      "entropy": 0.38815173506736755,
+      "brier": 1.4188134670257568
+    },
+    "geo_0.6_0.03": {
+      "correct": 109,
+      "accepted": 600,
+      "gross": 360,
+      "near": 0,
+      "median": 2.305857959448002,
+      "pass": [
+        49,
+        11,
+        32,
+        17
+      ],
+      "far_pass": [
+        65,
+        107,
+        70,
+        118
+      ],
+      "offset_correct": 109,
+      "offset_n": 600,
+      "mass": 109,
+      "entropy": 0.35256636142730713,
+      "brier": 1.4414961338043213
+    },
+    "edges_0.6_0.03": {
+      "correct": 109,
+      "accepted": 600,
+      "gross": 357,
+      "near": 0,
+      "median": 2.3036590467458584,
+      "pass": [
+        51,
+        9,
+        32,
+        17
+      ],
+      "far_pass": [
+        66,
+        105,
+        70,
+        116
+      ],
+      "offset_correct": 109,
+      "offset_n": 600,
+      "mass": 109,
+      "entropy": 0.38430750370025635,
+      "brier": 1.4220950603485107
+    },
+    "xy_0.3_0.03": {
+      "correct": 103,
+      "accepted": 600,
+      "gross": 369,
+      "near": 0,
+      "median": 2.3654268873774615,
+      "pass": [
+        46,
+        11,
+        28,
+        18
+      ],
+      "far_pass": [
+        69,
+        112,
+        72,
+        116
+      ],
+      "offset_correct": 103,
+      "offset_n": 600,
+      "mass": 105,
+      "entropy": 0.2800480127334595,
+      "brier": 1.5033235549926758
+    },
+    "geo_0.3_0.03": {
+      "correct": 99,
+      "accepted": 600,
+      "gross": 371,
+      "near": 0,
+      "median": 2.409262513766602,
+      "pass": [
+        41,
+        13,
+        25,
+        20
+      ],
+      "far_pass": [
+        75,
+        112,
+        69,
+        115
+      ],
+      "offset_correct": 99,
+      "offset_n": 600,
+      "mass": 98,
+      "entropy": 0.25402945280075073,
+      "brier": 1.52350652217865
+    },
+    "edges_0.3_0.03": {
+      "correct": 102,
+      "accepted": 600,
+      "gross": 370,
+      "near": 0,
+      "median": 2.376700511407578,
+      "pass": [
+        46,
+        11,
+        27,
+        18
+      ],
+      "far_pass": [
+        69,
+        112,
+        73,
+        116
+      ],
+      "offset_correct": 102,
+      "offset_n": 600,
+      "mass": 105,
+      "entropy": 0.277488648891449,
+      "brier": 1.504851222038269
+    },
+    "xy_1.2_0.03": {
+      "correct": 108,
+      "accepted": 600,
+      "gross": 363,
+      "near": 0,
+      "median": 2.3592138866485124,
+      "pass": [
+        45,
+        13,
+        33,
+        17
+      ],
+      "far_pass": [
+        71,
+        108,
+        67,
+        117
+      ],
+      "offset_correct": 108,
+      "offset_n": 600,
+      "mass": 108,
+      "entropy": 0.5645971894264221,
+      "brier": 1.3502343893051147
+    },
+    "geo_1.2_0.03": {
+      "correct": 110,
+      "accepted": 600,
+      "gross": 363,
+      "near": 0,
+      "median": 2.354751988710236,
+      "pass": [
+        49,
+        11,
+        32,
+        18
+      ],
+      "far_pass": [
+        67,
+        109,
+        70,
+        117
+      ],
+      "offset_correct": 110,
+      "offset_n": 600,
+      "mass": 107,
+      "entropy": 0.49625805020332336,
+      "brier": 1.3752028942108154
+    },
+    "edges_1.2_0.03": {
+      "correct": 106,
+      "accepted": 600,
+      "gross": 361,
+      "near": 0,
+      "median": 2.3441920730047165,
+      "pass": [
+        46,
+        10,
+        34,
+        16
+      ],
+      "far_pass": [
+        70,
+        107,
+        67,
+        117
+      ],
+      "offset_correct": 106,
+      "offset_n": 600,
+      "mass": 106,
+      "entropy": 0.5362690687179565,
+      "brier": 1.3578779697418213
+    },
+    "xy_0.6_0.015": {
+      "correct": 102,
+      "accepted": 600,
+      "gross": 369,
+      "near": 0,
+      "median": 2.3495659516767757,
+      "pass": [
+        44,
+        7,
+        33,
+        18
+      ],
+      "far_pass": [
+        73,
+        111,
+        68,
+        117
+      ],
+      "offset_correct": 102,
+      "offset_n": 600,
+      "mass": 102,
+      "entropy": 0.2575654685497284,
+      "brier": 1.5103638172149658
+    },
+    "geo_0.6_0.015": {
+      "correct": 98,
+      "accepted": 600,
+      "gross": 371,
+      "near": 0,
+      "median": 2.3592138866485124,
+      "pass": [
+        41,
+        6,
+        33,
+        18
+      ],
+      "far_pass": [
+        76,
+        111,
+        67,
+        117
+      ],
+      "offset_correct": 98,
+      "offset_n": 600,
+      "mass": 100,
+      "entropy": 0.230597123503685,
+      "brier": 1.5321755409240723
+    },
+    "edges_0.6_0.015": {
+      "correct": 102,
+      "accepted": 600,
+      "gross": 369,
+      "near": 0,
+      "median": 2.3495659516767757,
+      "pass": [
+        44,
+        7,
+        33,
+        18
+      ],
+      "far_pass": [
+        73,
+        111,
+        68,
+        117
+      ],
+      "offset_correct": 102,
+      "offset_n": 600,
+      "mass": 102,
+      "entropy": 0.2538602650165558,
+      "brier": 1.5140044689178467
+    },
+    "xy_0.6_0.06": {
+      "correct": 111,
+      "accepted": 600,
+      "gross": 365,
+      "near": 0,
+      "median": 2.326443805497534,
+      "pass": [
+        49,
+        12,
+        33,
+        17
+      ],
+      "far_pass": [
+        64,
+        114,
+        70,
+        117
+      ],
+      "offset_correct": 111,
+      "offset_n": 600,
+      "mass": 109,
+      "entropy": 0.6464367508888245,
+      "brier": 1.3014363050460815
+    },
+    "geo_0.6_0.06": {
+      "correct": 109,
+      "accepted": 600,
+      "gross": 370,
+      "near": 0,
+      "median": 2.335263463879456,
+      "pass": [
+        50,
+        13,
+        30,
+        16
+      ],
+      "far_pass": [
+        64,
+        117,
+        71,
+        118
+      ],
+      "offset_correct": 109,
+      "offset_n": 600,
+      "mass": 107,
+      "entropy": 0.5579046607017517,
+      "brier": 1.3480751514434814
+    },
+    "edges_0.6_0.06": {
+      "correct": 110,
+      "accepted": 600,
+      "gross": 366,
+      "near": 0,
+      "median": 2.3296102136067987,
+      "pass": [
+        49,
+        12,
+        32,
+        17
+      ],
+      "far_pass": [
+        64,
+        114,
+        71,
+        117
+      ],
+      "offset_correct": 110,
+      "offset_n": 600,
+      "mass": 108,
+      "entropy": 0.6404029130935669,
+      "brier": 1.3056479692459106
+    },
+    "pnp": {
+      "correct": 465,
+      "accepted": 472,
+      "gross": 0,
+      "near": 470,
+      "median": 0.022028507684129922,
+      "pass": [
+        133,
+        113,
+        108,
+        111
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 465,
+      "offset_n": 600
+    },
+    "hold": {
+      "correct": 505,
+      "accepted": 512,
+      "gross": 0,
+      "near": 500,
+      "median": 0.02566838643366861,
+      "pass": [
+        146,
+        116,
+        117,
+        126
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 505,
+      "offset_n": 600
+    },
+    "speed": {
+      "correct": 505,
+      "accepted": 512,
+      "gross": 0,
+      "near": 500,
+      "median": 0.02566838643366861,
+      "pass": [
+        146,
+        116,
+        117,
+        126
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 505,
+      "offset_n": 600
+    },
+    "graph": {
+      "correct": 501,
+      "accepted": 512,
+      "gross": 0,
+      "near": 500,
+      "median": 0.026096350845822888,
+      "pass": [
+        146,
+        114,
+        115,
+        126
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 501,
+      "offset_n": 600
+    },
+    "bank_landmark": {
+      "correct": 449,
+      "accepted": 456,
+      "gross": 1,
+      "near": 453,
+      "median": 0.020555608555207876,
+      "pass": [
+        130,
+        114,
+        97,
+        108
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "offset_correct": 449,
+      "offset_n": 600
+    },
+    "bank_landmark_speed": {
+      "correct": 486,
+      "accepted": 499,
+      "gross": 4,
+      "near": 486,
+      "median": 0.02375603113008221,
+      "pass": [
+        139,
+        116,
+        107,
+        124
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "offset_correct": 486,
+      "offset_n": 600
+    },
+    "bank_landmark_hold": {
+      "correct": 489,
+      "accepted": 499,
+      "gross": 1,
+      "near": 488,
+      "median": 0.023517818366519207,
+      "pass": [
+        139,
+        116,
+        107,
+        127
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "offset_correct": 489,
+      "offset_n": 600
+    },
+    "bank_landmark_graph": {
+      "correct": 483,
+      "accepted": 499,
+      "gross": 2,
+      "near": 487,
+      "median": 0.024097569168015587,
+      "pass": [
+        139,
+        113,
+        105,
+        126
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "offset_correct": 483,
+      "offset_n": 600
+    },
+    "bank_cover": {
+      "correct": 466,
+      "accepted": 479,
+      "gross": 0,
+      "near": 479,
+      "median": 0.022015565459897385,
+      "pass": [
+        139,
+        114,
+        107,
+        106
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 466,
+      "offset_n": 600
+    },
+    "bank_cover_speed": {
+      "correct": 497,
+      "accepted": 511,
+      "gross": 0,
+      "near": 506,
+      "median": 0.02451081576363337,
+      "pass": [
+        144,
+        116,
+        121,
+        116
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 497,
+      "offset_n": 600
+    },
+    "bank_cover_hold": {
+      "correct": 497,
+      "accepted": 511,
+      "gross": 0,
+      "near": 506,
+      "median": 0.02451081576363337,
+      "pass": [
+        144,
+        116,
+        121,
+        116
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 497,
+      "offset_n": 600
+    },
+    "bank_cover_graph": {
+      "correct": 496,
+      "accepted": 511,
+      "gross": 0,
+      "near": 506,
+      "median": 0.02451081576363337,
+      "pass": [
+        144,
+        115,
+        121,
+        116
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 496,
+      "offset_n": 600
+    },
+    "bank_uniform": {
+      "correct": 445,
+      "accepted": 450,
+      "gross": 0,
+      "near": 447,
+      "median": 0.021583027550689568,
+      "pass": [
+        131,
+        113,
+        100,
+        101
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 445,
+      "offset_n": 600
+    },
+    "bank_uniform_speed": {
+      "correct": 477,
+      "accepted": 491,
+      "gross": 0,
+      "near": 482,
+      "median": 0.02439166471262875,
+      "pass": [
+        141,
+        116,
+        109,
+        111
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 477,
+      "offset_n": 600
+    },
+    "bank_uniform_hold": {
+      "correct": 477,
+      "accepted": 491,
+      "gross": 0,
+      "near": 482,
+      "median": 0.02439166471262875,
+      "pass": [
+        141,
+        116,
+        109,
+        111
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 477,
+      "offset_n": 600
+    },
+    "bank_uniform_graph": {
+      "correct": 472,
+      "accepted": 491,
+      "gross": 0,
+      "near": 482,
+      "median": 0.02455826821602797,
+      "pass": [
+        141,
+        113,
+        107,
+        111
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 472,
+      "offset_n": 600
+    },
+    "bank_random": {
+      "correct": 464,
+      "accepted": 472,
+      "gross": 0,
+      "near": 470,
+      "median": 0.02151151967783456,
+      "pass": [
+        135,
+        113,
+        108,
+        108
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 464,
+      "offset_n": 600
+    },
+    "bank_random_speed": {
+      "correct": 498,
+      "accepted": 509,
+      "gross": 0,
+      "near": 501,
+      "median": 0.023351825980285477,
+      "pass": [
+        142,
+        116,
+        119,
+        121
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 498,
+      "offset_n": 600
+    },
+    "bank_random_hold": {
+      "correct": 498,
+      "accepted": 509,
+      "gross": 0,
+      "near": 501,
+      "median": 0.02325473756390354,
+      "pass": [
+        142,
+        116,
+        119,
+        121
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 498,
+      "offset_n": 600
+    },
+    "bank_random_graph": {
+      "correct": 497,
+      "accepted": 509,
+      "gross": 0,
+      "near": 501,
+      "median": 0.023351825980285477,
+      "pass": [
+        142,
+        115,
+        119,
+        121
+      ],
+      "far_pass": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offset_correct": 497,
+      "offset_n": 600
+    }
+  },
+  "detail": {
+    "outside_25cm": 133,
+    "p95_snap": 0.45702471214936113,
+    "labels": {
+      "occupancy": 20,
+      "switches": 33,
+      "chance": 0.06755,
+      "counts": {
+        "salad": 100,
+        "pnp": 465,
+        "graph": 501,
+        "geo_0.6_0.03": 109,
+        "add_directed_1": 143
+      }
+    },
+    "geo": {
+      "occupancy": 24,
+      "switches": 44,
+      "chance": 0.05328333333333334,
+      "counts": {
+        "salad": 92,
+        "pnp": 460,
+        "graph": 494,
+        "geo_0.6_0.03": 115,
+        "add_directed_1": 111
+      }
+    },
+    "euclid": {
+      "occupancy": 22,
+      "switches": 40,
+      "chance": 0.05203333333333335,
+      "counts": {
+        "salad": 98,
+        "pnp": 463,
+        "graph": 501,
+        "geo_0.6_0.03": 122,
+        "add_directed_1": 118
+      }
+    },
+    "parents": {
+      "occupancy": 5,
+      "switches": 5,
+      "chance": 0.2909555555555556,
+      "counts": {
+        "salad": 402,
+        "pnp": 469,
+        "graph": 505,
+        "geo_0.6_0.03": 404,
+        "add_directed_1": 453
+      }
+    },
+    "correlation": {
+      "clearance": 0.12434845155721871,
+      "spread": -0.04658380987860757
+    },
+    "margin_n": 519,
+    "by_type": {
+      "corridor": [
+        11,
+        46
+      ],
+      "end": [
+        0,
+        10
+      ],
+      "junction": [
+        18,
+        119
+      ],
+      "open": [
+        70,
+        381
+      ],
+      "turn": [
+        1,
+        44
+      ]
+    }
+  }
+}

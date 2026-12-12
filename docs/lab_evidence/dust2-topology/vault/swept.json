@@ -1,0 +1,68 @@
+{
+  "graph": {
+    "valid": 200,
+    "total": 200,
+    "mean": 10.128499999999999,
+    "failures": []
+  },
+  "area_margin_0.1": {
+    "valid": 200,
+    "total": 200,
+    "mean": 9.9165,
+    "failures": []
+  },
+  "area_margin_0.426": {
+    "valid": 200,
+    "total": 200,
+    "mean": 10.1585,
+    "failures": []
+  },
+  "area_margin_0.852": {
+    "valid": 200,
+    "total": 200,
+    "mean": 10.656500000000001,
+    "failures": []
+  },
+  "band_0.1": {
+    "valid": 200,
+    "total": 200,
+    "mean": 9.9525,
+    "failures": []
+  },
+  "band_0.426": {
+    "valid": 200,
+    "total": 200,
+    "mean": 10.701500000000001,
+    "failures": []
+  },
+  "band_0.852": {
+    "valid": 200,
+    "total": 200,
+    "mean": 11.1475,
+    "failures": []
+  },
+  "medium": {
+    "valid": 200,
+    "total": 200,
+    "mean": 10.5165,
+    "failures": []
+  },
+  "short": {
+    "valid": 187,
+    "total": 200,
+    "mean": 9.9135,
+    "failures": [
+      [
+        8,
+        20,
+        13
+      ]
+    ]
+  },
+  "strict": {
+    "valid": 200,
+    "total": 200,
+    "mean": 11.3275,
+    "failures": []
+  }
+}

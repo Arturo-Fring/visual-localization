@@ -105,4 +105,23 @@ if __name__ == "__main__":
         if all((ROOT / s / "eval" / f"{key}.json").exists() for s in SITES):
             print(key)
             paired[key] = compare(key)
+    if all((ROOT / s / "eval/confirm.json").exists() for s in SITES):
+        for folder in ("passes", "offset", "reserve"):
+            rows = [read(s, "confirm")[folder] for s in SITES]
+            paired[folder + "_extra"] = {
+                k: difference(rows[1:], "directed", k)
+                for k in ["speed", "random", "directed_unguarded"]
+            }
+            if folder == "reserve":
+                print(
+                    "reserve  ·  правильное место / ошибка > 2 м  ·  Mid, Court, Vault"
+                )
+                for k in rows[0]:
+                    print(
+                        k,
+                        *[
+                            str(r[k]["correct"]) + "/" + str(r[k]["gross"])
+                            for r in rows
+                        ],
+                    )
     (ROOT / "comparison.json").write_text(json.dumps(paired, indent=2) + "\n")

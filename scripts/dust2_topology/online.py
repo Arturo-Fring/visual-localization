@@ -11,6 +11,7 @@ from features import local
 from locate import CameraMap
 
 sys.path.append(".lab/envs/da3-small-cpu/lib/python3.12/site-packages")
+from augment import extended_bank
 from localize import AtlasPlaces
 
 
@@ -18,6 +19,9 @@ class Observer:
     def __init__(self, mode):
         self.map = AtlasPlaces()
         self.bank = CameraMap("clean", "safe")
+        self.extra = extended_bank("directed") if mode == "confirmed" else None
+        self.backup = None
+        self.source = None
         self.mode = mode
         self.last = None
         self.age = 0
@@ -27,12 +31,28 @@ class Observer:
             raise ValueError("Ожидается RGB 480×360 с калибровкой Atlas")
         p, d = local(rgb)
         r = self.bank.predict(p, d) if len(d) >= 10 else {"n": 0}
+        source = "base"
+        if self.extra:
+            alt = self.extra.predict(p, d) if len(d) >= 10 else {"n": 0}
+            pt = self.map.m.metric(alt["center"])[:2] if alt["n"] else None
+            if (
+                not r["n"]
+                and pt is not None
+                and self.backup is not None
+                and np.linalg.norm(pt - self.backup) <= 0.40
+            ):
+                r = alt
+                source = "directed"
+            self.backup = pt
         x = self.map.m.metric(r["center"])[:2] if r["n"] else None
         self.age += 1
         if self.age > 3 or self.mode == "single":
             self.last = None
         if x is not None and self.last is not None:
-            if self.mode == "speed" and np.linalg.norm(x - self.last) > 0.40 * self.age:
+            if (
+                self.mode in ("speed", "confirmed")
+                and np.linalg.norm(x - self.last) > 0.40 * self.age
+            ):
                 x = None
             if (
                 self.mode == "graph"
@@ -43,6 +63,7 @@ class Observer:
             ):
                 x = None
         if x is not None:
+            self.source = source
             self.last = x
             self.age = 0
         if self.last is None:
@@ -52,9 +73,10 @@ class Observer:
         state = int(z["states"][self.map.mask][j])
         return {
             "status": "held" if self.age else "pnp",
+            "source": self.source,
             "place": int(self.map.regions[j]),
             "parent": int(z["parents"][self.map.mask][j]),
-            "part": state if state >= 0 else None,
+            "part": state if state >= 0 and dist <= 0.25 else None,
             "snap_m": round(float(dist), 4),
             "age": self.age,
             "inliers": int(r["n"]) if self.age == 0 else 0,
@@ -65,7 +87,9 @@ class Observer:
 if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument(
-        "--mode", choices=["single", "hold", "speed", "graph"], default="single"
+        "--mode",
+        choices=["single", "hold", "speed", "graph", "confirmed"],
+        default="single",
     )
     args.add_argument("images", nargs="+")
     opts = args.parse_args()
