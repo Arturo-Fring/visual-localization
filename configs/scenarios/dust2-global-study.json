@@ -1,0 +1,305 @@
+{
+  "audit_step_m": 0.65,
+  "audit_origin_xy_m": [
+    -12.07,
+    -3.32
+  ],
+  "node_budget": 29,
+  "minimum_component_vertices": 65,
+  "minimum_node_spacing_m": 3.1,
+  "geometry_voxel_m": 0.18,
+  "anchor_radius_m": 3.0,
+  "nav_delta_limit_m": 0.22,
+  "anchors": [
+    {
+      "id": "N05",
+      "label": "Фасад мастерской",
+      "area": "Outside Long",
+      "xyz_m": [
+        -8.82,
+        -8.52,
+        0.03
+      ]
+    },
+    {
+      "id": "N10",
+      "label": "У машины",
+      "area": "Outside Long",
+      "xyz_m": [
+        -4.92,
+        -14.37,
+        -0.1
+      ]
+    },
+    {
+      "id": "G01",
+      "label": "Верх площадки",
+      "area": "Outside Long",
+      "xyz_m": [
+        -12,
+        -3,
+        0
+      ]
+    },
+    {
+      "id": "G04",
+      "label": "Подход с юга",
+      "area": "Mid",
+      "xyz_m": [
+        10,
+        -4,
+        0
+      ]
+    },
+    {
+      "id": "G05",
+      "label": "Перекрёсток",
+      "area": "Mid",
+      "xyz_m": [
+        16,
+        7,
+        0
+      ]
+    },
+    {
+      "id": "G07",
+      "label": "Проход к Catwalk",
+      "area": "Mid",
+      "xyz_m": [
+        23,
+        -18,
+        0
+      ]
+    },
+    {
+      "id": "G08",
+      "label": "Нижний угол",
+      "area": "Mid",
+      "xyz_m": [
+        24,
+        -28,
+        0
+      ]
+    },
+    {
+      "id": "G10",
+      "label": "Начало прямой",
+      "area": "Long A",
+      "xyz_m": [
+        23,
+        -36,
+        -0.3
+      ]
+    },
+    {
+      "id": "G11",
+      "label": "Продольный проход",
+      "area": "Long A",
+      "xyz_m": [
+        36,
+        -36,
+        -0.2
+      ]
+    },
+    {
+      "id": "G12",
+      "label": "Поворот к A",
+      "area": "Long A",
+      "xyz_m": [
+        50,
+        -38,
+        -0.2
+      ]
+    },
+    {
+      "id": "G13",
+      "label": "Подход к площадке",
+      "area": "Bombsite A",
+      "xyz_m": [
+        65,
+        -28,
+        2.4
+      ]
+    },
+    {
+      "id": "G14",
+      "label": "Верхняя площадка",
+      "area": "Bombsite A",
+      "xyz_m": [
+        65,
+        -18,
+        2.4
+      ]
+    },
+    {
+      "id": "G17",
+      "label": "Двор у прохода",
+      "area": "CT Spawn",
+      "xyz_m": [
+        53,
+        12,
+        -3.2
+      ]
+    },
+    {
+      "id": "G18",
+      "label": "Поворот перед B",
+      "area": "Bombsite B",
+      "xyz_m": [
+        50,
+        37,
+        0
+      ]
+    },
+    {
+      "id": "G19",
+      "label": "Открытая площадка",
+      "area": "Bombsite B",
+      "xyz_m": [
+        54,
+        46,
+        0
+      ]
+    },
+    {
+      "id": "G20",
+      "label": "Дальняя стена",
+      "area": "Bombsite B",
+      "xyz_m": [
+        57,
+        53,
+        0
+      ]
+    },
+    {
+      "id": "G21",
+      "label": "Подход снаружи",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        -22,
+        19,
+        3
+      ]
+    },
+    {
+      "id": "G23",
+      "label": "Дальний поворот",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        -21,
+        52,
+        3
+      ]
+    },
+    {
+      "id": "G24",
+      "label": "Восточный подход",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        -13,
+        36,
+        3.3
+      ]
+    },
+    {
+      "id": "G25",
+      "label": "Площадка перед туннелями",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        -7,
+        39,
+        3.3
+      ]
+    },
+    {
+      "id": "G26",
+      "label": "Вход в туннель",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        4,
+        40,
+        0
+      ]
+    },
+    {
+      "id": "G02",
+      "label": "Край двора",
+      "area": "Outside Long",
+      "xyz_m": [
+        4,
+        -11,
+        0
+      ]
+    },
+    {
+      "id": "G06",
+      "label": "Верхний проход",
+      "area": "Mid",
+      "xyz_m": [
+        10,
+        3,
+        0
+      ]
+    },
+    {
+      "id": "G28",
+      "label": "Карман у поворота",
+      "area": "Long A",
+      "xyz_m": [
+        54,
+        -43,
+        -0.2
+      ]
+    },
+    {
+      "id": "G29",
+      "label": "Боковой проход",
+      "area": "Bombsite B",
+      "xyz_m": [
+        62,
+        38,
+        0
+      ]
+    },
+    {
+      "id": "G30",
+      "label": "Низ подхода",
+      "area": "CT Spawn",
+      "xyz_m": [
+        56,
+        16,
+        -3.1
+      ]
+    },
+    {
+      "id": "G31",
+      "label": "Поворот в проходе",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        1,
+        44,
+        0
+      ]
+    },
+    {
+      "id": "G32",
+      "label": "Подход к выходу",
+      "area": "T Spawn / Tunnels",
+      "xyz_m": [
+        8,
+        46,
+        0
+      ]
+    },
+    {
+      "id": "G33",
+      "label": "У выхода на площадку",
+      "area": "Bombsite A",
+      "xyz_m": [
+        68,
+        -24,
+        2.4
+      ]
+    }
+  ]
+}

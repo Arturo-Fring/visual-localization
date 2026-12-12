@@ -68,6 +68,11 @@ Rerun. Если графический драйвер не выбирается 
   в схемы данных Rerun. Шкала, фильтры, выбор, камера и все панели — SDK.
   [Документация Rerun](https://rerun.io/docs/reference/sdk-operating-modes)
 
+## Оригинальная Dust II
+
+[Пилот Blender RGB-D](DUST2_ORIGINAL_PILOT.md) включает два проезда,
+камеры, диагностические слои и сравнение повторных визитов по времени.
+
 ## Dust II A
 
 [Векторная фигура PDF](lab_evidence/rerun/dust2-a-plan.pdf) ·

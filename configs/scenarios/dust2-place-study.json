@@ -1,0 +1,8 @@
+{
+  "voxel_m": 0.12,
+  "pixel_stride": 4,
+  "nodes": [
+    {"id": "N05", "half_extent_m": [3.2, 2.8, 1.0], "approach_waypoint": 8, "section_yaw_deg": 0},
+    {"id": "N10", "half_extent_m": [3.2, 3.2, 1.0], "approach_waypoint": 23, "section_yaw_deg": -90}
+  ]
+}

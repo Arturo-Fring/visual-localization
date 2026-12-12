@@ -57,6 +57,9 @@ XFeat-соответствия, локальную 3D-геометрию и ис
 `apps/replay` приостановлена.
 [Запуск и источники](docs/RERUN_WORKSPACE.md)
 
+[Оригинальная Dust II](docs/DUST2_ORIGINAL_PILOT.md) доступна в Rerun с двумя
+независимыми RGB-D проездами, проверенными траекториями и сравнением повторных визитов.
+
 [Воспроизведение LiteVLoc на открытых RGB и RGB-D данных](docs/LITEVLOC_REPRODUCTION.md)
 
 [Построение и слияние карт OpenNavMap на Small House и Bookstore](docs/OPENNAVMAP_REPRODUCTION.md)
