@@ -27,14 +27,14 @@ def build(strategy):
         for i in ids
     ]
     views.extend(key(i) for i in m.ids[m.anchor])
-    data=triangulate(m,cam,rot,views,shots["ids"][ids])
+    data = triangulate(m, cam, rot, views, shots["ids"][ids])
     print(D.name, strategy, len(data["xyz"]), flush=True)
     np.savez(H / f"new_{strategy}.npz", **data)
 
 
-def triangulate(m,cam,rot,views,source_ids):
+def triangulate(m, cam, rot, views, source_ids):
     """Первые n видов новые, остальные дают контекст для триангуляции."""
-    n=len(source_ids)
+    n = len(source_ids)
     proj = (
         K
         @ rot.transpose(0, 2, 1)
