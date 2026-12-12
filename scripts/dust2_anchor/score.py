@@ -38,23 +38,23 @@ def summarize(name):
     def median(a):
         return float(np.median(a)) if len(a) else None
 
-    s = dict(
-        count=len(pred),
-        places=len(set(gt)),
-        eigen1=retrieval("eigen", 1),
-        eigen3=retrieval("eigen", 3),
-        vote1=retrieval("vote", 1),
-        vote3=retrieval("vote", 3),
-        correct=int(ok.sum()),
-        answered=int(answered.sum()),
-        gross=int(((d > 2) & answered).sum()),
-        within25cm=int((d < 0.25).sum()),
-        medianXY=median(d[answered]),
-        p95XY=float(np.quantile(d[answered], 0.95)) if any(answered) else None,
-        macro=float(np.mean([ok[gt == u].mean() for u in set(gt)])),
-        medianN=median(n),
-        ms=median([p["ms"] for p in pred]),
-    )
+    s = {
+        "count": len(pred),
+        "places": len(set(gt)),
+        "eigen1": retrieval("eigen", 1),
+        "eigen3": retrieval("eigen", 3),
+        "vote1": retrieval("vote", 1),
+        "vote3": retrieval("vote", 3),
+        "correct": int(ok.sum()),
+        "answered": int(answered.sum()),
+        "gross": int(((d > 2) & answered).sum()),
+        "within25cm": int((d < 0.25).sum()),
+        "medianXY": median(d[answered]),
+        "p95XY": float(np.quantile(d[answered], 0.95)) if any(answered) else None,
+        "macro": float(np.mean([ok[gt == u].mean() for u in set(gt)])),
+        "medianN": median(n),
+        "ms": median([p["ms"] for p in pred]),
+    }
     s["by_place"] = {
         int(u): [int(ok[gt == u].sum()), int((gt == u).sum())] for u in set(gt)
     }

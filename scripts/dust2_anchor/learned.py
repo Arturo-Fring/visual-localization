@@ -16,7 +16,7 @@ def network():
     from modules.xfeat import XFeat
 
     weights = source / "weights/xfeat.pt"
-    print("XFeat", sha256(weights))
+    print("XFeat", sha256(weights), file=sys.stderr)
     return XFeat(
         weights=torch.load(weights, map_location="cpu", weights_only=True), top_k=640
     )

@@ -1,6 +1,7 @@
 """Привязка RGB к сети. Только карта обследования и признаки текущего кадра."""
 
 import json
+import sys
 import time
 
 import cv2
@@ -9,7 +10,7 @@ import torch
 from features import OUT, local, read
 
 
-def build(kind="sift"):
+def build(kind="sift", extractor=None):
     from learned import cached
 
     k = np.array(json.loads((OUT / "map.json").read_text())["K"])
@@ -17,7 +18,7 @@ def build(kind="sift"):
     points = []
     for i, pose in enumerate(poses):
         path = OUT / "survey" / f"{i:04}.png"
-        p, d = (cached if kind == "xfeat" else read)(path)
+        p, d = (extractor or (cached if kind == "xfeat" else read))(path)
         # Z от центра пикселя. Исключаем небо, дальний фон и разрывы глубины.
         z = np.load(path.with_suffix(".npy"))
         x, y = np.rint(p).astype(int).T
@@ -67,9 +68,9 @@ def solve(q, xyz, k):
 
 
 class Locator:
-    def __init__(self, layout="full", version="v2", noise=False):
+    def __init__(self, layout="full", version="v2", noise=False, kind=None):
         self.version = version
-        kind = self.kind = "xfeat" if version.startswith("x") else "sift"
+        kind = self.kind = kind or ("xfeat" if version.startswith("x") else "sift")
         self.m = json.loads((OUT / "map.json").read_text())
         self.vertices = np.array(self.m["xyz"])
         self.label = np.array(self.m["labels"])
@@ -103,7 +104,7 @@ class Locator:
             self.bank = torch.tensor(
                 data["d"][idx], device="cuda", dtype=torch.float16
             ).T.contiguous()
-        print(layout, len(self.view), "landmarks", flush=True)
+        print(layout, len(self.view), "landmarks", flush=True, file=sys.stderr)
 
     def locate(self, rgb, k):
         from learned import learned
@@ -138,7 +139,7 @@ class Locator:
         )
         best = np.argsort(-np.where(self.use, votes, -1))[: self.use.sum()]
         rank = list(dict.fromkeys(self.node[best // 12].tolist()))[:3]
-        out = dict(vote=rank, ref=int(best[0]), node=-1, n=0)
+        out = {"vote": rank, "ref": int(best[0]), "node": -1, "n": 0}
         proposal = self.fit(p, k, ix, ratio)
         if self.version == "v3" and not self.supported(proposal):
             # Повторный поиск внутри локальных карт. Ранжируем только по RGB-голосам.
@@ -204,19 +205,19 @@ class Locator:
                 thickness = np.linalg.svd(cloud - cloud.mean(0), compute_uv=False)[
                     -1
                 ] / np.sqrt(len(cloud))
-                return dict(
-                    thickness=float(thickness),
-                    node=int(self.label[v]),
-                    center=center.tolist(),
-                    n=len(inl),
-                    yaw=float(np.degrees(np.arctan2(r[2, 1], r[2, 0]))),
-                    err=err,
-                    matches=np.c_[
+                return {
+                    "thickness": float(thickness),
+                    "node": int(self.label[v]),
+                    "center": center.tolist(),
+                    "n": len(inl),
+                    "yaw": float(np.degrees(np.arctan2(r[2, 1], r[2, 0]))),
+                    "err": err,
+                    "matches": np.c_[
                         q[inl], xyz[inl], self.view[ix[ids[inl]]], self.uv[ix[ids[inl]]]
                     ]
                     .round(5)
                     .tolist(),
-                )
+                }
         return None
 
 
@@ -238,14 +239,14 @@ class PlaceLocator:
             and np.linalg.norm(np.subtract(first["center"], other["center"])) < 0.35
         ):
             return dict(first, decision="agreement", ms=first["ms"] + other["ms"])
-        return dict(
-            node=-1,
-            n=0,
-            decision="ambiguous",
-            vote=first["vote"],
-            ref=first["ref"],
-            ms=first["ms"] + other["ms"],
-        )
+        return {
+            "node": -1,
+            "n": 0,
+            "decision": "ambiguous",
+            "vote": first["vote"],
+            "ref": first["ref"],
+            "ms": first["ms"] + other["ms"],
+        }
 
     def locate(self, rgb, k):
         cv2.setRNGSeed(443)

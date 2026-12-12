@@ -14,7 +14,7 @@ W, H = 480, 360
 N, F = 0.05, 90.0
 
 
-def calibration(w=W, h=H, fov=np.deg2rad(80)):
+def calibration(w=W, h=H, fov=80 * np.pi / 180):
     f = w / 2 / np.tan(fov / 2)
     return np.array([[f, 0, (w - 1) / 2], [0, f, (h - 1) / 2], [0, 0, 1.0]])
 
@@ -36,7 +36,7 @@ def geometry(m, b):
             a = p["attributes"]
             idx = accessor(m, b, p["indices"]).ravel()
 
-            def get(k):
+            def get(k, a=a, idx=idx):
                 return accessor(m, b, a[k])[idx]
 
             v = np.empty((len(idx), 7), "f")

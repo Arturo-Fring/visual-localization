@@ -5,6 +5,7 @@ import heapq
 import json
 import sys
 import time
+from pathlib import Path
 
 import cv2
 import numpy as np
@@ -81,31 +82,31 @@ def plan():
     while len(stations) < 72:
         stations.append(int(np.argmax(near * valid)))
         near = np.minimum(near, distances(graph, stations[-1]))
-    out = dict(
-        xyz=xyz.tolist(),
-        edges=[[u, v] for u, v, _ in edges],
-        centers=centers,
-        labels=labels.tolist(),
-        stations=stations,
-        cross=cross,
-        audit=sha(source),
-        gltf=sha(RAW / "de_dust2.gltf"),
-        bin=sha(RAW / "de_dust2.bin"),
-        K=calibration().tolist(),
-    )
+    out = {
+        "xyz": xyz.tolist(),
+        "edges": [[u, v] for u, v, _ in edges],
+        "centers": centers,
+        "labels": labels.tolist(),
+        "stations": stations,
+        "cross": cross,
+        "audit": sha(source),
+        "gltf": sha(RAW / "de_dust2.gltf"),
+        "bin": sha(RAW / "de_dust2.bin"),
+        "K": calibration().tolist(),
+    }
     print(len(ids), len(edges), len(centers), np.bincount(labels), near.max())
     write(OUT / "map.json", out)
     poses = []
     for j, u in enumerate(stations):
         for i in range(12):
             poses.append(
-                dict(
-                    center=(xyz[u] + [0, 0, 0.55]).tolist(),
-                    yaw=i * 30,
-                    pitch=4,
-                    station=j,
-                    node=int(labels[u]),
-                )
+                {
+                    "center": (xyz[u] + [0, 0, 0.55]).tolist(),
+                    "yaw": i * 30,
+                    "pitch": 4,
+                    "station": j,
+                    "node": int(labels[u]),
+                }
             )
     write(OUT / "survey.json", poses)
     rng = np.random.default_rng(128013)
@@ -121,14 +122,14 @@ def plan():
             continue
         node = labels[np.argmin(np.linalg.norm(xyz[:, :2] - ground[:2], axis=1))]
         queries.append(
-            dict(
-                center=(ground + [0, 0, rng.uniform(0.50, 0.60)]).tolist(),
-                edge=[u, v],
-                yaw=rng.uniform(0, 360),
-                pitch=rng.uniform(-6, 12),
-                sep=sep,
-                node=int(node),
-            )
+            {
+                "center": (ground + [0, 0, rng.uniform(0.50, 0.60)]).tolist(),
+                "edge": [u, v],
+                "yaw": rng.uniform(0, 360),
+                "pitch": rng.uniform(-6, 12),
+                "sep": sep,
+                "node": int(node),
+            }
         )
     print("eligible", len(queries))
     assert len(queries) > 400
@@ -144,12 +145,12 @@ def plan():
                 "actual_xyz_rpy"
             ]
             cross_gt.append(
-                dict(
-                    center=pose[:3],
-                    yaw=np.rad2deg(pose[-1]),
-                    node=int(labels[index[survey["nodes"][n]["vertex"]]]),
-                    src=str(base / "sensor" / info["role"] / key / "rgb.png"),
-                )
+                {
+                    "center": pose[:3],
+                    "yaw": np.rad2deg(pose[-1]),
+                    "node": int(labels[index[survey["nodes"][n]["vertex"]]]),
+                    "src": str(base / "sensor" / info["role"] / key / "rgb.png"),
+                }
             )
     write(OUT / "cross_truth.json", cross_gt)
 
@@ -184,7 +185,7 @@ def capture():
             zpath = path.with_suffix(".npy")
             if not path.exists() or ref and not zpath.exists():
                 if split == "cross":
-                    path.write_bytes(open(p["src"], "rb").read())
+                    path.write_bytes(Path(p["src"]).read_bytes())
                 else:
                     rgb, z = cam.capture(
                         np.array(p["center"]),
