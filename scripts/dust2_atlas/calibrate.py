@@ -44,7 +44,7 @@ def correction(z, obs, step):
         val.append(np.median(ratios[ix]))
     val = np.clip(val, -0.9, 0.9)
     val = np.convolve(np.pad(val, 1, mode="edge"), [0.2, 0.6, 0.2], "valid")
-    # Сохраняем монотонность функции поправки.
+    # Упорядочиваем глубины в узлах таблицы поправок.
     depths = step * np.exp(knots)
     table = depths * np.exp(val)
     table = np.maximum.accumulate(table)

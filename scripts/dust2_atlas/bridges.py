@@ -15,7 +15,6 @@ def motions(method, n):
         with np.load(f) as w:
             ids = w["ids"] // 8
             T = w["T"].astype(float)
-        T[:, :3, :3]
         delta = np.linalg.inv(T[:-1]) @ T[1:]
         step = np.linalg.norm(delta[:, :3, 3], axis=1)
         if np.median(step) < 1e-8:

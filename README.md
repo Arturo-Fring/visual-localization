@@ -1,5 +1,8 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+[Dust II Atlas · перенос на Court и Vault](docs/DUST2_ATLAS.md) — 142/149 новых RGB, сравнение нейросетевых реконструкций, три записи Rerun.
+Проверка на подготовленном стенде через `bash scripts/dust2_atlas/run.sh check`.
+
 [Dust II Motion · картография из RGB и калибровки](docs/DUST2_MOTION.md) — 93/95 новых поз, четыре прохода и три записи Rerun.
 
 [Dust II · локализация по 3D-опорам](docs/DUST2_ANCHOR.md) — запуск на RGB, проверка 56 мест и Rerun.

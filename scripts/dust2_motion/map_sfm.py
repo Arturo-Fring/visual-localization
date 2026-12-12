@@ -8,7 +8,7 @@ import pycolmap as pc
 from common import D, K, key, name
 
 
-def reconstruct(tag):
+def reconstruct(tag, seed=42):
     folder = "control_rgb" if tag == "control" else "rgb"
     start = time.monotonic()
     path = D / tag
@@ -51,7 +51,7 @@ def reconstruct(tag):
     print("verified", time.monotonic() - start, flush=True)
     options = pc.IncrementalPipelineOptions()
     options.num_threads = 6
-    options.random_seed = 42
+    options.random_seed = seed
     options.ba_refine_focal_length = False
     options.ba_refine_extra_params = False
     options.ba_global_frames_ratio = 1.35

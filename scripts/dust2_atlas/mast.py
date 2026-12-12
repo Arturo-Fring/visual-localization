@@ -29,7 +29,7 @@ def setup(method):
         from mast3r_slam.config import config
 
         config["use_calib"] = True
-        import mast3r_slam.global_opt  # noqa: F401
+        import mast3r_slam.global_opt
         import mast3r_slam.tracker  # noqa: F401
     else:
         sys.path.insert(0, str(U / "mast3r"))

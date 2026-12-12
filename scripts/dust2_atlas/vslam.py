@@ -54,7 +54,11 @@ def core():
     return solver
 
 
-def run(limit=None):
+def run(limit=None, loops=False):
+    from closures import attach
+
+    seen = {}
+    last_id = None
     solver = core()
     from vggt_slam.submap import Submap
 
@@ -95,24 +99,30 @@ def run(limit=None):
                 "depth_conf": a["conf"][keep].astype("f"),
                 "detected_loops": [],
             }
+            extra = attach(solver, pred, n, seen, ids[keep]) if loops else 0
             solver.add_points(pred)
-            if len(all_ids):
-                last = solver.map.get_submap(n - len(all_ids[-1]))
+            for i, frame in enumerate(ids[keep]):
+                seen[frame] = (n, i)
+            if len(all_ids) and not loops:
+                last = solver.map.get_submap(last_id)
                 last.pointclouds = last.colors = last.conf = last.conf_masks = None
             all_ids.append(ids[keep])
-            n += len(z)
+            last_id = n
+            n += len(z) + extra
     solver.graph.optimize()
     poses = []
     for sub in solver.map.ordered_submaps_by_key():
+        if sub.get_lc_status():
+            continue
         poses.extend(sub.get_all_poses_world(solver.graph))
     ids, ix = np.unique(np.concatenate(all_ids), return_index=True)
     T = np.array(poses)[ix, :3]
     print("VGGT-SLAM", len(all_ids), len(ids), np.isfinite(T).all())
     if limit is None:
-        out = D / "sl4"
+        out = D / ("sl4loops" if loops else "sl4")
         out.mkdir(exist_ok=True)
         np.savez(out / "sparse.npz", ids=ids, T=T, valid=np.ones(len(T), bool))
 
 
 if __name__ == "__main__":
-    run(int(sys.argv[1]) if len(sys.argv) > 1 else None)
+    run(loops="--loops" in sys.argv)
