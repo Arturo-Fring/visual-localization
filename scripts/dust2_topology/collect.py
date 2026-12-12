@@ -6,7 +6,10 @@ from pathlib import Path
 
 import cv2
 import numpy as np
-from raster import Raster, optical
+import raster
+import sample
+from cache_guard import Artifact, numbered, signature
+from raster import RAW, Raster, optical
 from sample import stress
 
 BASE = Path(".lab/dust2")
@@ -81,7 +84,7 @@ def plan(site):
     print(site, len(adj), len(runs))
 
 
-def render(site, cam, mode):
+def render(site, cam, mode, scene_key):
     dest = OUT / site
     if mode in ("passes", "offset", "reserve"):
         poses = np.load(dest / "eval" / f"{mode}.npy").reshape(-1, 5)
@@ -93,9 +96,24 @@ def render(site, cam, mode):
         poses[:, 3] += entries["turn"]
     folder = dest / mode
     folder.mkdir(exist_ok=True)
+    # При изменении плана прежний номер кадра может означать другой ракурс.
+    # Хеши плана остаются в генераторе и не участвуют в поиске места.
+    key = signature(
+        [__file__, raster.__file__, sample.__file__],
+        site,
+        mode,
+        cv2.__version__,
+        scene_key,
+    )
+    expected = {f"{i:05}.png" for i in range(len(poses))}
+    if any(f.name not in expected for f in folder.glob("*.png")):
+        raise ValueError(
+            f"В {folder} есть посторонние кадры. Нужен отдельный каталог для этой серии"
+        )
     for i, p in enumerate(poses):
         f = folder / f"{i:05}.png"
-        if f.exists():
+        cache = Artifact(f, signature([], key, i, p.tolist()))
+        if cache.current():
             continue
         im = cam.capture(p[:3], optical(*p[3:]), False)[0][:, :, ::-1]
         if mode in ("passes", "offset", "reserve") and i // 150 in [1, 3, 4, 6]:
@@ -105,16 +123,24 @@ def render(site, cam, mode):
             )
         if not cv2.imwrite(str(f), im):
             raise OSError(f)
+        cache.commit()
+    numbered(folder, len(poses))
     print(site, mode, len(poses), flush=True)
 
 
 if __name__ == "__main__":
     cv2.setNumThreads(1)
     mode = sys.argv[1]
+    if mode not in {"plan", "passes", "offset", "reserve", "shots", "sight"}:
+        raise SystemExit("Неизвестный режим")
+    sites = sys.argv[2:] or SITES
+    if not set(sites) <= set(SITES):
+        raise SystemExit("Неизвестная зона")
     if mode != "plan":
         camera = Raster()
-    for site in sys.argv[2:] or SITES:
+        scene_key = signature(sorted(f for f in RAW.rglob("*") if f.is_file()))
+    for site in sites:
         if mode == "plan":
             plan(site)
         else:
-            render(site, camera, mode)
+            render(site, camera, mode, scene_key)

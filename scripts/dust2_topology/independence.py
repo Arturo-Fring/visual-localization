@@ -5,14 +5,27 @@ import json
 
 import cv2
 import numpy as np
-from common import D
-from frame import H
+from cache_guard import numbered
+from frame import D, H
 from scipy.spatial import cKDTree
 
 
 def audit():
     sets = {}
     info = {}
+    p = np.load(H / "eval/passes.npy").reshape(-1, 5)
+    ref = np.load(D / "eval/plan.npz")["poses"]
+    q = np.load(H / "eval/offset.npy").reshape(-1, 5)
+    reserve = np.load(H / "eval/reserve.npy").reshape(-1, 5)
+    sizes = {
+        "reference": len(ref),
+        "test": len(p),
+        "offset": len(q),
+        "reserve": len(reserve),
+    }
+    for name in ("shots", "sight"):
+        with np.load(H / (name + ".npz")) as plan:
+            sizes[name] = len(plan["ids"])
     for key, folder in [
         ("reference", D / "rgb"),
         ("old", D / "queries"),
@@ -24,7 +37,12 @@ def audit():
     ]:
         h = hashlib.sha256()
         seen = set()
-        files = sorted(folder.glob("*.png"))
+        # Ровно N уникальных хешей ещё не исключают лишнюю копию или пропуск индекса.
+        files = (
+            numbered(folder, sizes[key])
+            if key in sizes
+            else sorted(folder.glob("*.png"))
+        )
         for f in files:
             x = cv2.imread(str(f))
             assert x.shape == (360, 480, 3)
@@ -33,22 +51,12 @@ def audit():
             h.update(digest)
         sets[key] = seen
         info[key] = {"n": len(files), "unique": len(seen), "sha256": h.hexdigest()}
-    assert len(sets["reserve"]) == 900
-    assert not sets["reserve"].intersection(
-        set.union(*(v for k, v in sets.items() if k != "reserve"))
-    )
-    assert len(sets["offset"]) == 600
-    assert not sets["offset"].intersection(
-        set.union(*(v for k, v in sets.items() if k != "offset"))
-    )
-    assert len(sets["test"]) == 1200
-    assert not sets["test"].intersection(
-        set.union(*(v for k, v in sets.items() if k != "test"))
-    )
-    p = np.load(H / "eval/passes.npy").reshape(-1, 5)
-    ref = np.load(D / "eval/plan.npz")["poses"]
-    q = np.load(H / "eval/offset.npy").reshape(-1, 5)
-    reserve = np.load(H / "eval/reserve.npy").reshape(-1, 5)
+    for name, n in (("reserve", 900), ("offset", 600), ("test", 1200)):
+        if sizes[name] != n or len(sets[name]) != n:
+            raise ValueError(f"{name} — неполная серия или дубликаты")
+        for other, images in sets.items():
+            if name != other and not sets[name].isdisjoint(images):
+                raise ValueError(f"Совпадающие RGB в {name} и {other}")
     extra = cKDTree(ref[:, :2]).query(reserve[:, :2])[0]
     gap = cKDTree(q[:, :2]).query(reserve[:, :2])[0]
     assert min(extra) >= 0.4 and max(extra) <= 2.5 and min(gap) >= 0.18

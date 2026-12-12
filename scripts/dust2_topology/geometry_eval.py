@@ -4,10 +4,11 @@ import itertools
 import json
 
 import numpy as np
-from frame import CELL, HALF, H
+from frame import CELL, HALF, H, next_cells
 from paths import route, routes
 from regions import RasterGraph, component, hierarchy
 from scipy import ndimage as nd
+from sweep_check import checked_sweep
 from terrain import maps
 
 
@@ -15,7 +16,7 @@ def borders(l, code):
     mask = l >= 0
     pairs = []
     for axis in (0, 1):
-        next_l = np.roll(l, -1, axis)
+        next_l = next_cells(l, axis)
         pairs.append(mask & (next_l >= 0) & (l != next_l))
     boundary = pairs[0] | pairs[1]
     clear = nd.distance_transform_edt(code == 4) * CELL
@@ -57,14 +58,19 @@ def physical(x, code):
 
 
 def paths(code, z, alternatives):
-    data = routes()
-    graph, d, _, _ = data
+    main = routes()
+    graph, d, _, _ = main
     reps = np.array(graph["representatives"])
     rng = np.random.default_rng(98321)
-    pairs = np.argwhere(np.triu(routes("short")[1] >= 5))
+    short = routes("short")[1]
+    pairs = np.argwhere(np.triu(np.isfinite(short) & (short >= 5)))
     pairs = pairs[rng.permutation(len(pairs))[:200]]
-    worst = tuple(map(int, np.unravel_index(d.argmax(), d.shape)))
-    (H / "route.json").write_text(json.dumps(route(*worst, data)))
+    if not len(pairs):
+        raise ValueError("Нет пар для проверки при минимальном расстоянии 5 м")
+    worst = tuple(
+        map(int, np.unravel_index(np.where(np.isfinite(d), d, -1).argmax(), d.shape))
+    )
+    (H / "route.json").write_text(json.dumps(route(*worst, main)))
     out = {}
     for name in ["short", "strict", "medium", "graph", *alternatives]:
         if name not in alternatives:
@@ -82,7 +88,7 @@ def paths(code, z, alternatives):
                     continue
             bad = code[tuple(ij.T)] != 4
             rows.append([a, b, len(ij) - 1, bad.sum()])
-        arr = np.array(rows)
+        arr = np.array(rows).reshape(-1, 4)
         np.savetxt(
             H / "eval" / f"paths_{name}.csv",
             arr,
@@ -94,7 +100,7 @@ def paths(code, z, alternatives):
             "total": len(pairs),
             "planned": len(rows),
             "valid": int(sum(r[3] == 0 for r in rows)),
-            "mean": float(np.mean([r[2] for r in rows]) * CELL),
+            "mean": float(np.mean([r[2] for r in rows]) * CELL) if rows else None,
         }
     out["edge_valid"] = int(
         sum(
@@ -103,14 +109,10 @@ def paths(code, z, alternatives):
         )
     )
     out["edges"] = len(graph["links"])
-    sweep = {
-        (i, j): status
-        for i, j, status in json.loads((H / "eval/sweep.json").read_text())
-    }
-    assert len(sweep) == len(graph["links"])
+    sweep = checked_sweep(H)
     checked = []
     for a, b in pairs:
-        parts = route(int(a), int(b), data)["parts"]
+        parts = route(int(a), int(b), main)["parts"]
         checked.append(
             all(
                 sweep[tuple(sorted(pair))] == "clear"

@@ -1,13 +1,23 @@
 """Локальная система карты и оценка масштаба по номинальной высоте установки."""
 
+import os
 from pathlib import Path
 
 import numpy as np
-from common import D, K
+
+D = Path(os.environ.get("MOTION_ROOT", ".lab/dust2/motion"))
 
 H = Path(".lab/dust2/topology") / D.name
 CELL = 0.10
 HALF = 0.426
+
+
+def next_cells(values, axis):
+    """Сосед по положительному направлению оси. За границей карты нет прохода."""
+    out = np.full_like(values, -1)
+    view = np.moveaxis(out, axis, 0)
+    view[:-1] = np.moveaxis(values, axis, 0)[1:]
+    return out
 
 
 def depth(i):
@@ -16,6 +26,9 @@ def depth(i):
 
 
 def rays():
+    # Для построения и проверки графа калибровка камеры не нужна.
+    from common import K
+
     y, x = np.mgrid[:252, :336]
     grid = (np.stack([x, y], axis=-1) + 0.5) / 0.7 - 0.5
     return np.dstack([grid, np.ones_like(x)]) @ np.linalg.inv(K).T

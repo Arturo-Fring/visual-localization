@@ -4,7 +4,7 @@ import json
 
 import gudhi
 import numpy as np
-from frame import CELL, HALF, H, Map
+from frame import CELL, HALF, H, Map, next_cells
 from scipy import ndimage as nd
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
@@ -33,32 +33,48 @@ def distance(m, clean=False):
 
 
 class RasterGraph:
-    def __init__(self, mask, weight=None):
+    def __init__(self, mask, weight=None, *, phases=None):
+        if mask.ndim != 2 or not mask.any():
+            raise ValueError("Для построения графа нужна непустая двумерная область")
         self.ij = np.argwhere(mask)
         self.index = np.full(mask.shape, -1, int)
         self.index[mask] = np.arange(len(self.ij))
         self.tree = cKDTree(self.ij)
         a, b = [], []
         for axis in (0, 1):
-            v = np.roll(self.index, -1, axis)
+            v = next_cells(self.index, axis)
             ok = mask & (v >= 0)
             a.extend(self.index[ok])
             b.extend(v[ok])
-        self.a = np.array(a)
-        self.b = np.array(b)
+        self.a = np.array(a, dtype=int)
+        self.b = np.array(b, dtype=int)
         w = np.ones(len(self.a)) * CELL
         if weight is not None:
             w *= (weight[mask][self.a] + weight[mask][self.b]) / 2
         g = csr_matrix((w, (self.a, self.b)), shape=(mask.sum(),) * 2)
         self.graph = g + g.T
+        if phases is not None:
+            # При построении ребра разрешён переход из первой области во вторую,
+            # но не обратное пересечение. Обратный маршрут инвертирует готовый путь.
+            phase = phases[mask]
+            edges = self.graph.tocoo()
+            keep = phase[edges.row] <= phase[edges.col]
+            self.graph = csr_matrix(
+                (edges.data[keep], (edges.row[keep], edges.col[keep])), shape=g.shape
+            )
 
     def snap(self, ij):
         return self.tree.query(ij)[1]
 
     def cover(self, seeds, n=None, radius=None):
+        """Добавляем наиболее удалённые клетки. Номера областей идут по индексу центра."""
+        seeds = list(seeds)
+        if n is not None and not len(seeds) <= n <= len(self.ij):
+            raise ValueError("Недопустимое количество центров")
+
         d = dijkstra(self.graph, indices=np.array(seeds), min_only=True)
         while len(seeds) < (n or len(self.ij)):
-            if radius and d.max() <= radius:
+            if radius is not None and d.max() <= radius:
                 break
             seeds.append(int(d.argmax()))
             d = np.minimum(d, dijkstra(self.graph, indices=seeds[-1]))
@@ -79,7 +95,8 @@ class RasterGraph:
 
 
 def persistence(mask):
-    radius = nd.distance_transform_edt(mask) * CELL
+    # Ячейки за границей решётки тоже непроходимы. Это важно при обрезке фрагмента.
+    radius = nd.distance_transform_edt(np.pad(mask, 1))[1:-1, 1:-1] * CELL
     c = gudhi.CubicalComplex(top_dimensional_cells=-radius)
     c.persistence()
     pairs, survivors = c.cofaces_of_persistence_pairs()
@@ -94,7 +111,10 @@ def persistence(mask):
 
 def hierarchy(mask, limit=HALF / 2, spacing=6 * HALF):
     radius, peaks, life = persistence(mask)
-    seeds = peaks[life >= limit]
+    # Бессмертная компонента остаётся даже в узкой области без крупных пиков.
+    keep = life >= limit
+    keep[0] = True
+    seeds = peaks[keep]
     marker = np.zeros(mask.shape, int)
     marker[tuple(seeds.T)] = np.arange(1, len(seeds) + 1)
     parents = watershed(-radius, marker, mask=mask, connectivity=1) - 1
@@ -128,7 +148,7 @@ def partitions(mask, centers):
 def adjacency(labels, radius):
     edges = {}
     for axis in (0, 1):
-        next_l = np.roll(labels, -1, axis)
+        next_l = next_cells(labels, axis)
         idx = np.argwhere((labels >= 0) & (next_l >= 0) & (labels != next_l))
         for x, y in idx:
             a, b = sorted([int(labels[x, y]), int(next_l[x, y])])
@@ -174,6 +194,24 @@ def describe(labels, centers, parent, radius):
     return nodes, edges
 
 
+def crossing(states, cost, reps, i, j):
+    """Кратчайший путь с единственным переходом i → j. Портал — последняя клетка i."""
+    grid = RasterGraph((states == i) | (states == j), cost, phases=states == j)
+    start, end = grid.index[tuple(reps[i])], grid.index[tuple(reps[j])]
+    if start < 0 or end < 0:
+        raise ValueError("Представитель вне области перехода")
+    path = grid.path(start, end)
+    cells = tuple(path.T)
+    (change,) = np.flatnonzero(np.diff(states[cells]))
+    w = cost[cells]
+    return {
+        "path": path.tolist(),
+        "portal": path[change].tolist(),
+        "length": (len(path) - 1) * CELL,
+        "cost": float(CELL * (w[1:] + w[:-1]).sum() / 2),
+    }
+
+
 def build():
     m = Map()
     masks = maps()
@@ -211,24 +249,10 @@ def build():
         ("graph", 2 * CELL),
     ]:
         cost = np.ones(m.shape) if sigma is None else 1 + (dist / sigma) ** 2
-        links = []
-        for i, j, portal, width in adjacency(states, radius):
-            g = RasterGraph((states == i) | (states == j), cost)
-            path = g.path(g.snap(reps[i]), g.snap(reps[j]))
-            w = cost[tuple(path.T)]
-            length = (len(path) - 1) * CELL
-            # Квадратичный штраф за удаление от наблюдавшегося движения.
-            links.append(
-                {
-                    "a": i,
-                    "b": j,
-                    "path": path.tolist(),
-                    "cost": float(CELL * (w[1:] + w[:-1]).sum() / 2),
-                    "length": length,
-                    "portal": portal,
-                    "width": width,
-                }
-            )
+        links = [
+            {"a": i, "b": j, "width": width, **crossing(states, cost, reps, i, j)}
+            for i, j, _, width in adjacency(states, radius)
+        ]
         graph = {
             "nodes": nodes,
             "borders": edges,

@@ -4,8 +4,11 @@ import json
 import sys
 
 import cv2
+import locate
+import locator
 import numpy as np
 import torch
+from cache_guard import Artifact, numbered, signature
 from common import D
 from frame import H
 from locate import CameraMap
@@ -41,9 +44,23 @@ def run(offset=False):
     # Карта и система единиц те же, меняем только множество наблюдений.
     model = CameraMap("clean", "safe")
     original = {k: getattr(model, k) for k in ["bank", "track", "xyz", "uv", "view"]}
+    files = numbered(H / (prefix + "cache"), 600 if offset else 1200, "npz")
+    inputs = signature(
+        [
+            __file__,
+            locate.__file__,
+            locator.__file__,
+            D / "K.npy",
+            D / "clean/sparse.npz",
+            *files,
+        ],
+        cv2.__version__,
+        torch.__version__,
+    )
     for key, order in schedule.items():
         dest = H / f"{prefix}bank_{key}.json"
-        if dest.exists():
+        cache = Artifact(dest, signature([], inputs, order.tolist()))
+        if cache.current():
             continue
         use = np.flatnonzero(
             np.isin(original["view"], np.flatnonzero(data["valid"])[order])
@@ -51,12 +68,13 @@ def run(offset=False):
         for k, v in original.items():
             setattr(model, k, v[:, use].contiguous() if k == "bank" else v[use])
         rows = []
-        for i in range(600 if offset else 1200):
-            with np.load(H / (prefix + "cache") / f"{i:05}.npz") as f:
+        for file in files:
+            with np.load(file) as f:
                 r = model.predict(f["p"], f["d"])
             r.pop("support", None)
             rows.append(r)
         dest.write_text(json.dumps(rows))
+        cache.commit()
         print(D.name, key, len(use), len(set(model.track)), flush=True)
 
 

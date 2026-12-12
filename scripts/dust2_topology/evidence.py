@@ -1,18 +1,13 @@
 """Экспорт чисел и геометрии графа без RGB, исходных сцен и весов сетей."""
 
 import csv
-import hashlib
 import json
 import shutil
 from pathlib import Path
 
 import numpy as np
+from cache_guard import digest
 from compare import ROOT, SITES, read
-
-
-def digest(file):
-    with file.open("rb") as f:
-        return hashlib.file_digest(f, "sha256").hexdigest()
 
 
 def export():
@@ -66,6 +61,7 @@ def export():
             "sha256": {
                 k: digest(src / k)
                 for k in [
+                    "graph.json",
                     "frame.npz",
                     "terrain.npz",
                     "regions.npz",

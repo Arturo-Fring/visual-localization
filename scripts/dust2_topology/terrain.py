@@ -1,8 +1,7 @@
 """Проекция Pi3X, поле высот и наблюдаемое пространство конфигураций."""
 
 import numpy as np
-from common import D
-from frame import CELL, HALF, H, Map, depth, rays
+from frame import CELL, HALF, D, H, Map, depth, rays
 from scipy import ndimage as nd
 from scipy.spatial import cKDTree
 

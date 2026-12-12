@@ -5,7 +5,7 @@ import json
 import sys
 
 import numpy as np
-from regions import H
+from frame import CELL, H
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 
@@ -19,12 +19,26 @@ def routes(tag="graph", support=None):
         if support is not None and not support[tuple(np.array(e["path"]).T)].all():
             continue
         u, v = e["a"], e["b"]
+        if (
+            not (
+                0 <= u < n
+                and 0 <= v < n
+                and u != v
+                and np.isfinite(e["cost"])
+                and e["cost"] > 0
+            )
+            or (u, v) in segments
+        ):
+            raise ValueError(f"Некорректное или повторное ребро {u} → {v}")
+        if (
+            e["path"][0] != g["representatives"][u]
+            or e["path"][-1] != g["representatives"][v]
+        ):
+            raise ValueError(f"Путь {u} → {v} не соединяет представителей")
         weights[u, v] = weights[v, u] = e["cost"]
         segments[u, v] = e["path"]
         segments[v, u] = e["path"][::-1]
     d, prev = dijkstra(csr_matrix(weights), return_predecessors=True)
-    if support is None:
-        assert np.isfinite(d).all()
     return g, d, prev, segments
 
 
@@ -41,17 +55,17 @@ def route(s, t, graph):
         assert xy[-1] == segments[a, b][0]
         xy.extend(segments[a, b][1:])
     return {
-        "parts": path,
+        "parts": [int(k) for k in path],
         "places": [g["parts"][j] for j in path],
         "cost": float(d[s, t]),
-        "length": (len(xy) - 1) * 0.1,
+        "length": (len(xy) - 1) * CELL,
         "ij": xy,
     }
 
 
 if __name__ == "__main__":
     data = routes()
-    if "--places" in sys.argv:
+    if sys.argv[1:2] == ["--places"] and len(sys.argv) == 4:
         start, goal = map(int, sys.argv[2:])
         owners = data[0]["parts"]
         candidates = [
@@ -64,8 +78,14 @@ if __name__ == "__main__":
         if not candidates:
             raise SystemExit("Для одного из мест нет компоненты движения")
         _, s, t = min(candidates)
-    elif len(sys.argv) > 1:
+    elif len(sys.argv) == 3 and "--places" not in sys.argv:
         s, t = map(int, sys.argv[1:])
+    elif len(sys.argv) == 1:
+        finite = np.where(np.isfinite(data[1]), data[1], -1)
+        s, t = map(int, np.unravel_index(finite.argmax(), finite.shape))
     else:
-        s, t = map(int, np.unravel_index(data[1].argmax(), data[1].shape))
-    print(json.dumps(route(s, t, data)))
+        raise SystemExit("Использование: paths.py [--places] старт цель")
+    try:
+        print(json.dumps(route(s, t, data)))
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc

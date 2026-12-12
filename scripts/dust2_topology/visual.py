@@ -2,17 +2,18 @@
 
 import json
 import sys
-from pathlib import Path
 
 import cv2
+import features
+import lab_bookstore_vpr
 import numpy as np
 import torch
+from cache_guard import Artifact, numbered, signature
 from common import D, name
 from features import local
+from frame import H
 from lab_bookstore_vpr import CHECKPOINTS, HUB, salad_model
 from locate import CameraMap
-
-H = Path(".lab/dust2/topology") / D.name
 
 
 def frames(folder, ids):
@@ -25,24 +26,42 @@ def frames(folder, ids):
 
 @torch.inference_mode()
 def encode(tasks):
-    net = (
-        salad_model(HUB / "serizba_salad_main", CHECKPOINTS / "dino_salad.ckpt")
-        .cuda()
-        .eval()
+    net = None
+    weight = CHECKPOINTS / "dino_salad.ckpt"
+    source = HUB / "serizba_salad_main"
+    version = signature(
+        [
+            __file__,
+            lab_bookstore_vpr.__file__,
+            weight,
+            source / "models/aggregators/salad.py",
+            source / "models/backbones/dinov2.py",
+        ],
+        cv2.__version__,
+        torch.__version__,
     )
     for tag in tasks:
         f = H / f"{tag}_salad.npy"
-        if f.exists():
-            continue
         if tag == "ref":
             u = np.load(D / "clean/sparse.npz")
             ids = u["ids"][u["valid"]]
             folder = D / "rgb"
         else:
             folder = H / tag
-            ids = np.arange(len(list(folder.glob("*.png"))))
-        if tag == "passes":
-            assert len(ids) == 1200
+            if tag in ("shots", "sight"):
+                with np.load(H / f"{tag}.npz") as plan:
+                    count = len(plan["ids"])
+            else:
+                count = {"passes": 1200, "offset": 600}[tag]
+            numbered(folder, count)
+            ids = np.arange(count)
+        cache = Artifact(
+            f, signature((folder / name(i) for i in ids), version, ids.tolist())
+        )
+        if cache.current():
+            continue
+        if net is None:
+            net = salad_model(source, weight).cuda().eval()
         out = []
         for start in range(0, len(ids), 12):
             images = np.stack(
@@ -59,43 +78,34 @@ def encode(tasks):
         result = np.vstack(out)
         assert np.isfinite(result).all()
         np.save(f, result)
+        cache.commit()
         print(D.name, tag, result.shape, flush=True)
 
 
 def pnp(offset=False, reserve=False):
     bank = CameraMap("clean", "safe")
-    path = H / ("reserve_cache" if reserve else "offset_cache" if offset else "cache")
+    tag = "reserve" if reserve else "offset" if offset else "passes"
+    prefix = "" if tag == "passes" else tag + "_"
+    path = H / (prefix + "cache")
     path.mkdir(exist_ok=True)
     records = []
-    for i in range(900 if reserve else 600 if offset else 1200):
+    version = signature([features.__file__], cv2.__version__, np.__version__)
+    for i, image in enumerate(
+        numbered(H / tag, {"passes": 1200, "offset": 600, "reserve": 900}[tag])
+    ):
         f = path / f"{i:05}.npz"
-        if f.exists():
+        cache = Artifact(f, signature([image], version))
+        if cache.current():
             with np.load(f) as a:
                 p, d = a["p"], a["d"]
         else:
-            p, d = local(
-                next(
-                    frames(
-                        H
-                        / ("reserve" if reserve else "offset" if offset else "passes"),
-                        [i],
-                    )
-                )
-            )
+            p, d = local(next(frames(H / tag, [i])))
             np.savez(f, p=p, d=d)
+            cache.commit()
         r = bank.predict(p, d)
         r.pop("support", None)
         records.append(r)
-    (
-        H
-        / (
-            "reserve_pnp.json"
-            if reserve
-            else "offset_pnp.json"
-            if offset
-            else "pnp.json"
-        )
-    ).write_text(json.dumps(records))
+    (H / (prefix + "pnp.json")).write_text(json.dumps(records))
     print(D.name, "processed", len(records), flush=True)
 
 

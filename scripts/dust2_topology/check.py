@@ -4,12 +4,13 @@ import itertools
 import json
 
 import numpy as np
-from accuracy import metrics, truth
-from frame import H, Map
+from accuracy import metrics, support, truth
+from frame import CELL, H, Map
 from localize import AtlasPlaces
 from paths import route, routes
 from regions import distance
 from scipy import ndimage as nd
+from sweep_check import checked_sweep
 
 
 def risks():
@@ -17,11 +18,7 @@ def risks():
     z = dict(np.load(H / "regions.npz"))
     clean = distance(m, True)
     pairs = np.loadtxt(H / "eval/paths_graph.csv", delimiter=",", dtype=int)[:, :2]
-    bad = {
-        (a, b)
-        for a, b, status in json.loads((H / "eval/sweep.json").read_text())
-        if status != "clear"
-    }
+    bad = {edge for edge, status in checked_sweep(H).items() if status != "clear"}
     for tag in ["labels", "parents", "states"]:
         mask = z[tag]
         assert all(nd.label(mask == i)[1] == 1 for i in range(mask.max() + 1))
@@ -32,7 +29,11 @@ def risks():
         assert np.array_equal(
             p[[0, -1]], np.array(graph["representatives"])[[e["a"], e["b"]]]
         )
-        assert set(z["states"][tuple(p.T)]) == {e["a"], e["b"]}
+        visited = z["states"][tuple(p.T)]
+        assert set(visited) == {e["a"], e["b"]}
+        changes = np.flatnonzero(np.diff(visited))
+        assert len(changes) == 1 and p[changes[0]].tolist() == e["portal"]
+        assert np.isclose(e["length"], (len(p) - 1) * CELL)
     assert np.array_equal(
         z["labels"][tuple(z["centers"].T)], np.arange(len(z["centers"]))
     )
@@ -64,6 +65,23 @@ def risks():
     return out
 
 
+def verify_stream(model, filename, reference):
+    """Проверить адрес и компоненту движения даже при совпадающем XY."""
+    rows = [json.loads(line) for line in (H / filename).read_text().splitlines()]
+    for i, (row, xy) in enumerate(zip(rows, reference, strict=True)):
+        assert row["frame"] == i
+        if not np.isfinite(xy).all():
+            assert row["status"] == "unknown" and row["place"] is None
+            continue
+        np.testing.assert_allclose(row["xy"], xy, atol=1e-5)
+        dist, j = model.snap.query(xy)
+        assert row["place"] == model.regions[j] and row["parent"] == model.parents[j]
+        assert row["within_map"] == (dist <= 0.25)
+        state = model.states[j]
+        assert row["part"] == (int(state) if state >= 0 and dist <= 0.25 else None)
+        assert row["status"] == ("held" if row["age"] else "pnp")
+
+
 def extra(offset):
     prefix = "offset_" if offset else ""
     m = AtlasPlaces()
@@ -74,21 +92,13 @@ def extra(offset):
         m.fuse(rows[:83], "graph"), pred["graph"][:83], equal_nan=True
     )
     if offset:
-        replay = [
-            json.loads(line).get("xy", [np.nan, np.nan])
-            for line in (H / "online.jsonl").read_text().splitlines()
-        ]
-        np.testing.assert_allclose(
-            replay, pred["graph"][:150], atol=1e-5, equal_nan=True
-        )
+        verify_stream(m, "online.jsonl", pred["graph"][:150])
     for strategy in ("directed", "random"):
         f = H / f"{prefix}new_{strategy}.json"
         if not f.exists():
             continue
         r = json.loads(f.read_text())
-        pred[strategy] = np.array(
-            [m.m.metric(v["center"])[:2] if v["n"] else [np.nan, np.nan] for v in r]
-        )
+        pred[strategy] = m.fuse(r, "single")
         pred[strategy + "_hold"] = m.fuse(r, "hold")
         combined = [a if a["n"] else b for a, b in zip(rows, r, strict=True)]
         pred[strategy + "_backup"] = m.fuse(combined, "hold")
@@ -109,23 +119,7 @@ def extra(offset):
             continue
         xy = pred[name]
         a = metrics(m, x, xy, scale)
-        y = m.place(x)
-        est = m.place(np.nan_to_num(xy))
-        accepted = np.isfinite(xy).all(1) & (m.snap.query(np.nan_to_num(xy))[0] <= 0.25)
-        inside = m.snap.query(x)[0] * scale <= 0.25
-        a["supported"] = [
-            int(v.sum())
-            for v in (
-                inside,
-                accepted,
-                accepted & inside & (y == est),
-                accepted & ~inside,
-            )
-        ]
-        a["beyond"] = [
-            int(((y == est) & np.isfinite(xy).all(1) & ~inside).sum()),
-            int((~inside).sum()),
-        ]
+        a["supported"], a["beyond"] = support(m, x, xy, scale)
         out[name] = a
     print(prefix, [(k, v["correct"], v["gross"]) for k, v in out.items()])
     return out
@@ -139,11 +133,7 @@ if __name__ == "__main__":
         json.loads((H / f"reserve_{key}.json").read_text())
         for key in ["pnp", "new_directed"]
     ]
-    trace = [
-        json.loads(line).get("xy", [np.nan, np.nan])
-        for line in (H / "confirmed.jsonl").read_text().splitlines()
-    ]
-    np.testing.assert_allclose(trace, combine(m, a, b)[:150], atol=1e-5, equal_nan=True)
+    verify_stream(m, "confirmed.jsonl", combine(m, a, b)[:150])
     results = {"routes": risks(), "passes": extra(False), "offset": extra(True)}
     (H / "eval/check.json").write_text(
         json.dumps(results, indent=2, allow_nan=False) + "\n"

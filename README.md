@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+**2026-12-13.** Быстрая проверка топологии без GPU — `bash scripts/dust2_topology/run.sh test`.
+
 [Dust II · топология и досъёмка](docs/DUST2_TOPOLOGY.md) — 8 100 новых RGB, 214 мест, 600 маршрутов.
 Сводка через `python3 scripts/dust2_topology/summary.py`, запись Rerun через `bash scripts/dust2_topology/run.sh show court`.
 

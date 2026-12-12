@@ -6,6 +6,7 @@ stage=${1:-check}
 if (($#)); then shift; fi
 if (($#==0)); then set -- mid court vault; fi
 case "$stage" in
+  test) "$C" "$L/regression.py" ;;
   build)
     "$C" "$L/collect.py" plan "$@"
     "$P" "$L/collect.py" passes "$@"
@@ -48,6 +49,7 @@ case "$stage" in
         "$R/python" "$L/readback.py"
     done ;;
   check)
+    "$C" "$L/regression.py"
     for s in "$@"; do
         export MOTION_ROOT=$B/$s
         "$C" "$L/check.py" > "$H/$s/secondary.log"
@@ -55,7 +57,7 @@ case "$stage" in
         "$R/rerun" rrd verify "$H/$s/topology.rrd"
         "$R/python" "$L/readback.py"
     done
-    "$C" "$L/compare.py" ;;
+    if (($#==3)); then "$C" "$L/compare.py"; fi ;;
   show) exec "$R/rerun" "$H/$1/topology.rrd" ;;
-  *) echo 'build | evaluate | record | check | show [mid|court|vault]' >&2; exit 2 ;;
+  *) echo 'test | build | evaluate | record | check | show [mid|court|vault]' >&2; exit 2 ;;
 esac

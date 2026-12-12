@@ -4,7 +4,7 @@ import json
 
 import numpy as np
 from frame import CELL, HALF, H
-from regions import RasterGraph
+from regions import crossing
 from scipy import ndimage as nd
 
 
@@ -19,14 +19,7 @@ def run():
             cost = 1 + (distance / np.maximum(CELL, clearance)) ** 2
             for edge in graph["links"]:
                 i, j = edge["a"], edge["b"]
-                g = RasterGraph((state == i) | (state == j), cost)
-                p = g.path(g.snap(reps[i]), g.snap(reps[j]))
-                w = cost[tuple(p.T)]
-                edge.update(
-                    path=p.tolist(),
-                    cost=float(CELL * (w[1:] + w[:-1]).sum() / 2),
-                    length=(len(p) - 1) * CELL,
-                )
+                edge.update(crossing(state, cost, reps, i, j))
             (H / f"{tag}_{distance}.json").write_text(json.dumps(graph) + "\n")
 
 

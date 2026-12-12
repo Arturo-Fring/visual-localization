@@ -20,7 +20,7 @@ def analyse():
         rows[path] = rows.get(path, 0) + b.num_rows
         if path in ["/map/conflicts", "/map/anchors", "/map/nodes"]:
             data[path] = np.array(b.column("Points3D:positions").to_pylist()[0])[:, :2]
-        if path == "/map/bad":
+        if path in ("/map/bad", "/map/edges"):
             data[path] = [
                 np.array(t)[:, :2]
                 for t in b.column("LineStrips3D:strips").to_pylist()[0]
@@ -32,7 +32,16 @@ def analyse():
         == rows["/map/posterior"]
     )
     m = Map()
-    conflicts = data["/map/conflicts"]
+    # Проверяем сами полилинии, а не только число вершин и целостность контейнера.
+    graph = json.loads((H / "graph.json").read_text())
+    for line, edge in zip(data.get("/map/edges", []), graph["links"], strict=True):
+        np.testing.assert_allclose(
+            line, m.xy[tuple(np.asarray(edge["path"]).T)], atol=2e-6
+        )
+    conflicts = data.get("/map/conflicts", np.empty((0, 2)))
+    with np.load(H / "regions.npz") as grid, np.load(H / "eval/physical.npz") as check:
+        expected = m.xy[(grid["states"] >= 0) & (check["code"] != 4)]
+        np.testing.assert_allclose(conflicts, expected, atol=2e-6)
     anchors = data["/map/anchors"]
     np.testing.assert_allclose(anchors, m.xyz[m.anchor, :2], atol=2e-6)
     d = np.linalg.norm(anchors[:, None] - conflicts[None], axis=-1).min(0)
@@ -53,7 +62,7 @@ def analyse():
         "steps": rows["/query"],
         "nodes": len(data["/map/nodes"]),
         "conflicts": len(d),
-        "median_anchor_m": float(np.median(d)),
+        "median_anchor_m": float(np.median(d)) if len(d) else None,
         "near_30cm": int((d <= 0.30).sum()),
         "bad": faults,
     }

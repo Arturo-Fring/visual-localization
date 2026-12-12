@@ -1,10 +1,4 @@
 {
-  "graph": {
-    "valid": 200,
-    "total": 200,
-    "mean": 10.128499999999999,
-    "failures": []
-  },
   "area_margin_0.1": {
     "valid": 200,
     "total": 200,
@@ -39,6 +33,12 @@
     "valid": 200,
     "total": 200,
     "mean": 11.1475,
+    "failures": []
+  },
+  "graph": {
+    "valid": 200,
+    "total": 200,
+    "mean": 10.128499999999999,
     "failures": []
   },
   "medium": {

@@ -6,16 +6,15 @@ import json
 import numpy as np
 from frame import H
 from paths import route, routes
+from sweep_check import checked_sweep
 
 
 def evaluate():
     out = {}
     pairs = np.loadtxt(H / "eval/paths_graph.csv", delimiter=",", dtype=int)[:, :2]
-    for f in sorted((H / "eval").glob("sweep*.json")):
-        tag = f.stem.removeprefix("sweep_") if f.stem != "sweep" else "graph"
-        status = {(a, b): s for a, b, s in json.loads(f.read_text())}
+    for tag in json.loads((H / "eval/graph_hashes.json").read_text()):
+        status = checked_sweep(H, tag)
         data = routes(tag)
-        assert len(status) == len(data[0]["links"])
         counts = {e: 0 for e, v in status.items() if v != "clear"}
         lengths = []
         valid = 0

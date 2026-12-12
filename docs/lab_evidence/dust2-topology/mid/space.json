@@ -288,19 +288,19 @@
       "total": 200,
       "planned": 200,
       "valid": 197,
-      "mean": 37.37
+      "mean": 37.333999999999996
     },
     "medium": {
       "total": 200,
       "planned": 200,
       "valid": 197,
-      "mean": 33.691
+      "mean": 33.686
     },
     "graph": {
       "total": 200,
       "planned": 200,
       "valid": 197,
-      "mean": 30.347000000000005
+      "mean": 30.333
     },
     "slice": {
       "total": 200,

@@ -1,16 +1,4 @@
 {
-  "graph": {
-    "valid": 197,
-    "total": 200,
-    "mean": 30.346999999999998,
-    "failures": [
-      [
-        67,
-        103,
-        3
-      ]
-    ]
-  },
   "area_margin_0.1": {
     "valid": 197,
     "total": 200,
@@ -83,10 +71,22 @@
       ]
     ]
   },
+  "graph": {
+    "valid": 197,
+    "total": 200,
+    "mean": 30.333000000000002,
+    "failures": [
+      [
+        67,
+        103,
+        3
+      ]
+    ]
+  },
   "medium": {
     "valid": 197,
     "total": 200,
-    "mean": 33.691,
+    "mean": 33.68600000000001,
     "failures": [
       [
         67,
@@ -120,7 +120,7 @@
   "strict": {
     "valid": 197,
     "total": 200,
-    "mean": 37.37,
+    "mean": 37.334,
     "failures": [
       [
         67,

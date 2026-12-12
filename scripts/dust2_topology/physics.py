@@ -1,5 +1,6 @@
 """Независимая разметка конфигураций по BVH исходной сцены, фоновый Blender."""
 
+import hashlib
 import json
 import math
 import sys
@@ -49,6 +50,16 @@ def evaluate(site, physical, visual, props):
             if (pt > lo).all() and (pt < hi).all():
                 bins.setdefault(tuple(np.floor(pt[:2]).astype(int)), []).append(pt)
     bins = {k: np.array(v) for k, v in bins.items()}
+
+    def contains_vertex(low, high):
+        # BVH пересекает грани коробки. Целиком вложенная деталь не касается ни одной грани.
+        for j in range(math.floor(low[0]), math.floor(high[0]) + 1):
+            for k in range(math.floor(low[1]), math.floor(high[1]) + 1):
+                pts = bins.get((j, k))
+                if pts is not None and np.any(((pts >= low) & (pts <= high)).all(1)):
+                    return True
+        return False
+
     top = np.full(len(xy), np.nan)
     codes = np.zeros(len(xy), "u1")
     height = np.full(len(xy), np.nan)
@@ -83,12 +94,9 @@ def evaluate(site, physical, visual, props):
         codes[i] = 3
         if view.overlap(cube):
             continue
-        codes[i] = 4
-        for j in range(math.floor(low[0]), math.floor(high[0]) + 1):
-            for k in range(math.floor(low[1]), math.floor(high[1]) + 1):
-                pts = bins.get((j, k))
-                if pts is not None and np.any(((pts >= low) & (pts <= high)).all(1)):
-                    codes[i] = 3
+        if not contains_vertex(low, high):
+            codes[i] = 4
+    fingerprints = {}
     for tag in [
         "graph",
         "short",
@@ -99,7 +107,9 @@ def evaluate(site, physical, visual, props):
         if not (dest / (tag + ".json")).exists():
             continue
         filename = "sweep.json" if tag == "graph" else "sweep_" + tag + ".json"
-        graph = json.loads((dest / (tag + ".json")).read_text())
+        raw = (dest / (tag + ".json")).read_bytes()
+        fingerprints[tag] = hashlib.sha256(raw).hexdigest()
+        graph = json.loads(raw)
         sweep = []
         for link in graph["links"]:
             ids = np.ravel_multi_index(np.array(link["path"]).T, shape)
@@ -117,11 +127,16 @@ def evaluate(site, physical, visual, props):
                 low = np.r_[np.minimum(xy[a], xy[b]) - rad, min(top[a], top[b]) + 0.045]
                 high = np.r_[np.maximum(xy[a], xy[b]) + rad, max(top[a], top[b]) + 0.65]
                 cube = box_tree(low, high)
-                if any(obj.overlap(cube) for obj in [world, view, *others]):
+                if any(
+                    obj.overlap(cube) for obj in [world, view, *others]
+                ) or contains_vertex(low, high):
                     status = "swept"
                     break
             sweep.append([link["a"], link["b"], status])
         (dest / "eval" / filename).write_text(json.dumps(sweep) + "\n")
+    (dest / "eval/graph_hashes.json").write_text(
+        json.dumps(fingerprints, sort_keys=True, indent=2) + "\n"
+    )
     print(site, np.bincount(codes), flush=True)
     np.savez(
         dest / "eval/physical.npz",

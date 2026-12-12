@@ -4,12 +4,13 @@ import json
 import sys
 
 import numpy as np
-from frame import H, Map
+from frame import D, H, Map
 from regions import RasterGraph
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 from scipy.spatial.distance import cdist
+from tracker import PASS_LENGTH, replay
 
 
 class AtlasPlaces:
@@ -20,6 +21,8 @@ class AtlasPlaces:
         self.mask = self.z["labels"] >= 0
         self.snap = cKDTree(self.m.xy[self.mask])
         self.regions = self.z["labels"][self.mask]
+        self.states = self.z["states"][self.mask]
+        self.parents = self.z["parents"][self.mask]
         self.n = int(self.regions.max() + 1)
         self.part = self.place(self.xy)
         self.transition = self.adj()
@@ -36,16 +39,20 @@ class AtlasPlaces:
 
     def distances(self):
         grid = RasterGraph(self.mask)
-        idx = grid.snap(self.m.cell(self.xy))
+        # Индексы дерева и RasterGraph идут в одинаковом порядке маски.
+        # Округление до клетки перед поиском искажает привязку у края.
+        idx = self.snap.query(self.xy)[1]
         d = np.empty((len(idx), len(idx)))
         for i in range(0, len(idx), 32):
-            d[i : i + 32] = dijkstra(grid.graph, indices=idx[i : i + 32], limit=4)[
-                :, idx
-            ]
+            d[i : i + 32] = dijkstra(grid.graph, indices=idx[i : i + 32])[:, idx]
         return d
 
     def track(self, sim, mode, sigma, temp):
         # Состояние — опорный вид с физическим адресом. Локальный переход и малая вероятность перезапуска.
+        if mode not in {"geo", "edges", "xy"} or sigma <= 0 or temp <= 0:
+            raise ValueError(
+                "Неверная модель перехода или неположительный параметр фильтра"
+            )
         if mode == "geo":
             d = self.geo
         else:
@@ -53,6 +60,7 @@ class AtlasPlaces:
         w = np.exp(-0.5 * (d / sigma) ** 2)
         if mode == "edges":
             w *= self.transition[self.part[:, None], self.part]
+        # Одинаковое отсечение малых весов, без дополнительного радиуса только для геодезии.
         w[w < 1e-6] = 0
         w /= w.sum(1, keepdims=True)
         transition = csr_matrix(w.T)
@@ -62,7 +70,7 @@ class AtlasPlaces:
         for i, l in enumerate(likelihood):
             prior = (
                 np.ones(len(l)) / len(l)
-                if i % 150 == 0
+                if i % PASS_LENGTH == 0
                 else 0.99 * (transition @ p) + 0.01 / len(l)
             )
             p = prior * l
@@ -71,39 +79,18 @@ class AtlasPlaces:
         return np.array(out)
 
     def fuse(self, rows, mode):
-        # Модель ограниченного движения для редких отказов или скачков PnP.
-        previous = None
-        then = 0
-        records = []
-        for i, row in enumerate(rows):
-            if i % 150 == 0:
-                previous = None
-            good = row["n"] > 0
-            xy = self.m.metric(row["center"])[:2] if good else None
-            if previous is not None:
-                age = i - then
-                if age > 3:
-                    previous = None
-                elif good:
-                    if mode == "speed" and np.linalg.norm(xy - previous) > 0.40 * age:
-                        good = False
-                    if (
-                        mode == "graph"
-                        and age == 1
-                        and not self.transition[self.place(xy), self.place(previous)]
-                    ):
-                        good = False
-            if good:
-                previous = xy
-                then = i
-            records.append([np.nan, np.nan] if previous is None else previous)
-        return np.array(records)
+        return replay(self, rows, mode)
 
 
 def run(offset=False):
     prefix = "offset_" if offset else ""
     model = AtlasPlaces()
     bank = np.load(H / "ref_salad.npy")
+    with np.load(D / "clean/sparse.npz") as reference:
+        # Порядок столбцов SALAD должен совпадать с порядком опорных камер Atlas.
+        np.testing.assert_array_equal(
+            reference["ids"][reference["valid"]], model.m.ids[model.m.anchor]
+        )
     qry = np.load(H / ("offset_salad.npy" if offset else "passes_salad.npy"))
     shots = np.load(H / "shots_salad.npy")
     design = np.load(H / "shots.npz")
@@ -160,19 +147,12 @@ def run(offset=False):
             )
             prob[tag] = mass.astype("f")
     rows = json.loads((H / (prefix + "pnp.json")).read_text())
-    pred["pnp"] = np.array(
-        [model.m.metric(v["center"])[:2] if v["n"] else [np.nan, np.nan] for v in rows]
-    )
+    pred["pnp"] = model.fuse(rows, "single")
     for key in ["hold", "speed", "graph"]:
         pred[key] = model.fuse(rows, key)
     for key in ["landmark", "cover", "uniform", "random"]:
         subset = json.loads((H / f"{prefix}bank_{key}.json").read_text())
-        pred["bank_" + key] = np.array(
-            [
-                model.m.metric(v["center"])[:2] if v["n"] else [np.nan, np.nan]
-                for v in subset
-            ]
-        )
+        pred["bank_" + key] = model.fuse(subset, "single")
         for mode in ["speed", "hold", "graph"]:
             pred[f"bank_{key}_{mode}"] = model.fuse(subset, mode)
     np.savez(H / (prefix + "pred.npz"), **pred)

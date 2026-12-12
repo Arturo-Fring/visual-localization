@@ -4,11 +4,11 @@ import json
 import sys
 
 import numpy as np
-from common import D
-from frame import H
+from frame import D, H
 from localize import AtlasPlaces
 from scipy.spatial import cKDTree
 from scipy.stats import spearmanr
+from tracker import PASS_LENGTH
 
 
 def truth(offset=False):
@@ -17,7 +17,25 @@ def truth(offset=False):
     return (q[:, :2] - a["translation"]) @ a["rot"].T / a["scale"], a["scale"]
 
 
+def support(model, target, xy, scale):
+    """Только оценщик переводит ОБА расстояния в физические метры."""
+    valid = np.isfinite(xy).all(1)
+    estimate = np.where(valid[:, None], xy, 0.0)
+    inside = model.snap.query(target)[0] * scale <= 0.25
+    accepted = valid & (model.snap.query(estimate)[0] * scale <= 0.25)
+    correct = valid & (model.place(target) == model.place(estimate))
+    counts = [
+        int(sel.sum())
+        for sel in (inside, accepted, accepted & inside & correct, accepted & ~inside)
+    ]
+    return counts, [int((correct & ~inside).sum()), int((~inside).sum())]
+
+
 def metrics(model, target, xy, scale, pred=None):
+    if target.shape != xy.shape or len(xy) % PASS_LENGTH or not len(xy):
+        raise ValueError(
+            "Разметка и прогноз должны содержать одинаковые полные проходы"
+        )
     valid = np.isfinite(xy).all(1)
     d = np.linalg.norm(xy - target, axis=1) * scale
     label = model.place(np.nan_to_num(xy)) if pred is None else pred
@@ -28,9 +46,9 @@ def metrics(model, target, xy, scale, pred=None):
         "accepted": int(valid.sum()),
         "gross": int(gross.sum()),
         "near": int(sum(d < 0.25)),
-        "median": float(np.nanmedian(d)),
-        "pass": ok.reshape(-1, 150).sum(1).tolist(),
-        "far_pass": gross.reshape(-1, 150).sum(1).tolist(),
+        "median": float(np.median(d[valid])) if valid.any() else None,
+        "pass": ok.reshape(-1, PASS_LENGTH).sum(1).tolist(),
+        "far_pass": gross.reshape(-1, PASS_LENGTH).sum(1).tolist(),
     }
 
 
@@ -75,7 +93,9 @@ def run(offset=False):
             scores[tag] = int(sum((actual == estimated) & np.isfinite(pos).all(1)))
         detail[mode] = {
             "occupancy": int(sum(counts > 0)),
-            "switches": int(np.count_nonzero(np.diff(actual.reshape(-1, 150), axis=1))),
+            "switches": int(
+                np.count_nonzero(np.diff(actual.reshape(-1, PASS_LENGTH), axis=1))
+            ),
             "chance": float(sum((counts / len(y)) ** 2)),
             "counts": scores,
         }
@@ -105,7 +125,7 @@ def run(offset=False):
             k,
             v["correct"],
             v["gross"],
-            round(v["median"], 3),
+            round(v["median"], 3) if v["median"] is not None else "отказ",
             v.get("mass", ""),
             v["pass"][:4],
         )

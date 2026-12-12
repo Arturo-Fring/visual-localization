@@ -305,8 +305,8 @@
     "slice": {
       "total": 200,
       "planned": 200,
-      "valid": 97,
-      "mean": 7.224
+      "valid": 98,
+      "mean": 7.230500000000001
     },
     "area": {
       "total": 200,

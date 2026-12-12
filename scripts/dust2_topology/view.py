@@ -7,11 +7,12 @@ import sys
 import numpy as np
 import rerun as rr
 import rerun.blueprint as bp
+from sweep_check import checked_sweep
 
 sys.path.append(".lab/envs/local-matching/lib/python3.12/site-packages")
 import cv2
 from common import D, K, name, rgb
-from frame import H, Map, depth, rays
+from frame import H, Map, depth, next_cells, rays
 
 m = Map()
 z = dict(np.load(H / "regions.npz"))
@@ -239,17 +240,13 @@ def structure():
         ids = z["labels" if k == "places" else k]
         dots(k, flat(xy[mask]), (colors[ids[mask]] * 255).astype("u1"), 0.073)
     w = mask & (
-        (z["labels"] != np.roll(z["labels"], 1, 0))
-        | (z["labels"] != np.roll(z["labels"], 1, 1))
+        (z["labels"] != next_cells(z["labels"], 0))
+        | (z["labels"] != next_cells(z["labels"], 1))
     )
     dots("border", flat(xy[w], 0.06), (120, 142, 163), 0.047)
     dots("nodes", at(g["representatives"], 0.18), ink, 0.122)
     lines("edges", [at(e["path"], 0.1) for e in g["links"]], ink, 0.038)
-    bad = {
-        (i, j)
-        for i, j, s in json.loads((H / "eval/sweep.json").read_text())
-        if s != "clear"
-    }
+    bad = {edge for edge, status in checked_sweep(H).items() if status != "clear"}
     lines(
         "bad",
         [at(e["path"], 0.32) for e in g["links"] if (e["a"], e["b"]) in bad],
