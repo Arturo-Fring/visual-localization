@@ -1,88 +1,117 @@
 """Новые маршруты и управляемая досъёмка. Только генератор видит позы."""
-import json,sys
+
+import json
+import sys
 from pathlib import Path
+
 import cv2
 import numpy as np
-from raster import Raster,optical
+from raster import Raster, optical
 from sample import stress
 
-BASE=Path('.lab/dust2')
-OUT=BASE/'topology'
-SITES=['mid','court','vault']
+BASE = Path(".lab/dust2")
+OUT = BASE / "topology"
+SITES = ["mid", "court", "vault"]
+
 
 def plan(site):
     from scipy.sparse.csgraph import shortest_path
-    rng=np.random.default_rng(8152+SITES.index(site))
-    a=np.load(BASE/'atlas'/site/'eval/plan.npz')
-    vertices=a['vertices']
-    indices={tuple(v):i for i,v in enumerate(vertices)}
-    graph=json.loads((BASE/'global-audit-connected.json').read_text())
-    used=set(map(tuple,a['used']))
-    adj=np.zeros((len(vertices),len(vertices)))
-    for edge in graph['edges']:
-        u,v=[indices.get(tuple(graph['vertices'][k])) for k in edge['ends']]
-        if u is None or v is None:continue
-        adj[u,v]=adj[v,u]=np.linalg.norm(vertices[u]-vertices[v])*(1.9 if tuple(sorted((u,v))) in used else 1)
-    runs=[]
+
+    rng = np.random.default_rng(8152 + SITES.index(site))
+    a = np.load(BASE / "atlas" / site / "eval/plan.npz")
+    vertices = a["vertices"]
+    indices = {tuple(v): i for i, v in enumerate(vertices)}
+    graph = json.loads((BASE / "global-audit-connected.json").read_text())
+    used = set(map(tuple, a["used"]))
+    adj = np.zeros((len(vertices), len(vertices)))
+    for edge in graph["edges"]:
+        u, v = [indices.get(tuple(graph["vertices"][k])) for k in edge["ends"]]
+        if u is None or v is None:
+            continue
+        adj[u, v] = adj[v, u] = np.linalg.norm(vertices[u] - vertices[v]) * (
+            1.9 if tuple(sorted((u, v))) in used else 1
+        )
+    runs = []
     for j in range(8):
-        start=int(rng.integers(len(adj)))
-        route=[start]
-        length=0.
-        while length<35:
-            d,prev=shortest_path(adj,indices=start,return_predecessors=True)
-            end=int(rng.choice(np.flatnonzero(d>=np.quantile(d,.75))))
-            path=[end]
-            while path[-1]!=start:path.append(int(prev[path[-1]]))
-            for u,v in zip(path[1:],path[:-1],strict=True):
-                adj[u,v]*=1.6
-                adj[v,u]=adj[u,v]
-                length+=np.linalg.norm(vertices[v]-vertices[u])
+        start = int(rng.integers(len(adj)))
+        route = [start]
+        length = 0.0
+        while length < 35:
+            d, prev = shortest_path(adj, indices=start, return_predecessors=True)
+            end = int(rng.choice(np.flatnonzero(d >= np.quantile(d, 0.75))))
+            path = [end]
+            while path[-1] != start:
+                path.append(int(prev[path[-1]]))
+            for u, v in zip(path[1:], path[:-1], strict=True):
+                adj[u, v] *= 1.6
+                adj[v, u] = adj[u, v]
+                length += np.linalg.norm(vertices[v] - vertices[u])
             route.extend(path[-2::-1])
-            start=end
-        p=vertices[route]
-        arc=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))]
-        t=np.arange(150)
-        step=.15+.063*np.sin(.16*t+j)+.038*np.cos(.37*t)
-        step[60:67]=0
-        s=.071+np.cumsum(step)
-        def interp(x,arc=arc,p=p):return np.array([np.interp(x,arc,col) for col in p.T]).T
-        pos=interp(s)
-        vec=interp(s+1.05)-interp(s-1.05)
-        theta=np.unwrap(np.arctan2(vec[:,1],vec[:,0]))
-        w=np.hanning(17)
-        theta=np.convolve(np.pad(theta,8,mode='edge'),w/w.sum(),'valid')
-        yaw=theta+[0,np.pi/2,np.pi,-np.pi/2][j%4]+.57*np.sin(.11*t+j)+.42*np.sin(.037*t+j)
-        pos[:,2]+=.49+.026*(j%4)+.015*np.cos(t*.081)
-        runs.append(np.c_[pos,yaw,np.deg2rad(2+9*np.sin(t*.105+j))])
-    dest=OUT/site/'eval'
-    dest.mkdir(parents=True,exist_ok=True)
-    file=dest/'passes.npy'
-    if file.exists():np.testing.assert_array_equal(np.load(file),runs)
-    else:np.save(file,runs)
-    print(site,len(adj),len(runs))
+            start = end
+        p = vertices[route]
+        arc = np.r_[0, np.cumsum(np.linalg.norm(np.diff(p, axis=0), axis=1))]
+        t = np.arange(150)
+        step = 0.15 + 0.063 * np.sin(0.16 * t + j) + 0.038 * np.cos(0.37 * t)
+        step[60:67] = 0
+        s = 0.071 + np.cumsum(step)
 
-def render(site,cam,mode):
-    dest=OUT/site
-    if mode=='passes':
-        poses=np.load(dest/'eval/passes.npy').reshape(-1,5)
+        def interp(x, arc=arc, p=p):
+            return np.array([np.interp(x, arc, col) for col in p.T]).T
+
+        pos = interp(s)
+        vec = interp(s + 1.05) - interp(s - 1.05)
+        theta = np.unwrap(np.arctan2(vec[:, 1], vec[:, 0]))
+        w = np.hanning(17)
+        theta = np.convolve(np.pad(theta, 8, mode="edge"), w / w.sum(), "valid")
+        yaw = (
+            theta
+            + [0, np.pi / 2, np.pi, -np.pi / 2][j % 4]
+            + 0.57 * np.sin(0.11 * t + j)
+            + 0.42 * np.sin(0.037 * t + j)
+        )
+        pos[:, 2] += 0.49 + 0.026 * (j % 4) + 0.015 * np.cos(t * 0.081)
+        runs.append(np.c_[pos, yaw, np.deg2rad(2 + 9 * np.sin(t * 0.105 + j))])
+    dest = OUT / site / "eval"
+    dest.mkdir(parents=True, exist_ok=True)
+    file = dest / "passes.npy"
+    if file.exists():
+        np.testing.assert_array_equal(np.load(file), runs)
     else:
-        entries=np.load(dest/'shots.npz')
-        poses=np.load(BASE/'atlas'/site/'eval/plan.npz')['poses'][entries['ids']].copy()
-        poses[:,3]+=entries['turn']
-    folder=dest/mode
-    folder.mkdir(exist_ok=True)
-    for i,p in enumerate(poses):
-        f=folder/f'{i:05}.png'
-        if f.exists():continue
-        im=cam.capture(p[:3],optical(*p[3:]),False)[0][:,:,::-1]
-        if mode=='passes' and i//150 in [1,3,4,6]:im=stress(im,37000+SITES.index(site)*2000+i)
-        if not cv2.imwrite(str(f),im):raise OSError(f)
-    print(site,mode,len(poses),flush=True)
+        np.save(file, runs)
+    print(site, len(adj), len(runs))
 
-if __name__=='__main__':
+
+def render(site, cam, mode):
+    dest = OUT / site
+    if mode in ("passes", "offset"):
+        poses = np.load(dest / "eval" / f"{mode}.npy").reshape(-1, 5)
+    else:
+        entries = np.load(dest / (mode + ".npz"))
+        poses = np.load(BASE / "atlas" / site / "eval/plan.npz")["poses"][
+            entries["ids"]
+        ].copy()
+        poses[:, 3] += entries["turn"]
+    folder = dest / mode
+    folder.mkdir(exist_ok=True)
+    for i, p in enumerate(poses):
+        f = folder / f"{i:05}.png"
+        if f.exists():
+            continue
+        im = cam.capture(p[:3], optical(*p[3:]), False)[0][:, :, ::-1]
+        if mode in ("passes", "offset") and i // 150 in [1, 3, 4, 6]:
+            im = stress(im, 37000 + SITES.index(site) * 2000 + i)
+        if not cv2.imwrite(str(f), im):
+            raise OSError(f)
+    print(site, mode, len(poses), flush=True)
+
+
+if __name__ == "__main__":
     cv2.setNumThreads(1)
-    mode=sys.argv[1]
-    if mode!='plan':camera=Raster()
+    mode = sys.argv[1]
+    if mode != "plan":
+        camera = Raster()
     for site in sys.argv[2:] or SITES:
-        if mode=='plan':plan(site)
-        else:render(site,camera,mode)
+        if mode == "plan":
+            plan(site)
+        else:
+            render(site, camera, mode)
