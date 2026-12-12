@@ -11,7 +11,9 @@ ROUND = int(os.getenv("FIELD_ROUND", "1"))
 SECOND = ROUND == 2
 THIRD = ROUND == 3
 REPEAT = BASE.with_name("field-second")
-ROOT = {1: BASE, 2: REPEAT, 3: BASE.with_name("field-third")}[ROUND]
+EXTENDED = BASE.with_name("field-third")
+FINAL = ROUND == 4
+ROOT = {1: BASE, 2: REPEAT, 3: EXTENDED, 4: BASE.with_name("field-stream")}[ROUND]
 METHODS = (
     ("rotate", "turn_random", "turn_cover", "risk", "guard")
     if ROUND >= 2
@@ -19,10 +21,12 @@ METHODS = (
 )
 if THIRD:
     METHODS += ("rim", "rim_move")
-DIVISORS = (1,) if THIRD else (1, 2, 4)
+if FINAL:
+    METHODS = ("rotate", "turn_cover")
+DIVISORS = (1,) if ROUND >= 3 else (1, 2, 4)
 SITES = ("mid", "court", "vault")
 P = ROOT / D.name
-RINGS = 96
+RINGS = 0 if FINAL else 96
 N_DIR = 12
 RUNS = 8
 N = RINGS * N_DIR + RUNS * 150

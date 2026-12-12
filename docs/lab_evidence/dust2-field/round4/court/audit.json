@@ -1,0 +1,75 @@
+{
+  "probes": [
+    1200,
+    1200,
+    "74e703b7409beb9f85438bbd06a8a38cda14cae8657b7652e1dc5540a8826bff"
+  ],
+  "first_probes": [
+    2352,
+    2352,
+    "17e5faeb680592aba1386c0a59fa871bbb4ef75cadf0920360bd144b2d81c75e"
+  ],
+  "first_survey": [
+    310,
+    284,
+    "9ec8844b7006561f138c475c8ae04befc7102b9224c4fdd34b972e21aa624255"
+  ],
+  "second_probes": [
+    2352,
+    2352,
+    "ceff0ef9b7f4aad84cfad23723d835b59e70cf49df01cb8fa50e88f92bf71f56"
+  ],
+  "second_survey": [
+    422,
+    339,
+    "cc7e429a6adb4572457519134f857fdabd942019972c5934baff4a0825fa621c"
+  ],
+  "third_probes": [
+    2352,
+    2352,
+    "8d5a885d8d8f8cb71c973f27240fb5ed2e18164e7f4c6d3d01fe1a0649b603aa"
+  ],
+  "third_survey": [
+    578,
+    436,
+    "e2fc457914d73090d936478502568e9b7854f5e143f84141d8b1a2724981340f"
+  ],
+  "rgb": [
+    4544,
+    4544,
+    "a78ee6fbd1679acb1170b5ab92e61a4da4b2132d6a7ca1625664fadd45598b8c"
+  ],
+  "queries": [
+    115,
+    115,
+    "321c266691a78511f34ffe3f811c1c7258427560d4effbc6f663c28a91c9cfb2"
+  ],
+  "shots": [
+    393,
+    312,
+    "a1fcdbdb836a2e2853eeea54eb0ff6597a9d2c087043cc424a0d039b21cac9c4"
+  ],
+  "sight": [
+    131,
+    131,
+    "611dd8cf229891a4f9588c84ad5e367161a3a8df56e20e0500e80e6482d25e56"
+  ],
+  "passes": [
+    1200,
+    1200,
+    "d63a3d3f7f6a92f81d910ab68745e6a9b1901cdc9ab9dcb40d43edc5d7341c37"
+  ],
+  "offset": [
+    600,
+    600,
+    "f6bf7fc8e994140e6506de9b0e265f14e28bf738b588b38a3c016d6e1d8fa607"
+  ],
+  "reserve": [
+    900,
+    900,
+    "039d8ee330cffd23eb7459ce41270ff2203233756c553a8705c6a038abc47ece"
+  ],
+  "field_min_gap": 0.204387664752644,
+  "field-second_min_gap": 0.204387664752644,
+  "field-third_min_gap": 0.20438766475263997
+}

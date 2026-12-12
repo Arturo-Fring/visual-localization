@@ -5,6 +5,7 @@ import json
 import numpy as np
 from field_data import BASE, DIVISORS, METHODS, N_DIR, REPEAT, RINGS, ROOT, ROUND, N
 from learn import lookup
+from scipy import ndimage as nd
 from sklearn.metrics import roc_auc_score
 
 SITES = ("court", "vault")
@@ -78,6 +79,8 @@ def table_metrics(p):
     origin = np.load(old / "frame.npz")["origin"]
     cells = tuple(np.rint((q["xy"] - origin) / 0.1).astype(int).T)
     inside = np.load(old / "regions.npz")["labels"][cells] >= 0
+    comp, _ = nd.label(np.load(old / "eval/physical.npz")["code"] == 4)
+    connected = comp[cells] == (np.argmax(np.bincount(comp.ravel())[1:]) + 1)
     far = np.load(p / "eval/separation.npy") >= 0.3
     x = t["x"][i, j]
     details = {}
@@ -107,6 +110,9 @@ def table_metrics(p):
         ("inside", inside),
         ("outside", ~inside),
         ("remote", far),
+        ("connected", connected),
+        ("isolated", ~connected),
+        ("connected_remote", connected & far),
         ("long_snap", dist > 0.4),
     ]:
         details[name] = stats(sel)
@@ -168,6 +174,7 @@ def table_metrics(p):
     return {
         "y": dict(y),
         "inside": inside,
+        "connected": connected,
         "obs": ok,
         "pred": pred,
         "seq": load(p / "eval/sequence.json")["methods"],
@@ -268,6 +275,10 @@ def analyse():
         for name, fn in [("correct", lambda x: x <= 0.25), ("gross", lambda x: x > 2)]:
             diff = [fn(value(d, a)).astype(float) - fn(value(d, b)) for d in data]
             out[f"{a}-{b}_{name}"] = paired(diff)
+            masks = [d["connected"] for d in data]
+            out[f"{a}-{b}_{name}_connected"] = paired(
+                [v * w for v, w in zip(diff, masks, strict=True)], masks
+            )
     for a, b in [
         ("fine", "xy"),
         ("gsvp_adj", "xy"),

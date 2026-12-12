@@ -6,9 +6,16 @@ import json
 import cv2
 import numpy as np
 from cache_guard import numbered
-from field_data import BASE, REPEAT, ROUND, D, H, N, P
+from field_data import BASE, EXTENDED, FINAL, REPEAT, ROUND, D, H, N, P
 from scipy.spatial import cKDTree
 from strategy import METHODS
+
+
+def audit_key(folder, current):
+    if folder.parent == current:
+        return folder.name
+    prefixes = {BASE: "first_", REPEAT: "second_", EXTENDED: "third_"}
+    return prefixes.get(folder.parent.parent, "") + folder.name
 
 
 def validate():
@@ -16,10 +23,10 @@ def validate():
     out = {}
     for folder in [
         P / "probes",
-        P / "survey",
+        *([] if FINAL else [P / "survey"]),
         *[
             r / D.name / f
-            for r in (BASE, REPEAT)[: ROUND - 1]
+            for r in (BASE, REPEAT, EXTENDED)[: ROUND - 1]
             for f in ("probes", "survey")
         ],
         D / "rgb",
@@ -44,22 +51,21 @@ def validate():
             all_hash = seen
         else:
             assert not seen.intersection(all_hash)
-        out[
-            (
-                "first_"
-                if BASE in folder.parents and ROUND > 1
-                else "second_"
-                if REPEAT in folder.parents and ROUND == 3
-                else ""
-            )
-            + folder.name
-        ] = [len(files), len(seen), h.hexdigest()]
+        key = audit_key(folder, P)
+        assert key not in out, f"Две выборки с одинаковым ключом {key}"
+        out[key] = [len(files), len(seen), h.hexdigest()]
     queries = np.load(P / "eval/probes.npz")["poses"]
-    for r in (BASE, REPEAT)[: ROUND - 1]:
+    for r in (BASE, REPEAT, EXTENDED)[: ROUND - 1]:
         prev = np.load(r / D.name / "eval/probes.npz")["poses"]
         gap = cKDTree(prev[:, :2]).query(queries[:, :2])[0].min()
         assert gap >= 0.2 - 1e-8
         out[r.name + "_min_gap"] = float(gap)
+    if FINAL:
+        ref = np.load(D / "eval/plan.npz")["poses"]
+        assert cKDTree(ref[:, :2]).query(queries[:, :2])[0].min() >= 0.35 - 1e-8
+        (P / "eval/audit.json").write_text(json.dumps(out, indent=2) + "\n")
+        print(P, "Проверено", len(queries))
+        return
     extra = np.load(P / "eval/survey.npz")["poses"]
     ref = np.load(D / "eval/plan.npz")["poses"]
     assert len(queries) == N and len(extra) == out["survey"][0]

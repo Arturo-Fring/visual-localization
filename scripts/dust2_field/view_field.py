@@ -127,16 +127,27 @@ def layout():
             tab(
                 "07   Поток",
                 scene(
-                    "Причинная оценка без команд роботу", "multi trail truth raw track"
+                    "Причинная оценка без команд роботу",
+                    "multi isolated trail truth raw track",
                 ),
                 panel("stream", "Пассивная RGB-камера"),
                 note("tracking", "Восстановление после потери позиции"),
+            ),
+            tab(
+                "08   Ложное совпадение",
+                scene(
+                    "Ошибки PnP более 2 м · стрелка к принятой позиции",
+                    "base isolated error",
+                ),
+                panel("misplaced", "Запрос"),
+                panel("witness", "Ближайший по позе вид к ложному решению"),
+                note("incorrect", "Разбор совпадения"),
             ),
             bp.Horizontal(
                 note("score", "Надёжность прогноза"),
                 note("budget", "Станции и результат"),
                 note("places", "Фиксированные мелкие адреса"),
-                name="08   Итоги",
+                name="09   Итоги",
             ),
         )
     )
@@ -194,6 +205,12 @@ def shade(keys):
 def static_layers():
     rr.log("map", rr.ViewCoordinates.RIGHT_HAND_Z_UP, static=True)
     points("base", xy, mist, 0.074, 0)
+    free = (np.load(H / "eval/physical.npz")["code"] == 4).astype("uint8")
+    _, cc = cv2.connectedComponents(free, connectivity=4)
+    part = np.bincount(cc.ravel())[1:].argmax() + 1
+    isolated = (cc != part) & (cc > 0)
+    if isolated.any():
+        points("isolated", m.xy[isolated], (236, 177, 150), 0.071, -0.11)
     interior = cv2.erode(mask.astype("uint8"), np.ones((3, 3), "uint8"))
     points("outline", m.xy[mask & (interior == 0)], ink, 0.047, 0.37)
     points("mean", grid, ramp(prob[:n].mean(1)), 0.27, 0.05)
@@ -387,6 +404,39 @@ def samples():
             f"Пример {j + 1} из 64 наибольших ошибок SALAD. Запрос {i}, эталон {refs[r]}.\nСходство {sim[i, r]:.3f}   ·   {show(err['salad'][i])}\nPnP    {show(err['pnp'][i])}\nСтрелка к найденному эталону. Тёмные точки — ошибки PnP >2 м. Фон — среднее сходство опор с дальними видами, шкала 5…95-го процентиля.",
             False,
         )
+    method = "turn_cover" if ROUND > 1 else "rotate"
+    rows = json.loads((P / f"rescue_{method}_1.json").read_text())
+    losses = err[f"pnp_{method}_1"]
+    cases = np.flatnonzero(losses > 2)
+    if not len(cases):
+        cases = np.array([np.nanargmax(losses)])
+    ref = m.xyz[m.anchor, :2]
+    for j, i in enumerate(cases):
+        rr.set_time("кадр", sequence=j * 1200 // len(cases))
+        row = rows[i]
+        est = m.metric(row["center"])[:2]
+        delta = est - q["xy"][i]
+        direction = m.basis.T @ np.array(row["R"])[2]
+        cost = np.linalg.norm(ref - est, axis=1) + 2 * (
+            1 - np.cos(m.angle()[m.anchor] - np.arctan2(direction[1], direction[0]))
+        )
+        near = refs[cost.argmin()]
+        photo("misplaced", P / "probes" / f"{i:05}.png")
+        photo("witness", D / "rgb" / f"{near:05}.png")
+        arrows(
+            "error",
+            q["xy"][[i]],
+            np.array([np.arctan2(delta[1], delta[0])]),
+            np.linalg.norm(delta),
+            red,
+            False,
+        )
+        source = "резерв" if np.isnan(err["pnp"][i]) else "основная карта"
+        text(
+            "incorrect",
+            f"{method}   ·   пример {j + 1} / {len(cases)}\nЗапрос {i}, {source}\nОшибка {show(losses[i])}    ·    {row['n']} инлайеров\nИсходный PnP    {show(err['pnp'][i])}\nrotate    {show(err['pnp_rotate_1'][i])}\n\nЭталон {near} подобран по позиции и направлению оценки для объяснения, верификация им не проводилась. При отсутствии грубых ошибок показана максимальная.",
+            False,
+        )
     pred = dict(np.load(P / "sequences.npz"))
     old = np.load(BASE / D.name / "features.npz")["centers"][:, :2]
     former = np.load(BASE / D.name / "forecast2.npz")["full_trees"]
@@ -422,7 +472,7 @@ def samples():
         msg = f"\n\nДиагностика по контрольной позе\nv2    {former[d0.argmin(), a]:.0%}    узел в {d0.min():.2f} м\nrefit    {later[d1.argmin(), a]:.0%}    узел в {d1.min():.2f} м"
         text(
             "tracking",
-            f"Проход {j}    /    кадр {k}    /    RGB {ix}\nСиняя стрелка — контрольная поза\nКрасный — исходный PnP    {rows[0]}\nБирюза — повороты + граф    {rows[1]}\n\nПодмена пути на кадре 75 в проходах 2 и 7. Фильтр не предупреждён. Горячие точки шкалы — 375 и 1125.\n\nВне цветной маски место не определено. След показан после последней перестановки.{msg}",
+            f"Проход {j}    /    кадр {k}    /    RGB {ix}\nСиняя стрелка — контрольная поза\nКрасный — исходный PnP    {rows[0]}\nБирюза — повороты + граф    {rows[1]}\n\nПодмена пути на кадре 75 в проходах 2 и 7. Фильтр не предупреждён. Горячие точки шкалы — 375 и 1125.\n\nПерсиковый фон — изолированные клетки контроля. След после перестановки.{msg}",
             False,
         )
 

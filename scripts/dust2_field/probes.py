@@ -1,7 +1,21 @@
 """Контрольный генератор. Истинная сетка служит для организации новых запросов."""
 
 import numpy as np
-from field_data import BASE, N_DIR, REPEAT, RINGS, ROUND, RUNS, SITES, D, H, Map, P
+from field_data import (
+    BASE,
+    EXTENDED,
+    FINAL,
+    N_DIR,
+    REPEAT,
+    RINGS,
+    ROUND,
+    RUNS,
+    SITES,
+    D,
+    H,
+    Map,
+    P,
+)
 from regions import RasterGraph
 from scipy import ndimage as nd
 from scipy.sparse.csgraph import dijkstra
@@ -17,7 +31,10 @@ def plan():
     ref = np.load(D / "eval/plan.npz")["poses"]
     dist = cKDTree(ref[:, :2]).query(world)[0]
     free = (b["code"] == 4) & (dist >= 0.35) & (dist <= 2.25)
-    for root in (BASE, REPEAT)[: ROUND - 1]:
+    if FINAL:
+        components, _ = nd.label(b["code"] == 4)
+        free &= components == (np.argmax(np.bincount(components.ravel())[1:]) + 1)
+    for root in (BASE, REPEAT, EXTENDED)[: ROUND - 1]:
         first = np.load(root / D.name / "eval/probes.npz")["poses"]
         free &= cKDTree(first[:, :2]).query(world)[0] >= 0.2
     comp, _ = nd.label(free)
@@ -31,7 +48,7 @@ def plan():
     for _ in range(RINGS - 1):
         space = np.minimum(space, np.linalg.norm(pool - pool[ids[-1]], axis=1))
         ids.append(space.argmax())
-    for i, j in pool[ids]:
+    for i, j in pool[ids[:RINGS]]:
         angles = rng.uniform(-np.pi, np.pi) + np.arange(N_DIR) * 2 * np.pi / N_DIR
         rings.append(
             np.c_[
@@ -44,6 +61,7 @@ def plan():
     runs = []
     for j, key in enumerate(keys):
         grid = RasterGraph(comp == key)
+        assert len(grid.ij) >= 5
         current = rng.integers(len(grid.ij))
         path = [grid.ij[current]]
         while len(path) < 150:
@@ -65,7 +83,26 @@ def plan():
             ]
         )
     runs = np.array(runs)
-    runs[[2, 7], 75:] = runs[[7, 2], 75:]
+    if FINAL:
+        # Из первых шести дорожек выбираем попарное продолжение с наибольшим минимальным скачком.
+        from itertools import permutations
+
+        options = [
+            v
+            for v in permutations(range(6))
+            if all(v[j] != j and v[v[j]] == j for j in range(6))
+        ]
+
+        def separation(v):
+            return np.linalg.norm(
+                runs[list(v), 75, :2] - runs[:6, 74, :2], axis=1
+            ).min()
+
+        best = max(options, key=separation)
+        print("Перестановки", best, separation(best))
+        runs[:6, 75:] = runs[list(best), 75:]
+    else:
+        runs[[2, 7], 75:] = runs[[7, 2], 75:]
     poses = np.vstack([*rings, *runs])
     assert np.isfinite(poses).all() and len(np.unique(poses, axis=0)) == len(poses)
     xy = (poses[:, :2] - b["translation"]) @ b["rot"].T / b["scale"]

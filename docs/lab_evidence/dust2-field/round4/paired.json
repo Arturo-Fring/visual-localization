@@ -1,0 +1,52 @@
+{
+  "rotate_single-base_single_pass": [
+    0.030761209593326382,
+    0.0093603744149766,
+    0.0542486797887662
+  ],
+  "rotate_single-base_single_bad": [
+    0.0004166666666666667,
+    0.0,
+    0.00125
+  ],
+  "rotate_single-turn_cover_single_pass": [
+    0.017205422314911366,
+    -0.00351288056206089,
+    0.04487461504619446
+  ],
+  "rotate_single-turn_cover_single_bad": [
+    -0.0025,
+    -0.004583333333333333,
+    -0.0008333333333333334
+  ],
+  "rotate_graph-rotate_short_pass": [
+    -0.0005213764337851929,
+    -0.001413094677343382,
+    0.0
+  ],
+  "rotate_graph-rotate_short_bad": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotate_gsvp-rotate_g_pass": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotate_gsvp-rotate_g_bad": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotate_veto_graph-rotate_single_pass": [
+    0.008342022940563087,
+    0.0004926108374384236,
+    0.01784037558685446
+  ],
+  "rotate_veto_graph-rotate_single_bad": [
+    0.005,
+    -0.0004166666666666667,
+    0.010416666666666666
+  ]
+}

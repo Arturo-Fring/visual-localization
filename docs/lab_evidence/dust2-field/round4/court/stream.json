@@ -1,0 +1,1154 @@
+{
+  "jump_m": [
+    8.667217918677414,
+    10.935217595112311,
+    14.03780250755861,
+    14.132708712819824,
+    10.83254623189033,
+    8.667217918677414,
+    0.10219383237632342,
+    0.10219383237631798
+  ],
+  "report": {
+    "base_single": {
+      "correct": 770,
+      "near": 982,
+      "gross": 1,
+      "gross_steady": 1,
+      "accepted": 937,
+      "outside_assigned": 160,
+      "gross_assigned": 1,
+      "inside": 911,
+      "pass": [
+        98,
+        105,
+        101,
+        102,
+        101,
+        97,
+        37,
+        129
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "delay": [
+        0,
+        0,
+        0,
+        26,
+        0,
+        0
+      ]
+    },
+    "base_speed": {
+      "correct": 782,
+      "near": 1011,
+      "gross": 19,
+      "gross_steady": 4,
+      "accepted": 983,
+      "outside_assigned": 179,
+      "gross_assigned": 19,
+      "inside": 911,
+      "pass": [
+        96,
+        102,
+        103,
+        102,
+        103,
+        100,
+        38,
+        138
+      ],
+      "bad": [
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        4,
+        0
+      ],
+      "delay": [
+        3,
+        3,
+        0,
+        26,
+        3,
+        3
+      ]
+    },
+    "base_graph": {
+      "correct": 786,
+      "near": 1018,
+      "gross": 11,
+      "gross_steady": 4,
+      "accepted": 981,
+      "outside_assigned": 178,
+      "gross_assigned": 11,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        1,
+        1,
+        0,
+        3,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_short": {
+      "correct": 786,
+      "near": 1019,
+      "gross": 11,
+      "gross_steady": 4,
+      "accepted": 982,
+      "outside_assigned": 179,
+      "gross_assigned": 11,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        1,
+        1,
+        0,
+        3,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_g": {
+      "correct": 786,
+      "near": 1018,
+      "gross": 11,
+      "gross_steady": 4,
+      "accepted": 981,
+      "outside_assigned": 178,
+      "gross_assigned": 11,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        1,
+        1,
+        0,
+        3,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_gsvp": {
+      "correct": 786,
+      "near": 1018,
+      "gross": 11,
+      "gross_steady": 4,
+      "accepted": 981,
+      "outside_assigned": 178,
+      "gross_assigned": 11,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        1,
+        1,
+        0,
+        3,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_veto_graph": {
+      "correct": 786,
+      "near": 1018,
+      "gross": 7,
+      "gross_steady": 4,
+      "accepted": 977,
+      "outside_assigned": 177,
+      "gross_assigned": 7,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_veto_short": {
+      "correct": 786,
+      "near": 1018,
+      "gross": 7,
+      "gross_steady": 4,
+      "accepted": 977,
+      "outside_assigned": 177,
+      "gross_assigned": 7,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_anchored": {
+      "correct": 786,
+      "near": 1018,
+      "gross": 7,
+      "gross_steady": 4,
+      "accepted": 977,
+      "outside_assigned": 177,
+      "gross_assigned": 7,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        138
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "base_cold": {
+      "correct": 768,
+      "near": 986,
+      "gross": 15,
+      "gross_steady": 0,
+      "accepted": 956,
+      "outside_assigned": 169,
+      "gross_assigned": 15,
+      "inside": 911,
+      "pass": [
+        94,
+        102,
+        102,
+        100,
+        101,
+        98,
+        36,
+        135
+      ],
+      "bad": [
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        0,
+        0
+      ],
+      "delay": [
+        3,
+        3,
+        1,
+        27,
+        3,
+        3
+      ]
+    },
+    "rotate_single": {
+      "correct": 822,
+      "near": 1043,
+      "gross": 1,
+      "gross_steady": 1,
+      "accepted": 997,
+      "outside_assigned": 168,
+      "gross_assigned": 1,
+      "inside": 911,
+      "pass": [
+        99,
+        105,
+        120,
+        111,
+        101,
+        97,
+        42,
+        147
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "delay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rotate_speed": {
+      "correct": 819,
+      "near": 1061,
+      "gross": 18,
+      "gross_steady": 0,
+      "accepted": 1030,
+      "outside_assigned": 188,
+      "gross_assigned": 18,
+      "inside": 911,
+      "pass": [
+        96,
+        102,
+        118,
+        111,
+        103,
+        100,
+        42,
+        147
+      ],
+      "bad": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0
+      ],
+      "delay": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "rotate_graph": {
+      "correct": 827,
+      "near": 1068,
+      "gross": 6,
+      "gross_steady": 0,
+      "accepted": 1028,
+      "outside_assigned": 187,
+      "gross_assigned": 6,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        119,
+        113,
+        103,
+        101,
+        42,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rotate_short": {
+      "correct": 828,
+      "near": 1073,
+      "gross": 6,
+      "gross_steady": 0,
+      "accepted": 1030,
+      "outside_assigned": 188,
+      "gross_assigned": 6,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        120,
+        113,
+        103,
+        101,
+        42,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rotate_g": {
+      "correct": 827,
+      "near": 1068,
+      "gross": 6,
+      "gross_steady": 0,
+      "accepted": 1028,
+      "outside_assigned": 187,
+      "gross_assigned": 6,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        119,
+        113,
+        103,
+        101,
+        42,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rotate_gsvp": {
+      "correct": 827,
+      "near": 1068,
+      "gross": 6,
+      "gross_steady": 0,
+      "accepted": 1028,
+      "outside_assigned": 187,
+      "gross_assigned": 6,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        119,
+        113,
+        103,
+        101,
+        42,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rotate_veto_graph": {
+      "correct": 827,
+      "near": 1067,
+      "gross": 0,
+      "gross_steady": 0,
+      "accepted": 1021,
+      "outside_assigned": 185,
+      "gross_assigned": 0,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        119,
+        113,
+        103,
+        101,
+        42,
+        147
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rotate_veto_short": {
+      "correct": 826,
+      "near": 1067,
+      "gross": 0,
+      "gross_steady": 0,
+      "accepted": 1020,
+      "outside_assigned": 185,
+      "gross_assigned": 0,
+      "inside": 911,
+      "pass": [
+        97,
+        104,
+        119,
+        113,
+        103,
+        101,
+        42,
+        147
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rotate_anchored": {
+      "correct": 787,
+      "near": 1016,
+      "gross": 2,
+      "gross_steady": 1,
+      "accepted": 973,
+      "outside_assigned": 178,
+      "gross_assigned": 2,
+      "inside": 911,
+      "pass": [
+        97,
+        104,
+        102,
+        102,
+        103,
+        101,
+        38,
+        140
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "rotate_cold": {
+      "correct": 807,
+      "near": 1035,
+      "gross": 18,
+      "gross_steady": 0,
+      "accepted": 1007,
+      "outside_assigned": 180,
+      "gross_assigned": 18,
+      "inside": 911,
+      "pass": [
+        94,
+        102,
+        118,
+        107,
+        101,
+        98,
+        41,
+        146
+      ],
+      "bad": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0
+      ],
+      "delay": [
+        3,
+        3,
+        3,
+        7,
+        3,
+        3
+      ]
+    },
+    "turn_cover_single": {
+      "correct": 795,
+      "near": 1007,
+      "gross": 2,
+      "gross_steady": 2,
+      "accepted": 985,
+      "outside_assigned": 161,
+      "gross_assigned": 2,
+      "inside": 911,
+      "pass": [
+        99,
+        105,
+        101,
+        102,
+        101,
+        102,
+        41,
+        144
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "delay": [
+        0,
+        0,
+        0,
+        26,
+        0,
+        0
+      ]
+    },
+    "turn_cover_speed": {
+      "correct": 792,
+      "near": 1017,
+      "gross": 26,
+      "gross_steady": 8,
+      "accepted": 1018,
+      "outside_assigned": 180,
+      "gross_assigned": 26,
+      "inside": 911,
+      "pass": [
+        96,
+        102,
+        100,
+        100,
+        103,
+        100,
+        44,
+        147
+      ],
+      "bad": [
+        3,
+        3,
+        3,
+        7,
+        3,
+        3,
+        4,
+        0
+      ],
+      "delay": [
+        3,
+        3,
+        3,
+        28,
+        3,
+        3
+      ]
+    },
+    "turn_cover_graph": {
+      "correct": 799,
+      "near": 1027,
+      "gross": 10,
+      "gross_steady": 4,
+      "accepted": 1016,
+      "outside_assigned": 178,
+      "gross_assigned": 10,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        100,
+        102,
+        103,
+        101,
+        44,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_short": {
+      "correct": 800,
+      "near": 1029,
+      "gross": 10,
+      "gross_steady": 4,
+      "accepted": 1019,
+      "outside_assigned": 180,
+      "gross_assigned": 10,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        101,
+        102,
+        103,
+        101,
+        44,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_g": {
+      "correct": 799,
+      "near": 1027,
+      "gross": 10,
+      "gross_steady": 4,
+      "accepted": 1016,
+      "outside_assigned": 178,
+      "gross_assigned": 10,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        100,
+        102,
+        103,
+        101,
+        44,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_gsvp": {
+      "correct": 799,
+      "near": 1027,
+      "gross": 11,
+      "gross_steady": 5,
+      "accepted": 1016,
+      "outside_assigned": 178,
+      "gross_assigned": 11,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        100,
+        102,
+        103,
+        101,
+        44,
+        147
+      ],
+      "bad": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_veto_graph": {
+      "correct": 799,
+      "near": 1027,
+      "gross": 4,
+      "gross_steady": 4,
+      "accepted": 1009,
+      "outside_assigned": 177,
+      "gross_assigned": 4,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        100,
+        102,
+        103,
+        101,
+        44,
+        147
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_veto_short": {
+      "correct": 799,
+      "near": 1027,
+      "gross": 4,
+      "gross_steady": 4,
+      "accepted": 1009,
+      "outside_assigned": 177,
+      "gross_assigned": 4,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        100,
+        102,
+        103,
+        101,
+        44,
+        147
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        1,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_anchored": {
+      "correct": 787,
+      "near": 1018,
+      "gross": 4,
+      "gross_steady": 4,
+      "accepted": 973,
+      "outside_assigned": 177,
+      "gross_assigned": 4,
+      "inside": 911,
+      "pass": [
+        98,
+        104,
+        101,
+        102,
+        103,
+        101,
+        38,
+        140
+      ],
+      "bad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "delay": [
+        1,
+        1,
+        0,
+        26,
+        1,
+        1
+      ]
+    },
+    "turn_cover_cold": {
+      "correct": 781,
+      "near": 1001,
+      "gross": 18,
+      "gross_steady": 0,
+      "accepted": 993,
+      "outside_assigned": 174,
+      "gross_assigned": 18,
+      "inside": 911,
+      "pass": [
+        95,
+        102,
+        100,
+        100,
+        101,
+        99,
+        38,
+        146
+      ],
+      "bad": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0
+      ],
+      "delay": [
+        3,
+        3,
+        3,
+        27,
+        3,
+        3
+      ]
+    }
+  }
+}

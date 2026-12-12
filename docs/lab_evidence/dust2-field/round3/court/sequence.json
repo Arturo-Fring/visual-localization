@@ -1,0 +1,1661 @@
+{
+  "methods": {
+    "salad": {
+      "place": 323,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 683,
+      "pass": [
+        41,
+        56,
+        58,
+        14,
+        45,
+        37,
+        25,
+        47
+      ],
+      "far_pass": [
+        110,
+        72,
+        63,
+        100,
+        89,
+        89,
+        108,
+        52
+      ],
+      "inside": 889,
+      "inside_exact": 287,
+      "strict_inside": 287,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        3,
+        4
+      ]
+    },
+    "xy": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 621,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        64,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "fine": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 620,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        63,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "g_adj": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 621,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        64,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "g_stay": {
+      "place": 367,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 633,
+      "pass": [
+        40,
+        53,
+        62,
+        21,
+        51,
+        51,
+        40,
+        49
+      ],
+      "far_pass": [
+        108,
+        63,
+        57,
+        102,
+        87,
+        74,
+        98,
+        44
+      ],
+      "inside": 889,
+      "inside_exact": 310,
+      "strict_inside": 310,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        8
+      ]
+    },
+    "gs_adj": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 621,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        64,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "gs_stay": {
+      "place": 355,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 634,
+      "pass": [
+        40,
+        51,
+        62,
+        20,
+        51,
+        48,
+        32,
+        51
+      ],
+      "far_pass": [
+        108,
+        65,
+        57,
+        102,
+        87,
+        74,
+        99,
+        42
+      ],
+      "inside": 889,
+      "inside_exact": 303,
+      "strict_inside": 303,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "gv_adj": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 621,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        64,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "gv_stay": {
+      "place": 365,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 631,
+      "pass": [
+        40,
+        49,
+        62,
+        20,
+        52,
+        51,
+        40,
+        51
+      ],
+      "far_pass": [
+        108,
+        64,
+        57,
+        102,
+        86,
+        74,
+        98,
+        42
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "gp_adj": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 621,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        64,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "gp_stay": {
+      "place": 358,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 627,
+      "pass": [
+        40,
+        50,
+        62,
+        20,
+        51,
+        48,
+        40,
+        47
+      ],
+      "far_pass": [
+        108,
+        63,
+        57,
+        100,
+        87,
+        71,
+        99,
+        42
+      ],
+      "inside": 889,
+      "inside_exact": 302,
+      "strict_inside": 302,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        8
+      ]
+    },
+    "gsvp_adj": {
+      "place": 360,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 621,
+      "pass": [
+        39,
+        53,
+        65,
+        21,
+        50,
+        50,
+        32,
+        50
+      ],
+      "far_pass": [
+        107,
+        64,
+        56,
+        99,
+        89,
+        71,
+        95,
+        40
+      ],
+      "inside": 889,
+      "inside_exact": 309,
+      "strict_inside": 309,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "gsvp_stay": {
+      "place": 361,
+      "accepted": 1200,
+      "near": 0,
+      "gross": 631,
+      "pass": [
+        40,
+        49,
+        62,
+        20,
+        51,
+        48,
+        40,
+        51
+      ],
+      "far_pass": [
+        108,
+        63,
+        57,
+        105,
+        87,
+        71,
+        98,
+        42
+      ],
+      "inside": 889,
+      "inside_exact": 305,
+      "strict_inside": 305,
+      "outside_assigned": 311,
+      "outside_correct_reject": 0,
+      "reloc": [
+        7,
+        6
+      ]
+    },
+    "base_single": {
+      "place": 993,
+      "accepted": 1009,
+      "near": 1003,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        139,
+        89,
+        111,
+        79,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 767,
+      "strict_inside": 767,
+      "outside_assigned": 130,
+      "outside_correct_reject": 181,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "base_speed": {
+      "place": 1026,
+      "accepted": 1052,
+      "near": 1027,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        142,
+        98,
+        122,
+        92,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 780,
+      "strict_inside": 780,
+      "outside_assigned": 149,
+      "outside_correct_reject": 162,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "base_graph": {
+      "place": 1030,
+      "accepted": 1052,
+      "near": 1034,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        140,
+        98,
+        122,
+        92,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 786,
+      "strict_inside": 786,
+      "outside_assigned": 149,
+      "outside_correct_reject": 162,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "base_cold": {
+      "place": 1000,
+      "accepted": 1020,
+      "near": 1002,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        141,
+        90,
+        113,
+        87,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 768,
+      "strict_inside": 768,
+      "outside_assigned": 138,
+      "outside_correct_reject": 173,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "rotate_single": {
+      "place": 1027,
+      "accepted": 1046,
+      "near": 1036,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        140,
+        102,
+        129,
+        81,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 784,
+      "strict_inside": 784,
+      "outside_assigned": 149,
+      "outside_correct_reject": 162,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "rotate_speed": {
+      "place": 1062,
+      "accepted": 1092,
+      "near": 1059,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        142,
+        114,
+        137,
+        97,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 799,
+      "strict_inside": 799,
+      "outside_assigned": 168,
+      "outside_correct_reject": 143,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "rotate_graph": {
+      "place": 1066,
+      "accepted": 1092,
+      "near": 1066,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        140,
+        114,
+        137,
+        97,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 805,
+      "strict_inside": 805,
+      "outside_assigned": 168,
+      "outside_correct_reject": 143,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "rotate_cold": {
+      "place": 1038,
+      "accepted": 1058,
+      "near": 1035,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        141,
+        109,
+        127,
+        92,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 783,
+      "strict_inside": 783,
+      "outside_assigned": 157,
+      "outside_correct_reject": 154,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "turn_random_single": {
+      "place": 998,
+      "accepted": 1015,
+      "near": 1008,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        141,
+        91,
+        111,
+        80,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 767,
+      "strict_inside": 767,
+      "outside_assigned": 136,
+      "outside_correct_reject": 175,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "turn_random_speed": {
+      "place": 1030,
+      "accepted": 1056,
+      "near": 1027,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        142,
+        98,
+        122,
+        96,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 781,
+      "strict_inside": 781,
+      "outside_assigned": 153,
+      "outside_correct_reject": 158,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "turn_random_graph": {
+      "place": 1034,
+      "accepted": 1056,
+      "near": 1034,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        140,
+        98,
+        122,
+        96,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 787,
+      "strict_inside": 787,
+      "outside_assigned": 153,
+      "outside_correct_reject": 158,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "turn_random_cold": {
+      "place": 1004,
+      "accepted": 1024,
+      "near": 1006,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        141,
+        94,
+        113,
+        87,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 768,
+      "strict_inside": 768,
+      "outside_assigned": 140,
+      "outside_correct_reject": 171,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "turn_cover_single": {
+      "place": 1003,
+      "accepted": 1019,
+      "near": 1013,
+      "gross": 3,
+      "pass": [
+        147,
+        136,
+        146,
+        142,
+        89,
+        114,
+        79,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 773,
+      "strict_inside": 773,
+      "outside_assigned": 134,
+      "outside_correct_reject": 177,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "turn_cover_speed": {
+      "place": 1034,
+      "accepted": 1055,
+      "near": 1037,
+      "gross": 6,
+      "pass": [
+        149,
+        139,
+        143,
+        143,
+        98,
+        123,
+        92,
+        147
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 787,
+      "strict_inside": 787,
+      "outside_assigned": 149,
+      "outside_correct_reject": 162,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "turn_cover_graph": {
+      "place": 1036,
+      "accepted": 1055,
+      "near": 1042,
+      "gross": 2,
+      "pass": [
+        149,
+        139,
+        145,
+        141,
+        98,
+        123,
+        92,
+        149
+      ],
+      "far_pass": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 791,
+      "strict_inside": 791,
+      "outside_assigned": 149,
+      "outside_correct_reject": 162,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "turn_cover_cold": {
+      "place": 1007,
+      "accepted": 1027,
+      "near": 1010,
+      "gross": 6,
+      "pass": [
+        148,
+        137,
+        142,
+        142,
+        90,
+        115,
+        87,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 772,
+      "strict_inside": 772,
+      "outside_assigned": 140,
+      "outside_correct_reject": 171,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "risk_single": {
+      "place": 1010,
+      "accepted": 1026,
+      "near": 1020,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        139,
+        98,
+        119,
+        79,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 773,
+      "strict_inside": 773,
+      "outside_assigned": 141,
+      "outside_correct_reject": 170,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "risk_speed": {
+      "place": 1047,
+      "accepted": 1075,
+      "near": 1051,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        142,
+        116,
+        125,
+        92,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 785,
+      "strict_inside": 785,
+      "outside_assigned": 165,
+      "outside_correct_reject": 146,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "risk_graph": {
+      "place": 1051,
+      "accepted": 1075,
+      "near": 1058,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        140,
+        116,
+        125,
+        92,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 791,
+      "strict_inside": 791,
+      "outside_assigned": 165,
+      "outside_correct_reject": 146,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "risk_cold": {
+      "place": 1022,
+      "accepted": 1042,
+      "near": 1026,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        141,
+        107,
+        118,
+        87,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 772,
+      "strict_inside": 772,
+      "outside_assigned": 156,
+      "outside_correct_reject": 155,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "guard_single": {
+      "place": 1005,
+      "accepted": 1022,
+      "near": 1016,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        139,
+        97,
+        115,
+        79,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 770,
+      "strict_inside": 770,
+      "outside_assigned": 139,
+      "outside_correct_reject": 172,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "guard_speed": {
+      "place": 1045,
+      "accepted": 1073,
+      "near": 1049,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        142,
+        115,
+        124,
+        92,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 784,
+      "strict_inside": 784,
+      "outside_assigned": 163,
+      "outside_correct_reject": 148,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "guard_graph": {
+      "place": 1049,
+      "accepted": 1073,
+      "near": 1056,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        140,
+        115,
+        124,
+        92,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 790,
+      "strict_inside": 790,
+      "outside_assigned": 163,
+      "outside_correct_reject": 148,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "guard_cold": {
+      "place": 1013,
+      "accepted": 1033,
+      "near": 1017,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        141,
+        100,
+        116,
+        87,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 769,
+      "strict_inside": 769,
+      "outside_assigned": 148,
+      "outside_correct_reject": 163,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "rim_single": {
+      "place": 1033,
+      "accepted": 1050,
+      "near": 1040,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        142,
+        104,
+        130,
+        82,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 785,
+      "strict_inside": 785,
+      "outside_assigned": 152,
+      "outside_correct_reject": 159,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "rim_speed": {
+      "place": 1064,
+      "accepted": 1090,
+      "near": 1061,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        143,
+        115,
+        136,
+        98,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 799,
+      "strict_inside": 799,
+      "outside_assigned": 168,
+      "outside_correct_reject": 143,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "rim_graph": {
+      "place": 1068,
+      "accepted": 1090,
+      "near": 1068,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        141,
+        115,
+        136,
+        98,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 805,
+      "strict_inside": 805,
+      "outside_assigned": 168,
+      "outside_correct_reject": 143,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "rim_cold": {
+      "place": 1042,
+      "accepted": 1061,
+      "near": 1040,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        142,
+        108,
+        130,
+        93,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 787,
+      "strict_inside": 787,
+      "outside_assigned": 158,
+      "outside_correct_reject": 153,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "rim_move_single": {
+      "place": 1002,
+      "accepted": 1018,
+      "near": 1012,
+      "gross": 3,
+      "pass": [
+        143,
+        136,
+        146,
+        139,
+        95,
+        114,
+        79,
+        150
+      ],
+      "far_pass": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inside": 889,
+      "inside_exact": 771,
+      "strict_inside": 771,
+      "outside_assigned": 135,
+      "outside_correct_reject": 176,
+      "reloc": [
+        0,
+        0
+      ]
+    },
+    "rim_move_speed": {
+      "place": 1043,
+      "accepted": 1070,
+      "near": 1045,
+      "gross": 12,
+      "pass": [
+        143,
+        139,
+        143,
+        142,
+        114,
+        123,
+        92,
+        147
+      ],
+      "far_pass": [
+        6,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 784,
+      "strict_inside": 784,
+      "outside_assigned": 162,
+      "outside_correct_reject": 149,
+      "reloc": [
+        3,
+        3
+      ]
+    },
+    "rim_move_graph": {
+      "place": 1047,
+      "accepted": 1070,
+      "near": 1052,
+      "gross": 6,
+      "pass": [
+        145,
+        139,
+        145,
+        140,
+        114,
+        123,
+        92,
+        149
+      ],
+      "far_pass": [
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inside": 889,
+      "inside_exact": 790,
+      "strict_inside": 790,
+      "outside_assigned": 162,
+      "outside_correct_reject": 149,
+      "reloc": [
+        1,
+        1
+      ]
+    },
+    "rim_move_cold": {
+      "place": 1007,
+      "accepted": 1027,
+      "near": 1010,
+      "gross": 6,
+      "pass": [
+        144,
+        137,
+        142,
+        141,
+        94,
+        116,
+        87,
+        146
+      ],
+      "far_pass": [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "inside": 889,
+      "inside_exact": 769,
+      "strict_inside": 769,
+      "outside_assigned": 144,
+      "outside_correct_reject": 167,
+      "reloc": [
+        3,
+        3
+      ]
+    }
+  },
+  "shape": {
+    "g": {
+      "count": 35,
+      "split": 0,
+      "perimeter": 162.5,
+      "los": 0.9148571428571428,
+      "gap": 1.573754976371514,
+      "inside": 1.353668423396876,
+      "chance": 0.11030416666666666,
+      "switches": 26,
+      "visual": 0.11963695777128804,
+      "semantic": 0.013587380864508987,
+      "predict": 0.20837148267173466,
+      "salad": 456,
+      "xy": 491,
+      "base_speed": 1030
+    },
+    "gs": {
+      "count": 35,
+      "split": 0,
+      "perimeter": 169.60000000000002,
+      "los": 0.9124285714285715,
+      "gap": 1.5788679130956278,
+      "inside": 1.3528305079975753,
+      "chance": 0.11964305555555556,
+      "switches": 34,
+      "visual": 0.10253475193769583,
+      "semantic": 0.005952462300397164,
+      "predict": 0.19702071550771852,
+      "salad": 514,
+      "xy": 551,
+      "base_speed": 1030
+    },
+    "gv": {
+      "count": 35,
+      "split": 0,
+      "perimeter": 162.60000000000002,
+      "los": 0.9295714285714286,
+      "gap": 1.5055363792606298,
+      "inside": 1.358022003118034,
+      "chance": 0.10255972222222223,
+      "switches": 34,
+      "visual": 0.09536832555442677,
+      "semantic": 0.008396628888587762,
+      "predict": 0.2013448497679404,
+      "salad": 453,
+      "xy": 488,
+      "base_speed": 1030
+    },
+    "gp": {
+      "count": 35,
+      "split": 0,
+      "perimeter": 160.8,
+      "los": 0.914,
+      "gap": 1.4148877045637838,
+      "inside": 1.3634161357323094,
+      "chance": 0.09917499999999999,
+      "switches": 43,
+      "visual": 0.12090511302445173,
+      "semantic": 0.011631564203387247,
+      "predict": 0.06093414643907005,
+      "salad": 438,
+      "xy": 487,
+      "base_speed": 1027
+    },
+    "gsvp": {
+      "count": 35,
+      "split": 0,
+      "perimeter": 159.9,
+      "los": 0.9121428571428571,
+      "gap": 1.476056990671632,
+      "inside": 1.3598674259138008,
+      "chance": 0.10255972222222222,
+      "switches": 34,
+      "visual": 0.10167735135060213,
+      "semantic": 0.008671721351229327,
+      "predict": 0.10303643139575198,
+      "salad": 445,
+      "xy": 475,
+      "base_speed": 1030
+    }
+  }
+}

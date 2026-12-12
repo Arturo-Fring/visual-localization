@@ -1,0 +1,15 @@
+{
+  "fields": 32,
+  "grid": 429,
+  "samples": 182,
+  "jumps_m": [
+    11.648791900570025,
+    11.648791900570025
+  ],
+  "rotate_recovered": 54,
+  "rotate_gross": 1,
+  "rotate_unchanged": 376,
+  "move_recovered": 47,
+  "move_gross": 0,
+  "move_unchanged": 386
+}

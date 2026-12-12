@@ -5,7 +5,7 @@ import json
 import cv2
 import numpy as np
 import torch
-from field_data import DIVISORS, METHODS, N, P
+from field_data import DIVISORS, FINAL, METHODS, REPEAT, D, N, P
 from locate import CameraMap
 
 
@@ -36,7 +36,7 @@ def run():
     print(P, len(missed), flush=True)
     for divisor in DIVISORS:
         for mode in METHODS:
-            file = P / f"new_{mode}_{divisor}.npz"
+            file = (REPEAT / D.name if FINAL else P) / f"new_{mode}_{divisor}.npz"
             out = P / f"rescue_{mode}_{divisor}.json"
             data = np.load(file)
             n = len(data["xyz"])

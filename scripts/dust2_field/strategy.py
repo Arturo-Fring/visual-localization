@@ -11,6 +11,8 @@ from scipy.spatial.distance import cdist
 
 def select(utility, base, n):
     # Верхние оценки предельного выигрыша устаревают только в сторону завышения.
+    if len(utility) % 8 or not 0 <= n <= len(utility) // 8:
+        raise ValueError("Нужно восемь направлений на станцию и достижимый бюджет")
     chosen = []
     used = set()
     best = base.copy()

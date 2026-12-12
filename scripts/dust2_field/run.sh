@@ -10,12 +10,27 @@ case "$FIELD_ROUND" in
   1) sites=(mid court vault); dest=$W ;;
   2) dest=$W-second ;;
   3) dest=$W-third; version=3 ;;
+  4) dest=$W-stream ;;
   *) exit 2 ;;
 esac
 run_sites() {
     local site
     for site in "${sites[@]}"; do MOTION_ROOT=$B/$site "$@"; done
 }
+if [[ $FIELD_ROUND == 4 ]];then
+    case "$stage" in
+      plan) run_sites "$C" "$F/probes.py"; exit ;;
+      observe)
+        "$P" "$F/capture.py" probes "${sites[@]}"
+        run_sites "$G" "$F/observe.py"
+        run_sites "$G" "$F/rescue.py"; exit ;;
+      record) run_sites "$R/python" "$F/view_stream.py"; for site in "${sites[@]}";do "$R/rerun" rrd verify "$dest/$site/passive.rrd";done;exit ;;
+      live) run_sites "$G" "$F/live_check.py"; exit ;;
+      score) run_sites "$C" "$F/stream_check.py"; exit ;;
+      audit|evidence|test) ;;
+      *) exit 2 ;;
+    esac
+fi
 case "$stage" in
   plan)
     if [[ $FIELD_ROUND == 2 ]]; then "$ML" "$F/feasibility.py"
@@ -51,7 +66,7 @@ case "$stage" in
     run_sites "$C" "$F/sequence.py"
     "$ML" "$F/analysis_field.py" ;;
   record)
-    export XDG_CONFIG_HOME="$PWD/$W/config"
+    export RERUN_ANALYTICS_ENABLED=false XDG_CONFIG_HOME="$PWD/$W/config"
     mkdir -p "$XDG_CONFIG_HOME"
     for site in "${sites[@]}"; do
         export MOTION_ROOT=$B/$site
