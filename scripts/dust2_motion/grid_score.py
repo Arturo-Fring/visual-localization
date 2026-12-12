@@ -4,7 +4,6 @@ import json
 
 import numpy as np
 from common import D
-from evaluate import align, rotation, truth
 from scipy.spatial import cKDTree
 from space import grid
 
@@ -43,6 +42,8 @@ def stats(xy, c, refxy, refc):
 
 
 if __name__ == "__main__":
+    from evaluate import align, rotation, truth
+
     tr, _ = align("loops")
     s, r, t = tr
     cfg = np.load(D / "grid_pix_layer_0.45.npz")

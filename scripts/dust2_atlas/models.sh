@@ -11,5 +11,5 @@ for method in "$@"; do
       *) python_bin=$G ;;
     esac
     log="$MOTION_ROOT/$method-$mode.log"
-    "$python_bin" -u "$T/infer.py" "$method" "$mode" >"$log" 2>&1 || tail -10 "$log"
+    "$python_bin" -u "$T/infer.py" "$method" "$mode" >"$log" 2>&1 || { tail -10 "$log"; exit 1; }
 done
