@@ -19,6 +19,7 @@ def audit():
         ("shots", H / "shots"),
         ("sight", H / "sight"),
         ("test", H / "passes"),
+        ("offset", H / "offset"),
     ]:
         h = hashlib.sha256()
         seen = set()
@@ -31,12 +32,20 @@ def audit():
             h.update(digest)
         sets[key] = seen
         info[key] = {"n": len(files), "unique": len(seen), "sha256": h.hexdigest()}
+    assert len(sets["offset"]) == 600
+    assert not sets["offset"].intersection(
+        set.union(*(v for k, v in sets.items() if k != "offset"))
+    )
     assert len(sets["test"]) == 1200
     assert not sets["test"].intersection(
         set.union(*(v for k, v in sets.items() if k != "test"))
     )
     p = np.load(H / "eval/passes.npy").reshape(-1, 5)
     ref = np.load(D / "eval/plan.npz")["poses"]
+    q = np.load(H / "eval/offset.npy").reshape(-1, 5)
+    distances = cKDTree(ref[:, :2]).query(q[:, :2])[0]
+    assert min(distances) >= 0.5 and max(distances) <= 2
+    info["distance_offset"] = np.percentile(distances, [0, 25, 50, 75, 100]).tolist()
     near = cKDTree(ref[:, :2]).query(p[:, :2])[0]
     info["distance_all"] = np.percentile(near, [0, 25, 50, 75, 100]).tolist()
     info["far_38cm"] = int(sum(near >= 0.38))

@@ -10,23 +10,28 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 
 
-def routes(tag="graph"):
+def routes(tag="graph", support=None):
     g = json.loads((H / (tag + ".json")).read_text())
     n = len(g["parts"])
     weights = np.zeros((n, n))
     segments = {}
     for e in g["links"]:
+        if support is not None and not support[tuple(np.array(e["path"]).T)].all():
+            continue
         u, v = e["a"], e["b"]
         weights[u, v] = weights[v, u] = e["cost"]
         segments[u, v] = e["path"]
         segments[v, u] = e["path"][::-1]
     d, prev = dijkstra(csr_matrix(weights), return_predecessors=True)
-    assert np.isfinite(d).all()
+    if support is None:
+        assert np.isfinite(d).all()
     return g, d, prev, segments
 
 
 def route(s, t, graph):
     g, d, prev, segments = graph
+    if not (0 <= s < len(d) and 0 <= t < len(d) and np.isfinite(d[s, t])):
+        raise ValueError("Нет подтверждённого пути между этими компонентами")
     path = [t]
     while path[-1] != s:
         path.append(int(prev[s, path[-1]]))

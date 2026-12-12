@@ -83,7 +83,7 @@ def plan(site):
 
 def render(site, cam, mode):
     dest = OUT / site
-    if mode in ("passes", "offset"):
+    if mode in ("passes", "offset", "reserve"):
         poses = np.load(dest / "eval" / f"{mode}.npy").reshape(-1, 5)
     else:
         entries = np.load(dest / (mode + ".npz"))
@@ -98,8 +98,11 @@ def render(site, cam, mode):
         if f.exists():
             continue
         im = cam.capture(p[:3], optical(*p[3:]), False)[0][:, :, ::-1]
-        if mode in ("passes", "offset") and i // 150 in [1, 3, 4, 6]:
-            im = stress(im, 37000 + SITES.index(site) * 2000 + i)
+        if mode in ("passes", "offset", "reserve") and i // 150 in [1, 3, 4, 6]:
+            im = stress(
+                im,
+                (60000 if mode == "reserve" else 37000) + SITES.index(site) * 2000 + i,
+            )
         if not cv2.imwrite(str(f), im):
             raise OSError(f)
     print(site, mode, len(poses), flush=True)

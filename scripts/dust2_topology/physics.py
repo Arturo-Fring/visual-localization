@@ -89,26 +89,39 @@ def evaluate(site, physical, visual, props):
                 pts = bins.get((j, k))
                 if pts is not None and np.any(((pts >= low) & (pts <= high)).all(1)):
                     codes[i] = 3
-    graph = json.loads((dest / "graph.json").read_text())
-    sweep = []
-    for link in graph["links"]:
-        ids = np.ravel_multi_index(np.array(link["path"]).T, shape)
-        status = "clear"
-        for a, b in itertools.pairwise(ids):
-            if codes[a] != 4 or codes[b] != 4:
-                status = "cell"
-                break
-            if abs(height[a] - height[b]) > math.tan(math.radians(8)) * s * 0.1 + 0.012:
-                status = "step"
-                break
-            low = np.r_[np.minimum(xy[a], xy[b]) - rad, min(top[a], top[b]) + 0.045]
-            high = np.r_[np.maximum(xy[a], xy[b]) + rad, max(top[a], top[b]) + 0.65]
-            cube = box_tree(low, high)
-            if any(obj.overlap(cube) for obj in [world, view, *others]):
-                status = "swept"
-                break
-        sweep.append([link["a"], link["b"], status])
-    (dest / "eval/sweep.json").write_text(json.dumps(sweep) + "\n")
+    for tag in [
+        "graph",
+        "short",
+        "medium",
+        "strict",
+        *[f"{t}_{r}" for t in ("band", "area_margin") for r in (0.1, 0.426, 0.852)],
+    ]:
+        if not (dest / (tag + ".json")).exists():
+            continue
+        filename = "sweep.json" if tag == "graph" else "sweep_" + tag + ".json"
+        graph = json.loads((dest / (tag + ".json")).read_text())
+        sweep = []
+        for link in graph["links"]:
+            ids = np.ravel_multi_index(np.array(link["path"]).T, shape)
+            status = "clear"
+            for a, b in itertools.pairwise(ids):
+                if codes[a] != 4 or codes[b] != 4:
+                    status = "cell"
+                    break
+                if (
+                    abs(height[a] - height[b])
+                    > math.tan(math.radians(8)) * s * 0.1 + 0.012
+                ):
+                    status = "step"
+                    break
+                low = np.r_[np.minimum(xy[a], xy[b]) - rad, min(top[a], top[b]) + 0.045]
+                high = np.r_[np.maximum(xy[a], xy[b]) + rad, max(top[a], top[b]) + 0.65]
+                cube = box_tree(low, high)
+                if any(obj.overlap(cube) for obj in [world, view, *others]):
+                    status = "swept"
+                    break
+            sweep.append([link["a"], link["b"], status])
+        (dest / "eval" / filename).write_text(json.dumps(sweep) + "\n")
     print(site, np.bincount(codes), flush=True)
     np.savez(
         dest / "eval/physical.npz",

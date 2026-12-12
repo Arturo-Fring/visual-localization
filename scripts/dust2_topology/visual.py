@@ -62,23 +62,40 @@ def encode(tasks):
         print(D.name, tag, result.shape, flush=True)
 
 
-def pnp(offset=False):
+def pnp(offset=False, reserve=False):
     bank = CameraMap("clean", "safe")
-    path = H / ("offset_cache" if offset else "cache")
+    path = H / ("reserve_cache" if reserve else "offset_cache" if offset else "cache")
     path.mkdir(exist_ok=True)
     records = []
-    for i in range(600 if offset else 1200):
+    for i in range(900 if reserve else 600 if offset else 1200):
         f = path / f"{i:05}.npz"
         if f.exists():
             with np.load(f) as a:
                 p, d = a["p"], a["d"]
         else:
-            p, d = local(next(frames(H / ("offset" if offset else "passes"), [i])))
+            p, d = local(
+                next(
+                    frames(
+                        H
+                        / ("reserve" if reserve else "offset" if offset else "passes"),
+                        [i],
+                    )
+                )
+            )
             np.savez(f, p=p, d=d)
         r = bank.predict(p, d)
         r.pop("support", None)
         records.append(r)
-    (H / ("offset_pnp.json" if offset else "pnp.json")).write_text(json.dumps(records))
+    (
+        H
+        / (
+            "reserve_pnp.json"
+            if reserve
+            else "offset_pnp.json"
+            if offset
+            else "pnp.json"
+        )
+    ).write_text(json.dumps(records))
     print(D.name, "processed", len(records), flush=True)
 
 
@@ -86,6 +103,6 @@ if __name__ == "__main__":
     cv2.setNumThreads(1)
     torch.set_num_threads(2)
     if sys.argv[1] == "pnp":
-        pnp("--offset" in sys.argv)
+        pnp("--offset" in sys.argv, "--reserve" in sys.argv)
     else:
         encode(sys.argv[1:])

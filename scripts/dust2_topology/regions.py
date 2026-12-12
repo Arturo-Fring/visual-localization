@@ -20,12 +20,14 @@ def component(mask):
     return l == np.argmax(np.bincount(l[mask]))
 
 
-def distance(m):
+def distance(m, clean=False):
     # Отметаем пропуски и длинные скачки. Истинная скорость не используется.
     c = m.xyz[:, :2]
     dx = np.diff(c, axis=0)
     step = np.linalg.norm(dx, axis=1)
     j = np.flatnonzero((np.diff(m.ids) == 8) & (step <= 1.6 * np.median(step)))
+    if clean:
+        j = j[m.anchor[j] & m.anchor[j + 1]]
     samples = c[j, None] + dx[j, None] * np.linspace(0, 1, 24)[None, :, None]
     return cKDTree(samples.reshape(-1, 2)).query(m.xy)[0]
 

@@ -16,7 +16,7 @@ def plan():
     a = np.load(D / "eval/plan.npz")
     dist = cKDTree(a["poses"][:, :2]).query(gt)[0]
     free = (b["code"] == 4) & (dist >= 0.50) & (dist <= 2)
-    l, n = nd.label(free)
+    l, _ = nd.label(free)
     largest = np.argsort(np.bincount(l[free]))[::-1][:4]
     assert len(largest) == 4
     runs = []
