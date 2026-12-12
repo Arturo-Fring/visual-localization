@@ -76,6 +76,7 @@ case "$action" in
         for tag in survey localization drive; do "$R/python" "$S/view.py" "$tag"; done
         ;;
     check)
+        "$P" "$S/check_sim.py"
         "$C" "$S/check_motion.py"
         for tag in survey localization drive; do "$R/rerun" rrd verify "$D/$tag.rrd"; done
         "$R/python" "$S/readback.py"

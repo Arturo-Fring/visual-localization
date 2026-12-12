@@ -136,12 +136,16 @@ def prepare():
             continue
         queries.append(
             [
-                *([*pos, 0, 0, rng.uniform(0.49, 0.61)]),
+                pos[0],
+                pos[1],
+                pos[2] + rng.uniform(0.49, 0.61),
                 rng.uniform(-np.pi, np.pi),
                 np.deg2rad(rng.uniform(-7, 12)),
             ]
         )
     rng.shuffle(queries)
+    if np.shape(queries) != (len(queries), 5) or not np.isfinite(queries).all():
+        raise ValueError("Ожидаются конечные x, y, z, yaw, pitch")
     np.save(D / "eval/fresh.npy", queries)
     print("fresh", len(queries))
     for split in ["dev", "test"]:
