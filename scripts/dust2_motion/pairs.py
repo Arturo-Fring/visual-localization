@@ -6,22 +6,14 @@ from concurrent.futures import ThreadPoolExecutor
 
 import cv2
 import numpy as np
-import torch
 from common import D, key
 
 
-def main(tag, stride, loops):
-    cv2.setNumThreads(1)
-    folder = "control_rgb" if tag == "control" else "rgb"
-    ids = np.arange(0, len(list((D / folder).glob("*.png"))), stride)
-    path = D / tag
-    path.mkdir(exist_ok=True)
-    with ThreadPoolExecutor(5) as pool:
-        features = list(pool.map(lambda i: key(i, folder), ids))
+def pool_descriptors(features, *, legacy=False):
     # Усреднение локальных признаков и центрирование по коллекции для предложения пар.
     # Пустой кадр не должен превращать среднее по всей коллекции в NaN.
     valid = np.array([len(d) > 0 for _, d in features])
-    if os.getenv("MOTION_LEGACY_EMPTY") == "1":
+    if legacy:
         valid[:] = True
     if not valid.any():
         raise ValueError("Нет ни одного непустого дескриптора")
@@ -30,6 +22,22 @@ def main(tag, stride, loops):
         pooled[i] = features[i][1].mean(0)
     pooled[valid] -= pooled[valid].mean(0)
     pooled /= np.maximum(np.linalg.norm(pooled, axis=1, keepdims=True), 1e-8)
+    return pooled, valid
+
+
+def main(tag, stride, loops):
+    import torch
+
+    cv2.setNumThreads(1)
+    folder = "control_rgb" if tag == "control" else "rgb"
+    ids = np.arange(0, len(list((D / folder).glob("*.png"))), stride)
+    path = D / tag
+    path.mkdir(exist_ok=True)
+    with ThreadPoolExecutor(5) as pool:
+        features = list(pool.map(lambda i: key(i, folder), ids))
+    pooled, valid = pool_descriptors(
+        features, legacy=os.getenv("MOTION_LEGACY_EMPTY") == "1"
+    )
     pairs = set()
     for i, ranking in enumerate(np.argsort(-(pooled @ pooled.T), axis=1)):
         for j in range(i + 1, min(len(ids), i + 9)):

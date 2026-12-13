@@ -43,6 +43,8 @@ MODES = ("rotate", "turn_cover", "turn_random")
 
 
 def sites(split):
+    if split == "frontier":
+        return ("office",)
     if split == "stress":
         return (*KNOWN, "apartment_2")
     if split not in ("dev", "test"):
@@ -51,6 +53,8 @@ def sites(split):
 
 
 def clips(split):
+    if split == "frontier":
+        return [[("office", 120 * j + i) for i in range(120)] for j in range(10)]
     items = []
     for run in range(10):
         group = sites(split) if run < 5 else KNOWN

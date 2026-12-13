@@ -27,14 +27,14 @@ def read(folder):
     for f in sorted(folder.glob("clip??.npz")):
         with np.load(f) as z:
             rows.append({k: z[k] for k in ("m", "x", "j", "diagnostic")})
-    assert len(rows) == 25
+    assert len(rows) == len(clips(folder.name))
     return {k: np.concatenate([row[k] for row in rows]) for k in rows[0]}
 
 
-def refs():
+def refs(root=BASE):
     table = []
     for k, s in enumerate(KNOWN):
-        h = BASE / "topology" / s
+        h = root / "topology" / s
         f = np.load(h / "frame.npz")
         xy = f["xyz"][:, :2]
         ij = np.rint((xy - f["origin"]) / 0.1).astype(int)
@@ -45,20 +45,20 @@ def refs():
     return np.vstack(table)
 
 
-def context(split):
+def context(split, root=BASE):
     bank = np.load(BANK / "appearance.npz")["vec"]
     assert len(bank) == len(TAGS) * N * 2
     sim = {}
     extra = {}
     for s in sites(split):
-        sim[s] = np.load(BASE / split / s / "sim.npy")
+        sim[s] = np.load(root / split / s / "sim.npy")
         extra[s] = (
             np.load(ROOT / split / s / "appearance.npz")["vec"] @ bank.T
         ).reshape(len(sim[s]), len(TAGS), N * 2)
     order = [k for c in clips(split) for k in c]
     ref = np.stack([sim[s][i] for s, i in order])
     aug = np.stack([extra[s][i] for s, i in order])
-    return refs()[ref.argmax(1)], ref.max(1), aug
+    return refs(root)[ref.argmax(1)], ref.max(1), aug
 
 
 def candidates(z, mode):
@@ -103,6 +103,7 @@ def target(z):
     m = z["m"]
     return (
         (m[:, :, 1] == y[:, None, 0])
+        & (m[:, :, 9] >= 0)
         & (m[:, :, 4] == y[:, None, 3])
         & (y[:, None, 3] >= 0)
         & (np.linalg.norm(m[:, :, 2:4] - y[:, None, 1:3], axis=2) <= 0.25)
@@ -123,17 +124,17 @@ def fit():
             n_estimators=128, min_samples_leaf=12, random_state=21173, n_jobs=4
         ).fit(x, y[i, j])
         joblib.dump(clf, BASE / (mode + ".joblib"), compress=2)
-        if mode == "graph":
-            np.savez_compressed(BASE / "graph.npz", **arrays(clf))
+        if mode in ("graph", "temporal"):
+            np.savez_compressed(BASE / (mode + ".npz"), **arrays(clf))
         print(mode, len(i), x.shape[1], round(y[i, j].mean(), 3), flush=True)
 
 
-def predict(split):
+def predict(split, root=BASE):
     import joblib
 
-    folder = BASE / split
+    folder = root / split
     z = read(folder)
-    salad, reference, aug = context(split)
+    salad, reference, aug = context(split, root)
     results = {"SALAD": salad}
     scores = {}
     for mode in MODES:
@@ -161,4 +162,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "fit":
         fit()
     else:
-        predict(sys.argv[1])
+        predict(sys.argv[1], ROOT / sys.argv[2] if len(sys.argv) > 2 else BASE)

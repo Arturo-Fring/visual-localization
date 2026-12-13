@@ -117,7 +117,7 @@ def load_replay(folder):
         with np.load(path) as a:
             for k in a.files:
                 result.setdefault(k, []).append(a[k])
-    assert len(result["m"]) == 25
+    assert len(result["m"]) == len(clips(folder.name))
     return {k: np.concatenate(v) for k, v in result.items()}
 
 
@@ -136,6 +136,8 @@ def answers(z, folder):
         v = z["direct"][:, :, k]
         yield key, v[ids, v[:, :, 4].argmax(1)]
     yield "HLoc", np.load(folder / "hloc.npy")[:, :6]
+    if (folder / "xu20.npz").exists():
+        yield "Xu20Topo", np.load(folder / "xu20.npz")["answers"]
     for mode in ("flat", "one", "flow"):
         w, _ = posterior(z["x"], m, mode, np.load(".lab/dust2/lattice/paths.npz")[mode])
         j, p = decide(m, w)
@@ -250,6 +252,8 @@ def score(root, split):
             ],
         )
     for i, site in enumerate(KNOWN):
+        if site not in diag:
+            continue
         mask = (y[:, 0] == i) & (y[:, 3] >= 0)
         direct = z["direct"][:, i, 0]
         success = (np.linalg.norm(y[:, 1:3] - direct[:, 2:4], axis=1) <= 0.25) & (

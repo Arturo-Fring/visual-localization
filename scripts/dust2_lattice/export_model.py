@@ -18,14 +18,14 @@ def arrays(clf):
     threshold = np.concatenate([t.threshold for t in trees])
     values = np.concatenate([t.value[:, 0] for t in trees])
     prob = values[:, 1] / values.sum(1)
-    return dict(
-        starts=starts,
-        left=left,
-        right=right,
-        feature=feature,
-        threshold=threshold,
-        prob=prob,
-    )
+    return {
+        "starts": starts,
+        "left": left,
+        "right": right,
+        "feature": feature,
+        "threshold": threshold,
+        "prob": prob,
+    }
 
 
 def export():

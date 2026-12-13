@@ -30,7 +30,8 @@ class Tracker:
         p = raw["p"]
         proposals = []
         for i, m in enumerate(self.maps.values()):
-            ids = [4 * i, 4 * i + 1]
+            stride = len(raw["ix"]) // len(self.maps)
+            ids = [stride * i, stride * i + 1]
             proposals.extend(m.propose(p, raw["ix"][ids], raw["ratio"][ids]))
         geom = time.perf_counter()
         nodes = self.window.extend(gray, proposals, p, hist, sim)["h"]

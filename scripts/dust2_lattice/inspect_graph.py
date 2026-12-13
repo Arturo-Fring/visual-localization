@@ -170,7 +170,7 @@ def overview(maps, summary):
     )
 
 
-def matching(file, row, scene):
+def matching(file, row, scene, root=ROOT):
     rgb = cv2.imread(str(file))
     if row is None:
         frame(np.hstack([rgb, np.zeros_like(rgb)]))
@@ -183,9 +183,9 @@ def matching(file, row, scene):
     refs = bank["ids"][ids] if reserve else bank["ids"][bank["view"][ids]]
     r = int(np.bincount(refs.astype(int)).argmax())
     folder = (
-        ROOT / "field" / scene.site / "survey"
+        root / "field" / scene.site / "survey"
         if reserve
-        else ROOT / "atlas" / scene.site / "rgb"
+        else root / "atlas" / scene.site / "rgb"
     )
     other = cv2.imread(str(folder / f"{r:05}.png"))
     use = np.flatnonzero(refs == r)
@@ -200,7 +200,7 @@ def matching(file, row, scene):
     )
 
 
-def graph(history):
+def graph(history, names=MAPS):
     # Верхние две строки принадлежат разным картам. Показываем реальную генеалогию,
     # в том числе ветви, которые так и не стали победителями.
     coords = []
@@ -212,7 +212,7 @@ def graph(history):
         nxt = {}
         counts = [0, 0]
         for j, h in enumerate(nodes):
-            s = MAPS.index(h["site"])
+            s = names.index(h["site"])
             pos = [(col + 4 - len(history)) * 195 + 70, 35 + s * 270 + counts[s] * 10]
             counts[s] += 1
             coords.append(pos)

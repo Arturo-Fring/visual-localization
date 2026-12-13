@@ -122,6 +122,7 @@ def capture(site, stages=("dev", "test")):
             run, t = divmod(i, COUNT)
             seed = (
                 93591
+                + 94437 * (stage == "frontier")
                 + 56123 * (stage == "stress")
                 + (stage == "test") * 12300
                 + sites(stage).index(site) * 2360
