@@ -4,6 +4,8 @@ import sys
 import numpy as np
 ROOT=Path('.lab/dust2')
 Z=ROOT/'lattice'
+REPEAT='--repeat' in sys.argv
+PREFIX='new2' if REPEAT else 'new'
 SITES=('court','vault','mid')
 
 def plan(site):
@@ -11,7 +13,7 @@ def plan(site):
     from scipy.spatial import cKDTree
     from scipy.sparse.csgraph import dijkstra
     from regions import RasterGraph
-    rng=np.random.default_rng(90771+SITES.index(site))
+    rng=np.random.default_rng(90771+REPEAT*27811+SITES.index(site))
     h=ROOT/'topology'/site
     f=np.load(h/'frame.npz')
     b=np.load(h/'eval/physical.npz')
@@ -24,6 +26,9 @@ def plan(site):
     for series in (['field','field-second'] if site!='mid' else ['field']):
         x=np.load(ROOT/series/site/'eval/probes.npz')['poses']
         free&=cKDTree(x[:,:2]).query(w)[0]>=.2
+    if REPEAT:
+        prior=np.load(Z/('new'+site)/'eval/poses.npy')
+        free&=cKDTree(prior[:,:2]).query(w)[0]>=.2
     poses=[];intervals=[]
     for j in range(8):
         comp,_=nd.label(free&(d<=(2.25 if j<6 else 6)))
@@ -51,7 +56,7 @@ def plan(site):
         poses.append(np.c_[w[tuple(ij.T)],height,yaw,np.deg2rad(3+10*np.cos(t*.56+j))])
         intervals.append(dt)
     poses=np.vstack(poses)
-    dest=Z/('new'+site)
+    dest=Z/(PREFIX+site)
     (dest/'eval').mkdir(parents=True,exist_ok=True)
     file=dest/'eval/poses.npy'
     if file.exists():np.testing.assert_array_equal(np.load(file),poses)
@@ -66,14 +71,14 @@ def render():
     cv2.setNumThreads(1)
     cam=Raster()
     for j,site in enumerate(SITES):
-        p=Z/('new'+site)
+        p=Z/(PREFIX+site)
         (p/'rgb').mkdir(exist_ok=True)
         for i,v in enumerate(np.load(p/'eval/poses.npy')):
             frame=cam.capture(v[:3],optical(*v[3:]),False)[0][:,:,::-1]
-            if i//150%2:frame=stress(frame,487333+j*1200+i)
+            if i//150%2:frame=stress(frame,487333+REPEAT*10000+j*1200+i)
             # Непрозрачная заслонка с шумом, никакой передачи номера события локализатору.
             if i//150 in (1,4,7) and 60<=i%150<75:
-                frame=np.random.default_rng(87112+1200*j+i).integers(18,25,frame.shape,dtype='uint8')
+                frame=np.random.default_rng(87112+REPEAT*10000+1200*j+i).integers(18,25,frame.shape,dtype='uint8')
             if not cv2.imwrite(str(p/'rgb'/f'{i:05}.png'),frame):raise OSError(p)
         print(site,flush=True)
 if __name__=='__main__':

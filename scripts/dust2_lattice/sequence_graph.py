@@ -7,7 +7,7 @@ import cv2
 import numpy as np
 from geometry import MAPS,ROOT,Z,Scene
 
-SOURCES={'train':['field/court','field/vault'],'dev':['field-second/court','field-second/vault','field/mid'],'test':['newcourt','newvault','newmid']}
+SOURCES={'repeat':['new2court','new2vault','new2mid'],'train':['field/court','field/vault'],'dev':['field-second/court','field-second/vault','field/mid'],'test':['newcourt','newvault','newmid']}
 KINDS=('global','reserve','cov','spatial')
 
 def schedule(split):

@@ -90,7 +90,7 @@ def truth(split):
     for clip in schedule(split):
         for tag,i in clip:
             if tag not in targets:
-                site=tag.removeprefix('new').split('/')[-1]
+                site=tag.removeprefix('new2').removeprefix('new').split('/')[-1]
                 if site not in MAPS:
                     targets[tag]=np.tile([-1,0,0,-1,1],(1200,1))
                     y.append(targets[tag][i])
