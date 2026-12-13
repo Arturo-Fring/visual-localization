@@ -123,6 +123,8 @@ if __name__ == "__main__":
         records = clips(split)
         with Pool(4) as pool:
             result = np.vstack(pool.map(run, range(len(records))))
+            pool.close()
+            pool.join()
         np.save(folder / "hloc.npy", result)
         print(
             split, result.shape, result[:, 5].sum(), np.median(result[:, 6]), flush=True

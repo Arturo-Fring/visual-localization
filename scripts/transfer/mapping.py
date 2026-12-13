@@ -15,8 +15,16 @@ def zimage(d, i):
 def make_frame(d, h, version):
     from prune import keep, save
 
-    if version == "motion":
-        bank = dict(np.load(ROOT / "atlas" / d.name / "loops/sparse.npz"))
+    if version in ("motion", "finite"):
+        bank = dict(
+            np.load(
+                ROOT
+                / "atlas"
+                / d.name
+                / ("loops" if version == "motion" else "finite")
+                / "sparse.npz"
+            )
+        )
         save(bank, keep(bank), "clean")
     b = dict(np.load(d / "clean/sparse.npz"))
     use = b["valid"]
@@ -41,7 +49,7 @@ def make_frame(d, h, version):
         ok = (est > 0) & (z > 0.2) & (z < 12)
         if ok.any():
             ratio.append(np.median(z[ok] / est[ok]))
-    scale = np.median(ratio) if version == "motion" else 1.0
+    scale = np.median(ratio) if version in ("motion", "finite") else 1.0
     xyz = t[:, :, 3] @ basis * scale
     center = np.median(xyz, axis=0)
     xyz -= center

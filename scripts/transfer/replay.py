@@ -12,7 +12,7 @@ from inference import decide, posterior
 from pack import Links
 from reliability import Risk, forest
 from sequence_graph import Window
-from workspace import KNOWN, MODES, ROOT, SITES, clips
+from workspace import KNOWN, MODES, ROOT, clips, sites
 
 FROZEN = "docs/lab_evidence/dust2-lattice/online.npz"
 
@@ -164,7 +164,7 @@ if __name__ == "__main__":
                 np.load(folder / s / "sim.npy"),
                 np.load(ROOT / split / s / "dt.npy"),
             )
-            for s in SITES
+            for s in sites(split)
         }
         with Pool(6) as pool:
             for index in pool.imap_unordered(row, enumerate(clips(split))):

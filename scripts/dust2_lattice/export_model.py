@@ -5,8 +5,7 @@ import numpy as np
 from reliability import Z
 
 
-def export():
-    clf = joblib.load(Z / "soft.joblib")
+def arrays(clf):
     trees = [t.tree_ for t in clf.estimators_]
     starts = np.cumsum([0] + [t.node_count for t in trees[:-1]])
     left = np.concatenate(
@@ -19,15 +18,20 @@ def export():
     threshold = np.concatenate([t.threshold for t in trees])
     values = np.concatenate([t.value[:, 0] for t in trees])
     prob = values[:, 1] / values.sum(1)
-    np.savez_compressed(
-        Z / "online.npz",
+    return dict(
         starts=starts,
         left=left,
         right=right,
         feature=feature,
         threshold=threshold,
         prob=prob,
-        flow=np.load(Z / "paths.npz")["flow"],
+    )
+
+
+def export():
+    clf = joblib.load(Z / "soft.joblib")
+    np.savez_compressed(
+        Z / "online.npz", flow=np.load(Z / "paths.npz")["flow"], **arrays(clf)
     )
 
 

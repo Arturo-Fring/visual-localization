@@ -7,7 +7,7 @@ import numpy as np
 import torch
 from cache_guard import signature
 from measure import Bank
-from workspace import KNOWN, MODES, ROOT, SITES
+from workspace import KNOWN, MODES, ROOT, sites
 
 
 def banks(root, site, modes):
@@ -62,7 +62,7 @@ def run(version, splits):
     hloc = [hloc_model(group[0]) for group in paths]
     models = [Bank(f) for group in paths for f in group]
     for split in splits:
-        for site in SITES:
+        for site in sites(split):
             t = time.perf_counter()
             dest = root / split / site
             dest.mkdir(exist_ok=True, parents=True)

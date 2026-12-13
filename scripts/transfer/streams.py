@@ -6,11 +6,12 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(".lab/transfer")
-SITES = ("office", "apartment_0", "apartment_1")
+from workspace import sites
+
 COUNT = 120
 
 
-def plan(site):
+def plan(site, stages=("dev", "test")):
     from regions import RasterGraph, component
     from scipy.sparse.csgraph import dijkstra
     from scipy.spatial import cKDTree
@@ -21,7 +22,7 @@ def plan(site):
     base = component(d >= 0.45)
     grid = RasterGraph(base, 1 + (0.5 / np.maximum(d, 0.45)) ** 2)
     xy = grid.ij * 0.1 + nav["origin"]
-    unknown = site == SITES[-1]
+    unknown = site == sites(stages[0])[-1]
     if not unknown:
         survey = np.load(ROOT / "atlas" / site / "eval/survey.npy")
         delta = cKDTree(survey[:, :2]).query(xy)[0]
@@ -29,9 +30,12 @@ def plan(site):
     else:
         area = np.ones(len(xy), bool)
         delta = np.ones(len(xy))
-    for stage in ("dev", "test"):
+    for stage in stages:
         rng = np.random.default_rng(
-            116287 + SITES.index(site) * 199 + (stage == "test") * 3449
+            116287
+            + 12893 * (stage == "stress")
+            + sites(stage).index(site) * 199
+            + (stage == "test") * 3449
         )
         out = ROOT / stage / site
         (out / "eval").mkdir(exist_ok=True, parents=True)
@@ -42,6 +46,9 @@ def plan(site):
             allowed = area & (delta > 0.3)
             if site == "office" and run >= 8:
                 allowed = (~area) & (delta > 1) & (delta < 5 if run == 8 else delta > 8)
+            if stage == "stress" and site == "office":
+                # Старт у выхода с видом в сторону обследованной зоны.
+                allowed = (~area) & (delta > 0.5) & (delta < 2.5)
             options = np.flatnonzero(allowed)
             if not len(options):
                 options = np.flatnonzero(area)
@@ -75,6 +82,13 @@ def plan(site):
                 + (-1) ** run * 0.32 * t
                 + 0.7 * np.sin(0.72 * t + run)
             )
+            if stage == "stress" and site == "office":
+                anchor = survey[cKDTree(survey[:, :2]).query(loc[0])[1], :2] - loc[0]
+                yaw = (
+                    np.arctan2(anchor[1], anchor[0])
+                    + (-1) ** run * 0.12 * t
+                    + 0.45 * np.sin(0.61 * t + run)
+                )
             pitch = np.deg2rad(3 + 10 * np.sin(0.54 * t + run))
             height = nav["z"] + 0.55 + 0.055 * np.cos(0.48 * t + 0.7 * run)
             poses.append(np.c_[loc, height, yaw, pitch])
@@ -87,7 +101,7 @@ def plan(site):
         print(stage, site, len(poses), round(np.sum(intervals), 2), flush=True)
 
 
-def capture(site):
+def capture(site, stages=("dev", "test")):
     import cv2
     from raster import optical
     from render import camera
@@ -95,7 +109,7 @@ def capture(site):
 
     cv2.setNumThreads(1)
     cam = camera(site)
-    for stage in ("dev", "test"):
+    for stage in stages:
         out = ROOT / stage / site
         (out / "rgb").mkdir(exist_ok=True)
         poses = np.load(out / "eval/poses.npy")
@@ -106,7 +120,13 @@ def capture(site):
             rgb, _ = cam.capture(p[:3], optical(*p[3:]), False)
             frame = rgb[:, :, ::-1].copy()
             run, t = divmod(i, COUNT)
-            seed = 93591 + (stage == "test") * 12300 + SITES.index(site) * 2360 + i
+            seed = (
+                93591
+                + 56123 * (stage == "stress")
+                + (stage == "test") * 12300
+                + sites(stage).index(site) * 2360
+                + i
+            )
             if run % 2:
                 frame = stress(frame, seed)
             if run in (2, 3, 6, 7):
@@ -126,4 +146,6 @@ def capture(site):
 
 
 if __name__ == "__main__":
-    (plan if sys.argv[1] == "plan" else capture)(sys.argv[2])
+    (plan if sys.argv[1] == "plan" else capture)(
+        sys.argv[2], sys.argv[3:] or ("dev", "test")
+    )

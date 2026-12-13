@@ -20,9 +20,9 @@ def paths(tag):
         len(files)
         != (
             len(files)
-            if tag.startswith("atlas")
+            if tag.startswith("atlas") or tag == "boundary"
             else 600
-            if "apartment_1" in tag
+            if "apartment_1" in tag or "apartment_2" in tag
             else 1200
         )
         or not files

@@ -1,5 +1,6 @@
 """Временные пары и необязательные замыкания по визуальному сходству."""
 
+import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -18,14 +19,24 @@ def main(tag, stride, loops):
     with ThreadPoolExecutor(5) as pool:
         features = list(pool.map(lambda i: key(i, folder), ids))
     # Усреднение локальных признаков и центрирование по коллекции для предложения пар.
-    pooled = np.array([d.mean(0) for p, d in features])
-    pooled -= pooled.mean(0)
+    # Пустой кадр не должен превращать среднее по всей коллекции в NaN.
+    valid = np.array([len(d) > 0 for _, d in features])
+    if os.getenv("MOTION_LEGACY_EMPTY") == "1":
+        valid[:] = True
+    if not valid.any():
+        raise ValueError("Нет ни одного непустого дескриптора")
+    pooled = np.zeros((len(features), 128), dtype="f")
+    for i in np.flatnonzero(valid):
+        pooled[i] = features[i][1].mean(0)
+    pooled[valid] -= pooled[valid].mean(0)
     pooled /= np.maximum(np.linalg.norm(pooled, axis=1, keepdims=True), 1e-8)
     pairs = set()
     for i, ranking in enumerate(np.argsort(-(pooled @ pooled.T), axis=1)):
         for j in range(i + 1, min(len(ids), i + 9)):
             pairs.add((i, j))
-        for j in [int(j) for j in ranking if abs(j - i) > 10][:loops]:
+        for j in [int(j) for j in ranking if valid[i] and valid[j] and abs(j - i) > 10][
+            :loops
+        ]:
             pairs.add(tuple(sorted((i, j))))
     # Взаимные соседи и проверка отношения расстояний.
     n = max(len(d) for p, d in features)

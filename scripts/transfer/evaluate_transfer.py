@@ -9,7 +9,7 @@ from inference import decide, posterior
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
-from workspace import KNOWN, MODES, ROOT, SITES, clips
+from workspace import KNOWN, MODES, ROOT, clips, sites
 
 
 def alignment(root, site):
@@ -86,7 +86,7 @@ def inspect_routes(root, site):
 def truth(root, split):
     result = {}
     diag = {}
-    for index, s in enumerate(SITES):
+    for index, s in enumerate(sites(split)):
         a = np.load(ROOT / split / s / "eval/poses.npy")
         if s not in KNOWN:
             result[s] = np.tile([-1, 0.0, 0.0, -1, 0.0, -1.0, -1.0], (len(a), 1))

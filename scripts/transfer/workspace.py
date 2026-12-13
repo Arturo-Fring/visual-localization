@@ -42,12 +42,18 @@ SITES = (*KNOWN, "apartment_1")
 MODES = ("rotate", "turn_cover", "turn_random")
 
 
-def clips(split):
+def sites(split):
+    if split == "stress":
+        return (*KNOWN, "apartment_2")
     if split not in ("dev", "test"):
         raise ValueError(split)
+    return SITES
+
+
+def clips(split):
     items = []
     for run in range(10):
-        group = SITES if run < 5 else KNOWN
+        group = sites(split) if run < 5 else KNOWN
         cut = (43, 81, 39, 88, 60)[run] if run < 5 else 120
         for j, site in enumerate(group):
             items.append(
