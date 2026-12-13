@@ -1,0 +1,10636 @@
+{
+  "meta": {
+    "frames": 3600,
+    "known": 1512,
+    "outside": 888,
+    "unseen": 1200,
+    "both": 1049,
+    "ambiguous": 617,
+    "black": 135,
+    "seconds": 686.9600000000002
+  },
+  "methods": {
+    "safe": {
+      "ece": 0.09555555555555556,
+      "brier": 0.09555555555555556,
+      "high_bad": 310,
+      "high": 1540,
+      "bins": [
+        [
+          2060,
+          0.0,
+          0.01650485436893204
+        ],
+        [
+          1540,
+          1.0,
+          0.7987012987012987
+        ]
+      ],
+      "0.5": {
+        "correct": 1236,
+        "known": 1512,
+        "gross": 105,
+        "gross_known": 8,
+        "off": 294,
+        "false_map": 71,
+        "unseen": 13,
+        "accepted": 1540,
+        "miss": 266,
+        "joint": 1230,
+        "ambiguous_accept": 460,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 39,
+        "black_accept": 0,
+        "outside": 281
+      },
+      "0.8": {
+        "correct": 1236,
+        "known": 1512,
+        "gross": 105,
+        "gross_known": 8,
+        "off": 294,
+        "false_map": 71,
+        "unseen": 13,
+        "accepted": 1540,
+        "miss": 266,
+        "joint": 1230,
+        "blocks": [
+          [
+            218,
+            9,
+            14,
+            8,
+            18,
+            8,
+            218
+          ],
+          [
+            125,
+            7,
+            45,
+            0,
+            46,
+            16,
+            125
+          ],
+          [
+            300,
+            0,
+            0,
+            0,
+            0,
+            0,
+            300
+          ],
+          [
+            141,
+            12,
+            60,
+            12,
+            61,
+            8,
+            140
+          ],
+          [
+            158,
+            0,
+            62,
+            0,
+            63,
+            34,
+            157
+          ],
+          [
+            141,
+            0,
+            35,
+            0,
+            35,
+            32,
+            141
+          ],
+          [
+            17,
+            74,
+            78,
+            51,
+            79,
+            6,
+            14
+          ],
+          [
+            136,
+            3,
+            0,
+            0,
+            2,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 460,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 39,
+        "black_accept": 0,
+        "outside": 281,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            2,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            1.12,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            1,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1236,
+        "known": 1512,
+        "gross": 105,
+        "gross_known": 8,
+        "off": 294,
+        "false_map": 71,
+        "unseen": 13,
+        "accepted": 1540,
+        "miss": 266,
+        "joint": 1230,
+        "ambiguous_accept": 460,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 39,
+        "black_accept": 0,
+        "outside": 281
+      }
+    },
+    "strict": {
+      "ece": 0.04111111111111111,
+      "brier": 0.04111111111111111,
+      "high_bad": 113,
+      "high": 1342,
+      "bins": [
+        [
+          2258,
+          0.0,
+          0.01550044286979628
+        ],
+        [
+          1342,
+          1.0,
+          0.9157973174366617
+        ]
+      ],
+      "0.5": {
+        "correct": 1233,
+        "known": 1512,
+        "gross": 104,
+        "gross_known": 8,
+        "off": 99,
+        "false_map": 71,
+        "unseen": 13,
+        "accepted": 1342,
+        "miss": 269,
+        "joint": 1229,
+        "ambiguous_accept": 388,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 39,
+        "black_accept": 0,
+        "outside": 86
+      },
+      "0.8": {
+        "correct": 1233,
+        "known": 1512,
+        "gross": 104,
+        "gross_known": 8,
+        "off": 99,
+        "false_map": 71,
+        "unseen": 13,
+        "accepted": 1342,
+        "miss": 269,
+        "joint": 1229,
+        "blocks": [
+          [
+            218,
+            8,
+            4,
+            8,
+            8,
+            8,
+            218
+          ],
+          [
+            125,
+            7,
+            7,
+            0,
+            8,
+            16,
+            125
+          ],
+          [
+            300,
+            0,
+            0,
+            0,
+            0,
+            0,
+            300
+          ],
+          [
+            141,
+            12,
+            13,
+            12,
+            14,
+            8,
+            140
+          ],
+          [
+            157,
+            0,
+            0,
+            0,
+            1,
+            35,
+            156
+          ],
+          [
+            141,
+            0,
+            2,
+            0,
+            2,
+            32,
+            141
+          ],
+          [
+            15,
+            74,
+            73,
+            51,
+            74,
+            8,
+            14
+          ],
+          [
+            136,
+            3,
+            0,
+            0,
+            2,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 388,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 39,
+        "black_accept": 0,
+        "outside": 86,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            2,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            1.12,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            1,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1233,
+        "known": 1512,
+        "gross": 104,
+        "gross_known": 8,
+        "off": 99,
+        "false_map": 71,
+        "unseen": 13,
+        "accepted": 1342,
+        "miss": 269,
+        "joint": 1229,
+        "ambiguous_accept": 388,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 39,
+        "black_accept": 0,
+        "outside": 86
+      }
+    },
+    "pair": {
+      "ece": 0.02452201711779629,
+      "brier": 0.026430822952987064,
+      "high_bad": 25,
+      "high": 1202,
+      "bins": [
+        [
+          2130,
+          0.0037759997749098446,
+          0.003755868544600939
+        ],
+        [
+          30,
+          0.14135490458896946,
+          0.0
+        ],
+        [
+          33,
+          0.2509127265886011,
+          0.06060606060606061
+        ],
+        [
+          22,
+          0.35048402827958597,
+          0.13636363636363635
+        ],
+        [
+          22,
+          0.4597186767726956,
+          0.0
+        ],
+        [
+          15,
+          0.5572428292273969,
+          0.26666666666666666
+        ],
+        [
+          16,
+          0.6606094634240016,
+          0.375
+        ],
+        [
+          28,
+          0.7576320114059378,
+          0.39285714285714285
+        ],
+        [
+          53,
+          0.8565234008861161,
+          0.6037735849056604
+        ],
+        [
+          1251,
+          0.9898907474482336,
+          0.9656274980015987
+        ]
+      ],
+      "0.5": {
+        "correct": 1266,
+        "known": 1512,
+        "gross": 87,
+        "gross_known": 4,
+        "off": 91,
+        "false_map": 68,
+        "unseen": 6,
+        "accepted": 1363,
+        "miss": 240,
+        "joint": 1261,
+        "ambiguous_accept": 407,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 50,
+        "black_accept": 0,
+        "outside": 85
+      },
+      "0.8": {
+        "correct": 1244,
+        "known": 1512,
+        "gross": 54,
+        "gross_known": 3,
+        "off": 55,
+        "false_map": 41,
+        "unseen": 2,
+        "accepted": 1304,
+        "miss": 263,
+        "joint": 1240,
+        "blocks": [
+          [
+            221,
+            11,
+            12,
+            11,
+            12,
+            9,
+            221
+          ],
+          [
+            128,
+            3,
+            3,
+            3,
+            4,
+            13,
+            128
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            144,
+            7,
+            5,
+            4,
+            8,
+            3,
+            144
+          ],
+          [
+            162,
+            0,
+            0,
+            0,
+            1,
+            30,
+            160
+          ],
+          [
+            135,
+            0,
+            1,
+            0,
+            1,
+            38,
+            135
+          ],
+          [
+            19,
+            31,
+            32,
+            21,
+            32,
+            5,
+            17
+          ],
+          [
+            135,
+            0,
+            0,
+            0,
+            0,
+            165,
+            135
+          ]
+        ],
+        "ambiguous_accept": 383,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 29,
+        "black_accept": 0,
+        "outside": 53,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1210,
+        "known": 1512,
+        "gross": 37,
+        "gross_known": 2,
+        "off": 38,
+        "false_map": 28,
+        "unseen": 2,
+        "accepted": 1251,
+        "miss": 299,
+        "joint": 1208,
+        "ambiguous_accept": 366,
+        "ambiguous_joint": 347,
+        "ambiguous_gross": 17,
+        "black_accept": 0,
+        "outside": 36
+      },
+      "top30": {
+        "correct": 1073,
+        "known": 1512,
+        "gross": 5,
+        "gross_known": 1,
+        "off": 5,
+        "false_map": 0,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 437,
+        "joint": 1073,
+        "ambiguous_accept": 328,
+        "ambiguous_joint": 325,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 5
+      }
+    },
+    "cov": {
+      "ece": 0.029309586258302364,
+      "brier": 0.027611060133010318,
+      "high_bad": 23,
+      "high": 1194,
+      "bins": [
+        [
+          2075,
+          0.004158745746858474,
+          0.0014457831325301205
+        ],
+        [
+          54,
+          0.14535209450275727,
+          0.0
+        ],
+        [
+          38,
+          0.24724624163695616,
+          0.05263157894736842
+        ],
+        [
+          22,
+          0.34026501971105333,
+          0.045454545454545456
+        ],
+        [
+          28,
+          0.45566385814039684,
+          0.17857142857142858
+        ],
+        [
+          29,
+          0.5436470671567089,
+          0.3448275862068966
+        ],
+        [
+          24,
+          0.6405115773878173,
+          0.2916666666666667
+        ],
+        [
+          22,
+          0.7556444568317698,
+          0.4090909090909091
+        ],
+        [
+          66,
+          0.8589931229037203,
+          0.4696969696969697
+        ],
+        [
+          1242,
+          0.9902903038578366,
+          0.9718196457326892
+        ]
+      ],
+      "0.5": {
+        "correct": 1270,
+        "known": 1512,
+        "gross": 99,
+        "gross_known": 6,
+        "off": 105,
+        "false_map": 79,
+        "unseen": 7,
+        "accepted": 1383,
+        "miss": 234,
+        "joint": 1264,
+        "ambiguous_accept": 418,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 58,
+        "black_accept": 0,
+        "outside": 98
+      },
+      "0.8": {
+        "correct": 1243,
+        "known": 1512,
+        "gross": 57,
+        "gross_known": 4,
+        "off": 60,
+        "false_map": 42,
+        "unseen": 2,
+        "accepted": 1308,
+        "miss": 264,
+        "joint": 1238,
+        "blocks": [
+          [
+            222,
+            12,
+            12,
+            11,
+            13,
+            7,
+            222
+          ],
+          [
+            128,
+            3,
+            3,
+            3,
+            3,
+            14,
+            128
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            143,
+            6,
+            5,
+            3,
+            8,
+            4,
+            143
+          ],
+          [
+            162,
+            0,
+            2,
+            0,
+            3,
+            30,
+            161
+          ],
+          [
+            130,
+            1,
+            2,
+            1,
+            2,
+            43,
+            130
+          ],
+          [
+            22,
+            33,
+            34,
+            22,
+            34,
+            2,
+            19
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0,
+            164,
+            135
+          ]
+        ],
+        "ambiguous_accept": 384,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 29,
+        "black_accept": 0,
+        "outside": 58,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            2,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.24,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1209,
+        "known": 1512,
+        "gross": 31,
+        "gross_known": 1,
+        "off": 32,
+        "false_map": 23,
+        "unseen": 2,
+        "accepted": 1242,
+        "miss": 302,
+        "joint": 1207,
+        "ambiguous_accept": 361,
+        "ambiguous_joint": 347,
+        "ambiguous_gross": 14,
+        "black_accept": 0,
+        "outside": 30
+      },
+      "top30": {
+        "correct": 1074,
+        "known": 1512,
+        "gross": 5,
+        "gross_known": 1,
+        "off": 5,
+        "false_map": 1,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 437,
+        "joint": 1074,
+        "ambiguous_accept": 333,
+        "ambiguous_joint": 331,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 4
+      }
+    },
+    "dist": {
+      "ece": 0.02558742019771934,
+      "brier": 0.02508919714792465,
+      "high_bad": 25,
+      "high": 1195,
+      "bins": [
+        [
+          2108,
+          0.0038184768354197944,
+          0.0018975332068311196
+        ],
+        [
+          48,
+          0.14430911486507328,
+          0.020833333333333332
+        ],
+        [
+          28,
+          0.2383909757125303,
+          0.03571428571428571
+        ],
+        [
+          26,
+          0.3527641680178976,
+          0.0
+        ],
+        [
+          23,
+          0.4396624950292363,
+          0.043478260869565216
+        ],
+        [
+          21,
+          0.5606362381206031,
+          0.42857142857142855
+        ],
+        [
+          18,
+          0.6481164236965088,
+          0.3888888888888889
+        ],
+        [
+          21,
+          0.7391277437927549,
+          0.42857142857142855
+        ],
+        [
+          48,
+          0.8547593503352134,
+          0.5625
+        ],
+        [
+          1259,
+          0.9890308855379704,
+          0.9650516282764099
+        ]
+      ],
+      "0.5": {
+        "correct": 1274,
+        "known": 1512,
+        "gross": 82,
+        "gross_known": 4,
+        "off": 87,
+        "false_map": 62,
+        "unseen": 7,
+        "accepted": 1367,
+        "miss": 232,
+        "joint": 1267,
+        "ambiguous_accept": 402,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 43,
+        "black_accept": 0,
+        "outside": 80
+      },
+      "0.8": {
+        "correct": 1247,
+        "known": 1512,
+        "gross": 54,
+        "gross_known": 3,
+        "off": 55,
+        "false_map": 39,
+        "unseen": 2,
+        "accepted": 1307,
+        "miss": 260,
+        "joint": 1242,
+        "blocks": [
+          [
+            222,
+            11,
+            12,
+            11,
+            12,
+            8,
+            222
+          ],
+          [
+            129,
+            3,
+            3,
+            3,
+            4,
+            12,
+            129
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            144,
+            5,
+            3,
+            2,
+            6,
+            3,
+            144
+          ],
+          [
+            161,
+            0,
+            0,
+            0,
+            1,
+            31,
+            160
+          ],
+          [
+            135,
+            0,
+            1,
+            0,
+            1,
+            38,
+            135
+          ],
+          [
+            20,
+            33,
+            34,
+            21,
+            34,
+            4,
+            17
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0,
+            164,
+            135
+          ]
+        ],
+        "ambiguous_accept": 382,
+        "ambiguous_joint": 353,
+        "ambiguous_gross": 27,
+        "black_accept": 0,
+        "outside": 53,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1218,
+        "known": 1512,
+        "gross": 38,
+        "gross_known": 3,
+        "off": 37,
+        "false_map": 27,
+        "unseen": 2,
+        "accepted": 1259,
+        "miss": 290,
+        "joint": 1215,
+        "ambiguous_accept": 365,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 16,
+        "black_accept": 0,
+        "outside": 35
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 7,
+        "gross_known": 2,
+        "off": 6,
+        "false_map": 1,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 438,
+        "joint": 1072,
+        "ambiguous_accept": 330,
+        "ambiguous_joint": 328,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 5
+      }
+    },
+    "flat": {
+      "ece": 0.030378341097901582,
+      "brier": 0.02767920886875614,
+      "high_bad": 22,
+      "high": 1184,
+      "bins": [
+        [
+          2065,
+          0.004926161274308579,
+          0.0014527845036319612
+        ],
+        [
+          53,
+          0.1413664903099235,
+          0.0
+        ],
+        [
+          37,
+          0.24114696386008114,
+          0.02702702702702703
+        ],
+        [
+          25,
+          0.34071559497031584,
+          0.04
+        ],
+        [
+          36,
+          0.4439371120824229,
+          0.1111111111111111
+        ],
+        [
+          34,
+          0.5449468256570401,
+          0.2647058823529412
+        ],
+        [
+          20,
+          0.6505732753379047,
+          0.45
+        ],
+        [
+          27,
+          0.7574353262320638,
+          0.37037037037037035
+        ],
+        [
+          61,
+          0.8626556651897517,
+          0.5737704918032787
+        ],
+        [
+          1242,
+          0.9892613610294576,
+          0.9685990338164251
+        ]
+      ],
+      "0.5": {
+        "correct": 1275,
+        "known": 1512,
+        "gross": 96,
+        "gross_known": 5,
+        "off": 102,
+        "false_map": 75,
+        "unseen": 9,
+        "accepted": 1384,
+        "miss": 230,
+        "joint": 1266,
+        "ambiguous_accept": 413,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 53,
+        "black_accept": 0,
+        "outside": 93
+      },
+      "0.8": {
+        "correct": 1245,
+        "known": 1512,
+        "gross": 52,
+        "gross_known": 3,
+        "off": 53,
+        "false_map": 38,
+        "unseen": 2,
+        "accepted": 1303,
+        "miss": 262,
+        "joint": 1238,
+        "blocks": [
+          [
+            222,
+            11,
+            12,
+            11,
+            12,
+            8,
+            222
+          ],
+          [
+            129,
+            3,
+            3,
+            3,
+            4,
+            12,
+            129
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            143,
+            4,
+            2,
+            1,
+            5,
+            4,
+            143
+          ],
+          [
+            160,
+            0,
+            0,
+            0,
+            1,
+            32,
+            158
+          ],
+          [
+            133,
+            0,
+            1,
+            0,
+            1,
+            40,
+            133
+          ],
+          [
+            21,
+            32,
+            33,
+            21,
+            33,
+            3,
+            18
+          ],
+          [
+            137,
+            0,
+            0,
+            0,
+            0,
+            163,
+            135
+          ]
+        ],
+        "ambiguous_accept": 381,
+        "ambiguous_joint": 353,
+        "ambiguous_gross": 26,
+        "black_accept": 0,
+        "outside": 51,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1207,
+        "known": 1512,
+        "gross": 33,
+        "gross_known": 1,
+        "off": 34,
+        "false_map": 24,
+        "unseen": 2,
+        "accepted": 1242,
+        "miss": 304,
+        "joint": 1203,
+        "ambiguous_accept": 362,
+        "ambiguous_joint": 346,
+        "ambiguous_gross": 16,
+        "black_accept": 0,
+        "outside": 32
+      },
+      "top30": {
+        "correct": 1073,
+        "known": 1512,
+        "gross": 6,
+        "gross_known": 1,
+        "off": 6,
+        "false_map": 1,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 438,
+        "joint": 1072,
+        "ambiguous_accept": 334,
+        "ambiguous_joint": 332,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 5
+      }
+    },
+    "one": {
+      "ece": 0.0249393606367297,
+      "brier": 0.02341415744463732,
+      "high_bad": 22,
+      "high": 1188,
+      "bins": [
+        [
+          2074,
+          0.004908913487457073,
+          0.0009643201542912247
+        ],
+        [
+          61,
+          0.14133341698478902,
+          0.01639344262295082
+        ],
+        [
+          49,
+          0.24905158571016062,
+          0.02040816326530612
+        ],
+        [
+          30,
+          0.3526687857498291,
+          0.06666666666666667
+        ],
+        [
+          21,
+          0.45344748791217737,
+          0.23809523809523808
+        ],
+        [
+          21,
+          0.5498816286579579,
+          0.3333333333333333
+        ],
+        [
+          22,
+          0.6616618321616126,
+          0.4090909090909091
+        ],
+        [
+          35,
+          0.75323012241386,
+          0.4857142857142857
+        ],
+        [
+          50,
+          0.8602271741246392,
+          0.68
+        ],
+        [
+          1237,
+          0.9896481788719731,
+          0.9725141471301536
+        ]
+      ],
+      "0.5": {
+        "correct": 1276,
+        "known": 1512,
+        "gross": 81,
+        "gross_known": 6,
+        "off": 82,
+        "false_map": 60,
+        "unseen": 4,
+        "accepted": 1365,
+        "miss": 229,
+        "joint": 1270,
+        "ambiguous_accept": 403,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 43,
+        "black_accept": 0,
+        "outside": 78
+      },
+      "0.8": {
+        "correct": 1238,
+        "known": 1512,
+        "gross": 43,
+        "gross_known": 2,
+        "off": 46,
+        "false_map": 29,
+        "unseen": 2,
+        "accepted": 1287,
+        "miss": 271,
+        "joint": 1237,
+        "blocks": [
+          [
+            223,
+            6,
+            7,
+            6,
+            7,
+            7,
+            223
+          ],
+          [
+            128,
+            0,
+            0,
+            0,
+            0,
+            14,
+            128
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            143,
+            2,
+            2,
+            0,
+            4,
+            5,
+            143
+          ],
+          [
+            156,
+            0,
+            0,
+            0,
+            1,
+            36,
+            156
+          ],
+          [
+            134,
+            0,
+            1,
+            0,
+            1,
+            39,
+            134
+          ],
+          [
+            20,
+            33,
+            34,
+            21,
+            34,
+            4,
+            19
+          ],
+          [
+            134,
+            0,
+            0,
+            0,
+            0,
+            166,
+            134
+          ]
+        ],
+        "ambiguous_accept": 369,
+        "ambiguous_joint": 351,
+        "ambiguous_gross": 16,
+        "black_accept": 0,
+        "outside": 44,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1204,
+        "known": 1512,
+        "gross": 32,
+        "gross_known": 1,
+        "off": 32,
+        "false_map": 19,
+        "unseen": 2,
+        "accepted": 1237,
+        "miss": 307,
+        "joint": 1203,
+        "ambiguous_accept": 356,
+        "ambiguous_joint": 346,
+        "ambiguous_gross": 9,
+        "black_accept": 0,
+        "outside": 30
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 8,
+        "gross_known": 0,
+        "off": 8,
+        "false_map": 3,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 440,
+        "joint": 1072,
+        "ambiguous_accept": 334,
+        "ambiguous_joint": 330,
+        "ambiguous_gross": 4,
+        "black_accept": 0,
+        "outside": 7
+      }
+    },
+    "flow": {
+      "ece": 0.0277528587493633,
+      "brier": 0.026428333576476143,
+      "high_bad": 20,
+      "high": 1179,
+      "bins": [
+        [
+          2053,
+          0.005166325090955312,
+          0.0014612761811982464
+        ],
+        [
+          64,
+          0.14158340871417197,
+          0.015625
+        ],
+        [
+          46,
+          0.24308049457371922,
+          0.043478260869565216
+        ],
+        [
+          35,
+          0.34611050740413657,
+          0.05714285714285714
+        ],
+        [
+          33,
+          0.45095349591100947,
+          0.18181818181818182
+        ],
+        [
+          21,
+          0.5536981042343693,
+          0.3333333333333333
+        ],
+        [
+          23,
+          0.6509873731126242,
+          0.5217391304347826
+        ],
+        [
+          29,
+          0.7589469293365098,
+          0.4827586206896552
+        ],
+        [
+          60,
+          0.8482164632039478,
+          0.5666666666666667
+        ],
+        [
+          1236,
+          0.9891283442881575,
+          0.9700647249190939
+        ]
+      ],
+      "0.5": {
+        "correct": 1272,
+        "known": 1512,
+        "gross": 91,
+        "gross_known": 6,
+        "off": 90,
+        "false_map": 71,
+        "unseen": 6,
+        "accepted": 1369,
+        "miss": 233,
+        "joint": 1266,
+        "ambiguous_accept": 408,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 50,
+        "black_accept": 0,
+        "outside": 84
+      },
+      "0.8": {
+        "correct": 1237,
+        "known": 1512,
+        "gross": 55,
+        "gross_known": 3,
+        "off": 55,
+        "false_map": 40,
+        "unseen": 2,
+        "accepted": 1296,
+        "miss": 271,
+        "joint": 1233,
+        "blocks": [
+          [
+            223,
+            11,
+            12,
+            11,
+            12,
+            7,
+            223
+          ],
+          [
+            127,
+            5,
+            5,
+            5,
+            5,
+            15,
+            127
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            144,
+            3,
+            1,
+            0,
+            4,
+            3,
+            144
+          ],
+          [
+            155,
+            0,
+            0,
+            0,
+            1,
+            37,
+            155
+          ],
+          [
+            132,
+            1,
+            1,
+            1,
+            1,
+            41,
+            132
+          ],
+          [
+            20,
+            33,
+            34,
+            21,
+            34,
+            4,
+            18
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0,
+            164,
+            134
+          ]
+        ],
+        "ambiguous_accept": 379,
+        "ambiguous_joint": 350,
+        "ambiguous_gross": 28,
+        "black_accept": 0,
+        "outside": 53,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            1.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1201,
+        "known": 1512,
+        "gross": 35,
+        "gross_known": 1,
+        "off": 34,
+        "false_map": 22,
+        "unseen": 2,
+        "accepted": 1236,
+        "miss": 310,
+        "joint": 1199,
+        "ambiguous_accept": 360,
+        "ambiguous_joint": 346,
+        "ambiguous_gross": 14,
+        "black_accept": 0,
+        "outside": 32
+      },
+      "top30": {
+        "correct": 1073,
+        "known": 1512,
+        "gross": 7,
+        "gross_known": 0,
+        "off": 7,
+        "false_map": 2,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 439,
+        "joint": 1072,
+        "ambiguous_accept": 333,
+        "ambiguous_joint": 330,
+        "ambiguous_gross": 3,
+        "black_accept": 0,
+        "outside": 6
+      }
+    },
+    "motion": {
+      "ece": 0.028257548065531834,
+      "brier": 0.02747237288432023,
+      "high_bad": 21,
+      "high": 1189,
+      "bins": [
+        [
+          2051,
+          0.004762915204051983,
+          0.0019502681618722574
+        ],
+        [
+          70,
+          0.1444467999169655,
+          0.04285714285714286
+        ],
+        [
+          45,
+          0.24864751051709877,
+          0.044444444444444446
+        ],
+        [
+          33,
+          0.35459227688179074,
+          0.06060606060606061
+        ],
+        [
+          29,
+          0.45314195952561437,
+          0.13793103448275862
+        ],
+        [
+          25,
+          0.554262660452196,
+          0.24
+        ],
+        [
+          13,
+          0.6601397849748458,
+          0.5384615384615384
+        ],
+        [
+          31,
+          0.7481945393175186,
+          0.45161290322580644
+        ],
+        [
+          65,
+          0.8594898269780791,
+          0.6307692307692307
+        ],
+        [
+          1238,
+          0.9897545273289249,
+          0.9676898222940227
+        ]
+      ],
+      "0.5": {
+        "correct": 1274,
+        "known": 1512,
+        "gross": 92,
+        "gross_known": 5,
+        "off": 92,
+        "false_map": 70,
+        "unseen": 5,
+        "accepted": 1372,
+        "miss": 232,
+        "joint": 1266,
+        "ambiguous_accept": 411,
+        "ambiguous_joint": 355,
+        "ambiguous_gross": 54,
+        "black_accept": 0,
+        "outside": 87
+      },
+      "0.8": {
+        "correct": 1243,
+        "known": 1512,
+        "gross": 57,
+        "gross_known": 5,
+        "off": 54,
+        "false_map": 41,
+        "unseen": 3,
+        "accepted": 1303,
+        "miss": 263,
+        "joint": 1239,
+        "blocks": [
+          [
+            224,
+            10,
+            10,
+            9,
+            11,
+            5,
+            224
+          ],
+          [
+            129,
+            7,
+            7,
+            7,
+            7,
+            13,
+            129
+          ],
+          [
+            300,
+            3,
+            3,
+            3,
+            3,
+            0,
+            300
+          ],
+          [
+            144,
+            3,
+            1,
+            0,
+            4,
+            3,
+            144
+          ],
+          [
+            156,
+            1,
+            1,
+            1,
+            2,
+            36,
+            156
+          ],
+          [
+            133,
+            1,
+            0,
+            1,
+            1,
+            39,
+            133
+          ],
+          [
+            20,
+            32,
+            32,
+            20,
+            32,
+            4,
+            18
+          ],
+          [
+            137,
+            0,
+            0,
+            0,
+            0,
+            163,
+            135
+          ]
+        ],
+        "ambiguous_accept": 381,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 26,
+        "black_accept": 0,
+        "outside": 51,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1202,
+        "known": 1512,
+        "gross": 36,
+        "gross_known": 1,
+        "off": 35,
+        "false_map": 23,
+        "unseen": 2,
+        "accepted": 1238,
+        "miss": 309,
+        "joint": 1198,
+        "ambiguous_accept": 360,
+        "ambiguous_joint": 346,
+        "ambiguous_gross": 14,
+        "black_accept": 0,
+        "outside": 33
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 8,
+        "gross_known": 0,
+        "off": 8,
+        "false_map": 3,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 440,
+        "joint": 1071,
+        "ambiguous_accept": 333,
+        "ambiguous_joint": 330,
+        "ambiguous_gross": 3,
+        "black_accept": 0,
+        "outside": 7
+      }
+    },
+    "graph": {
+      "ece": 0.026884577433735082,
+      "brier": 0.026933526611816954,
+      "high_bad": 28,
+      "high": 1182,
+      "bins": [
+        [
+          2052,
+          0.005049082531432397,
+          0.001949317738791423
+        ],
+        [
+          77,
+          0.1358001514719099,
+          0.03896103896103896
+        ],
+        [
+          53,
+          0.2467397018719908,
+          0.05660377358490566
+        ],
+        [
+          29,
+          0.3508252526214855,
+          0.10344827586206896
+        ],
+        [
+          17,
+          0.4493327829477999,
+          0.11764705882352941
+        ],
+        [
+          22,
+          0.5538409939027485,
+          0.18181818181818182
+        ],
+        [
+          24,
+          0.6512212037394934,
+          0.3333333333333333
+        ],
+        [
+          31,
+          0.7541998601975167,
+          0.7096774193548387
+        ],
+        [
+          54,
+          0.8590626679768434,
+          0.6851851851851852
+        ],
+        [
+          1241,
+          0.9899226151617871,
+          0.9629331184528606
+        ]
+      ],
+      "0.5": {
+        "correct": 1276,
+        "known": 1512,
+        "gross": 88,
+        "gross_known": 6,
+        "off": 89,
+        "false_map": 66,
+        "unseen": 5,
+        "accepted": 1372,
+        "miss": 229,
+        "joint": 1266,
+        "ambiguous_accept": 405,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 46,
+        "black_accept": 0,
+        "outside": 84
+      },
+      "0.8": {
+        "correct": 1238,
+        "known": 1512,
+        "gross": 53,
+        "gross_known": 4,
+        "off": 52,
+        "false_map": 38,
+        "unseen": 4,
+        "accepted": 1295,
+        "miss": 269,
+        "joint": 1232,
+        "blocks": [
+          [
+            224,
+            13,
+            13,
+            12,
+            14,
+            5,
+            224
+          ],
+          [
+            127,
+            3,
+            3,
+            3,
+            3,
+            15,
+            127
+          ],
+          [
+            300,
+            3,
+            3,
+            3,
+            3,
+            0,
+            300
+          ],
+          [
+            142,
+            3,
+            2,
+            1,
+            4,
+            6,
+            142
+          ],
+          [
+            157,
+            1,
+            1,
+            1,
+            2,
+            35,
+            157
+          ],
+          [
+            130,
+            1,
+            0,
+            1,
+            1,
+            42,
+            130
+          ],
+          [
+            20,
+            29,
+            30,
+            17,
+            30,
+            4,
+            17
+          ],
+          [
+            138,
+            0,
+            0,
+            0,
+            0,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 377,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 24,
+        "black_accept": 0,
+        "outside": 48,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1201,
+        "known": 1512,
+        "gross": 39,
+        "gross_known": 3,
+        "off": 37,
+        "false_map": 25,
+        "unseen": 3,
+        "accepted": 1241,
+        "miss": 308,
+        "joint": 1195,
+        "ambiguous_accept": 363,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 14,
+        "black_accept": 0,
+        "outside": 34
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 8,
+        "gross_known": 0,
+        "off": 8,
+        "false_map": 5,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 440,
+        "joint": 1069,
+        "ambiguous_accept": 327,
+        "ambiguous_joint": 326,
+        "ambiguous_gross": 1,
+        "black_accept": 0,
+        "outside": 7
+      }
+    },
+    "nofield": {
+      "ece": 0.02872388318189594,
+      "brier": 0.029651234420645947,
+      "high_bad": 33,
+      "high": 1180,
+      "bins": [
+        [
+          2041,
+          0.005693654217473241,
+          0.0039196472317491425
+        ],
+        [
+          80,
+          0.1438633353956872,
+          0.025
+        ],
+        [
+          54,
+          0.24598952878554292,
+          0.05555555555555555
+        ],
+        [
+          24,
+          0.3394420174276142,
+          0.125
+        ],
+        [
+          28,
+          0.4532532851371793,
+          0.14285714285714285
+        ],
+        [
+          25,
+          0.5550224592204787,
+          0.16
+        ],
+        [
+          22,
+          0.6535967247692812,
+          0.45454545454545453
+        ],
+        [
+          36,
+          0.7481700780551169,
+          0.5555555555555556
+        ],
+        [
+          50,
+          0.8610599396213142,
+          0.72
+        ],
+        [
+          1240,
+          0.9902525969292729,
+          0.9596774193548387
+        ]
+      ],
+      "0.5": {
+        "correct": 1268,
+        "known": 1512,
+        "gross": 100,
+        "gross_known": 6,
+        "off": 98,
+        "false_map": 76,
+        "unseen": 5,
+        "accepted": 1373,
+        "miss": 237,
+        "joint": 1260,
+        "ambiguous_accept": 412,
+        "ambiguous_joint": 355,
+        "ambiguous_gross": 54,
+        "black_accept": 0,
+        "outside": 93
+      },
+      "0.8": {
+        "correct": 1232,
+        "known": 1512,
+        "gross": 55,
+        "gross_known": 4,
+        "off": 53,
+        "false_map": 40,
+        "unseen": 2,
+        "accepted": 1290,
+        "miss": 275,
+        "joint": 1226,
+        "blocks": [
+          [
+            224,
+            13,
+            13,
+            12,
+            14,
+            5,
+            224
+          ],
+          [
+            127,
+            7,
+            7,
+            7,
+            7,
+            15,
+            127
+          ],
+          [
+            300,
+            1,
+            1,
+            1,
+            1,
+            0,
+            300
+          ],
+          [
+            143,
+            3,
+            2,
+            1,
+            4,
+            5,
+            143
+          ],
+          [
+            152,
+            1,
+            1,
+            1,
+            2,
+            40,
+            152
+          ],
+          [
+            128,
+            1,
+            0,
+            1,
+            1,
+            44,
+            128
+          ],
+          [
+            20,
+            29,
+            29,
+            17,
+            29,
+            4,
+            17
+          ],
+          [
+            138,
+            0,
+            0,
+            0,
+            0,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 381,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 28,
+        "black_accept": 0,
+        "outside": 51,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            3.44,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1196,
+        "known": 1512,
+        "gross": 43,
+        "gross_known": 4,
+        "off": 40,
+        "false_map": 28,
+        "unseen": 2,
+        "accepted": 1240,
+        "miss": 312,
+        "joint": 1190,
+        "ambiguous_accept": 367,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 18,
+        "black_accept": 0,
+        "outside": 38
+      },
+      "top30": {
+        "correct": 1067,
+        "known": 1512,
+        "gross": 13,
+        "gross_known": 0,
+        "off": 13,
+        "false_map": 6,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 445,
+        "joint": 1064,
+        "ambiguous_accept": 328,
+        "ambiguous_joint": 324,
+        "ambiguous_gross": 4,
+        "black_accept": 0,
+        "outside": 13
+      }
+    },
+    "nosem": {
+      "ece": 0.026876682483558914,
+      "brier": 0.026925760849028188,
+      "high_bad": 29,
+      "high": 1183,
+      "bins": [
+        [
+          2052,
+          0.005045823874682009,
+          0.001949317738791423
+        ],
+        [
+          77,
+          0.1355932280034136,
+          0.03896103896103896
+        ],
+        [
+          53,
+          0.24667582478770902,
+          0.05660377358490566
+        ],
+        [
+          29,
+          0.3506142680717876,
+          0.10344827586206896
+        ],
+        [
+          17,
+          0.4491651464270093,
+          0.11764705882352941
+        ],
+        [
+          22,
+          0.5538408166289895,
+          0.18181818181818182
+        ],
+        [
+          23,
+          0.648984510220133,
+          0.34782608695652173
+        ],
+        [
+          32,
+          0.7526394378908148,
+          0.6875
+        ],
+        [
+          53,
+          0.8583350498872229,
+          0.6792452830188679
+        ],
+        [
+          1242,
+          0.9898522918350905,
+          0.9629629629629629
+        ]
+      ],
+      "0.5": {
+        "correct": 1276,
+        "known": 1512,
+        "gross": 88,
+        "gross_known": 6,
+        "off": 89,
+        "false_map": 66,
+        "unseen": 5,
+        "accepted": 1372,
+        "miss": 229,
+        "joint": 1266,
+        "ambiguous_accept": 405,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 46,
+        "black_accept": 0,
+        "outside": 84
+      },
+      "0.8": {
+        "correct": 1238,
+        "known": 1512,
+        "gross": 53,
+        "gross_known": 4,
+        "off": 52,
+        "false_map": 38,
+        "unseen": 4,
+        "accepted": 1295,
+        "miss": 269,
+        "joint": 1232,
+        "blocks": [
+          [
+            224,
+            13,
+            13,
+            12,
+            14,
+            5,
+            224
+          ],
+          [
+            127,
+            3,
+            3,
+            3,
+            3,
+            15,
+            127
+          ],
+          [
+            300,
+            3,
+            3,
+            3,
+            3,
+            0,
+            300
+          ],
+          [
+            142,
+            3,
+            2,
+            1,
+            4,
+            6,
+            142
+          ],
+          [
+            157,
+            1,
+            1,
+            1,
+            2,
+            35,
+            157
+          ],
+          [
+            130,
+            1,
+            0,
+            1,
+            1,
+            42,
+            130
+          ],
+          [
+            20,
+            29,
+            30,
+            17,
+            30,
+            4,
+            17
+          ],
+          [
+            138,
+            0,
+            0,
+            0,
+            0,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 377,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 24,
+        "black_accept": 0,
+        "outside": 48,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1202,
+        "known": 1512,
+        "gross": 39,
+        "gross_known": 3,
+        "off": 37,
+        "false_map": 25,
+        "unseen": 3,
+        "accepted": 1242,
+        "miss": 307,
+        "joint": 1196,
+        "ambiguous_accept": 363,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 14,
+        "black_accept": 0,
+        "outside": 34
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 8,
+        "gross_known": 0,
+        "off": 8,
+        "false_map": 5,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 440,
+        "joint": 1069,
+        "ambiguous_accept": 327,
+        "ambiguous_joint": 326,
+        "ambiguous_gross": 1,
+        "black_accept": 0,
+        "outside": 7
+      }
+    },
+    "novisual": {
+      "ece": 0.026326186402590063,
+      "brier": 0.026396994802933157,
+      "high_bad": 27,
+      "high": 1181,
+      "bins": [
+        [
+          2059,
+          0.005204393555703554,
+          0.001942690626517727
+        ],
+        [
+          78,
+          0.13921465819129872,
+          0.02564102564102564
+        ],
+        [
+          45,
+          0.24512968559379095,
+          0.08888888888888889
+        ],
+        [
+          33,
+          0.34127648121147625,
+          0.09090909090909091
+        ],
+        [
+          14,
+          0.4528901791384459,
+          0.0
+        ],
+        [
+          23,
+          0.5510783015292082,
+          0.2608695652173913
+        ],
+        [
+          20,
+          0.6421194937097952,
+          0.4
+        ],
+        [
+          31,
+          0.757841728322886,
+          0.6451612903225806
+        ],
+        [
+          54,
+          0.8547321827737083,
+          0.6666666666666666
+        ],
+        [
+          1243,
+          0.9898635855852087,
+          0.9637972646822205
+        ]
+      ],
+      "0.5": {
+        "correct": 1278,
+        "known": 1512,
+        "gross": 85,
+        "gross_known": 6,
+        "off": 86,
+        "false_map": 63,
+        "unseen": 5,
+        "accepted": 1371,
+        "miss": 227,
+        "joint": 1268,
+        "ambiguous_accept": 402,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 43,
+        "black_accept": 0,
+        "outside": 81
+      },
+      "0.8": {
+        "correct": 1240,
+        "known": 1512,
+        "gross": 53,
+        "gross_known": 4,
+        "off": 52,
+        "false_map": 38,
+        "unseen": 4,
+        "accepted": 1297,
+        "miss": 267,
+        "joint": 1234,
+        "blocks": [
+          [
+            224,
+            12,
+            12,
+            11,
+            13,
+            5,
+            224
+          ],
+          [
+            127,
+            3,
+            3,
+            3,
+            3,
+            15,
+            127
+          ],
+          [
+            300,
+            3,
+            3,
+            3,
+            3,
+            0,
+            300
+          ],
+          [
+            142,
+            3,
+            2,
+            1,
+            4,
+            6,
+            142
+          ],
+          [
+            158,
+            1,
+            1,
+            1,
+            2,
+            34,
+            158
+          ],
+          [
+            131,
+            1,
+            0,
+            1,
+            1,
+            41,
+            131
+          ],
+          [
+            20,
+            30,
+            31,
+            18,
+            31,
+            4,
+            17
+          ],
+          [
+            138,
+            0,
+            0,
+            0,
+            0,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 376,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 23,
+        "black_accept": 0,
+        "outside": 48,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1204,
+        "known": 1512,
+        "gross": 38,
+        "gross_known": 3,
+        "off": 36,
+        "false_map": 24,
+        "unseen": 3,
+        "accepted": 1243,
+        "miss": 305,
+        "joint": 1198,
+        "ambiguous_accept": 362,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 13,
+        "black_accept": 0,
+        "outside": 33
+      },
+      "top30": {
+        "correct": 1073,
+        "known": 1512,
+        "gross": 7,
+        "gross_known": 0,
+        "off": 7,
+        "false_map": 5,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 439,
+        "joint": 1070,
+        "ambiguous_accept": 327,
+        "ambiguous_joint": 326,
+        "ambiguous_gross": 1,
+        "black_accept": 0,
+        "outside": 6
+      }
+    },
+    "lite": {
+      "ece": 0.02662039141482845,
+      "brier": 0.026225516576757632,
+      "high_bad": 28,
+      "high": 1182,
+      "bins": [
+        [
+          2062,
+          0.005376181922340314,
+          0.0019398642095053346
+        ],
+        [
+          74,
+          0.14207028898970556,
+          0.013513513513513514
+        ],
+        [
+          48,
+          0.24581944472686257,
+          0.08333333333333333
+        ],
+        [
+          29,
+          0.3411809498444037,
+          0.10344827586206896
+        ],
+        [
+          18,
+          0.4488700578436418,
+          0.05555555555555555
+        ],
+        [
+          20,
+          0.5534680330930813,
+          0.2
+        ],
+        [
+          21,
+          0.6389504062627348,
+          0.42857142857142855
+        ],
+        [
+          33,
+          0.7594240643225516,
+          0.6363636363636364
+        ],
+        [
+          54,
+          0.8578768561560091,
+          0.6851851851851852
+        ],
+        [
+          1241,
+          0.9899980782451797,
+          0.9637389202256245
+        ]
+      ],
+      "0.5": {
+        "correct": 1277,
+        "known": 1512,
+        "gross": 84,
+        "gross_known": 6,
+        "off": 85,
+        "false_map": 63,
+        "unseen": 5,
+        "accepted": 1369,
+        "miss": 228,
+        "joint": 1267,
+        "ambiguous_accept": 401,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 42,
+        "black_accept": 0,
+        "outside": 80
+      },
+      "0.8": {
+        "correct": 1239,
+        "known": 1512,
+        "gross": 52,
+        "gross_known": 4,
+        "off": 51,
+        "false_map": 37,
+        "unseen": 4,
+        "accepted": 1295,
+        "miss": 268,
+        "joint": 1233,
+        "blocks": [
+          [
+            224,
+            11,
+            11,
+            10,
+            12,
+            5,
+            224
+          ],
+          [
+            127,
+            3,
+            3,
+            3,
+            3,
+            15,
+            127
+          ],
+          [
+            300,
+            3,
+            3,
+            3,
+            3,
+            0,
+            300
+          ],
+          [
+            142,
+            3,
+            2,
+            1,
+            4,
+            6,
+            142
+          ],
+          [
+            158,
+            1,
+            1,
+            1,
+            2,
+            34,
+            158
+          ],
+          [
+            130,
+            1,
+            0,
+            1,
+            1,
+            42,
+            130
+          ],
+          [
+            20,
+            30,
+            31,
+            18,
+            31,
+            4,
+            17
+          ],
+          [
+            138,
+            0,
+            0,
+            0,
+            0,
+            162,
+            135
+          ]
+        ],
+        "ambiguous_accept": 375,
+        "ambiguous_joint": 352,
+        "ambiguous_gross": 22,
+        "black_accept": 0,
+        "outside": 47,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1202,
+        "known": 1512,
+        "gross": 38,
+        "gross_known": 3,
+        "off": 36,
+        "false_map": 24,
+        "unseen": 3,
+        "accepted": 1241,
+        "miss": 307,
+        "joint": 1196,
+        "ambiguous_accept": 362,
+        "ambiguous_joint": 348,
+        "ambiguous_gross": 13,
+        "black_accept": 0,
+        "outside": 33
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 8,
+        "gross_known": 0,
+        "off": 8,
+        "false_map": 5,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 440,
+        "joint": 1068,
+        "ambiguous_accept": 327,
+        "ambiguous_joint": 326,
+        "ambiguous_gross": 1,
+        "black_accept": 0,
+        "outside": 7
+      }
+    },
+    "neg_flat": {
+      "ece": 0.01666648171947543,
+      "brier": 0.022213769361002073,
+      "high_bad": 16,
+      "high": 1160,
+      "bins": [
+        [
+          2149,
+          0.0028976211672304786,
+          0.0018613308515588647
+        ],
+        [
+          44,
+          0.14140604675441343,
+          0.022727272727272728
+        ],
+        [
+          29,
+          0.24504730143448678,
+          0.034482758620689655
+        ],
+        [
+          17,
+          0.3417617427008333,
+          0.4117647058823529
+        ],
+        [
+          16,
+          0.4530169798302981,
+          0.25
+        ],
+        [
+          20,
+          0.5390409765643641,
+          0.55
+        ],
+        [
+          19,
+          0.6498071410064737,
+          0.47368421052631576
+        ],
+        [
+          28,
+          0.7533194011193348,
+          0.5
+        ],
+        [
+          51,
+          0.8528298177682367,
+          0.6274509803921569
+        ],
+        [
+          1227,
+          0.9892852537621933,
+          0.9731051344743277
+        ]
+      ],
+      "0.5": {
+        "correct": 1268,
+        "known": 1512,
+        "gross": 67,
+        "gross_known": 5,
+        "off": 70,
+        "false_map": 48,
+        "unseen": 5,
+        "accepted": 1345,
+        "miss": 237,
+        "joint": 1260,
+        "ambiguous_accept": 388,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 30,
+        "black_accept": 0,
+        "outside": 65
+      },
+      "0.8": {
+        "correct": 1233,
+        "known": 1512,
+        "gross": 41,
+        "gross_known": 3,
+        "off": 41,
+        "false_map": 29,
+        "unseen": 2,
+        "accepted": 1278,
+        "miss": 275,
+        "joint": 1226,
+        "blocks": [
+          [
+            220,
+            7,
+            8,
+            7,
+            8,
+            10,
+            220
+          ],
+          [
+            128,
+            0,
+            0,
+            0,
+            0,
+            14,
+            128
+          ],
+          [
+            299,
+            2,
+            2,
+            2,
+            2,
+            1,
+            299
+          ],
+          [
+            141,
+            3,
+            1,
+            0,
+            4,
+            6,
+            141
+          ],
+          [
+            161,
+            0,
+            0,
+            0,
+            1,
+            31,
+            160
+          ],
+          [
+            128,
+            0,
+            0,
+            0,
+            0,
+            45,
+            128
+          ],
+          [
+            21,
+            29,
+            30,
+            20,
+            30,
+            3,
+            17
+          ],
+          [
+            135,
+            0,
+            0,
+            0,
+            0,
+            165,
+            133
+          ]
+        ],
+        "ambiguous_accept": 367,
+        "ambiguous_joint": 349,
+        "ambiguous_gross": 17,
+        "black_accept": 0,
+        "outside": 39,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.24,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1197,
+        "known": 1512,
+        "gross": 27,
+        "gross_known": 3,
+        "off": 27,
+        "false_map": 16,
+        "unseen": 2,
+        "accepted": 1227,
+        "miss": 312,
+        "joint": 1194,
+        "ambiguous_accept": 355,
+        "ambiguous_joint": 345,
+        "ambiguous_gross": 9,
+        "black_accept": 0,
+        "outside": 25
+      },
+      "top30": {
+        "correct": 1072,
+        "known": 1512,
+        "gross": 7,
+        "gross_known": 1,
+        "off": 7,
+        "false_map": 1,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 439,
+        "joint": 1072,
+        "ambiguous_accept": 332,
+        "ambiguous_joint": 330,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 6
+      }
+    },
+    "neg_one": {
+      "ece": 0.013106312746630893,
+      "brier": 0.01933680376353812,
+      "high_bad": 20,
+      "high": 1156,
+      "bins": [
+        [
+          2155,
+          0.003803480665458803,
+          0.0013921113689095127
+        ],
+        [
+          40,
+          0.1459112964397593,
+          0.05
+        ],
+        [
+          35,
+          0.2431108879165419,
+          0.17142857142857143
+        ],
+        [
+          15,
+          0.33571442085154185,
+          0.13333333333333333
+        ],
+        [
+          20,
+          0.4587321409968966,
+          0.2
+        ],
+        [
+          17,
+          0.5571438852089573,
+          0.47058823529411764
+        ],
+        [
+          20,
+          0.6532977888991489,
+          0.4
+        ],
+        [
+          28,
+          0.7609651249687662,
+          0.75
+        ],
+        [
+          49,
+          0.8588116376950174,
+          0.7755102040816326
+        ],
+        [
+          1221,
+          0.9889470412888702,
+          0.9754299754299754
+        ]
+      ],
+      "0.5": {
+        "correct": 1271,
+        "known": 1512,
+        "gross": 56,
+        "gross_known": 5,
+        "off": 58,
+        "false_map": 38,
+        "unseen": 3,
+        "accepted": 1335,
+        "miss": 235,
+        "joint": 1266,
+        "ambiguous_accept": 383,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 24,
+        "black_accept": 0,
+        "outside": 55
+      },
+      "0.8": {
+        "correct": 1229,
+        "known": 1512,
+        "gross": 37,
+        "gross_known": 2,
+        "off": 39,
+        "false_map": 24,
+        "unseen": 2,
+        "accepted": 1270,
+        "miss": 281,
+        "joint": 1229,
+        "blocks": [
+          [
+            223,
+            1,
+            2,
+            1,
+            2,
+            7,
+            223
+          ],
+          [
+            128,
+            0,
+            0,
+            0,
+            0,
+            14,
+            128
+          ],
+          [
+            299,
+            2,
+            2,
+            2,
+            2,
+            1,
+            299
+          ],
+          [
+            142,
+            1,
+            2,
+            0,
+            3,
+            7,
+            142
+          ],
+          [
+            156,
+            0,
+            0,
+            0,
+            0,
+            37,
+            156
+          ],
+          [
+            128,
+            1,
+            0,
+            1,
+            1,
+            44,
+            128
+          ],
+          [
+            21,
+            32,
+            33,
+            20,
+            33,
+            3,
+            21
+          ],
+          [
+            132,
+            0,
+            0,
+            0,
+            0,
+            168,
+            132
+          ]
+        ],
+        "ambiguous_accept": 363,
+        "ambiguous_joint": 350,
+        "ambiguous_gross": 11,
+        "black_accept": 0,
+        "outside": 37,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1191,
+        "known": 1512,
+        "gross": 29,
+        "gross_known": 1,
+        "off": 29,
+        "false_map": 16,
+        "unseen": 1,
+        "accepted": 1221,
+        "miss": 320,
+        "joint": 1191,
+        "ambiguous_accept": 354,
+        "ambiguous_joint": 345,
+        "ambiguous_gross": 8,
+        "black_accept": 0,
+        "outside": 28
+      },
+      "top30": {
+        "correct": 1068,
+        "known": 1512,
+        "gross": 12,
+        "gross_known": 1,
+        "off": 11,
+        "false_map": 6,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 443,
+        "joint": 1068,
+        "ambiguous_accept": 331,
+        "ambiguous_joint": 327,
+        "ambiguous_gross": 4,
+        "black_accept": 0,
+        "outside": 11
+      }
+    },
+    "neg_flow": {
+      "ece": 0.01389426160174558,
+      "brier": 0.021419247901208693,
+      "high_bad": 14,
+      "high": 1141,
+      "bins": [
+        [
+          2144,
+          0.0033826443796289543,
+          0.0018656716417910447
+        ],
+        [
+          50,
+          0.14876305510867652,
+          0.02
+        ],
+        [
+          31,
+          0.23812716825212177,
+          0.16129032258064516
+        ],
+        [
+          20,
+          0.34587744514747565,
+          0.25
+        ],
+        [
+          18,
+          0.4546789758912746,
+          0.3888888888888889
+        ],
+        [
+          19,
+          0.5339557704878114,
+          0.47368421052631576
+        ],
+        [
+          23,
+          0.646990442139742,
+          0.5217391304347826
+        ],
+        [
+          27,
+          0.7504211224639415,
+          0.5555555555555556
+        ],
+        [
+          60,
+          0.8515908825776167,
+          0.6833333333333333
+        ],
+        [
+          1208,
+          0.9896211288960692,
+          0.9768211920529801
+        ]
+      ],
+      "0.5": {
+        "correct": 1264,
+        "known": 1512,
+        "gross": 66,
+        "gross_known": 5,
+        "off": 67,
+        "false_map": 48,
+        "unseen": 3,
+        "accepted": 1337,
+        "miss": 242,
+        "joint": 1257,
+        "ambiguous_accept": 389,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 31,
+        "black_accept": 0,
+        "outside": 64
+      },
+      "0.8": {
+        "correct": 1224,
+        "known": 1512,
+        "gross": 40,
+        "gross_known": 2,
+        "off": 41,
+        "false_map": 26,
+        "unseen": 2,
+        "accepted": 1268,
+        "miss": 285,
+        "joint": 1221,
+        "blocks": [
+          [
+            224,
+            6,
+            7,
+            6,
+            7,
+            6,
+            224
+          ],
+          [
+            128,
+            0,
+            0,
+            0,
+            0,
+            14,
+            128
+          ],
+          [
+            299,
+            2,
+            2,
+            2,
+            2,
+            1,
+            299
+          ],
+          [
+            140,
+            2,
+            1,
+            0,
+            3,
+            8,
+            140
+          ],
+          [
+            153,
+            0,
+            0,
+            0,
+            1,
+            39,
+            153
+          ],
+          [
+            127,
+            1,
+            1,
+            1,
+            1,
+            46,
+            127
+          ],
+          [
+            20,
+            29,
+            30,
+            17,
+            30,
+            4,
+            17
+          ],
+          [
+            133,
+            0,
+            0,
+            0,
+            0,
+            167,
+            133
+          ]
+        ],
+        "ambiguous_accept": 367,
+        "ambiguous_joint": 350,
+        "ambiguous_gross": 16,
+        "black_accept": 0,
+        "outside": 39,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.72,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1182,
+        "known": 1512,
+        "gross": 25,
+        "gross_known": 2,
+        "off": 24,
+        "false_map": 13,
+        "unseen": 1,
+        "accepted": 1208,
+        "miss": 328,
+        "joint": 1180,
+        "ambiguous_accept": 350,
+        "ambiguous_joint": 342,
+        "ambiguous_gross": 7,
+        "black_accept": 0,
+        "outside": 23
+      },
+      "top30": {
+        "correct": 1073,
+        "known": 1512,
+        "gross": 7,
+        "gross_known": 1,
+        "off": 6,
+        "false_map": 1,
+        "unseen": 1,
+        "accepted": 1080,
+        "miss": 438,
+        "joint": 1071,
+        "ambiguous_accept": 333,
+        "ambiguous_joint": 331,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 5
+      }
+    },
+    "neg_path_hard": {
+      "ece": 0.013143372536812054,
+      "brier": 0.02038550391466069,
+      "high_bad": 22,
+      "high": 1168,
+      "bins": [
+        [
+          2165,
+          0.003670905742836156,
+          0.0023094688221709007
+        ],
+        [
+          44,
+          0.13697944602919487,
+          0.09090909090909091
+        ],
+        [
+          29,
+          0.24783078057910912,
+          0.13793103448275862
+        ],
+        [
+          17,
+          0.3508590490570599,
+          0.23529411764705882
+        ],
+        [
+          15,
+          0.4638674572578249,
+          0.4
+        ],
+        [
+          12,
+          0.5449329764528886,
+          0.4166666666666667
+        ],
+        [
+          12,
+          0.6477627457828006,
+          0.3333333333333333
+        ],
+        [
+          20,
+          0.7558351386845139,
+          0.7
+        ],
+        [
+          51,
+          0.8511237029635284,
+          0.7058823529411765
+        ],
+        [
+          1235,
+          0.9906036161560393,
+          0.9724696356275304
+        ]
+      ],
+      "0.5": {
+        "correct": 1263,
+        "known": 1512,
+        "gross": 63,
+        "gross_known": 3,
+        "off": 63,
+        "false_map": 46,
+        "unseen": 3,
+        "accepted": 1330,
+        "miss": 245,
+        "joint": 1260,
+        "ambiguous_accept": 387,
+        "ambiguous_joint": 353,
+        "ambiguous_gross": 32,
+        "black_accept": 0,
+        "outside": 60
+      },
+      "0.8": {
+        "correct": 1238,
+        "known": 1512,
+        "gross": 46,
+        "gross_known": 1,
+        "off": 46,
+        "false_map": 32,
+        "unseen": 2,
+        "accepted": 1286,
+        "miss": 272,
+        "joint": 1237,
+        "blocks": [
+          [
+            222,
+            7,
+            8,
+            7,
+            8,
+            8,
+            222
+          ],
+          [
+            129,
+            5,
+            5,
+            5,
+            5,
+            13,
+            129
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            145,
+            1,
+            0,
+            0,
+            1,
+            4,
+            145
+          ],
+          [
+            156,
+            0,
+            0,
+            0,
+            1,
+            36,
+            156
+          ],
+          [
+            133,
+            0,
+            0,
+            0,
+            0,
+            40,
+            133
+          ],
+          [
+            20,
+            31,
+            31,
+            18,
+            31,
+            4,
+            19
+          ],
+          [
+            133,
+            0,
+            0,
+            0,
+            0,
+            167,
+            133
+          ]
+        ],
+        "ambiguous_accept": 372,
+        "ambiguous_joint": 351,
+        "ambiguous_gross": 20,
+        "black_accept": 0,
+        "outside": 44,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.52,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.2,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1202,
+        "known": 1512,
+        "gross": 31,
+        "gross_known": 1,
+        "off": 31,
+        "false_map": 19,
+        "unseen": 1,
+        "accepted": 1235,
+        "miss": 308,
+        "joint": 1201,
+        "ambiguous_accept": 357,
+        "ambiguous_joint": 346,
+        "ambiguous_gross": 10,
+        "black_accept": 0,
+        "outside": 30
+      },
+      "top30": {
+        "correct": 1067,
+        "known": 1512,
+        "gross": 13,
+        "gross_known": 0,
+        "off": 13,
+        "false_map": 6,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 445,
+        "joint": 1067,
+        "ambiguous_accept": 323,
+        "ambiguous_joint": 320,
+        "ambiguous_gross": 3,
+        "black_accept": 0,
+        "outside": 13
+      }
+    },
+    "neg_path": {
+      "ece": 0.013098383083611977,
+      "brier": 0.019639786610686355,
+      "high_bad": 22,
+      "high": 1169,
+      "bins": [
+        [
+          2166,
+          0.0036799119000746282,
+          0.0018467220683287165
+        ],
+        [
+          42,
+          0.1366827817400422,
+          0.07142857142857142
+        ],
+        [
+          33,
+          0.246209700242814,
+          0.12121212121212122
+        ],
+        [
+          13,
+          0.35175092161040883,
+          0.23076923076923078
+        ],
+        [
+          17,
+          0.4606232963222481,
+          0.47058823529411764
+        ],
+        [
+          13,
+          0.5607019693725473,
+          0.38461538461538464
+        ],
+        [
+          13,
+          0.657624968475129,
+          0.46153846153846156
+        ],
+        [
+          15,
+          0.7631783617323307,
+          0.6666666666666666
+        ],
+        [
+          57,
+          0.8512589161779016,
+          0.7017543859649122
+        ],
+        [
+          1231,
+          0.9908757458982491,
+          0.974817221770918
+        ]
+      ],
+      "0.5": {
+        "correct": 1263,
+        "known": 1512,
+        "gross": 62,
+        "gross_known": 3,
+        "off": 62,
+        "false_map": 45,
+        "unseen": 3,
+        "accepted": 1329,
+        "miss": 245,
+        "joint": 1261,
+        "ambiguous_accept": 386,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 31,
+        "black_accept": 0,
+        "outside": 59
+      },
+      "0.8": {
+        "correct": 1241,
+        "known": 1512,
+        "gross": 45,
+        "gross_known": 1,
+        "off": 45,
+        "false_map": 31,
+        "unseen": 2,
+        "accepted": 1288,
+        "miss": 269,
+        "joint": 1240,
+        "blocks": [
+          [
+            222,
+            7,
+            8,
+            7,
+            8,
+            8,
+            222
+          ],
+          [
+            129,
+            4,
+            4,
+            4,
+            4,
+            13,
+            129
+          ],
+          [
+            300,
+            2,
+            2,
+            2,
+            2,
+            0,
+            300
+          ],
+          [
+            144,
+            1,
+            0,
+            0,
+            1,
+            5,
+            144
+          ],
+          [
+            156,
+            0,
+            0,
+            0,
+            1,
+            36,
+            156
+          ],
+          [
+            135,
+            0,
+            0,
+            0,
+            0,
+            38,
+            135
+          ],
+          [
+            20,
+            31,
+            31,
+            18,
+            31,
+            4,
+            19
+          ],
+          [
+            135,
+            0,
+            0,
+            0,
+            0,
+            165,
+            135
+          ]
+        ],
+        "ambiguous_accept": 373,
+        "ambiguous_joint": 353,
+        "ambiguous_gross": 19,
+        "black_accept": 0,
+        "outside": 43,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.52,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.2,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1201,
+        "known": 1512,
+        "gross": 29,
+        "gross_known": 1,
+        "off": 29,
+        "false_map": 17,
+        "unseen": 1,
+        "accepted": 1231,
+        "miss": 310,
+        "joint": 1200,
+        "ambiguous_accept": 354,
+        "ambiguous_joint": 345,
+        "ambiguous_gross": 8,
+        "black_accept": 0,
+        "outside": 28
+      },
+      "top30": {
+        "correct": 1066,
+        "known": 1512,
+        "gross": 14,
+        "gross_known": 1,
+        "off": 13,
+        "false_map": 6,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 445,
+        "joint": 1066,
+        "ambiguous_accept": 323,
+        "ambiguous_joint": 320,
+        "ambiguous_gross": 3,
+        "black_accept": 0,
+        "outside": 13
+      }
+    },
+    "neg_path_fixed": {
+      "ece": 0.014007773646015258,
+      "brier": 0.020731825348269402,
+      "high_bad": 28,
+      "high": 1174,
+      "bins": [
+        [
+          2165,
+          0.00367711220221519,
+          0.0013856812933025404
+        ],
+        [
+          45,
+          0.14096463739486464,
+          0.08888888888888889
+        ],
+        [
+          26,
+          0.24683367207613582,
+          0.15384615384615385
+        ],
+        [
+          13,
+          0.34876479020902845,
+          0.15384615384615385
+        ],
+        [
+          17,
+          0.45250347199531077,
+          0.23529411764705882
+        ],
+        [
+          15,
+          0.5356005556517445,
+          0.5333333333333333
+        ],
+        [
+          19,
+          0.644150155331681,
+          0.631578947368421
+        ],
+        [
+          15,
+          0.7522482238291353,
+          0.6
+        ],
+        [
+          53,
+          0.8502740345037396,
+          0.7924528301886793
+        ],
+        [
+          1232,
+          0.9917681357810549,
+          0.9683441558441559
+        ]
+      ],
+      "0.5": {
+        "correct": 1267,
+        "known": 1512,
+        "gross": 62,
+        "gross_known": 3,
+        "off": 62,
+        "false_map": 45,
+        "unseen": 3,
+        "accepted": 1334,
+        "miss": 240,
+        "joint": 1264,
+        "ambiguous_accept": 387,
+        "ambiguous_joint": 354,
+        "ambiguous_gross": 31,
+        "black_accept": 0,
+        "outside": 59
+      },
+      "0.8": {
+        "correct": 1237,
+        "known": 1512,
+        "gross": 46,
+        "gross_known": 1,
+        "off": 46,
+        "false_map": 33,
+        "unseen": 3,
+        "accepted": 1285,
+        "miss": 273,
+        "joint": 1235,
+        "blocks": [
+          [
+            220,
+            7,
+            8,
+            7,
+            8,
+            10,
+            220
+          ],
+          [
+            129,
+            5,
+            5,
+            5,
+            5,
+            13,
+            129
+          ],
+          [
+            299,
+            3,
+            3,
+            3,
+            3,
+            1,
+            299
+          ],
+          [
+            143,
+            1,
+            0,
+            0,
+            1,
+            6,
+            143
+          ],
+          [
+            159,
+            0,
+            0,
+            0,
+            1,
+            33,
+            159
+          ],
+          [
+            135,
+            0,
+            0,
+            0,
+            0,
+            38,
+            135
+          ],
+          [
+            20,
+            30,
+            30,
+            18,
+            30,
+            4,
+            18
+          ],
+          [
+            132,
+            0,
+            0,
+            0,
+            0,
+            168,
+            132
+          ]
+        ],
+        "ambiguous_accept": 370,
+        "ambiguous_joint": 350,
+        "ambiguous_gross": 19,
+        "black_accept": 0,
+        "outside": 43,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.52,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            0,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            0.6,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.44,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.08,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1195,
+        "known": 1512,
+        "gross": 36,
+        "gross_known": 1,
+        "off": 36,
+        "false_map": 23,
+        "unseen": 1,
+        "accepted": 1232,
+        "miss": 316,
+        "joint": 1193,
+        "ambiguous_accept": 355,
+        "ambiguous_joint": 341,
+        "ambiguous_gross": 13,
+        "black_accept": 0,
+        "outside": 35
+      },
+      "top30": {
+        "correct": 1062,
+        "known": 1512,
+        "gross": 18,
+        "gross_known": 0,
+        "off": 18,
+        "false_map": 9,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 450,
+        "joint": 1062,
+        "ambiguous_accept": 322,
+        "ambiguous_joint": 318,
+        "ambiguous_gross": 4,
+        "black_accept": 0,
+        "outside": 18
+      }
+    },
+    "tree_frame": {
+      "ece": 0.06271112465131368,
+      "brier": 0.04011813452674081,
+      "high_bad": 0,
+      "high": 1052,
+      "bins": [
+        [
+          1749,
+          0.002738261398527079,
+          0.0017152658662092624
+        ],
+        [
+          142,
+          0.15439474409071172,
+          0.007042253521126761
+        ],
+        [
+          98,
+          0.2509919950796071,
+          0.01020408163265306
+        ],
+        [
+          82,
+          0.343812533605138,
+          0.04878048780487805
+        ],
+        [
+          74,
+          0.45353909347524884,
+          0.06756756756756757
+        ],
+        [
+          58,
+          0.5480587000428033,
+          0.13793103448275862
+        ],
+        [
+          52,
+          0.6538697626817105,
+          0.17307692307692307
+        ],
+        [
+          65,
+          0.7489419228338726,
+          0.26153846153846155
+        ],
+        [
+          110,
+          0.8553750069030263,
+          0.5909090909090909
+        ],
+        [
+          1170,
+          0.9802274088019086,
+          0.9948717948717949
+        ]
+      ],
+      "0.5": {
+        "correct": 1269,
+        "known": 1512,
+        "gross": 153,
+        "gross_known": 5,
+        "off": 179,
+        "false_map": 118,
+        "unseen": 4,
+        "accepted": 1455,
+        "miss": 236,
+        "joint": 1263,
+        "ambiguous_accept": 478,
+        "ambiguous_joint": 355,
+        "ambiguous_gross": 105,
+        "black_accept": 0,
+        "outside": 175
+      },
+      "0.8": {
+        "correct": 1230,
+        "known": 1512,
+        "gross": 40,
+        "gross_known": 0,
+        "off": 49,
+        "false_map": 32,
+        "unseen": 0,
+        "accepted": 1280,
+        "miss": 281,
+        "joint": 1229,
+        "blocks": [
+          [
+            222,
+            8,
+            11,
+            8,
+            11,
+            8,
+            222
+          ],
+          [
+            127,
+            0,
+            1,
+            0,
+            1,
+            15,
+            127
+          ],
+          [
+            300,
+            0,
+            0,
+            0,
+            0,
+            0,
+            300
+          ],
+          [
+            141,
+            4,
+            7,
+            4,
+            7,
+            9,
+            141
+          ],
+          [
+            155,
+            0,
+            2,
+            0,
+            3,
+            37,
+            155
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0,
+            37,
+            136
+          ],
+          [
+            15,
+            28,
+            28,
+            20,
+            28,
+            9,
+            14
+          ],
+          [
+            134,
+            0,
+            0,
+            0,
+            0,
+            166,
+            134
+          ]
+        ],
+        "ambiguous_accept": 382,
+        "ambiguous_joint": 353,
+        "ambiguous_gross": 23,
+        "black_accept": 0,
+        "outside": 49,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            8.25,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1164,
+        "known": 1512,
+        "gross": 2,
+        "gross_known": 0,
+        "off": 5,
+        "false_map": 2,
+        "unseen": 0,
+        "accepted": 1170,
+        "miss": 347,
+        "joint": 1164,
+        "ambiguous_accept": 351,
+        "ambiguous_joint": 347,
+        "ambiguous_gross": 2,
+        "black_accept": 0,
+        "outside": 5
+      },
+      "top30": {
+        "correct": 1079,
+        "known": 1512,
+        "gross": 0,
+        "gross_known": 0,
+        "off": 0,
+        "false_map": 0,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 432,
+        "joint": 1079,
+        "ambiguous_accept": 335,
+        "ambiguous_joint": 335,
+        "ambiguous_gross": 0,
+        "black_accept": 0,
+        "outside": 0
+      }
+    },
+    "tree_one": {
+      "ece": 0.08836114863840877,
+      "brier": 0.06054621735842077,
+      "high_bad": 3,
+      "high": 1110,
+      "bins": [
+        [
+          1599,
+          0.0010831119395762557,
+          0.0
+        ],
+        [
+          89,
+          0.16002191629243315,
+          0.0
+        ],
+        [
+          64,
+          0.2535772501778885,
+          0.015625
+        ],
+        [
+          77,
+          0.35589725750710827,
+          0.03896103896103896
+        ],
+        [
+          149,
+          0.4527864566125956,
+          0.013422818791946308
+        ],
+        [
+          129,
+          0.5436010655346136,
+          0.015503875968992248
+        ],
+        [
+          82,
+          0.6508297714224852,
+          0.14634146341463414
+        ],
+        [
+          97,
+          0.7507529597343536,
+          0.20618556701030927
+        ],
+        [
+          88,
+          0.8559310995948841,
+          0.5227272727272727
+        ],
+        [
+          1226,
+          0.981558336960002,
+          0.9771615008156607
+        ]
+      ],
+      "0.5": {
+        "correct": 1286,
+        "known": 1512,
+        "gross": 282,
+        "gross_known": 39,
+        "off": 295,
+        "false_map": 202,
+        "unseen": 64,
+        "accepted": 1622,
+        "miss": 185,
+        "joint": 1278,
+        "ambiguous_accept": 505,
+        "ambiguous_joint": 356,
+        "ambiguous_gross": 126,
+        "black_accept": 0,
+        "outside": 231
+      },
+      "0.8": {
+        "correct": 1245,
+        "known": 1512,
+        "gross": 51,
+        "gross_known": 0,
+        "off": 67,
+        "false_map": 40,
+        "unseen": 0,
+        "accepted": 1314,
+        "miss": 265,
+        "joint": 1244,
+        "blocks": [
+          [
+            222,
+            8,
+            11,
+            8,
+            12,
+            7,
+            222
+          ],
+          [
+            127,
+            3,
+            5,
+            3,
+            5,
+            15,
+            127
+          ],
+          [
+            300,
+            0,
+            0,
+            0,
+            0,
+            0,
+            300
+          ],
+          [
+            142,
+            3,
+            6,
+            3,
+            6,
+            8,
+            142
+          ],
+          [
+            158,
+            0,
+            4,
+            0,
+            5,
+            34,
+            158
+          ],
+          [
+            141,
+            0,
+            4,
+            0,
+            4,
+            32,
+            141
+          ],
+          [
+            19,
+            37,
+            37,
+            26,
+            37,
+            5,
+            19
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0,
+            164,
+            135
+          ]
+        ],
+        "ambiguous_accept": 390,
+        "ambiguous_joint": 355,
+        "ambiguous_gross": 29,
+        "black_accept": 0,
+        "outside": 67,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            8.25,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1198,
+        "known": 1512,
+        "gross": 19,
+        "gross_known": 0,
+        "off": 26,
+        "false_map": 12,
+        "unseen": 0,
+        "accepted": 1226,
+        "miss": 312,
+        "joint": 1198,
+        "ambiguous_accept": 365,
+        "ambiguous_joint": 351,
+        "ambiguous_gross": 10,
+        "black_accept": 0,
+        "outside": 26
+      },
+      "top30": {
+        "correct": 1077,
+        "known": 1512,
+        "gross": 0,
+        "gross_known": 0,
+        "off": 1,
+        "false_map": 0,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 433,
+        "joint": 1077,
+        "ambiguous_accept": 343,
+        "ambiguous_joint": 342,
+        "ambiguous_gross": 0,
+        "black_accept": 0,
+        "outside": 1
+      }
+    },
+    "tree_chains": {
+      "ece": 0.08607463242009084,
+      "brier": 0.05856062936231742,
+      "high_bad": 2,
+      "high": 1110,
+      "bins": [
+        [
+          1565,
+          0.0019924293560558003,
+          0.0
+        ],
+        [
+          120,
+          0.1543890683639295,
+          0.0
+        ],
+        [
+          133,
+          0.25166563030577654,
+          0.007518796992481203
+        ],
+        [
+          108,
+          0.34678003146756986,
+          0.027777777777777776
+        ],
+        [
+          100,
+          0.4524981765666226,
+          0.03
+        ],
+        [
+          84,
+          0.5489610536822719,
+          0.047619047619047616
+        ],
+        [
+          63,
+          0.6497350840532177,
+          0.14285714285714285
+        ],
+        [
+          79,
+          0.7528905796978248,
+          0.21518987341772153
+        ],
+        [
+          115,
+          0.8563336271173507,
+          0.40869565217391307
+        ],
+        [
+          1233,
+          0.9821958515501322,
+          0.9732360097323601
+        ]
+      ],
+      "0.5": {
+        "correct": 1286,
+        "known": 1512,
+        "gross": 204,
+        "gross_known": 12,
+        "off": 276,
+        "false_map": 155,
+        "unseen": 22,
+        "accepted": 1574,
+        "miss": 214,
+        "joint": 1277,
+        "ambiguous_accept": 514,
+        "ambiguous_joint": 355,
+        "ambiguous_gross": 124,
+        "black_accept": 0,
+        "outside": 254
+      },
+      "0.8": {
+        "correct": 1249,
+        "known": 1512,
+        "gross": 65,
+        "gross_known": 1,
+        "off": 98,
+        "false_map": 53,
+        "unseen": 0,
+        "accepted": 1348,
+        "miss": 262,
+        "joint": 1247,
+        "blocks": [
+          [
+            221,
+            11,
+            15,
+            11,
+            16,
+            8,
+            221
+          ],
+          [
+            127,
+            10,
+            16,
+            10,
+            16,
+            15,
+            127
+          ],
+          [
+            300,
+            0,
+            0,
+            0,
+            0,
+            0,
+            300
+          ],
+          [
+            142,
+            10,
+            17,
+            10,
+            17,
+            8,
+            142
+          ],
+          [
+            159,
+            0,
+            11,
+            0,
+            11,
+            34,
+            159
+          ],
+          [
+            143,
+            0,
+            5,
+            0,
+            5,
+            30,
+            143
+          ],
+          [
+            21,
+            34,
+            34,
+            22,
+            34,
+            3,
+            20
+          ],
+          [
+            136,
+            0,
+            0,
+            0,
+            0,
+            164,
+            135
+          ]
+        ],
+        "ambiguous_accept": 414,
+        "ambiguous_joint": 353,
+        "ambiguous_gross": 44,
+        "black_accept": 0,
+        "outside": 98,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.56,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            8.25,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            26.19,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1200,
+        "known": 1512,
+        "gross": 20,
+        "gross_known": 1,
+        "off": 32,
+        "false_map": 14,
+        "unseen": 0,
+        "accepted": 1233,
+        "miss": 311,
+        "joint": 1200,
+        "ambiguous_accept": 370,
+        "ambiguous_joint": 350,
+        "ambiguous_gross": 13,
+        "black_accept": 0,
+        "outside": 32
+      },
+      "top30": {
+        "correct": 1079,
+        "known": 1512,
+        "gross": 0,
+        "gross_known": 0,
+        "off": 1,
+        "false_map": 0,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 433,
+        "joint": 1079,
+        "ambiguous_accept": 339,
+        "ambiguous_joint": 338,
+        "ambiguous_gross": 0,
+        "black_accept": 0,
+        "outside": 1
+      }
+    },
+    "tree_all": {
+      "ece": 0.050574007124044335,
+      "brier": 0.04581005868937725,
+      "high_bad": 4,
+      "high": 1005,
+      "bins": [
+        [
+          1779,
+          0.00571122228112567,
+          0.0016863406408094434
+        ],
+        [
+          146,
+          0.14585488034813499,
+          0.0136986301369863
+        ],
+        [
+          94,
+          0.2489883128029537,
+          0.02127659574468085
+        ],
+        [
+          57,
+          0.35077767212449934,
+          0.17543859649122806
+        ],
+        [
+          53,
+          0.44958932265715557,
+          0.1509433962264151
+        ],
+        [
+          66,
+          0.5545838615967794,
+          0.16666666666666666
+        ],
+        [
+          45,
+          0.6493981519700366,
+          0.24444444444444444
+        ],
+        [
+          55,
+          0.7551652499773494,
+          0.45454545454545453
+        ],
+        [
+          133,
+          0.8586217808679039,
+          0.5714285714285714
+        ],
+        [
+          1172,
+          0.9776686421109057,
+          0.9692832764505119
+        ]
+      ],
+      "0.5": {
+        "correct": 1259,
+        "known": 1512,
+        "gross": 153,
+        "gross_known": 7,
+        "off": 204,
+        "false_map": 128,
+        "unseen": 13,
+        "accepted": 1471,
+        "miss": 245,
+        "joint": 1259,
+        "ambiguous_accept": 473,
+        "ambiguous_joint": 355,
+        "ambiguous_gross": 96,
+        "black_accept": 0,
+        "outside": 191
+      },
+      "0.8": {
+        "correct": 1212,
+        "known": 1512,
+        "gross": 58,
+        "gross_known": 0,
+        "off": 92,
+        "false_map": 45,
+        "unseen": 0,
+        "accepted": 1305,
+        "miss": 299,
+        "joint": 1212,
+        "blocks": [
+          [
+            216,
+            6,
+            11,
+            6,
+            11,
+            14,
+            216
+          ],
+          [
+            126,
+            13,
+            17,
+            13,
+            17,
+            16,
+            126
+          ],
+          [
+            299,
+            0,
+            0,
+            0,
+            0,
+            1,
+            299
+          ],
+          [
+            134,
+            10,
+            15,
+            10,
+            15,
+            16,
+            134
+          ],
+          [
+            147,
+            0,
+            11,
+            0,
+            12,
+            45,
+            147
+          ],
+          [
+            142,
+            0,
+            9,
+            0,
+            9,
+            31,
+            142
+          ],
+          [
+            19,
+            29,
+            29,
+            16,
+            29,
+            5,
+            19
+          ],
+          [
+            129,
+            0,
+            0,
+            0,
+            0,
+            171,
+            129
+          ]
+        ],
+        "ambiguous_accept": 402,
+        "ambiguous_joint": 347,
+        "ambiguous_gross": 40,
+        "black_accept": 0,
+        "outside": 92,
+        "events": [
+          [
+            "cold",
+            0,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            51,
+            5.57,
+            0,
+            false
+          ],
+          [
+            "cold",
+            150,
+            1.88,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            351,
+            0.32,
+            0,
+            true
+          ],
+          [
+            "cold",
+            450,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            525,
+            0.12,
+            0,
+            true
+          ],
+          [
+            "switch",
+            542,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            600,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            675,
+            null,
+            0,
+            false
+          ],
+          [
+            "reentry",
+            842,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            900,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "switch",
+            977,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1050,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1277,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1350,
+            null,
+            1,
+            false
+          ],
+          [
+            "switch",
+            1454,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1500,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "reentry",
+            1754,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            1800,
+            8.25,
+            0,
+            true
+          ],
+          [
+            "jump",
+            1853,
+            0.12,
+            0,
+            true
+          ],
+          [
+            "cold",
+            1950,
+            null,
+            0,
+            false
+          ],
+          [
+            "jump",
+            2003,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2250,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2303,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            2325,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            2400,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "jump",
+            2453,
+            null,
+            0,
+            false
+          ],
+          [
+            "occlusion",
+            2475,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2700,
+            null,
+            0,
+            false
+          ],
+          [
+            "cold",
+            2850,
+            19.74,
+            0,
+            false
+          ],
+          [
+            "cold",
+            3150,
+            0.4,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3225,
+            0.0,
+            0,
+            true
+          ],
+          [
+            "cold",
+            3300,
+            null,
+            0,
+            true
+          ],
+          [
+            "occlusion",
+            3375,
+            null,
+            0,
+            true
+          ]
+        ]
+      },
+      "0.9": {
+        "correct": 1136,
+        "known": 1512,
+        "gross": 20,
+        "gross_known": 0,
+        "off": 35,
+        "false_map": 12,
+        "unseen": 0,
+        "accepted": 1172,
+        "miss": 375,
+        "joint": 1136,
+        "ambiguous_accept": 353,
+        "ambiguous_joint": 333,
+        "ambiguous_gross": 12,
+        "black_accept": 0,
+        "outside": 35
+      },
+      "top30": {
+        "correct": 1066,
+        "known": 1512,
+        "gross": 5,
+        "gross_known": 0,
+        "off": 13,
+        "false_map": 4,
+        "unseen": 0,
+        "accepted": 1080,
+        "miss": 445,
+        "joint": 1066,
+        "ambiguous_accept": 324,
+        "ambiguous_joint": 316,
+        "ambiguous_gross": 4,
+        "black_accept": 0,
+        "outside": 13
+      }
+    }
+  },
+  "paired": {
+    "neg_flow-strict": [
+      [
+        -9.0,
+        -64.0,
+        -58.0,
+        -45.0,
+        -65.0,
+        16.0,
+        -8.0
+      ],
+      [
+        -52.0,
+        -152.0,
+        -144.0,
+        -114.0,
+        -151.0,
+        -13.0,
+        -48.0
+      ],
+      [
+        24.0,
+        -6.0,
+        2.0,
+        3.0,
+        -8.0,
+        56.0,
+        21.0
+      ]
+    ],
+    "neg_flow-neg_flat": [
+      [
+        -9.0,
+        -1.0,
+        0.0,
+        -3.0,
+        -1.0,
+        10.0,
+        -5.0
+      ],
+      [
+        -30.0,
+        -4.0,
+        -3.0,
+        -10.0,
+        -4.0,
+        -7.0,
+        -25.0
+      ],
+      [
+        8.0,
+        2.0,
+        3.0,
+        2.0,
+        2.0,
+        31.0,
+        11.0
+      ]
+    ],
+    "neg_flow-neg_one": [
+      [
+        -5.0,
+        3.0,
+        2.0,
+        2.0,
+        3.0,
+        4.0,
+        -8.0
+      ],
+      [
+        -14.0,
+        -8.0,
+        -9.0,
+        -9.0,
+        -8.0,
+        -3.0,
+        -19.0
+      ],
+      [
+        3.0,
+        15.024999999999636,
+        15.0,
+        15.0,
+        16.0,
+        13.0,
+        2.0
+      ]
+    ],
+    "cov-dist": [
+      [
+        -4.0,
+        3.0,
+        5.0,
+        3.0,
+        5.0,
+        4.0,
+        -4.0
+      ],
+      [
+        -13.0,
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        -5.0,
+        -13.0
+      ],
+      [
+        4.0,
+        6.0,
+        11.0,
+        6.0,
+        12.0,
+        14.0,
+        4.0
+      ]
+    ],
+    "neg_path-neg_path_hard": [
+      [
+        3.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -3.0,
+        3.0
+      ],
+      [
+        -2.0,
+        -3.0,
+        -3.0,
+        -3.0,
+        -3.0,
+        -8.0,
+        -2.0
+      ],
+      [
+        8.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        8.0
+      ]
+    ],
+    "neg_path-neg_path_fixed": [
+      [
+        4.0,
+        -1.0,
+        -1.0,
+        -2.0,
+        -1.0,
+        -4.0,
+        5.0
+      ],
+      [
+        -5.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -4.0,
+        -12.0,
+        -5.0
+      ],
+      [
+        12.0,
+        2.0,
+        2.0,
+        0.0,
+        2.0,
+        5.0,
+        13.0
+      ]
+    ]
+  }
+}
