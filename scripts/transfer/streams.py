@@ -1,96 +1,129 @@
 """Новые траектории и помехи для независимых проверок. Позы только в eval."""
+
 import sys
-import numpy as np
 from pathlib import Path
-ROOT=Path('.lab/transfer')
-SITES=('office','apartment_0','apartment_1')
-COUNT=120
+
+import numpy as np
+
+ROOT = Path(".lab/transfer")
+SITES = ("office", "apartment_0", "apartment_1")
+COUNT = 120
+
 
 def plan(site):
-    from survey import domain
-    from regions import component,RasterGraph
+    from regions import RasterGraph, component
     from scipy.sparse.csgraph import dijkstra
     from scipy.spatial import cKDTree
-    nav=dict(np.load(ROOT/site/'nav.npz'))
-    d=nav['d'][::2,::2]
-    base=component(d>=.45)
-    grid=RasterGraph(base,1+(.5/np.maximum(d,.45))**2)
-    xy=grid.ij*.1+nav['origin']
-    unknown=site==SITES[-1]
+    from survey import domain
+
+    nav = dict(np.load(ROOT / site / "nav.npz"))
+    d = nav["d"][::2, ::2]
+    base = component(d >= 0.45)
+    grid = RasterGraph(base, 1 + (0.5 / np.maximum(d, 0.45)) ** 2)
+    xy = grid.ij * 0.1 + nav["origin"]
+    unknown = site == SITES[-1]
     if not unknown:
-        survey=np.load(ROOT/'atlas'/site/'eval/survey.npy')
-        delta=cKDTree(survey[:,:2]).query(xy)[0]
-        area=domain(site)[1][::2,::2][base]
+        survey = np.load(ROOT / "atlas" / site / "eval/survey.npy")
+        delta = cKDTree(survey[:, :2]).query(xy)[0]
+        area = domain(site)[1][::2, ::2][base]
     else:
-        area=np.ones(len(xy),bool)
-        delta=np.ones(len(xy))
-    for stage in ('dev','test'):
-        rng=np.random.default_rng(116287+SITES.index(site)*199+(stage=='test')*3449)
-        out=ROOT/stage/site
-        (out/'eval').mkdir(exist_ok=True,parents=True)
-        poses=[];intervals=[]
-        used=[]
+        area = np.ones(len(xy), bool)
+        delta = np.ones(len(xy))
+    for stage in ("dev", "test"):
+        rng = np.random.default_rng(
+            116287 + SITES.index(site) * 199 + (stage == "test") * 3449
+        )
+        out = ROOT / stage / site
+        (out / "eval").mkdir(exist_ok=True, parents=True)
+        poses = []
+        intervals = []
+        used = []
         for run in range(5 if unknown else 10):
-            allowed=area&(delta>.3)
-            if site=='office' and run>=8:
-                allowed=(~area)&(delta>1)&(delta<5 if run==8 else delta>8)
-            options=np.flatnonzero(allowed)
-            if not len(options):options=np.flatnonzero(area)
-            options=rng.choice(options,min(len(options),128),replace=False)
-            k=options[0] if not used else options[cKDTree(used).query(xy[options])[0].argmax()]
+            allowed = area & (delta > 0.3)
+            if site == "office" and run >= 8:
+                allowed = (~area) & (delta > 1) & (delta < 5 if run == 8 else delta > 8)
+            options = np.flatnonzero(allowed)
+            if not len(options):
+                options = np.flatnonzero(area)
+            options = rng.choice(options, min(len(options), 128), replace=False)
+            k = (
+                options[0]
+                if not used
+                else options[cKDTree(used).query(xy[options])[0].argmax()]
+            )
             used.append(xy[k])
-            chain=[grid.ij[k]]
-            while len(chain)<300:
-                dist=dijkstra(grid.graph,indices=k)
-                possible=np.flatnonzero((dist>np.quantile(dist,.64))&area)
-                if not len(possible):possible=np.flatnonzero(dist>=np.quantile(dist,.8))
-                goal=int(rng.choice(possible))
-                chain.extend(grid.path(k,goal)[1:]);k=goal
-            dt=rng.choice([.08,.12,.20,.32],COUNT)
-            dt[15::37]=.65
-            t=np.cumsum(dt)
-            speed=.42+.31*np.sin(.6*t+run)
-            speed[39:45]=0
-            steps=np.rint(np.cumsum(speed*dt)/.1).astype(int)
-            loc=np.array(chain)[steps]*.1+nav['origin']
+            chain = [grid.ij[k]]
+            while len(chain) < 300:
+                dist = dijkstra(grid.graph, indices=k)
+                possible = np.flatnonzero((dist > np.quantile(dist, 0.64)) & area)
+                if not len(possible):
+                    possible = np.flatnonzero(dist >= np.quantile(dist, 0.8))
+                goal = int(rng.choice(possible))
+                chain.extend(grid.path(k, goal)[1:])
+                k = goal
+            dt = rng.choice([0.08, 0.12, 0.20, 0.32], COUNT)
+            dt[15::37] = 0.65
+            t = np.cumsum(dt)
+            speed = 0.42 + 0.31 * np.sin(0.6 * t + run)
+            speed[39:45] = 0
+            steps = np.rint(np.cumsum(speed * dt) / 0.1).astype(int)
+            loc = np.array(chain)[steps] * 0.1 + nav["origin"]
             # Независимые смещения от дискретных центров, без перетасовки RGB.
-            loc+=rng.uniform(-.012,.012,size=2)
-            yaw=rng.uniform(-np.pi,np.pi)+(-1)**run*.32*t+.7*np.sin(.72*t+run)
-            pitch=np.deg2rad(3+10*np.sin(.54*t+run))
-            height=nav['z']+.55+.055*np.cos(.48*t+.7*run)
-            poses.append(np.c_[loc,height,yaw,pitch]);intervals.append(dt)
-        file=out/'eval/poses.npy'
-        if file.exists():np.testing.assert_array_equal(np.load(file),np.vstack(poses))
-        np.save(file,np.vstack(poses));np.save(out/'dt.npy',np.concatenate(intervals))
-        print(stage,site,len(poses),round(np.sum(intervals),2),flush=True)
+            loc += rng.uniform(-0.012, 0.012, size=2)
+            yaw = (
+                rng.uniform(-np.pi, np.pi)
+                + (-1) ** run * 0.32 * t
+                + 0.7 * np.sin(0.72 * t + run)
+            )
+            pitch = np.deg2rad(3 + 10 * np.sin(0.54 * t + run))
+            height = nav["z"] + 0.55 + 0.055 * np.cos(0.48 * t + 0.7 * run)
+            poses.append(np.c_[loc, height, yaw, pitch])
+            intervals.append(dt)
+        file = out / "eval/poses.npy"
+        if file.exists():
+            np.testing.assert_array_equal(np.load(file), np.vstack(poses))
+        np.save(file, np.vstack(poses))
+        np.save(out / "dt.npy", np.concatenate(intervals))
+        print(stage, site, len(poses), round(np.sum(intervals), 2), flush=True)
+
 
 def capture(site):
     import cv2
-    from render import camera
     from raster import optical
+    from render import camera
     from sample import stress
+
     cv2.setNumThreads(1)
-    cam=camera(site)
-    for stage in ('dev','test'):
-        out=ROOT/stage/site
-        (out/'rgb').mkdir(exist_ok=True)
-        poses=np.load(out/'eval/poses.npy')
-        for i,p in enumerate(poses):
-            dest=out/'rgb'/f'{i:05}.png'
-            if dest.exists():continue
-            rgb,_=cam.capture(p[:3],optical(*p[3:]),False)
-            frame=rgb[:,:,::-1].copy()
-            run,t=divmod(i,COUNT)
-            seed=93591+(stage=='test')*12300+SITES.index(site)*2360+i
-            if run%2:frame=stress(frame,seed)
-            if run in (2,3,6,7):
+    cam = camera(site)
+    for stage in ("dev", "test"):
+        out = ROOT / stage / site
+        (out / "rgb").mkdir(exist_ok=True)
+        poses = np.load(out / "eval/poses.npy")
+        for i, p in enumerate(poses):
+            dest = out / "rgb" / f"{i:05}.png"
+            if dest.exists():
+                continue
+            rgb, _ = cam.capture(p[:3], optical(*p[3:]), False)
+            frame = rgb[:, :, ::-1].copy()
+            run, t = divmod(i, COUNT)
+            seed = 93591 + (stage == "test") * 12300 + SITES.index(site) * 2360 + i
+            if run % 2:
+                frame = stress(frame, seed)
+            if run in (2, 3, 6, 7):
                 # Сдвиг освещённости и движущееся непрозрачное препятствие в кадре.
-                frame=np.clip(frame.astype('f')*(.62+.23*np.sin(t*.05)),0,255).astype('u1')
-                col=int(410*t/COUNT)
-                frame[95:,col:col+70]=[77,64,59]
-            if run in (1,6) and 53<=t<68:
-                frame=np.random.default_rng(seed).integers(18,25,frame.shape,dtype='u1')
-            if not cv2.imwrite(str(dest),frame,[cv2.IMWRITE_PNG_COMPRESSION,1]):raise OSError(dest)
-        print(stage,site,len(poses),flush=True)
-if __name__=='__main__':
-    (plan if sys.argv[1]=='plan' else capture)(sys.argv[2])
+                frame = np.clip(
+                    frame.astype("f") * (0.62 + 0.23 * np.sin(t * 0.05)), 0, 255
+                ).astype("u1")
+                col = int(410 * t / COUNT)
+                frame[95:, col : col + 70] = [77, 64, 59]
+            if run in (1, 6) and 53 <= t < 68:
+                frame = np.random.default_rng(seed).integers(
+                    18, 25, frame.shape, dtype="u1"
+                )
+            if not cv2.imwrite(str(dest), frame, [cv2.IMWRITE_PNG_COMPRESSION, 1]):
+                raise OSError(dest)
+        print(stage, site, len(poses), flush=True)
+
+
+if __name__ == "__main__":
+    (plan if sys.argv[1] == "plan" else capture)(sys.argv[2])

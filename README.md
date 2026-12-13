@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+**13.12.2026** · [Перенос Field и Lattice в Office и Replica, команды и результаты](docs/TRANSFER.md).
+
 **2026-12-13.** [Графовая RGB-локализация по двум картам](docs/DUST2_LATTICE.md) — 7200 новых кадров, потоковый вход и две записи Rerun. Проверка без GPU через `python3 scripts/dust2_lattice/summary.py`, просмотр через `bash scripts/dust2_lattice/run.sh show repeat`.
 
 **2026-12-13.** [Поле локализуемости Dust II](docs/DUST2_FIELD.md) — выбор точек досъёмки, рабочий RGB-вход и девять локальных записей Rerun. Проверка сводок без GPU — `python3 scripts/dust2_field/summary_field.py`.
