@@ -72,7 +72,7 @@ class Links:
         for j, h in enumerate(rows):
             meta[j] = [
                 h["n"],
-                MAPS.index(h["site"]),
+                tuple(self.maps).index(h["site"]),
                 *h["xy"],
                 h["place"],
                 KINDS.index(h["kind"]),

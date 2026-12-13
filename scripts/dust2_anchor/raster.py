@@ -50,12 +50,13 @@ def geometry(m, b):
 
 
 class Raster:
-    def __init__(self, w=W, h=H, k=None):
+    def __init__(self, w=W, h=H, k=None, *, source=None):
         self.w, self.h = w, h
         self.k = calibration(w, h) if k is None else k
         ctx = self.ctx = gl.create_standalone_context(backend="egl")
         print(ctx.info["GL_RENDERER"], flush=True)
-        m, b, _ = load_export(RAW / "de_dust2.gltf")
+        source = Path(source) if source is not None else RAW / "de_dust2.gltf"
+        m, b, _ = load_export(source)
         colors = []
         textures = {}
         for mat in m["materials"]:
@@ -76,7 +77,7 @@ class Raster:
                 im = np.full((size, size, 4), 255, "uint8")
             else:
                 uri = m["images"][m["textures"][ix]["source"]]["uri"]
-                im = cv2.imread(str(RAW / uri), cv2.IMREAD_UNCHANGED)
+                im = cv2.imread(str(source.parent / uri), cv2.IMREAD_UNCHANGED)
                 im = cv2.resize(im, (size, size), interpolation=cv2.INTER_AREA)
                 im = cv2.cvtColor(
                     im,
@@ -92,8 +93,9 @@ class Raster:
         self.palette.use(1)
         n = sum(
             m["accessors"][p["indices"]]["count"]
-            for mesh in m["meshes"]
-            for p in mesh["primitives"]
+            for node in m["nodes"]
+            if "mesh" in node
+            for p in m["meshes"][node["mesh"]]["primitives"]
         )
         buf = ctx.buffer(reserve=n * 28)
         start = 0

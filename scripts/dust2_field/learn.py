@@ -47,7 +47,7 @@ def labels(site, folder, source=ROOT):
     return xy, yaw, err
 
 
-def fit(version):
+def fit_models(version):
     source = ROOT if version == 3 else BASE
     tab = dict(np.load(source / "mid" / "features.npz"))
     xx = []
@@ -79,12 +79,17 @@ def fit(version):
                 n_estimators=180, min_samples_leaf=12, random_state=881, n_jobs=2
             )
             models[k + "_trees"] = (j, clf.fit(np.arcsinh(x[:, j]), y))
+    return models, x.shape[1], y.mean()
+
+
+def fit(version):
+    models, width, rate = fit_models(version)
     for site in SITES:
         p = ROOT / site
         table = np.load(p / "features.npz")
         features = table["x"]
-        q = features.reshape(-1, x.shape[1])
-        out = {"constant": np.full(features.shape[:2], y.mean())}
+        q = features.reshape(-1, width)
+        out = {"constant": np.full(features.shape[:2], rate)}
         for k, (j, clf) in models.items():
             out[k] = clf.predict_proba(np.arcsinh(q[:, j]))[:, 1].reshape(
                 features.shape[:2]

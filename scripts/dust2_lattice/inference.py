@@ -121,8 +121,9 @@ def posterior(x, m, mode, model):
 
 def decide(m, weights):
     # Объединяем конкурирующие ветви, которые голосуют за одно физическое место.
-    addr = m[:, :, 1].astype(int) * 128 + m[:, :, 4].astype(int)
-    probs = np.zeros((len(m), 256))
+    count = int(m[:, :, 4].max()) + 1
+    addr = m[:, :, 1].astype(int) * count + m[:, :, 4].astype(int)
+    probs = np.zeros((len(m), 2 * count))
     np.add.at(probs, (np.arange(len(m))[:, None], addr), weights)
     place = probs.argmax(1)
     j = (weights * (addr == place[:, None])).argmax(1)

@@ -20,12 +20,12 @@ def component(mask):
     return l == np.argmax(np.bincount(l[mask]))
 
 
-def distance(m, clean=False):
+def distance(m, clean=False, stride=8):
     # Отметаем пропуски и длинные скачки. Истинная скорость не используется.
     c = m.xyz[:, :2]
     dx = np.diff(c, axis=0)
     step = np.linalg.norm(dx, axis=1)
-    j = np.flatnonzero((np.diff(m.ids) == 8) & (step <= 1.6 * np.median(step)))
+    j = np.flatnonzero((np.diff(m.ids) == stride) & (step <= 1.6 * np.median(step)))
     if clean:
         j = j[m.anchor[j] & m.anchor[j + 1]]
     samples = c[j, None] + dx[j, None] * np.linspace(0, 1, 24)[None, :, None]
@@ -212,10 +212,10 @@ def crossing(states, cost, reps, i, j):
     }
 
 
-def build():
+def build(stride=8):
     m = Map()
     masks = maps()
-    dist = distance(m)
+    dist = distance(m, stride=stride)
     # Область оценки мест шире графа движения.
     walk = component(dist <= 0.30)
     area = component(masks["contact"] | walk)

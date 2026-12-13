@@ -19,7 +19,7 @@ def observations(m):
         yield np.ravel_multi_index(ij[good].T, m.shape), xyz[good, 2]
 
 
-def build():
+def build(sensor_depth=False):
     m = Map()
     size = np.prod(m.shape)
     # Гистограмма кандидатов на поверхность земли, разрешение 1 см.
@@ -48,12 +48,16 @@ def build():
     # Повторные пиксели одного вида дают один голос.
     hit = hit.reshape(m.shape)
     support = support.reshape(m.shape)
-    cfg = np.load(D / "cells_refine_pix_mv3.npz")
-    points = cfg["origin"] + cfg["xy"] @ cfg["B"][:, :2].T * cfg["pitch"]
-    xy = m.metric(points)[:, :2]
-    near, k = cKDTree(xy).query(m.xy)
-    free, wall = cfg["votes"][k].transpose(2, 0, 1)
-    visible = (near < 0.106) & (free >= 3) & (free > 4 * wall)
+    if sensor_depth:
+        # Измеренная глубина обследования. Подтверждение пола тремя разными кадрами.
+        visible = (support >= 3) & (support > 4 * hit)
+    else:
+        cfg = np.load(D / "cells_refine_pix_mv3.npz")
+        points = cfg["origin"] + cfg["xy"] @ cfg["B"][:, :2].T * cfg["pitch"]
+        xy = m.metric(points)[:, :2]
+        near, k = cKDTree(xy).query(m.xy)
+        free, wall = cfg["votes"][k].transpose(2, 0, 1)
+        visible = (near < 0.106) & (free >= 3) & (free > 4 * wall)
     np.savez(
         H / "terrain.npz",
         floor=floor,

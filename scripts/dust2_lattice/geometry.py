@@ -24,13 +24,13 @@ def load(p):
 
 
 class Scene:
-    def __init__(self, site):
+    def __init__(self, site, *, root=ROOT, reserve="rotate"):
         self.site = site
-        h = ROOT / "topology" / site
-        w = ROOT / "field" / site
+        h = root / "topology" / site
+        w = root / "field" / site
         self.f = f = load(h / "frame.npz")
-        self.b = b = load(ROOT / "atlas" / site / "clean/sparse.npz")
-        self.e = e = load(w / "new_rotate_1.npz")
+        self.b = b = load(root / "atlas" / site / "clean/sparse.npz")
+        self.e = e = load(w / f"new_{reserve}_1.npz")
         e["track"] = np.arange(len(e["xyz"]))
         e["view"] = e["ids"]
         self.c = b["T"][b["valid"], :, 3]
