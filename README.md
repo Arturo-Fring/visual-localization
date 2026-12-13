@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+**14.12.2026** · [Комната и интерактивный Rerun](docs/ROOM.md) · Из корня research-lab выполните `bash scripts/room/run.sh show stereo apartment_0`.
+
 **13.12.2026** · [Перенос Field и Lattice в Office и Replica, 10 200 кадров и пять записей Rerun](docs/TRANSFER.md). Быстрый просмотр через `bash scripts/transfer/run.sh show test`.
 
 **2026-12-13.** [Графовая RGB-локализация по двум картам](docs/DUST2_LATTICE.md) — 7200 новых кадров, потоковый вход и две записи Rerun. Проверка без GPU через `python3 scripts/dust2_lattice/summary.py`, просмотр через `bash scripts/dust2_lattice/run.sh show repeat`.

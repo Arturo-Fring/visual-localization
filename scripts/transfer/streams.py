@@ -11,7 +11,7 @@ from workspace import sites
 COUNT = 120
 
 
-def plan(site, stages=("dev", "test")):
+def plan(site, stages=("dev", "test"), *, output=ROOT, offset=0):
     from regions import RasterGraph, component
     from scipy.sparse.csgraph import dijkstra
     from scipy.spatial import cKDTree
@@ -33,11 +33,12 @@ def plan(site, stages=("dev", "test")):
     for stage in stages:
         rng = np.random.default_rng(
             116287
+            + offset
             + 12893 * (stage == "stress")
             + sites(stage).index(site) * 199
             + (stage == "test") * 3449
         )
-        out = ROOT / stage / site
+        out = output / stage / site
         (out / "eval").mkdir(exist_ok=True, parents=True)
         poses = []
         intervals = []
@@ -101,7 +102,7 @@ def plan(site, stages=("dev", "test")):
         print(stage, site, len(poses), round(np.sum(intervals), 2), flush=True)
 
 
-def capture(site, stages=("dev", "test")):
+def capture(site, stages=("dev", "test"), *, output=ROOT, offset=0):
     import cv2
     from raster import optical
     from render import camera
@@ -110,7 +111,7 @@ def capture(site, stages=("dev", "test")):
     cv2.setNumThreads(1)
     cam = camera(site)
     for stage in stages:
-        out = ROOT / stage / site
+        out = output / stage / site
         (out / "rgb").mkdir(exist_ok=True)
         poses = np.load(out / "eval/poses.npy")
         for i, p in enumerate(poses):
@@ -122,6 +123,7 @@ def capture(site, stages=("dev", "test")):
             run, t = divmod(i, COUNT)
             seed = (
                 93591
+                + offset
                 + 94437 * (stage == "frontier")
                 + 56123 * (stage == "stress")
                 + (stage == "test") * 12300

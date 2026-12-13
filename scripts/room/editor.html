@@ -1,0 +1,55 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Контуры проходимости</title>
+<style>
+body{background:#121c28;color:#f4f6fd;font:16px system-ui;margin:0}header{padding:14px 22px;position:sticky;top:0;background:#18263a;z-index:1}
+h1{font-size:20px;margin:0 0 8px}button,select{font:inherit;padding:6px 12px;border:0;border-radius:4px;background:#32526d;color:white;margin:3px}button:enabled:hover{background:#377c89}button:disabled{opacity:.45}
+canvas{display:block;cursor:crosshair;image-rendering:pixelated;margin:10px auto}span{font-size:14px;color:#afd5ea}#save{background:#157d69}
+</style>
+<header><h1 id="title"></h1>
+Выдели область для центра робота. Один щелчок добавляет вершину. Правка действует на всё пятно платформы.<br>
+<select id="action"><option value="block">Запретить</option><option value="pass">Подтвердить проезд</option></select>
+<button id="finish">Замкнуть контур</button><button id="undo">Отменить</button>
+<button id="larger">＋</button><button id="smaller">−</button>
+<button id="save">Скачать JSON</button><span id="status"></span><br>
+<span>Зелёный — проезд · тёмный — нет опоры · красный — препятствие · фиолетовый — габарит · жёлтый — уклон · оранжевый — ступень. Клетка 5 см.</span></header>
+<canvas id="board"></canvas>
+<script>
+const data=STATE_HERE, el=id=>document.getElementById(id), board=el('board'), ctx=board.getContext('2d'), img=new Image()
+let points=[], zoom=2
+el('title').textContent='Проверка карты  /  '+data.scene+'  /  '+data.mode
+function draw(){
+ board.width=img.width*zoom
+ board.height=img.height*zoom
+ ctx.imageSmoothingEnabled=false
+ ctx.drawImage(img,0,0,board.width,board.height)
+ const line=(list,action,done)=>{
+  if(!list.length)return
+  ctx.beginPath()
+  const color=action==='pass'?'#36d9ff':'#ff548e'
+  list.forEach(([x,y])=>ctx.lineTo((x+.5)*zoom,(img.height-y-.5)*zoom))
+  if(done){ctx.closePath();ctx.fillStyle=color+'88';ctx.fill()}
+  ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke()
+  ctx.fillStyle='white'
+  list.forEach(([x,y])=>ctx.fillRect((x+.5)*zoom-2,(img.height-y-.5)*zoom-2,4,4))
+ }
+ for(const item of data.polygons)line(item.cells,item.action,true)
+ line(points,el('action').value,false)
+ el('status').textContent='Контуров '+data.polygons.length+' · вершин '+points.length
+ el('save').disabled=!!points.length||!data.polygons.length
+ el('finish').disabled=points.length<3
+}
+img.onload=()=>{zoom=Math.max(1,Math.floor(innerWidth/img.width));draw()}
+img.src='data:image/png;base64,DATA_HERE'
+board.onclick=e=>{points.push([Math.floor(e.offsetX/zoom),img.height-1-Math.floor(e.offsetY/zoom)]);draw()}
+el('action').onchange=draw
+el('larger').onclick=()=>{zoom=Math.min(8,zoom+1);draw()}
+el('smaller').onclick=()=>{zoom=Math.max(1,zoom-1);draw()}
+el('finish').onclick=()=>{data.polygons.push({action:el('action').value,cells:points});points=[];draw()}
+el('undo').onclick=()=>{if(points.length)points.pop();else data.polygons.pop();draw()}
+el('save').onclick=()=>{
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}))
+ link.download=data.mode+'-'+data.scene+'.json'
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+</script></html>

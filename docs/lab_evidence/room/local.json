@@ -1,0 +1,5160 @@
+{
+ "stereo": {
+  "apartment_0_render": {
+   "mesh": {
+    "n": 110,
+    "updated": 52,
+    "median": [
+     0.018014771264548254,
+     0.022867661922182304
+    ],
+    "p90": [
+     0.03846319083238986,
+     0.07061616662735486
+    ],
+    "fail": [
+     0,
+     1
+    ],
+    "pairs": 128,
+    "wins": [
+     128,
+     127,
+     126
+    ],
+    "ms": 8.66618112438856
+   },
+   "texture": {
+    "n": 110,
+    "updated": 65,
+    "median": [
+     0.018014771264548254,
+     0.02073899450422554
+    ],
+    "p90": [
+     0.03846319083238986,
+     0.07567544856243147
+    ],
+    "fail": [
+     0,
+     0
+    ],
+    "pairs": 128,
+    "wins": [
+     128,
+     127,
+     116
+    ],
+    "ms": 13.223230064776127
+   },
+   "gauss": {
+    "n": 110,
+    "updated": 60,
+    "median": [
+     0.018014771264548254,
+     0.03363873589622796
+    ],
+    "p90": [
+     0.03846319083238986,
+     0.10606458706391068
+    ],
+    "fail": [
+     0,
+     1
+    ],
+    "pairs": 128,
+    "wins": [
+     128,
+     127,
+     126
+    ],
+    "ms": 18.710417644106514
+   }
+  },
+  "office_render": {
+   "mesh": {
+    "n": 70,
+    "updated": 18,
+    "median": [
+     0.07695516910109074,
+     0.08017703218442776
+    ],
+    "p90": [
+     0.18116450162609776,
+     0.20049907158487523
+    ],
+    "fail": [
+     1,
+     2
+    ],
+    "pairs": 260,
+    "wins": [
+     243,
+     236,
+     247
+    ],
+    "ms": 55.44424343843327
+   },
+   "texture": {
+    "n": 70,
+    "updated": 21,
+    "median": [
+     0.07695516910109074,
+     0.08167707912245133
+    ],
+    "p90": [
+     0.18116450162609776,
+     0.20701748879344503
+    ],
+    "fail": [
+     1,
+     3
+    ],
+    "pairs": 260,
+    "wins": [
+     243,
+     236,
+     240
+    ],
+    "ms": 61.31960495150889
+   },
+   "gauss": {
+    "n": 70,
+    "updated": 22,
+    "median": [
+     0.07695516910109074,
+     0.08407482165757359
+    ],
+    "p90": [
+     0.18116450162609776,
+     0.16398856762102174
+    ],
+    "fail": [
+     1,
+     1
+    ],
+    "pairs": 260,
+    "wins": [
+     243,
+     236,
+     244
+    ],
+    "ms": 94.11396279188465
+   }
+  },
+  "physical": {
+   "plain": {
+    "known": 2126,
+    "supported": 2088,
+    "poses": 1820,
+    "offered": 1787,
+    "same": 1700,
+    "reference": 1679,
+    "outside": 39
+   },
+   "full": {
+    "known": 2126,
+    "supported": 2088,
+    "poses": 1824,
+    "offered": 1791,
+    "same": 1705,
+    "reference": 1685,
+    "outside": 35
+   }
+  },
+  "recovery": {
+   "frame": {
+    "cold": {
+     "seconds": [
+      1.1600000000000001,
+      0.0,
+      0.08,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    },
+    "switch": {
+     "seconds": [
+      0.0,
+      1.1600000000000001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.77,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    }
+   },
+   "plain": {
+    "cold": {
+     "seconds": [
+      0.8400000000000001,
+      0.0,
+      0.08,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.52,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    },
+    "switch": {
+     "seconds": [
+      0.0,
+      1.1600000000000001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.85,
+      0.0,
+      0.32,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    }
+   },
+   "full": {
+    "cold": {
+     "seconds": [
+      0.8400000000000001,
+      0.0,
+      0.16,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.52,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    },
+    "switch": {
+     "seconds": [
+      0.0,
+      1.1600000000000001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.85,
+      0.0,
+      0.32,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    }
+   }
+  },
+  "summary": {
+   "vpr": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1200,
+     "hit": 377,
+     "place": 666,
+     "gross": 180,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      0.7744219709769626,
+      2.195332588371794,
+      7.0636500942502405
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 600,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 600,
+     "unknown_map": 600,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 1200,
+     "hit": 64,
+     "place": 173,
+     "gross": 295,
+     "false_accept": 268,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": [
+      1.6355136206234306,
+      3.2285023518213802,
+      12.607081295426521
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 3000,
+     "hit": 441,
+     "place": 839,
+     "gross": 475,
+     "false_accept": 874,
+     "unknown_map": 600,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      1.0872099566087083,
+      2.75813281920124,
+      9.28808946179397
+     ]
+    }
+   },
+   "inliers": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1043,
+     "hit": 1036,
+     "place": 1012,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 157,
+     "xy": [
+      0.01984645861471713,
+      0.043169437534694516,
+      0.08999291068770564
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 520,
+     "hit": 490,
+     "place": 460,
+     "gross": 5,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 680,
+     "xy": [
+      0.08582763256845198,
+      0.2229108325418436,
+      1.1532940947957278
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1563,
+     "hit": 1526,
+     "place": 1472,
+     "gross": 5,
+     "false_accept": 17,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1437,
+     "xy": [
+      0.029149826690973893,
+      0.12510462822605178,
+      0.6310900051738955
+     ]
+    }
+   },
+   "global": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1060,
+     "hit": 1059,
+     "place": 1032,
+     "gross": 0,
+     "false_accept": 1,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 140,
+     "xy": [
+      0.019915428661048295,
+      0.04316532995097488,
+      0.10251709572480601
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 557,
+     "hit": 537,
+     "place": 507,
+     "gross": 0,
+     "false_accept": 13,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 643,
+     "xy": [
+      0.08433310233320279,
+      0.2045864955336976,
+      0.6489516835086927
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1617,
+     "hit": 1596,
+     "place": 1539,
+     "gross": 0,
+     "false_accept": 14,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1383,
+     "xy": [
+      0.029706704688283236,
+      0.12058404286329653,
+      0.32018659208486683
+     ]
+    }
+   },
+   "knn": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1087,
+     "hit": 1083,
+     "place": 1057,
+     "gross": 0,
+     "false_accept": 3,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 113,
+     "xy": [
+      0.01879317204073331,
+      0.041512355200809765,
+      0.10299855095318092
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 636,
+     "hit": 614,
+     "place": 570,
+     "gross": 1,
+     "false_accept": 17,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 564,
+     "xy": [
+      0.08186499028471875,
+      0.19262296690167705,
+      0.3895325102140806
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1723,
+     "hit": 1697,
+     "place": 1627,
+     "gross": 1,
+     "false_accept": 20,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1277,
+     "xy": [
+      0.02946494674870939,
+      0.12262157308770794,
+      0.31071700601197316
+     ]
+    }
+   },
+   "graph": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1092,
+     "hit": 1088,
+     "place": 1066,
+     "gross": 0,
+     "false_accept": 4,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 108,
+     "xy": [
+      0.018875195203374374,
+      0.042227959334380546,
+      0.1299572237546656
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 624,
+     "hit": 602,
+     "place": 563,
+     "gross": 0,
+     "false_accept": 16,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 576,
+     "xy": [
+      0.0813038361343606,
+      0.18100791411832304,
+      0.48154132402320193
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1716,
+     "hit": 1690,
+     "place": 1629,
+     "gross": 0,
+     "false_accept": 20,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1284,
+     "xy": [
+      0.029156295994296772,
+      0.11854922633140683,
+      0.35805907956636934
+     ]
+    }
+   },
+   "frame": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1095,
+     "hit": 1091,
+     "place": 1069,
+     "gross": 0,
+     "false_accept": 4,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 105,
+     "xy": [
+      0.018719974509044193,
+      0.04104707787221335,
+      0.1122479260712719
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 652,
+     "hit": 628,
+     "place": 583,
+     "gross": 1,
+     "false_accept": 17,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 548,
+     "xy": [
+      0.08202155914475281,
+      0.18976276702603567,
+      0.5317224161314317
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1747,
+     "hit": 1719,
+     "place": 1652,
+     "gross": 1,
+     "false_accept": 21,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1253,
+     "xy": [
+      0.029016143352003004,
+      0.12058537275123346,
+      0.34879822074991307
+     ]
+    }
+   },
+   "stream": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1107,
+     "hit": 1101,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 93,
+     "xy": [
+      0.01842839167060996,
+      0.041290145676786044,
+      0.10936078778956161
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 708,
+     "hit": 662,
+     "place": 620,
+     "gross": 2,
+     "false_accept": 30,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 492,
+     "xy": [
+      0.08406076281373545,
+      0.2001501223996846,
+      0.723607620959561
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1815,
+     "hit": 1763,
+     "place": 1703,
+     "gross": 2,
+     "false_accept": 36,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1185,
+     "xy": [
+      0.0300651646687976,
+      0.12652811063420213,
+      0.4699876834178473
+     ]
+    }
+   },
+   "plain": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1107,
+     "hit": 1102,
+     "place": 1084,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 93,
+     "xy": [
+      0.01852604422615065,
+      0.04186868568860712,
+      0.12867269630207143
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 713,
+     "hit": 669,
+     "place": 628,
+     "gross": 2,
+     "false_accept": 34,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 487,
+     "xy": [
+      0.08105352059779013,
+      0.20095006580232852,
+      0.6049421762579943
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1820,
+     "hit": 1771,
+     "place": 1712,
+     "gross": 2,
+     "false_accept": 39,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1180,
+     "xy": [
+      0.029302061771763734,
+      0.123946244505145,
+      0.36904317897385375
+     ]
+    }
+   },
+   "no_semantics": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1107,
+     "hit": 1102,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 93,
+     "xy": [
+      0.01870560079005658,
+      0.041538665449158,
+      0.12867269630207143
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 718,
+     "hit": 673,
+     "place": 634,
+     "gross": 3,
+     "false_accept": 32,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 482,
+     "xy": [
+      0.08118161904803002,
+      0.20160252906876103,
+      0.7232316248023748
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1825,
+     "hit": 1775,
+     "place": 1717,
+     "gross": 3,
+     "false_accept": 37,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1175,
+     "xy": [
+      0.029314843390163096,
+      0.12630582618203423,
+      0.43798845224975663
+     ]
+    }
+   },
+   "no_time": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1107,
+     "hit": 1101,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 93,
+     "xy": [
+      0.01842839167060996,
+      0.041290145676786044,
+      0.10936078778956161
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 708,
+     "hit": 662,
+     "place": 620,
+     "gross": 2,
+     "false_accept": 30,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 492,
+     "xy": [
+      0.08406076281373545,
+      0.2001501223996846,
+      0.723607620959561
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1815,
+     "hit": 1763,
+     "place": 1703,
+     "gross": 2,
+     "false_accept": 36,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1185,
+     "xy": [
+      0.0300651646687976,
+      0.12652811063420213,
+      0.4699876834178473
+     ]
+    }
+   },
+   "full": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1107,
+     "hit": 1102,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 93,
+     "xy": [
+      0.01870560079005658,
+      0.04169267454542309,
+      0.12867269630207143
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 717,
+     "hit": 674,
+     "place": 635,
+     "gross": 3,
+     "false_accept": 30,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 483,
+     "xy": [
+      0.08114807925506941,
+      0.20581299684747484,
+      0.7231846252827265
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1824,
+     "hit": 1776,
+     "place": 1718,
+     "gross": 3,
+     "false_accept": 35,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1176,
+     "xy": [
+      0.029327625008562456,
+      0.12654519354234783,
+      0.43765727194684
+     ]
+    }
+   },
+   "loose": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1115,
+     "hit": 1109,
+     "place": 1090,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 85,
+     "xy": [
+      0.018866369572422423,
+      0.04189996899731435,
+      0.2342050035789108
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 800,
+     "hit": 723,
+     "place": 684,
+     "gross": 11,
+     "false_accept": 48,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 400,
+     "xy": [
+      0.08468396855582845,
+      0.2258153645107798,
+      6.7485321379017345
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1915,
+     "hit": 1832,
+     "place": 1774,
+     "gross": 11,
+     "false_accept": 54,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1085,
+     "xy": [
+      0.03095587961858057,
+      0.1443554879711617,
+      0.8115420365104905
+     ]
+    }
+   },
+   "strict": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1063,
+     "hit": 1063,
+     "place": 1045,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 137,
+     "xy": [
+      0.01822510977218676,
+      0.04064136864268709,
+      0.07541204882310051
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 471,
+     "hit": 461,
+     "place": 435,
+     "gross": 0,
+     "false_accept": 10,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 729,
+     "xy": [
+      0.07025452805449234,
+      0.14600001872515087,
+      0.2635719766681151
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1534,
+     "hit": 1524,
+     "place": 1480,
+     "gross": 0,
+     "false_accept": 10,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1466,
+     "xy": [
+      0.02507831595290054,
+      0.09597870355915315,
+      0.21142852395649056
+     ]
+    }
+   },
+   "ate": {
+    "office": {
+     "count": 1517,
+     "ate": [
+      0.06670689891782833,
+      0.1132008026134975,
+      0.1851860261027754,
+      0.7365864702995921
+     ],
+     "over25": 10,
+     "scale": 0.9970638564144926,
+     "step": [
+      0.0047914161111638764,
+      0.01413881853188047,
+      0.12525649846587397,
+      0.7419060021174914
+     ],
+     "rmse": 0.08617970501493273
+    },
+    "apartment_0": {
+     "count": 327,
+     "ate": [
+      0.016975871540582155,
+      0.03320845839823296,
+      0.04609449735466687,
+      0.05879228421703681
+     ],
+     "over25": 0,
+     "scale": 0.9997170746352405,
+     "step": [
+      0.0027080981290867508,
+      0.010288590670565924,
+      0.04779401529704787,
+      0.07040540923138092
+     ],
+     "rmse": 0.021099248989424564
+    }
+   },
+   "ms": [
+    60.556292497494724,
+    81.84687230168493,
+    97.08606127023812
+   ]
+  }
+ },
+ "sensor": {
+  "apartment_0_render": {
+   "mesh": {
+    "n": 110,
+    "updated": 59,
+    "median": [
+     0.007051601179033461,
+     0.014468946306313506
+    ],
+    "p90": [
+     0.018338140440833574,
+     0.056004024992408925
+    ],
+    "fail": [
+     0,
+     0
+    ],
+    "pairs": 83,
+    "wins": [
+     83,
+     83,
+     82
+    ],
+    "ms": 7.270950378190817
+   },
+   "texture": {
+    "n": 110,
+    "updated": 68,
+    "median": [
+     0.007051601179033461,
+     0.01105017996322857
+    ],
+    "p90": [
+     0.018338140440833574,
+     0.03815207754716083
+    ],
+    "fail": [
+     0,
+     0
+    ],
+    "pairs": 83,
+    "wins": [
+     83,
+     83,
+     83
+    ],
+    "ms": 11.360533797942763
+   },
+   "gauss": {
+    "n": 110,
+    "updated": 63,
+    "median": [
+     0.007051601179033461,
+     0.02426672999185547
+    ],
+    "p90": [
+     0.018338140440833574,
+     0.11842514381343702
+    ],
+    "fail": [
+     0,
+     0
+    ],
+    "pairs": 83,
+    "wins": [
+     83,
+     83,
+     82
+    ],
+    "ms": 14.745591124608676
+   }
+  },
+  "office_render": {
+   "mesh": {
+    "n": 74,
+    "updated": 25,
+    "median": [
+     0.03737791385439858,
+     0.03559472413817625
+    ],
+    "p90": [
+     0.12777454898807847,
+     0.1577303055803939
+    ],
+    "fail": [
+     1,
+     1
+    ],
+    "pairs": 254,
+    "wins": [
+     250,
+     240,
+     249
+    ],
+    "ms": 29.45844861765756
+   },
+   "texture": {
+    "n": 74,
+    "updated": 26,
+    "median": [
+     0.03737791385439858,
+     0.03925418170844945
+    ],
+    "p90": [
+     0.12777454898807847,
+     0.17344615195703175
+    ],
+    "fail": [
+     1,
+     1
+    ],
+    "pairs": 254,
+    "wins": [
+     250,
+     240,
+     247
+    ],
+    "ms": 35.05409888771544
+   },
+   "gauss": {
+    "n": 74,
+    "updated": 25,
+    "median": [
+     0.03737791385439858,
+     0.04246158043006218
+    ],
+    "p90": [
+     0.12777454898807847,
+     0.1337004529928843
+    ],
+    "fail": [
+     1,
+     1
+    ],
+    "pairs": 254,
+    "wins": [
+     250,
+     240,
+     245
+    ],
+    "ms": 53.87636385078611
+   }
+  },
+  "physical": {
+   "plain": {
+    "known": 2126,
+    "supported": 2116,
+    "poses": 1899,
+    "offered": 1889,
+    "same": 1815,
+    "reference": 1798,
+    "outside": 41
+   },
+   "full": {
+    "known": 2126,
+    "supported": 2116,
+    "poses": 1902,
+    "offered": 1892,
+    "same": 1817,
+    "reference": 1805,
+    "outside": 41
+   }
+  },
+  "recovery": {
+   "frame": {
+    "cold": {
+     "seconds": [
+      0.32,
+      0.0,
+      0.08,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    },
+    "switch": {
+     "seconds": [
+      0.0,
+      1.1600000000000001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.65,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    }
+   },
+   "plain": {
+    "cold": {
+     "seconds": [
+      0.52,
+      0.0,
+      0.16,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.52,
+      0.0,
+      0.52,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    },
+    "switch": {
+     "seconds": [
+      0.0,
+      1.1600000000000001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.65,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    }
+   },
+   "full": {
+    "cold": {
+     "seconds": [
+      0.52,
+      0.0,
+      0.16,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.52,
+      0.0,
+      0.52,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    },
+    "switch": {
+     "seconds": [
+      0.0,
+      1.1600000000000001,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.65,
+      0.0,
+      0.32,
+      0.0
+     ],
+     "censored": 0,
+     "gross_before_first": 0
+    }
+   }
+  },
+  "summary": {
+   "vpr": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1200,
+     "hit": 380,
+     "place": 666,
+     "gross": 182,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      0.770406688671829,
+      2.199194947965479,
+      7.014454881753553
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 600,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 600,
+     "unknown_map": 600,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 1200,
+     "hit": 62,
+     "place": 181,
+     "gross": 292,
+     "false_accept": 268,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": [
+      1.6092821536456066,
+      3.2636241413061304,
+      12.589813422304537
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 3000,
+     "hit": 442,
+     "place": 847,
+     "gross": 474,
+     "false_accept": 874,
+     "unknown_map": 600,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      1.0898327638350678,
+      2.76667084350448,
+      9.346619056982165
+     ]
+    }
+   },
+   "inliers": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1071,
+     "hit": 1062,
+     "place": 1042,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 129,
+     "xy": [
+      0.007964961189412034,
+      0.026472119276424462,
+      0.12590812164669749
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 607,
+     "hit": 584,
+     "place": 558,
+     "gross": 11,
+     "false_accept": 9,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 593,
+     "xy": [
+      0.03627486722141843,
+      0.1521316363981827,
+      10.860583653089524
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1678,
+     "hit": 1646,
+     "place": 1600,
+     "gross": 11,
+     "false_accept": 15,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1322,
+     "xy": [
+      0.013762855017012297,
+      0.07683976902210686,
+      0.4960571952793117
+     ]
+    }
+   },
+   "global": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1072,
+     "hit": 1071,
+     "place": 1052,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 128,
+     "xy": [
+      0.007926110030806052,
+      0.025679208938532334,
+      0.09392145377016753
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 646,
+     "hit": 631,
+     "place": 601,
+     "gross": 0,
+     "false_accept": 13,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 554,
+     "xy": [
+      0.036984898479702114,
+      0.14044861943602474,
+      0.364925197192985
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1718,
+     "hit": 1702,
+     "place": 1653,
+     "gross": 0,
+     "false_accept": 13,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1282,
+     "xy": [
+      0.013885295797257188,
+      0.07652015525624087,
+      0.29191849547309257
+     ]
+    }
+   },
+   "knn": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1099,
+     "hit": 1094,
+     "place": 1079,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 101,
+     "xy": [
+      0.007665447798337305,
+      0.023461510021149472,
+      0.08461454836990243
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 726,
+     "hit": 702,
+     "place": 672,
+     "gross": 0,
+     "false_accept": 19,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 474,
+     "xy": [
+      0.03930147853124399,
+      0.15441707930010445,
+      0.442549258459796
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1825,
+     "hit": 1796,
+     "place": 1751,
+     "gross": 0,
+     "false_accept": 24,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1175,
+     "xy": [
+      0.013765179910518031,
+      0.07977441933970014,
+      0.31995512069722304
+     ]
+    }
+   },
+   "graph": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1100,
+     "hit": 1094,
+     "place": 1079,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 100,
+     "xy": [
+      0.00786138609604367,
+      0.022243371869449073,
+      0.07671101737670454
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 720,
+     "hit": 699,
+     "place": 671,
+     "gross": 0,
+     "false_accept": 18,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 480,
+     "xy": [
+      0.03635132349715499,
+      0.12287085991873092,
+      0.48096305792951044
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1820,
+     "hit": 1793,
+     "place": 1750,
+     "gross": 0,
+     "false_accept": 23,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1180,
+     "xy": [
+      0.013488004493087145,
+      0.07226485583106554,
+      0.3095660232874478
+     ]
+    }
+   },
+   "frame": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1103,
+     "hit": 1098,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 97,
+     "xy": [
+      0.007670256444678074,
+      0.021152225310997818,
+      0.0737494263993603
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 742,
+     "hit": 716,
+     "place": 689,
+     "gross": 0,
+     "false_accept": 20,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 458,
+     "xy": [
+      0.0374173731155064,
+      0.1312260287661801,
+      0.4912225178573669
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1845,
+     "hit": 1814,
+     "place": 1772,
+     "gross": 0,
+     "false_accept": 25,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1155,
+     "xy": [
+      0.013350575973491912,
+      0.07375587708125637,
+      0.31780352906870185
+     ]
+    }
+   },
+   "stream": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1113,
+     "hit": 1106,
+     "place": 1096,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 87,
+     "xy": [
+      0.007879605743381314,
+      0.020786887047643685,
+      0.0719516978186502
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 796,
+     "hit": 753,
+     "place": 728,
+     "gross": 1,
+     "false_accept": 33,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 404,
+     "xy": [
+      0.037254731870943726,
+      0.136450137787791,
+      0.5641978987123354
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1909,
+     "hit": 1859,
+     "place": 1824,
+     "gross": 1,
+     "false_accept": 39,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1091,
+     "xy": [
+      0.013742048672508849,
+      0.07571115976529698,
+      0.31059510588054967
+     ]
+    }
+   },
+   "plain": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1112,
+     "hit": 1105,
+     "place": 1094,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 88,
+     "xy": [
+      0.007713842193870088,
+      0.021042117504961374,
+      0.07438824662293156
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 787,
+     "hit": 746,
+     "place": 713,
+     "gross": 2,
+     "false_accept": 36,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 413,
+     "xy": [
+      0.03644644757919725,
+      0.12429527199703853,
+      0.3105518505324678
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1899,
+     "hit": 1851,
+     "place": 1807,
+     "gross": 2,
+     "false_accept": 41,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1101,
+     "xy": [
+      0.013706207115223539,
+      0.07270486430598146,
+      0.25586545549818435
+     ]
+    }
+   },
+   "no_semantics": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1111,
+     "hit": 1104,
+     "place": 1093,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 89,
+     "xy": [
+      0.007736603486176158,
+      0.020465122641612734,
+      0.07446178696375745
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 794,
+     "hit": 752,
+     "place": 722,
+     "gross": 2,
+     "false_accept": 36,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 406,
+     "xy": [
+      0.03655578052143981,
+      0.12881087856334886,
+      0.3452796756652696
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1905,
+     "hit": 1856,
+     "place": 1815,
+     "gross": 2,
+     "false_accept": 41,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1095,
+     "xy": [
+      0.013742048672508849,
+      0.07279680703975976,
+      0.26790602202445263
+     ]
+    }
+   },
+   "no_time": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1113,
+     "hit": 1106,
+     "place": 1096,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 87,
+     "xy": [
+      0.007879605743381314,
+      0.020786887047643685,
+      0.0719516978186502
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 796,
+     "hit": 753,
+     "place": 728,
+     "gross": 1,
+     "false_accept": 33,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 404,
+     "xy": [
+      0.037254731870943726,
+      0.136450137787791,
+      0.5641978987123354
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1909,
+     "hit": 1859,
+     "place": 1824,
+     "gross": 1,
+     "false_accept": 39,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1091,
+     "xy": [
+      0.013742048672508849,
+      0.07571115976529698,
+      0.31059510588054967
+     ]
+    }
+   },
+   "full": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1112,
+     "hit": 1105,
+     "place": 1094,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 88,
+     "xy": [
+      0.007713842193870088,
+      0.02066376602395076,
+      0.07438824662293156
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 790,
+     "hit": 749,
+     "place": 720,
+     "gross": 1,
+     "false_accept": 36,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 410,
+     "xy": [
+      0.03630957422790296,
+      0.12537464221273292,
+      0.31724761932373746
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1902,
+     "hit": 1854,
+     "place": 1814,
+     "gross": 1,
+     "false_accept": 41,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1098,
+     "xy": [
+      0.013705441857559609,
+      0.07226747727731755,
+      0.26205105417527796
+     ]
+    }
+   },
+   "loose": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1124,
+     "hit": 1113,
+     "place": 1102,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 76,
+     "xy": [
+      0.007834410829461276,
+      0.021471652025964887,
+      0.11385559966558367
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 859,
+     "hit": 786,
+     "place": 761,
+     "gross": 11,
+     "false_accept": 49,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 341,
+     "xy": [
+      0.03873538073793446,
+      0.16308703105501446,
+      6.796546074716822
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1983,
+     "hit": 1899,
+     "place": 1863,
+     "gross": 11,
+     "false_accept": 55,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1017,
+     "xy": [
+      0.014331648747901963,
+      0.0844340498777308,
+      0.9427795531106958
+     ]
+    }
+   },
+   "strict": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1074,
+     "hit": 1074,
+     "place": 1063,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 126,
+     "xy": [
+      0.0075439278165039085,
+      0.019219496428576018,
+      0.05334867799113386
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 577,
+     "hit": 564,
+     "place": 542,
+     "gross": 0,
+     "false_accept": 13,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 623,
+     "xy": [
+      0.03156097523092491,
+      0.09709241652472674,
+      0.2598518371334823
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1651,
+     "hit": 1638,
+     "place": 1605,
+     "gross": 0,
+     "false_accept": 13,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1349,
+     "xy": [
+      0.011702335689675285,
+      0.0493097462746652,
+      0.1857198281135415
+     ]
+    }
+   },
+   "ate": {
+    "office": {
+     "count": 1517,
+     "ate": [
+      0.013289784430601371,
+      0.030724279128527873,
+      0.05797649479675214,
+      0.2539344527346851
+     ],
+     "over25": 1,
+     "scale": 1.000013566212946,
+     "step": [
+      0.0038079818802175276,
+      0.010755340558173298,
+      0.04806234457924747,
+      0.2412329141043905
+     ],
+     "rmse": 0.02131990727355477
+    },
+    "apartment_0": {
+     "count": 327,
+     "ate": [
+      0.00439269363917636,
+      0.008494371222252214,
+      0.01452857193490998,
+      0.09541991015066259
+     ],
+     "over25": 0,
+     "scale": 0.9998517202437849,
+     "step": [
+      0.0016377479936702053,
+      0.0043114117175409045,
+      0.013847154418896999,
+      0.10024877040151432
+     ],
+     "rmse": 0.00914784350076773
+    }
+   },
+   "ms": [
+    61.64373899810016,
+    83.47506270074518,
+    100.54463595835826
+   ]
+  }
+ },
+ "neural": {
+  "summary": {
+   "vpr": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1200,
+     "hit": 380,
+     "place": 655,
+     "gross": 180,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      0.7733685833066071,
+      2.203795455125434,
+      7.011704820937232
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 600,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 600,
+     "unknown_map": 600,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 1200,
+     "hit": 14,
+     "place": 98,
+     "gross": 774,
+     "false_accept": 268,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": [
+      4.270255431309687,
+      17.076944037089003,
+      22.570879588764296
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 3000,
+     "hit": 394,
+     "place": 753,
+     "gross": 954,
+     "false_accept": 874,
+     "unknown_map": 600,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      1.656608282460827,
+      12.538558971966003,
+      20.34664194061297
+     ]
+    }
+   },
+   "inliers": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1013,
+     "hit": 1007,
+     "place": 991,
+     "gross": 0,
+     "false_accept": 4,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 187,
+     "xy": [
+      0.03336333743826523,
+      0.065216250475127,
+      0.19209507281943192
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 273,
+     "hit": 0,
+     "place": 37,
+     "gross": 167,
+     "false_accept": 7,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 927,
+     "xy": [
+      2.654875948774615,
+      14.082251478997208,
+      27.999791425217275
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1286,
+     "hit": 1007,
+     "place": 1028,
+     "gross": 167,
+     "false_accept": 11,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1714,
+     "xy": [
+      0.0387127102021089,
+      2.8659349924552426,
+      18.66348753024588
+     ]
+    }
+   },
+   "global": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1017,
+     "hit": 1016,
+     "place": 999,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 183,
+     "xy": [
+      0.03324847507302416,
+      0.06401422458699124,
+      0.19196992412537017
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 246,
+     "hit": 0,
+     "place": 38,
+     "gross": 149,
+     "false_accept": 7,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 954,
+     "xy": [
+      2.9029285198512866,
+      13.713479156046297,
+      21.197269695120475
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1263,
+     "hit": 1016,
+     "place": 1037,
+     "gross": 149,
+     "false_accept": 7,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1737,
+     "xy": [
+      0.03781048314863157,
+      2.654875948774615,
+      16.865568929351163
+     ]
+    }
+   },
+   "knn": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1065,
+     "hit": 1062,
+     "place": 1040,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 135,
+     "xy": [
+      0.03220361632501452,
+      0.06122463099947757,
+      0.14658815946121184
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 404,
+     "hit": 1,
+     "place": 49,
+     "gross": 257,
+     "false_accept": 18,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 796,
+     "xy": [
+      3.0257719477827565,
+      13.868709597263598,
+      20.6865508918336
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1469,
+     "hit": 1063,
+     "place": 1089,
+     "gross": 257,
+     "false_accept": 20,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1531,
+     "xy": [
+      0.04075126567447461,
+      4.037050773383351,
+      18.47087621947939
+     ]
+    }
+   },
+   "graph": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1066,
+     "hit": 1065,
+     "place": 1040,
+     "gross": 0,
+     "false_accept": 1,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 134,
+     "xy": [
+      0.032403036114231475,
+      0.06223205840778808,
+      0.184266866253223
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 389,
+     "hit": 1,
+     "place": 51,
+     "gross": 246,
+     "false_accept": 18,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 811,
+     "xy": [
+      3.0109329655735686,
+      13.80578224812663,
+      20.46300352222531
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1455,
+     "hit": 1066,
+     "place": 1091,
+     "gross": 246,
+     "false_accept": 19,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1545,
+     "xy": [
+      0.040303868786639864,
+      3.863846032502214,
+      18.610491772410153
+     ]
+    }
+   },
+   "frame": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1081,
+     "hit": 1078,
+     "place": 1053,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 119,
+     "xy": [
+      0.03239568690824663,
+      0.06100651269226061,
+      0.14738429403521558
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 427,
+     "hit": 2,
+     "place": 54,
+     "gross": 269,
+     "false_accept": 20,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 773,
+     "xy": [
+      3.0246979646699885,
+      13.614592601935284,
+      20.370250892456475
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1508,
+     "hit": 1080,
+     "place": 1107,
+     "gross": 269,
+     "false_accept": 22,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1492,
+     "xy": [
+      0.040429019245965855,
+      4.11770511625101,
+      18.646100108409698
+     ]
+    }
+   },
+   "stream": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1096,
+     "hit": 1094,
+     "place": 1072,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 104,
+     "xy": [
+      0.03267386571459867,
+      0.059528236706407514,
+      0.14300779835343616
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 513,
+     "hit": 3,
+     "place": 59,
+     "gross": 333,
+     "false_accept": 28,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 687,
+     "xy": [
+      3.174263037817164,
+      12.811502587965416,
+      20.41464830081459
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1609,
+     "hit": 1097,
+     "place": 1131,
+     "gross": 333,
+     "false_accept": 30,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1391,
+     "xy": [
+      0.04234402695993676,
+      4.876540048017696,
+      18.618001554497003
+     ]
+    }
+   },
+   "plain": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1098,
+     "hit": 1093,
+     "place": 1073,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 102,
+     "xy": [
+      0.03304068085104058,
+      0.06031693276352043,
+      0.18495033363756902
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 479,
+     "hit": 1,
+     "place": 56,
+     "gross": 306,
+     "false_accept": 29,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 721,
+     "xy": [
+      3.157522470165939,
+      12.755647762954261,
+      20.110324390372405
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1577,
+     "hit": 1094,
+     "place": 1129,
+     "gross": 306,
+     "false_accept": 34,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1423,
+     "xy": [
+      0.041510039794766626,
+      4.794696371932644,
+      18.610455467484805
+     ]
+    }
+   },
+   "no_semantics": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1090,
+     "hit": 1088,
+     "place": 1069,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 110,
+     "xy": [
+      0.03292112197714886,
+      0.05958689750103418,
+      0.11975570790089635
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 497,
+     "hit": 1,
+     "place": 56,
+     "gross": 321,
+     "false_accept": 28,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 703,
+     "xy": [
+      3.174263037817164,
+      12.685010394944223,
+      20.40913933276107
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1587,
+     "hit": 1089,
+     "place": 1125,
+     "gross": 321,
+     "false_accept": 30,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1413,
+     "xy": [
+      0.04212015148211735,
+      4.875979431955966,
+      18.559142610098363
+     ]
+    }
+   },
+   "no_time": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1096,
+     "hit": 1094,
+     "place": 1072,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 104,
+     "xy": [
+      0.03267386571459867,
+      0.059528236706407514,
+      0.14300779835343616
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 513,
+     "hit": 3,
+     "place": 59,
+     "gross": 333,
+     "false_accept": 28,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 687,
+     "xy": [
+      3.174263037817164,
+      12.811502587965416,
+      20.41464830081459
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1609,
+     "hit": 1097,
+     "place": 1131,
+     "gross": 333,
+     "false_accept": 30,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1391,
+     "xy": [
+      0.04234402695993676,
+      4.876540048017696,
+      18.618001554497003
+     ]
+    }
+   },
+   "full": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1091,
+     "hit": 1089,
+     "place": 1070,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 109,
+     "xy": [
+      0.03287516896555164,
+      0.059672683224880944,
+      0.14911034409530904
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 495,
+     "hit": 1,
+     "place": 56,
+     "gross": 321,
+     "false_accept": 27,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 705,
+     "xy": [
+      3.176712043088279,
+      12.79052341146099,
+      20.409221196075457
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1586,
+     "hit": 1090,
+     "place": 1126,
+     "gross": 321,
+     "false_accept": 29,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1414,
+     "xy": [
+      0.04195363573026861,
+      4.882102596590182,
+      18.60754723758953
+     ]
+    }
+   },
+   "loose": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1110,
+     "hit": 1103,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 90,
+     "xy": [
+      0.032966255889576246,
+      0.060532088997224745,
+      0.20674794916823275
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 625,
+     "hit": 1,
+     "place": 80,
+     "gross": 391,
+     "false_accept": 48,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 575,
+     "xy": [
+      3.206262800438682,
+      13.266512718868663,
+      21.990245705176427
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1735,
+     "hit": 1104,
+     "place": 1163,
+     "gross": 391,
+     "false_accept": 54,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1265,
+     "xy": [
+      0.045445074692581335,
+      8.895103269742556,
+      18.648472717369554
+     ]
+    }
+   },
+   "strict": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1012,
+     "hit": 1012,
+     "place": 995,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 188,
+     "xy": [
+      0.0324435569379682,
+      0.056699979253399556,
+      0.09586862317235964
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 247,
+     "hit": 0,
+     "place": 31,
+     "gross": 158,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 953,
+     "xy": [
+      3.0643149222588986,
+      13.703884279365019,
+      18.691453242123817
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1259,
+     "hit": 1012,
+     "place": 1026,
+     "gross": 158,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1741,
+     "xy": [
+      0.03608096973775664,
+      2.9696745436822547,
+      14.357139503396283
+     ]
+    }
+   },
+   "ate": {
+    "office": {
+     "count": 1517,
+     "ate": [
+      3.674540559370995,
+      16.708321139527584,
+      24.258094381983454,
+      26.56122012045916
+     ],
+     "over25": 1515,
+     "scale": 0.9738051936033129,
+     "step": [
+      0.15206191201592406,
+      0.49326855630755995,
+      0.7585562394503804,
+      33.03728651784911
+     ],
+     "rmse": 9.15520371290958
+    },
+    "apartment_0": {
+     "count": 327,
+     "ate": [
+      0.031589203893578166,
+      0.055772947914408504,
+      0.08348126105929343,
+      0.11263599542298174
+     ],
+     "over25": 0,
+     "scale": 0.9935688878510834,
+     "step": [
+      0.005230910008089383,
+      0.021639334854447474,
+      0.05605375702597505,
+      0.0913918686703495
+     ],
+     "rmse": 0.0380103481204124
+    }
+   },
+   "ms": [
+    66.905545998452,
+    89.31238490404212,
+    106.38469587218421
+   ]
+  }
+ },
+ "single": {
+  "summary": {
+   "vpr": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1200,
+     "hit": 357,
+     "place": 621,
+     "gross": 187,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      0.7441049963483719,
+      2.2628627542843978,
+      6.995401677843524
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 600,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 600,
+     "unknown_map": 600,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 1200,
+     "hit": 24,
+     "place": 60,
+     "gross": 765,
+     "false_accept": 268,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": [
+      3.71470170892798,
+      7.969832789745398,
+      13.944616893465268
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 3000,
+     "hit": 381,
+     "place": 681,
+     "gross": 952,
+     "false_accept": 874,
+     "unknown_map": 600,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      1.5931897700270274,
+      5.646777980863263,
+      13.471722257174745
+     ]
+    }
+   },
+   "inliers": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 719,
+     "hit": 691,
+     "place": 579,
+     "gross": 1,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 481,
+     "xy": [
+      0.22561379453694017,
+      0.43026368786413133,
+      0.740264220649429
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 204,
+     "hit": 3,
+     "place": 10,
+     "gross": 149,
+     "false_accept": 26,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 996,
+     "xy": [
+      3.189534063472265,
+      5.195476236306572,
+      11.57917109801805
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 923,
+     "hit": 694,
+     "place": 589,
+     "gross": 150,
+     "false_accept": 26,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 2077,
+     "xy": [
+      0.26557853934869013,
+      3.1787280541706497,
+      8.991079012411907
+     ]
+    }
+   },
+   "global": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 695,
+     "hit": 680,
+     "place": 576,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 505,
+     "xy": [
+      0.21086755873043866,
+      0.41677381911192424,
+      0.5901195093794682
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 128,
+     "hit": 5,
+     "place": 9,
+     "gross": 106,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1072,
+     "xy": [
+      3.077229859726213,
+      4.548149546158003,
+      6.981587014603898
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 823,
+     "hit": 685,
+     "place": 585,
+     "gross": 106,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 2177,
+     "xy": [
+      0.2389296596134668,
+      2.7627878358115767,
+      5.132669215622994
+     ]
+    }
+   },
+   "knn": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 835,
+     "hit": 821,
+     "place": 695,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 365,
+     "xy": [
+      0.20193667273724206,
+      0.40438101663430726,
+      0.5315389531288047
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 222,
+     "hit": 9,
+     "place": 15,
+     "gross": 171,
+     "false_accept": 15,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 978,
+     "xy": [
+      3.1671107531982567,
+      4.569324372687866,
+      10.27752921993884
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1057,
+     "hit": 830,
+     "place": 710,
+     "gross": 171,
+     "false_accept": 15,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1943,
+     "xy": [
+      0.24568661684270404,
+      3.153145506769046,
+      5.613492311588714
+     ]
+    }
+   },
+   "graph": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 821,
+     "hit": 803,
+     "place": 678,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 379,
+     "xy": [
+      0.2086853209883637,
+      0.4240329497773989,
+      0.593712980846184
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 200,
+     "hit": 9,
+     "place": 13,
+     "gross": 160,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1000,
+     "xy": [
+      3.159581505936309,
+      4.55060879779833,
+      7.942565527043002
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1021,
+     "hit": 812,
+     "place": 691,
+     "gross": 160,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1979,
+     "xy": [
+      0.24661471340601382,
+      3.125681466062213,
+      5.629486017917254
+     ]
+    }
+   },
+   "frame": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 855,
+     "hit": 842,
+     "place": 707,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 345,
+     "xy": [
+      0.20605517698813178,
+      0.42069037240982504,
+      0.5595177190863379
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 241,
+     "hit": 8,
+     "place": 16,
+     "gross": 185,
+     "false_accept": 17,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 959,
+     "xy": [
+      3.1602544645076596,
+      4.980299673719282,
+      9.806899319427531
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1096,
+     "hit": 850,
+     "place": 723,
+     "gross": 185,
+     "false_accept": 17,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1904,
+     "xy": [
+      0.2509233397747089,
+      3.1930736094021657,
+      6.970890462494309
+     ]
+    }
+   },
+   "stream": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 922,
+     "hit": 907,
+     "place": 774,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 278,
+     "xy": [
+      0.21455248160839785,
+      0.40259011831783437,
+      0.5423649175360518
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 333,
+     "hit": 10,
+     "place": 18,
+     "gross": 242,
+     "false_accept": 43,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 867,
+     "xy": [
+      3.3411862061993203,
+      6.891540919006042,
+      11.577668870477885
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1255,
+     "hit": 917,
+     "place": 792,
+     "gross": 242,
+     "false_accept": 43,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1745,
+     "xy": [
+      0.26539509404521444,
+      3.6144338165585568,
+      7.647803149063618
+     ]
+    }
+   },
+   "plain": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 926,
+     "hit": 911,
+     "place": 778,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 274,
+     "xy": [
+      0.21516825567801895,
+      0.4012984213256968,
+      0.5589370903412555
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 315,
+     "hit": 9,
+     "place": 13,
+     "gross": 236,
+     "false_accept": 39,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 885,
+     "xy": [
+      3.3757811682584324,
+      6.322406446206783,
+      11.581102336556361
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1241,
+     "hit": 920,
+     "place": 791,
+     "gross": 236,
+     "false_accept": 39,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1759,
+     "xy": [
+      0.26813415456708173,
+      3.5878685585924512,
+      8.98618812229153
+     ]
+    }
+   },
+   "no_semantics": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 923,
+     "hit": 909,
+     "place": 775,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 277,
+     "xy": [
+      0.2136005056834369,
+      0.40313545531013273,
+      0.559245452439191
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 333,
+     "hit": 11,
+     "place": 14,
+     "gross": 247,
+     "false_accept": 40,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 867,
+     "xy": [
+      3.3932916537557865,
+      6.976158355349606,
+      11.581028559230484
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1256,
+     "hit": 920,
+     "place": 789,
+     "gross": 247,
+     "false_accept": 40,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1744,
+     "xy": [
+      0.26948070696043025,
+      3.683219924976152,
+      9.125043395094856
+     ]
+    }
+   },
+   "no_time": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 922,
+     "hit": 907,
+     "place": 774,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 278,
+     "xy": [
+      0.21455248160839785,
+      0.40259011831783437,
+      0.5423649175360518
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 333,
+     "hit": 10,
+     "place": 18,
+     "gross": 242,
+     "false_accept": 43,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 867,
+     "xy": [
+      3.3411862061993203,
+      6.891540919006042,
+      11.577668870477885
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1255,
+     "hit": 917,
+     "place": 792,
+     "gross": 242,
+     "false_accept": 43,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1745,
+     "xy": [
+      0.26539509404521444,
+      3.6144338165585568,
+      7.647803149063618
+     ]
+    }
+   },
+   "full": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 928,
+     "hit": 913,
+     "place": 775,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 272,
+     "xy": [
+      0.21354807655450486,
+      0.4046618690477086,
+      0.5587315156092986
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 323,
+     "hit": 9,
+     "place": 14,
+     "gross": 239,
+     "false_accept": 41,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 877,
+     "xy": [
+      3.3421951810804513,
+      6.972730864972061,
+      11.578338171539405
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1251,
+     "hit": 922,
+     "place": 789,
+     "gross": 239,
+     "false_accept": 41,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1749,
+     "xy": [
+      0.2678860102653919,
+      3.5995456111032382,
+      8.859196446592675
+     ]
+    }
+   },
+   "loose": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 976,
+     "hit": 949,
+     "place": 806,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 224,
+     "xy": [
+      0.22062294194129423,
+      0.42189744431396436,
+      0.6139285964610174
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 440,
+     "hit": 10,
+     "place": 21,
+     "gross": 318,
+     "false_accept": 62,
+     "unknown_map": 0,
+     "wrong_map": 1,
+     "reject": 760,
+     "xy": [
+      3.4594639416776545,
+      7.178414657737611,
+      18.630299138609075
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1416,
+     "hit": 959,
+     "place": 827,
+     "gross": 318,
+     "false_accept": 62,
+     "unknown_map": 0,
+     "wrong_map": 1,
+     "reject": 1584,
+     "xy": [
+      0.294145089347982,
+      4.0038427630895725,
+      10.457209190280661
+     ]
+    }
+   },
+   "strict": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 715,
+     "hit": 712,
+     "place": 603,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 485,
+     "xy": [
+      0.1974762043428344,
+      0.3790129700087107,
+      0.46344159035951865
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 130,
+     "hit": 7,
+     "place": 8,
+     "gross": 101,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1070,
+     "xy": [
+      3.082498232299562,
+      4.488292245971326,
+      6.979783670074399
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 845,
+     "hit": 719,
+     "place": 611,
+     "gross": 101,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 2155,
+     "xy": [
+      0.2319606795721608,
+      2.749500100850755,
+      5.396731294743783
+     ]
+    }
+   },
+   "ate": {
+    "office": {
+     "count": 1517,
+     "ate": [
+      2.83329505517395,
+      6.729737089259794,
+      11.450592090690238,
+      12.555006859270215
+     ],
+     "over25": 1502,
+     "scale": 0.864013956556121,
+     "step": [
+      0.10396426319493351,
+      0.4468947646162213,
+      0.9143466151401776,
+      1.4091768938495295
+     ],
+     "rmse": 4.004733053220993
+    },
+    "apartment_0": {
+     "count": 327,
+     "ate": [
+      0.17769049404078074,
+      0.3180057812425895,
+      0.4281701034360418,
+      0.477784185386501
+     ],
+     "over25": 84,
+     "scale": 1.012614117935665,
+     "step": [
+      0.03511594458723623,
+      0.11949672924982313,
+      0.2618813119630881,
+      0.31620686320672803
+     ],
+     "rmse": 0.21474296941383297
+    }
+   },
+   "ms": [
+    69.91538849979406,
+    95.45611649518833,
+    110.87863977845699
+   ]
+  }
+ },
+ "sfm": {
+  "summary": {
+   "vpr": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1200,
+     "hit": 385,
+     "place": 659,
+     "gross": 176,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      0.7715354608778195,
+      2.1819246780296706,
+      6.496093199814951
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 600,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 600,
+     "unknown_map": 600,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 1200,
+     "hit": 0,
+     "place": 0,
+     "gross": 908,
+     "false_accept": 268,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 0,
+     "xy": [
+      7.936576702594939,
+      20.771796959071793,
+      31.712653799753184
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 3000,
+     "hit": 385,
+     "place": 659,
+     "gross": 1084,
+     "false_accept": 874,
+     "unknown_map": 600,
+     "wrong_map": 30,
+     "reject": 0,
+     "xy": [
+      2.0173039072882872,
+      15.148957920613704,
+      29.307702571253877
+     ]
+    }
+   },
+   "inliers": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1038,
+     "hit": 1035,
+     "place": 1006,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 162,
+     "xy": [
+      0.028449973542994,
+      0.05707152902644391,
+      0.09631309993649947
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 312,
+     "hit": 0,
+     "place": 0,
+     "gross": 287,
+     "false_accept": 3,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 888,
+     "xy": [
+      4.56329023229802,
+      16.246108231097576,
+      26.84004226243575
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1350,
+     "hit": 1035,
+     "place": 1006,
+     "gross": 287,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1650,
+     "xy": [
+      0.034766395578440065,
+      4.940465802490068,
+      23.554575937772416
+     ]
+    }
+   },
+   "global": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1054,
+     "hit": 1054,
+     "place": 1024,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 146,
+     "xy": [
+      0.028449973542994,
+      0.05713052833840062,
+      0.09489485666937889
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 295,
+     "hit": 0,
+     "place": 0,
+     "gross": 274,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 905,
+     "xy": [
+      4.845620240614724,
+      16.06589020099853,
+      24.854401301873576
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1349,
+     "hit": 1054,
+     "place": 1024,
+     "gross": 274,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1651,
+     "xy": [
+      0.03435887730710048,
+      4.950919202265129,
+      22.34103438438272
+     ]
+    }
+   },
+   "knn": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1082,
+     "hit": 1080,
+     "place": 1051,
+     "gross": 0,
+     "false_accept": 2,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 118,
+     "xy": [
+      0.027929350055339433,
+      0.05618745924239724,
+      0.08512441265805869
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 337,
+     "hit": 1,
+     "place": 0,
+     "gross": 313,
+     "false_accept": 3,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 863,
+     "xy": [
+      4.837068574394407,
+      16.408490609529654,
+      25.36341744809714
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1419,
+     "hit": 1081,
+     "place": 1051,
+     "gross": 313,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1581,
+     "xy": [
+      0.03459534453376505,
+      5.534087051232237,
+      23.299839443508837
+     ]
+    }
+   },
+   "graph": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1091,
+     "hit": 1086,
+     "place": 1060,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 109,
+     "xy": [
+      0.028218556289196818,
+      0.056191027772243975,
+      0.08240969546300274
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 326,
+     "hit": 0,
+     "place": 0,
+     "gross": 300,
+     "false_accept": 3,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 874,
+     "xy": [
+      4.873631435837155,
+      16.447080024281846,
+      26.759241075933907
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1417,
+     "hit": 1086,
+     "place": 1060,
+     "gross": 300,
+     "false_accept": 8,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1583,
+     "xy": [
+      0.03419760557838917,
+      5.035484146594159,
+      24.024492197526325
+     ]
+    }
+   },
+   "frame": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1094,
+     "hit": 1090,
+     "place": 1064,
+     "gross": 0,
+     "false_accept": 4,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 106,
+     "xy": [
+      0.027940724630820833,
+      0.05623205748188224,
+      0.08501428434621931
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 345,
+     "hit": 0,
+     "place": 0,
+     "gross": 317,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 855,
+     "xy": [
+      4.913706756170631,
+      16.684374948439576,
+      26.78011352641307
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1439,
+     "hit": 1090,
+     "place": 1064,
+     "gross": 317,
+     "false_accept": 9,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1561,
+     "xy": [
+      0.03432465496587331,
+      5.966735948206866,
+      24.13969409524539
+     ]
+    }
+   },
+   "stream": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1103,
+     "hit": 1100,
+     "place": 1078,
+     "gross": 0,
+     "false_accept": 3,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 97,
+     "xy": [
+      0.028203829959797203,
+      0.05460469259633366,
+      0.08195207983631811
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 379,
+     "hit": 0,
+     "place": 0,
+     "gross": 341,
+     "false_accept": 16,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 821,
+     "xy": [
+      4.862789845388919,
+      18.39225079981704,
+      26.775543526593793
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1482,
+     "hit": 1100,
+     "place": 1078,
+     "gross": 341,
+     "false_accept": 19,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1518,
+     "xy": [
+      0.03429043262464613,
+      6.191968039048799,
+      24.087011938547043
+     ]
+    }
+   },
+   "plain": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1101,
+     "hit": 1096,
+     "place": 1074,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 99,
+     "xy": [
+      0.028319748523133303,
+      0.05520590875219711,
+      0.07935626554528961
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 395,
+     "hit": 0,
+     "place": 0,
+     "gross": 355,
+     "false_accept": 18,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 805,
+     "xy": [
+      4.924314435137593,
+      18.700687265488106,
+      26.89898848013942
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1496,
+     "hit": 1096,
+     "place": 1074,
+     "gross": 355,
+     "false_accept": 23,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1504,
+     "xy": [
+      0.034976760509402245,
+      6.388082777408781,
+      24.774883635555607
+     ]
+    }
+   },
+   "no_semantics": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1102,
+     "hit": 1097,
+     "place": 1074,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 98,
+     "xy": [
+      0.028221015197503037,
+      0.05516726980449909,
+      0.07935594054644106
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 372,
+     "hit": 0,
+     "place": 0,
+     "gross": 334,
+     "false_accept": 16,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 828,
+     "xy": [
+      4.903233324524411,
+      18.588135033111364,
+      26.796126990132098
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1474,
+     "hit": 1097,
+     "place": 1074,
+     "gross": 334,
+     "false_accept": 21,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1526,
+     "xy": [
+      0.03448677231203791,
+      6.3718533652905185,
+      24.119772171236335
+     ]
+    }
+   },
+   "no_time": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1103,
+     "hit": 1100,
+     "place": 1078,
+     "gross": 0,
+     "false_accept": 3,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 97,
+     "xy": [
+      0.028203829959797203,
+      0.05460469259633366,
+      0.08195207983631811
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 379,
+     "hit": 0,
+     "place": 0,
+     "gross": 341,
+     "false_accept": 16,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 821,
+     "xy": [
+      4.862789845388919,
+      18.39225079981704,
+      26.775543526593793
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1482,
+     "hit": 1100,
+     "place": 1078,
+     "gross": 341,
+     "false_accept": 19,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1518,
+     "xy": [
+      0.03429043262464613,
+      6.191968039048799,
+      24.087011938547043
+     ]
+    }
+   },
+   "full": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1102,
+     "hit": 1097,
+     "place": 1074,
+     "gross": 0,
+     "false_accept": 5,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 98,
+     "xy": [
+      0.028221015197503037,
+      0.05516726980449909,
+      0.07935594054644106
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 376,
+     "hit": 0,
+     "place": 0,
+     "gross": 339,
+     "false_accept": 15,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 824,
+     "xy": [
+      4.861475892623001,
+      18.584304797515863,
+      26.69841154843812
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1478,
+     "hit": 1097,
+     "place": 1074,
+     "gross": 339,
+     "false_accept": 20,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1522,
+     "xy": [
+      0.034701290360088705,
+      6.367577640545228,
+      23.974686208619143
+     ]
+    }
+   },
+   "loose": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1116,
+     "hit": 1105,
+     "place": 1083,
+     "gross": 0,
+     "false_accept": 6,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 84,
+     "xy": [
+      0.028401420604409287,
+      0.05594116322920257,
+      0.16133574705006648
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 452,
+     "hit": 0,
+     "place": 0,
+     "gross": 403,
+     "false_accept": 27,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 748,
+     "xy": [
+      4.92214085606539,
+      18.79363405573241,
+      26.85232729806957
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1568,
+     "hit": 1105,
+     "place": 1083,
+     "gross": 403,
+     "false_accept": 33,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1432,
+     "xy": [
+      0.03664180111268324,
+      6.506974759374855,
+      24.70493593653405
+     ]
+    }
+   },
+   "strict": {
+    "apartment_0": {
+     "total": 1200,
+     "known": 1194,
+     "accepted": 1061,
+     "hit": 1061,
+     "place": 1040,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 139,
+     "xy": [
+      0.02805255502511864,
+      0.05345894717428262,
+      0.0758932920242626
+     ]
+    },
+    "apartment_1": {
+     "total": 600,
+     "known": 0,
+     "accepted": 0,
+     "hit": 0,
+     "place": 0,
+     "gross": 0,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 600,
+     "xy": []
+    },
+    "office": {
+     "total": 1200,
+     "known": 932,
+     "accepted": 225,
+     "hit": 0,
+     "place": 0,
+     "gross": 205,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 975,
+     "xy": [
+      4.842468267999406,
+      15.75601226946938,
+      23.002759363889478
+     ]
+    },
+    "all": {
+     "total": 3000,
+     "known": 2126,
+     "accepted": 1286,
+     "hit": 1061,
+     "place": 1040,
+     "gross": 205,
+     "false_accept": 0,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1714,
+     "xy": [
+      0.03166221128073539,
+      4.014326286948928,
+      16.36023992700956
+     ]
+    }
+   },
+   "ate": {
+    "office": {
+     "count": 631,
+     "ate": [
+      5.231818953233457,
+      16.030002883393248,
+      34.51376685029585,
+      34.77320323129628
+     ],
+     "over25": 631,
+     "scale": 0.6847400384393738,
+     "step": [
+      0.10444527660344849,
+      1.0046383573438538,
+      15.666210350381675,
+      41.488629611976016
+     ],
+     "rmse": 10.040292644881013
+    },
+    "apartment_0": {
+     "count": 318,
+     "ate": [
+      0.03392200514777027,
+      0.06049248455403634,
+      0.07371423589029454,
+      0.0765044133782596
+     ],
+     "over25": 0,
+     "scale": 0.9901475528692798,
+     "step": [
+      0.003368837017176383,
+      0.0059437372961739475,
+      0.016935838914958284,
+      0.049129310805503354
+     ],
+     "rmse": 0.04000110736253768
+    }
+   },
+   "ms": [
+    69.99142099812161,
+    96.32137199805584,
+    106.81144501759263
+   ]
+  }
+ },
+ "dust": {
+  "summary": {
+   "inliers": {
+    "court": {
+     "total": 115,
+     "known": 103,
+     "accepted": 114,
+     "hit": 102,
+     "place": 93,
+     "gross": 0,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1,
+     "xy": [
+      0.13245417269789087,
+      0.18519164987714706,
+      0.2025817651987896
+     ]
+    },
+    "all": {
+     "total": 115,
+     "known": 103,
+     "accepted": 114,
+     "hit": 102,
+     "place": 93,
+     "gross": 0,
+     "false_accept": 12,
+     "unknown_map": 0,
+     "wrong_map": 0,
+     "reject": 1,
+     "xy": [
+      0.13245417269789087,
+      0.18519164987714706,
+      0.2025817651987896
+     ]
+    }
+   },
+   "ate": {
+    "court": {
+     "count": 561,
+     "ate": [
+      0.14399291308094117,
+      0.2184795665935866,
+      0.2692174940079154,
+      0.33375472255734356
+     ],
+     "over25": 17,
+     "scale": 0.9793017049346404,
+     "step": [
+      0.015225311009472971,
+      0.027306388206814677,
+      0.11413590654617065,
+      0.16932611762413455
+     ],
+     "rmse": 0.15558894681873833
+    }
+   },
+   "ms": [
+    4.343446002167184,
+    19.886140401649754,
+    36.846379738999524
+   ]
+  }
+ }
+}

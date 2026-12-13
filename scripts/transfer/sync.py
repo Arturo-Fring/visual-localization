@@ -60,7 +60,7 @@ def integrate(raw, stats, walls):
     return xy, phase, connected
 
 
-def solve(site, refine):
+def solve(site, refine, *, regular=False):
     path = ROOT / "atlas" / site / "metric"
     raw = np.load(path / "measured.npz")["edges"]
     check = np.load(path / "verify.npz")
@@ -119,6 +119,16 @@ def solve(site, refine):
                     i, i + 1, base.atPose2(i).between(base.atPose2(i + 1)), noise
                 )
             )
+        if regular:
+            # Для обследования с приблизительно одинаковым шагом. Длина и разброс
+            # оцениваются по самим измерениям. Нет связи между разными проходами.
+            dist = abs(delta[(v == u + 1) & (v != n // 2)])
+            length = float(np.median(dist))
+            deviation = 1.4826 * np.median(abs(dist - length))
+            noise = gt.noiseModel.Isotropic.Sigma(1, max(deviation, np.median(sigma)))
+            for i in range(n - 1):
+                if i + 1 != n // 2:
+                    graph.add(gt.RangeFactorPose2(i, i + 1, length, noise))
         params = gt.LevenbergMarquardtParams()
         params.setMaxIterations(35)
         values = gt.LevenbergMarquardtOptimizer(graph, values, params).optimize()
