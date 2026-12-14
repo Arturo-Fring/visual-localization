@@ -1,0 +1,14 @@
+{
+  "cut": {
+    "frames": 192,
+    "waiting": 0,
+    "emitted": 0,
+    "equal": 192
+  },
+  "east": {
+    "frames": 384,
+    "waiting": 3,
+    "emitted": 278,
+    "equal": 382
+  }
+}

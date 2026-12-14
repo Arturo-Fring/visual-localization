@@ -1,0 +1,1173 @@
+{
+  "results": {
+    "count": {
+      "correct": 7570,
+      "address": 7479,
+      "gross": 652,
+      "refused": 327,
+      "utility": 959,
+      "p90": 0.2779,
+      "transfer": {
+        "first": 76,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.49,
+          1.99
+        ]
+      },
+      "after_cover": {
+        "first": 21,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          1.004,
+          1.68
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        6827,
+        4219,
+        959,
+        -5561
+      ],
+      "per_kind": [
+        {
+          "correct": 2670,
+          "address": 2617,
+          "gross": 172,
+          "refused": 15,
+          "utility": 927,
+          "p90": 0.1028
+        },
+        {
+          "correct": 2591,
+          "address": 2567,
+          "gross": 257,
+          "refused": 11,
+          "utility": 0,
+          "p90": 0.3462
+        },
+        {
+          "correct": 2309,
+          "address": 2295,
+          "gross": 223,
+          "refused": 301,
+          "utility": 32,
+          "p90": 0.6347
+        }
+      ]
+    },
+    "frame": {
+      "correct": 7722,
+      "address": 7600,
+      "gross": 31,
+      "refused": 874,
+      "utility": 7399,
+      "p90": 0.0532,
+      "transfer": {
+        "first": 84,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7678,
+        7554,
+        7399,
+        7089
+      ],
+      "per_kind": [
+        {
+          "correct": 2735,
+          "address": 2696,
+          "gross": 11,
+          "refused": 132,
+          "utility": 2623,
+          "p90": 0.0375
+        },
+        {
+          "correct": 2577,
+          "address": 2537,
+          "gross": 4,
+          "refused": 296,
+          "utility": 2534,
+          "p90": 0.0461
+        },
+        {
+          "correct": 2410,
+          "address": 2367,
+          "gross": 16,
+          "refused": 446,
+          "utility": 2242,
+          "p90": 0.0848
+        }
+      ]
+    },
+    "plain": {
+      "correct": 7979,
+      "address": 7859,
+      "gross": 37,
+      "refused": 604,
+      "utility": 7589,
+      "p90": 0.052,
+      "transfer": {
+        "first": 84,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7922,
+        7774,
+        7589,
+        7219
+      ],
+      "per_kind": [
+        {
+          "correct": 2805,
+          "address": 2768,
+          "gross": 10,
+          "refused": 60,
+          "utility": 2700,
+          "p90": 0.0344
+        },
+        {
+          "correct": 2684,
+          "address": 2638,
+          "gross": 10,
+          "refused": 182,
+          "utility": 2580,
+          "p90": 0.0478
+        },
+        {
+          "correct": 2490,
+          "address": 2453,
+          "gross": 17,
+          "refused": 362,
+          "utility": 2309,
+          "p90": 0.079
+        }
+      ]
+    },
+    "unary": {
+      "correct": 8044,
+      "address": 7923,
+      "gross": 38,
+      "refused": 540,
+      "utility": 7646,
+      "p90": 0.0423,
+      "transfer": {
+        "first": 84,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7988,
+        7836,
+        7646,
+        7266
+      ],
+      "per_kind": [
+        {
+          "correct": 2818,
+          "address": 2783,
+          "gross": 10,
+          "refused": 49,
+          "utility": 2715,
+          "p90": 0.033
+        },
+        {
+          "correct": 2726,
+          "address": 2679,
+          "gross": 7,
+          "refused": 141,
+          "utility": 2650,
+          "p90": 0.0372
+        },
+        {
+          "correct": 2500,
+          "address": 2461,
+          "gross": 21,
+          "refused": 350,
+          "utility": 2281,
+          "p90": 0.0631
+        }
+      ]
+    },
+    "space": {
+      "correct": 7934,
+      "address": 7804,
+      "gross": 23,
+      "refused": 674,
+      "utility": 7695,
+      "p90": 0.0469,
+      "transfer": {
+        "first": 81,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 22,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7902,
+        7810,
+        7695,
+        7465
+      ],
+      "per_kind": [
+        {
+          "correct": 2797,
+          "address": 2760,
+          "gross": 8,
+          "refused": 72,
+          "utility": 2714,
+          "p90": 0.0346
+        },
+        {
+          "correct": 2661,
+          "address": 2608,
+          "gross": 1,
+          "refused": 216,
+          "utility": 2649,
+          "p90": 0.0403
+        },
+        {
+          "correct": 2476,
+          "address": 2436,
+          "gross": 14,
+          "refused": 386,
+          "utility": 2332,
+          "p90": 0.0719
+        }
+      ]
+    },
+    "time": {
+      "correct": 7987,
+      "address": 7845,
+      "gross": 26,
+      "refused": 613,
+      "utility": 7713,
+      "p90": 0.0485,
+      "transfer": {
+        "first": 77,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.248,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 23,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7947,
+        7843,
+        7713,
+        7453
+      ],
+      "per_kind": [
+        {
+          "correct": 2803,
+          "address": 2755,
+          "gross": 9,
+          "refused": 65,
+          "utility": 2710,
+          "p90": 0.039
+        },
+        {
+          "correct": 2695,
+          "address": 2640,
+          "gross": 2,
+          "refused": 179,
+          "utility": 2671,
+          "p90": 0.0388
+        },
+        {
+          "correct": 2489,
+          "address": 2450,
+          "gross": 15,
+          "refused": 369,
+          "utility": 2332,
+          "p90": 0.0728
+        }
+      ]
+    },
+    "graph": {
+      "correct": 7964,
+      "address": 7832,
+      "gross": 26,
+      "refused": 639,
+      "utility": 7693,
+      "p90": 0.0464,
+      "transfer": {
+        "first": 81,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 21,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7927,
+        7823,
+        7693,
+        7433
+      ],
+      "per_kind": [
+        {
+          "correct": 2799,
+          "address": 2765,
+          "gross": 8,
+          "refused": 69,
+          "utility": 2715,
+          "p90": 0.0354
+        },
+        {
+          "correct": 2683,
+          "address": 2624,
+          "gross": 1,
+          "refused": 193,
+          "utility": 2670,
+          "p90": 0.0398
+        },
+        {
+          "correct": 2482,
+          "address": 2443,
+          "gross": 17,
+          "refused": 377,
+          "utility": 2308,
+          "p90": 0.0676
+        }
+      ]
+    },
+    "filter_union": {
+      "correct": 8069,
+      "address": 7959,
+      "gross": 48,
+      "refused": 505,
+      "utility": 7571,
+      "p90": 0.0426,
+      "transfer": {
+        "first": 84,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8003,
+        7811,
+        7571,
+        7091
+      ],
+      "per_kind": [
+        {
+          "correct": 2819,
+          "address": 2790,
+          "gross": 10,
+          "refused": 48,
+          "utility": 2716,
+          "p90": 0.0326
+        },
+        {
+          "correct": 2745,
+          "address": 2701,
+          "gross": 8,
+          "refused": 121,
+          "utility": 2659,
+          "p90": 0.0372
+        },
+        {
+          "correct": 2505,
+          "address": 2468,
+          "gross": 30,
+          "refused": 336,
+          "utility": 2196,
+          "p90": 0.0643
+        }
+      ]
+    },
+    "unary_12": {
+      "correct": 8004,
+      "address": 7888,
+      "gross": 43,
+      "refused": 571,
+      "utility": 7552,
+      "p90": 0.0515,
+      "transfer": {
+        "first": 83,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7939,
+        7767,
+        7552,
+        7122
+      ],
+      "per_kind": [
+        {
+          "correct": 2809,
+          "address": 2773,
+          "gross": 11,
+          "refused": 54,
+          "utility": 2693,
+          "p90": 0.0348
+        },
+        {
+          "correct": 2700,
+          "address": 2656,
+          "gross": 14,
+          "refused": 162,
+          "utility": 2556,
+          "p90": 0.0459
+        },
+        {
+          "correct": 2495,
+          "address": 2459,
+          "gross": 18,
+          "refused": 355,
+          "utility": 2303,
+          "p90": 0.0769
+        }
+      ]
+    },
+    "filter_12": {
+      "correct": 8041,
+      "address": 7931,
+      "gross": 53,
+      "refused": 527,
+      "utility": 7492,
+      "p90": 0.0516,
+      "transfer": {
+        "first": 83,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.72
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7969,
+        7757,
+        7492,
+        6962
+      ],
+      "per_kind": [
+        {
+          "correct": 2814,
+          "address": 2778,
+          "gross": 11,
+          "refused": 49,
+          "utility": 2698,
+          "p90": 0.0344
+        },
+        {
+          "correct": 2724,
+          "address": 2683,
+          "gross": 18,
+          "refused": 134,
+          "utility": 2540,
+          "p90": 0.0471
+        },
+        {
+          "correct": 2503,
+          "address": 2470,
+          "gross": 24,
+          "refused": 344,
+          "utility": 2254,
+          "p90": 0.0789
+        }
+      ]
+    },
+    "consensus": {
+      "correct": 7987,
+      "address": 7868,
+      "gross": 26,
+      "refused": 613,
+      "utility": 7713,
+      "p90": 0.0428,
+      "transfer": {
+        "first": 77,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.248,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 23,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7947,
+        7843,
+        7713,
+        7453
+      ],
+      "per_kind": [
+        {
+          "correct": 2803,
+          "address": 2765,
+          "gross": 9,
+          "refused": 65,
+          "utility": 2710,
+          "p90": 0.031
+        },
+        {
+          "correct": 2695,
+          "address": 2641,
+          "gross": 2,
+          "refused": 179,
+          "utility": 2671,
+          "p90": 0.034
+        },
+        {
+          "correct": 2489,
+          "address": 2462,
+          "gross": 15,
+          "refused": 369,
+          "utility": 2332,
+          "p90": 0.0659
+        }
+      ]
+    },
+    "fresh": {
+      "correct": 8200,
+      "address": 8070,
+      "gross": 3,
+      "refused": 430,
+      "utility": 8163,
+      "p90": 0.0441,
+      "transfer": {
+        "first": 77,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.248,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 23,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8190,
+        8178,
+        8163,
+        8133
+      ],
+      "per_kind": [
+        {
+          "correct": 2853,
+          "address": 2811,
+          "gross": 0,
+          "refused": 26,
+          "utility": 2852,
+          "p90": 0.0314
+        },
+        {
+          "correct": 2797,
+          "address": 2738,
+          "gross": 2,
+          "refused": 79,
+          "utility": 2775,
+          "p90": 0.0369
+        },
+        {
+          "correct": 2550,
+          "address": 2521,
+          "gross": 1,
+          "refused": 325,
+          "utility": 2536,
+          "p90": 0.0653
+        }
+      ]
+    },
+    "full": {
+      "correct": 8194,
+      "address": 8064,
+      "gross": 9,
+      "refused": 430,
+      "utility": 8097,
+      "p90": 0.0443,
+      "transfer": {
+        "first": 77,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.248,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 23,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8178,
+        8142,
+        8097,
+        8007
+      ],
+      "per_kind": [
+        {
+          "correct": 2853,
+          "address": 2811,
+          "gross": 0,
+          "refused": 26,
+          "utility": 2852,
+          "p90": 0.0314
+        },
+        {
+          "correct": 2791,
+          "address": 2732,
+          "gross": 8,
+          "refused": 79,
+          "utility": 2709,
+          "p90": 0.0381
+        },
+        {
+          "correct": 2550,
+          "address": 2521,
+          "gross": 1,
+          "refused": 325,
+          "utility": 2536,
+          "p90": 0.0653
+        }
+      ]
+    },
+    "fresh1": {
+      "correct": 8199,
+      "address": 8068,
+      "gross": 3,
+      "refused": 428,
+      "utility": 8159,
+      "p90": 0.0442,
+      "transfer": {
+        "first": 77,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.248,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 23,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8186,
+        8174,
+        8159,
+        8129
+      ],
+      "per_kind": [
+        {
+          "correct": 2854,
+          "address": 2809,
+          "gross": 0,
+          "refused": 23,
+          "utility": 2851,
+          "p90": 0.0317
+        },
+        {
+          "correct": 2790,
+          "address": 2733,
+          "gross": 2,
+          "refused": 85,
+          "utility": 2767,
+          "p90": 0.0367
+        },
+        {
+          "correct": 2555,
+          "address": 2526,
+          "gross": 1,
+          "refused": 320,
+          "utility": 2541,
+          "p90": 0.0654
+        }
+      ]
+    },
+    "fresh_veto": {
+      "correct": 7990,
+      "address": 7865,
+      "gross": 8,
+      "refused": 632,
+      "utility": 7900,
+      "p90": 0.042,
+      "transfer": {
+        "first": 77,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.248,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 23,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        7972,
+        7940,
+        7900,
+        7820
+      ],
+      "per_kind": [
+        {
+          "correct": 2803,
+          "address": 2761,
+          "gross": 1,
+          "refused": 75,
+          "utility": 2792,
+          "p90": 0.0302
+        },
+        {
+          "correct": 2694,
+          "address": 2640,
+          "gross": 2,
+          "refused": 180,
+          "utility": 2670,
+          "p90": 0.0339
+        },
+        {
+          "correct": 2493,
+          "address": 2464,
+          "gross": 5,
+          "refused": 377,
+          "utility": 2438,
+          "p90": 0.0647
+        }
+      ]
+    },
+    "direct12": {
+      "correct": 8189,
+      "address": 8055,
+      "gross": 20,
+      "refused": 401,
+      "utility": 7959,
+      "p90": 0.0489,
+      "transfer": {
+        "first": 83,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8139,
+        8059,
+        7959,
+        7759
+      ],
+      "per_kind": [
+        {
+          "correct": 2843,
+          "address": 2796,
+          "gross": 0,
+          "refused": 25,
+          "utility": 2831,
+          "p90": 0.0363
+        },
+        {
+          "correct": 2809,
+          "address": 2761,
+          "gross": 7,
+          "refused": 59,
+          "utility": 2734,
+          "p90": 0.04
+        },
+        {
+          "correct": 2537,
+          "address": 2498,
+          "gross": 13,
+          "refused": 317,
+          "utility": 2394,
+          "p90": 0.0728
+        }
+      ]
+    }
+  },
+  "paired": {
+    "consensus": {
+      "observed": [
+        450,
+        213,
+        202,
+        -23
+      ],
+      "ci": [
+        [
+          195.0,
+          124.98,
+          113.0,
+          -51.0
+        ],
+        [
+          766.02,
+          328.0,
+          319.0,
+          -3.0
+        ]
+      ]
+    },
+    "filter_union": {
+      "observed": [
+        592,
+        131,
+        111,
+        -45
+      ],
+      "ci": [
+        [
+          228.0,
+          70.0,
+          41.0,
+          -84.0
+        ],
+        [
+          1049.02,
+          210.0,
+          194.0,
+          -13.98
+        ]
+      ]
+    },
+    "unary_12": {
+      "observed": [
+        611,
+        196,
+        182,
+        -40
+      ],
+      "ci": [
+        [
+          288.0,
+          123.0,
+          95.0,
+          -77.0
+        ],
+        [
+          1011.02,
+          279.0,
+          276.0,
+          -12.0
+        ]
+      ]
+    },
+    "graph": {
+      "observed": [
+        470,
+        236,
+        238,
+        -23
+      ],
+      "ci": [
+        [
+          229.0,
+          143.0,
+          137.0,
+          -47.0
+        ],
+        [
+          759.0,
+          352.02,
+          358.0,
+          -4.0
+        ]
+      ]
+    },
+    "fresh1": {
+      "observed": [
+        4,
+        1,
+        2,
+        0
+      ],
+      "ci": [
+        [
+          -18.0,
+          -19.0,
+          -18.0,
+          0.0
+        ],
+        [
+          28.0,
+          21.0,
+          23.0,
+          0.0
+        ]
+      ]
+    },
+    "fresh_veto": {
+      "observed": [
+        263,
+        210,
+        205,
+        -5
+      ],
+      "ci": [
+        [
+          144.0,
+          122.0,
+          118.0,
+          -12.0
+        ],
+        [
+          411.0,
+          325.0,
+          320.0,
+          0.0
+        ]
+      ]
+    },
+    "direct12": {
+      "observed": [
+        204,
+        11,
+        15,
+        -17
+      ],
+      "ci": [
+        [
+          30.0,
+          -26.0,
+          -40.0,
+          -40.0
+        ],
+        [
+          441.0,
+          49.0,
+          76.02,
+          -1.0
+        ]
+      ]
+    }
+  },
+  "evidence": {
+    "oracle": 8243,
+    "new_correct": 79,
+    "gross_frames": [
+      8230,
+      8231,
+      8272
+    ],
+    "high_confidence": 7701,
+    "gross_high": 0,
+    "lost_correct": 0,
+    "gained_correct": 213,
+    "1": {
+      "correct": 7983,
+      "address": 7858,
+      "gross": 3,
+      "refused": 0,
+      "utility": 7947,
+      "p90": 0.0417
+    },
+    "2": {
+      "correct": 17,
+      "address": 14,
+      "gross": 0,
+      "refused": 0,
+      "utility": 17,
+      "p90": 0.1378
+    },
+    "3": {
+      "correct": 200,
+      "address": 198,
+      "gross": 0,
+      "refused": 0,
+      "utility": 199,
+      "p90": 0.1832
+    }
+  }
+}

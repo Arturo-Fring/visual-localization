@@ -1,0 +1,152 @@
+{
+  "plain": {
+    "retained": {
+      "frames": 4461,
+      "emitted": 4171,
+      "correct": 4128,
+      "gross": 25,
+      "nearest_retained": 4060
+    },
+    "boundary": {
+      "frames": 137,
+      "emitted": 131,
+      "correct": 128,
+      "gross": 0,
+      "nearest_retained": 130
+    },
+    "far": {
+      "frames": 4042,
+      "emitted": 242,
+      "correct": 89,
+      "gross": 150,
+      "nearest_retained": 97
+    },
+    "remote": {
+      "frames": 3714,
+      "emitted": 136,
+      "correct": 0,
+      "gross": 136,
+      "nearest_retained": 4
+    }
+  },
+  "unary": {
+    "retained": {
+      "frames": 4461,
+      "emitted": 4204,
+      "correct": 4167,
+      "gross": 22,
+      "nearest_retained": 4090
+    },
+    "boundary": {
+      "frames": 137,
+      "emitted": 134,
+      "correct": 132,
+      "gross": 0,
+      "nearest_retained": 134
+    },
+    "far": {
+      "frames": 4042,
+      "emitted": 259,
+      "correct": 90,
+      "gross": 165,
+      "nearest_retained": 99
+    },
+    "remote": {
+      "frames": 3714,
+      "emitted": 151,
+      "correct": 0,
+      "gross": 151,
+      "nearest_retained": 4
+    }
+  },
+  "time": {
+    "retained": {
+      "frames": 4461,
+      "emitted": 4185,
+      "correct": 4155,
+      "gross": 16,
+      "nearest_retained": 4066
+    },
+    "boundary": {
+      "frames": 137,
+      "emitted": 132,
+      "correct": 132,
+      "gross": 0,
+      "nearest_retained": 132
+    },
+    "far": {
+      "frames": 4042,
+      "emitted": 132,
+      "correct": 89,
+      "gross": 42,
+      "nearest_retained": 91
+    },
+    "remote": {
+      "frames": 3714,
+      "emitted": 40,
+      "correct": 0,
+      "gross": 40,
+      "nearest_retained": 1
+    }
+  },
+  "filter_union": {
+    "retained": {
+      "frames": 4461,
+      "emitted": 4219,
+      "correct": 4180,
+      "gross": 24,
+      "nearest_retained": 4103
+    },
+    "boundary": {
+      "frames": 137,
+      "emitted": 137,
+      "correct": 135,
+      "gross": 0,
+      "nearest_retained": 137
+    },
+    "far": {
+      "frames": 4042,
+      "emitted": 354,
+      "correct": 92,
+      "gross": 257,
+      "nearest_retained": 106
+    },
+    "remote": {
+      "frames": 3714,
+      "emitted": 230,
+      "correct": 0,
+      "gross": 230,
+      "nearest_retained": 4
+    }
+  },
+  "fresh": {
+    "retained": {
+      "frames": 4461,
+      "emitted": 4245,
+      "correct": 4234,
+      "gross": 3,
+      "nearest_retained": 4151
+    },
+    "boundary": {
+      "frames": 137,
+      "emitted": 135,
+      "correct": 135,
+      "gross": 0,
+      "nearest_retained": 135
+    },
+    "far": {
+      "frames": 4042,
+      "emitted": 157,
+      "correct": 100,
+      "gross": 56,
+      "nearest_retained": 102
+    },
+    "remote": {
+      "frames": 3714,
+      "emitted": 54,
+      "correct": 0,
+      "gross": 54,
+      "nearest_retained": 1
+    }
+  }
+}

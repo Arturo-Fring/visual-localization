@@ -58,7 +58,7 @@ class Retrieval:
 
 
 @torch.inference_mode()
-def run(model, name):
+def run(model, name, output=None):
     start = time.monotonic()
     q = list(rows(name))
     parts = []
@@ -76,7 +76,7 @@ def run(model, name):
     target = ROOT / "matches"
     target.mkdir(exist_ok=True)
     np.savez(
-        target / (name + ".npz"),
+        target / ((output or name) + ".npz"),
         **{k: np.concatenate([b[k] for b in parts]) for k in parts[0]},
     )
     print(name, len(q), round(time.monotonic() - start, 2), flush=True)

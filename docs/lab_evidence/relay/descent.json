@@ -1,0 +1,58 @@
+{
+  "dev": {
+    "eligible": 1759,
+    "before": 1743,
+    "after": 1748,
+    "fixed": 6,
+    "lost": 1
+  },
+  "noisy": {
+    "eligible": 1624,
+    "before": 1601,
+    "after": 1603,
+    "fixed": 3,
+    "lost": 1
+  },
+  "test": {
+    "eligible": 3244,
+    "before": 3121,
+    "after": 3166,
+    "fixed": 51,
+    "lost": 6
+  },
+  "stress": {
+    "eligible": 2966,
+    "before": 2854,
+    "after": 2872,
+    "fixed": 27,
+    "lost": 9
+  },
+  "repeat": {
+    "eligible": 6755,
+    "before": 6694,
+    "after": 6700,
+    "fixed": 16,
+    "lost": 10
+  },
+  "blind": {
+    "eligible": 8210,
+    "before": 8070,
+    "after": 8107,
+    "fixed": 53,
+    "lost": 16
+  },
+  "cut": {
+    "eligible": 4245,
+    "before": 4151,
+    "after": 4177,
+    "fixed": 41,
+    "lost": 15
+  },
+  "east": {
+    "eligible": 4001,
+    "before": 3946,
+    "after": 3961,
+    "fixed": 17,
+    "lost": 2
+  }
+}

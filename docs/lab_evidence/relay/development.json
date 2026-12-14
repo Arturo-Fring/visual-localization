@@ -1,0 +1,547 @@
+{
+  "test": {
+    "consensus": {
+      "correct": 3210,
+      "address": 3112,
+      "gross": 11,
+      "refused": 58,
+      "utility": 3099,
+      "p90": 0.034
+    },
+    "raw": {
+      "correct": 3236,
+      "address": 3112,
+      "gross": 10,
+      "refused": 30,
+      "utility": 3132,
+      "p90": 0.0352
+    },
+    "pair": {
+      "correct": 3241,
+      "address": 3114,
+      "gross": 1,
+      "refused": 37,
+      "utility": 3230,
+      "p90": 0.0341
+    },
+    "unique": {
+      "correct": 3241,
+      "address": 3120,
+      "gross": 1,
+      "refused": 37,
+      "utility": 3230,
+      "p90": 0.034
+    },
+    "gap": {
+      "correct": 3241,
+      "address": 3115,
+      "gross": 1,
+      "refused": 36,
+      "utility": 3229,
+      "p90": 0.0341
+    },
+    "single": {
+      "correct": 3240,
+      "address": 3119,
+      "gross": 1,
+      "refused": 38,
+      "utility": 3229,
+      "p90": 0.0338
+    },
+    "veto": {
+      "correct": 3210,
+      "address": 3096,
+      "gross": 1,
+      "refused": 68,
+      "utility": 3199,
+      "p90": 0.0336
+    },
+    "full": {
+      "correct": 3241,
+      "address": 3121,
+      "gross": 1,
+      "refused": 36,
+      "utility": 3229,
+      "p90": 0.034
+    },
+    "fresh": {
+      "correct": 3241,
+      "address": 3121,
+      "gross": 1,
+      "refused": 36,
+      "utility": 3229,
+      "p90": 0.034
+    }
+  },
+  "stress": {
+    "consensus": {
+      "correct": 2859,
+      "address": 2767,
+      "gross": 14,
+      "refused": 403,
+      "utility": 2715,
+      "p90": 0.0873
+    },
+    "raw": {
+      "correct": 2968,
+      "address": 2857,
+      "gross": 0,
+      "refused": 309,
+      "utility": 2965,
+      "p90": 0.0942
+    },
+    "pair": {
+      "correct": 2962,
+      "address": 2853,
+      "gross": 0,
+      "refused": 315,
+      "utility": 2959,
+      "p90": 0.0916
+    },
+    "unique": {
+      "correct": 2962,
+      "address": 2853,
+      "gross": 0,
+      "refused": 315,
+      "utility": 2959,
+      "p90": 0.0916
+    },
+    "gap": {
+      "correct": 2963,
+      "address": 2854,
+      "gross": 0,
+      "refused": 314,
+      "utility": 2960,
+      "p90": 0.0919
+    },
+    "single": {
+      "correct": 2960,
+      "address": 2845,
+      "gross": 0,
+      "refused": 317,
+      "utility": 2957,
+      "p90": 0.0949
+    },
+    "veto": {
+      "correct": 2862,
+      "address": 2761,
+      "gross": 1,
+      "refused": 413,
+      "utility": 2848,
+      "p90": 0.0855
+    },
+    "full": {
+      "correct": 2963,
+      "address": 2854,
+      "gross": 0,
+      "refused": 314,
+      "utility": 2960,
+      "p90": 0.0919
+    },
+    "fresh": {
+      "correct": 2963,
+      "address": 2854,
+      "gross": 0,
+      "refused": 314,
+      "utility": 2960,
+      "p90": 0.0919
+    }
+  },
+  "repeat": {
+    "consensus": {
+      "correct": 6701,
+      "address": 6647,
+      "gross": 16,
+      "refused": 481,
+      "utility": 6539,
+      "p90": 0.0276
+    },
+    "raw": {
+      "correct": 6740,
+      "address": 6679,
+      "gross": 20,
+      "refused": 440,
+      "utility": 6540,
+      "p90": 0.0283
+    },
+    "pair": {
+      "correct": 6737,
+      "address": 6680,
+      "gross": 13,
+      "refused": 450,
+      "utility": 6607,
+      "p90": 0.0278
+    },
+    "unique": {
+      "correct": 6746,
+      "address": 6689,
+      "gross": 4,
+      "refused": 450,
+      "utility": 6706,
+      "p90": 0.0275
+    },
+    "gap": {
+      "correct": 6743,
+      "address": 6686,
+      "gross": 13,
+      "refused": 444,
+      "utility": 6613,
+      "p90": 0.0278
+    },
+    "single": {
+      "correct": 6753,
+      "address": 6694,
+      "gross": 4,
+      "refused": 443,
+      "utility": 6713,
+      "p90": 0.0277
+    },
+    "veto": {
+      "correct": 6701,
+      "address": 6647,
+      "gross": 10,
+      "refused": 487,
+      "utility": 6599,
+      "p90": 0.0275
+    },
+    "full": {
+      "correct": 6752,
+      "address": 6695,
+      "gross": 4,
+      "refused": 444,
+      "utility": 6712,
+      "p90": 0.0277
+    },
+    "fresh": {
+      "correct": 6751,
+      "address": 6694,
+      "gross": 4,
+      "refused": 445,
+      "utility": 6711,
+      "p90": 0.0276
+    }
+  },
+  "dev": {
+    "consensus": {
+      "correct": 1758,
+      "address": 1742,
+      "gross": 0,
+      "refused": 2,
+      "utility": 1758,
+      "p90": 0.0239
+    },
+    "raw": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    },
+    "pair": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    },
+    "unique": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    },
+    "gap": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    },
+    "single": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    },
+    "veto": {
+      "correct": 1758,
+      "address": 1742,
+      "gross": 0,
+      "refused": 2,
+      "utility": 1758,
+      "p90": 0.0239
+    },
+    "full": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    },
+    "fresh": {
+      "correct": 1759,
+      "address": 1743,
+      "gross": 0,
+      "refused": 1,
+      "utility": 1759,
+      "p90": 0.0239
+    }
+  },
+  "noisy": {
+    "consensus": {
+      "correct": 1611,
+      "address": 1589,
+      "gross": 0,
+      "refused": 148,
+      "utility": 1610,
+      "p90": 0.072
+    },
+    "raw": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0727
+    },
+    "pair": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0727
+    },
+    "unique": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0727
+    },
+    "gap": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0727
+    },
+    "single": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0719
+    },
+    "veto": {
+      "correct": 1612,
+      "address": 1589,
+      "gross": 0,
+      "refused": 148,
+      "utility": 1612,
+      "p90": 0.072
+    },
+    "full": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0727
+    },
+    "fresh": {
+      "correct": 1624,
+      "address": 1601,
+      "gross": 0,
+      "refused": 136,
+      "utility": 1624,
+      "p90": 0.0727
+    }
+  },
+  "court": {
+    "ROOM": {
+      "correct": 1663,
+      "place": 1518,
+      "gross": 32,
+      "reject": 103,
+      "other": 0,
+      "utility": 1341
+    },
+    "consensus": {
+      "correct": 1651,
+      "place": 1489,
+      "gross": 0,
+      "reject": 142,
+      "other": 0,
+      "utility": 1644
+    },
+    "filter_union": {
+      "correct": 1656,
+      "place": 1499,
+      "gross": 17,
+      "reject": 119,
+      "other": 0,
+      "utility": 1478
+    },
+    "transport": {
+      "correct": 1682,
+      "place": 1501,
+      "gross": 0,
+      "reject": 104,
+      "other": 0,
+      "utility": 1668
+    },
+    "without_fresh": {
+      "correct": 1682,
+      "place": 1501,
+      "gross": 0,
+      "reject": 104,
+      "other": 0,
+      "utility": 1668
+    }
+  },
+  "office": {
+    "ROOM": {
+      "correct": 1691,
+      "place": 1624,
+      "gross": 12,
+      "reject": 93,
+      "other": 0,
+      "utility": 1567
+    },
+    "consensus": {
+      "correct": 1761,
+      "place": 1695,
+      "gross": 3,
+      "reject": 34,
+      "other": 0,
+      "utility": 1729
+    },
+    "filter_union": {
+      "correct": 1759,
+      "place": 1690,
+      "gross": 9,
+      "reject": 23,
+      "other": 0,
+      "utility": 1660
+    },
+    "transport": {
+      "correct": 1765,
+      "place": 1695,
+      "gross": 2,
+      "reject": 28,
+      "other": 0,
+      "utility": 1740
+    },
+    "without_fresh": {
+      "correct": 1765,
+      "place": 1695,
+      "gross": 14,
+      "reject": 16,
+      "other": 0,
+      "utility": 1620
+    }
+  },
+  "apartment_0": {
+    "ROOM": {
+      "correct": 1799,
+      "place": 1715,
+      "gross": 0,
+      "reject": 1,
+      "other": 0,
+      "utility": 1799
+    },
+    "consensus": {
+      "correct": 1794,
+      "place": 1712,
+      "gross": 0,
+      "reject": 6,
+      "other": 0,
+      "utility": 1794
+    },
+    "filter_union": {
+      "correct": 1796,
+      "place": 1712,
+      "gross": 0,
+      "reject": 4,
+      "other": 0,
+      "utility": 1796
+    },
+    "transport": {
+      "correct": 1795,
+      "place": 1713,
+      "gross": 0,
+      "reject": 5,
+      "other": 0,
+      "utility": 1795
+    },
+    "without_fresh": {
+      "correct": 1795,
+      "place": 1713,
+      "gross": 0,
+      "reject": 5,
+      "other": 0,
+      "utility": 1795
+    }
+  },
+  "stream": [
+    {
+      "scene": "repeat",
+      "frames": 160,
+      "duration_s": 38.17,
+      "answers": 145,
+      "correct": 145,
+      "address": 145,
+      "gross": 0,
+      "recovery_s": 0.0
+    },
+    {
+      "scene": "office",
+      "frames": 480,
+      "duration_s": 60.0,
+      "answers": 0
+    },
+    {
+      "scene": "repeat",
+      "frames": 160,
+      "duration_s": 37.367,
+      "answers": 150,
+      "correct": 150,
+      "address": 148,
+      "gross": 0,
+      "recovery_s": 0.0
+    },
+    {
+      "scene": "apartment_0",
+      "frames": 480,
+      "duration_s": 60.0,
+      "answers": 0
+    },
+    {
+      "scene": "repeat",
+      "frames": 160,
+      "duration_s": 37.477,
+      "answers": 151,
+      "correct": 151,
+      "address": 151,
+      "gross": 0,
+      "recovery_s": 0.108
+    }
+  ],
+  "stream_sources": {
+    "registration": 444,
+    "alternative": 0,
+    "transport": 2
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "unary": {
+    "metrics": {
+      "correct": 8219,
+      "address": 8110,
+      "gross": 24,
+      "refused": 384,
+      "utility": 7966,
+      "p90": 0.0417,
+      "transfer": {
+        "first": 84,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8182,
+        8086,
+        7966,
+        7726
+      ],
+      "per_kind": [
+        {
+          "correct": 2858,
+          "address": 2824,
+          "gross": 0,
+          "refused": 22,
+          "utility": 2858,
+          "p90": 0.0297
+        },
+        {
+          "correct": 2815,
+          "address": 2766,
+          "gross": 11,
+          "refused": 50,
+          "utility": 2701,
+          "p90": 0.0343
+        },
+        {
+          "correct": 2546,
+          "address": 2520,
+          "gross": 13,
+          "refused": 312,
+          "utility": 2407,
+          "p90": 0.0674
+        }
+      ]
+    },
+    "delta": {
+      "observed": [
+        197,
+        -19,
+        -40,
+        -21
+      ],
+      "ci": [
+        [
+          -1.0,
+          -46.0,
+          -72.0,
+          -47.0
+        ],
+        [
+          465.0,
+          6.0,
+          -11.0,
+          -2.0
+        ]
+      ]
+    }
+  },
+  "geometry": {
+    "metrics": {
+      "correct": 8225,
+      "address": 8104,
+      "gross": 33,
+      "refused": 366,
+      "utility": 7879,
+      "p90": 0.0446,
+      "transfer": {
+        "first": 78,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.134,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 20,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.964,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8176,
+        8044,
+        7879,
+        7549
+      ],
+      "per_kind": [
+        {
+          "correct": 2859,
+          "address": 2816,
+          "gross": 0,
+          "refused": 21,
+          "utility": 2859,
+          "p90": 0.0332
+        },
+        {
+          "correct": 2834,
+          "address": 2779,
+          "gross": 13,
+          "refused": 26,
+          "utility": 2697,
+          "p90": 0.036
+        },
+        {
+          "correct": 2532,
+          "address": 2509,
+          "gross": 20,
+          "refused": 319,
+          "utility": 2323,
+          "p90": 0.0693
+        }
+      ]
+    },
+    "delta": {
+      "observed": [
+        284,
+        -25,
+        -34,
+        -30
+      ],
+      "ci": [
+        [
+          71.98,
+          -74.0,
+          -93.02,
+          -52.0
+        ],
+        [
+          530.02,
+          19.0,
+          16.0,
+          -11.0
+        ]
+      ]
+    }
+  },
+  "space": {
+    "metrics": {
+      "correct": 8170,
+      "address": 8048,
+      "gross": 3,
+      "refused": 454,
+      "utility": 8127,
+      "p90": 0.0444,
+      "transfer": {
+        "first": 81,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 22,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8154,
+        8142,
+        8127,
+        8097
+      ],
+      "per_kind": [
+        {
+          "correct": 2851,
+          "address": 2814,
+          "gross": 0,
+          "refused": 26,
+          "utility": 2848,
+          "p90": 0.0313
+        },
+        {
+          "correct": 2790,
+          "address": 2737,
+          "gross": 1,
+          "refused": 88,
+          "utility": 2779,
+          "p90": 0.038
+        },
+        {
+          "correct": 2529,
+          "address": 2497,
+          "gross": 2,
+          "refused": 340,
+          "utility": 2500,
+          "p90": 0.0675
+        }
+      ]
+    },
+    "delta": {
+      "observed": [
+        36,
+        30,
+        22,
+        0
+      ],
+      "ci": [
+        [
+          -7.0,
+          10.0,
+          -4.0,
+          -3.0
+        ],
+        [
+          81.0,
+          56.0,
+          52.0,
+          3.0
+        ]
+      ]
+    }
+  },
+  "graph": {
+    "metrics": {
+      "correct": 8194,
+      "address": 8065,
+      "gross": 3,
+      "refused": 435,
+      "utility": 8156,
+      "p90": 0.0444,
+      "transfer": {
+        "first": 81,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.49
+        ]
+      },
+      "after_cover": {
+        "first": 21,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8183,
+        8171,
+        8156,
+        8126
+      ],
+      "per_kind": [
+        {
+          "correct": 2854,
+          "address": 2811,
+          "gross": 0,
+          "refused": 26,
+          "utility": 2854,
+          "p90": 0.0309
+        },
+        {
+          "correct": 2800,
+          "address": 2741,
+          "gross": 1,
+          "refused": 79,
+          "utility": 2790,
+          "p90": 0.0371
+        },
+        {
+          "correct": 2540,
+          "address": 2513,
+          "gross": 2,
+          "refused": 330,
+          "utility": 2512,
+          "p90": 0.0666
+        }
+      ]
+    },
+    "delta": {
+      "observed": [
+        7,
+        6,
+        5,
+        0
+      ],
+      "ci": [
+        [
+          -32.0,
+          -8.0,
+          -9.0,
+          -3.0
+        ],
+        [
+          47.0,
+          21.0,
+          19.0,
+          3.0
+        ]
+      ]
+    }
+  },
+  "blind": {
+    "metrics": {
+      "correct": 8179,
+      "address": 8068,
+      "gross": 2,
+      "refused": 444,
+      "utility": 8144,
+      "p90": 0.0408,
+      "transfer": {
+        "first": 80,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.024,
+          0.69
+        ]
+      },
+      "after_cover": {
+        "first": 22,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8162,
+        8154,
+        8144,
+        8124
+      ],
+      "per_kind": [
+        {
+          "correct": 2854,
+          "address": 2817,
+          "gross": 0,
+          "refused": 25,
+          "utility": 2853,
+          "p90": 0.0298
+        },
+        {
+          "correct": 2791,
+          "address": 2746,
+          "gross": 1,
+          "refused": 82,
+          "utility": 2775,
+          "p90": 0.0338
+        },
+        {
+          "correct": 2534,
+          "address": 2505,
+          "gross": 1,
+          "refused": 337,
+          "utility": 2516,
+          "p90": 0.0637
+        }
+      ]
+    },
+    "delta": {
+      "observed": [
+        19,
+        21,
+        2,
+        1
+      ],
+      "ci": [
+        [
+          -48.0,
+          1.98,
+          -23.0,
+          -4.0
+        ],
+        [
+          77.0,
+          41.0,
+          26.0,
+          7.0
+        ]
+      ]
+    }
+  },
+  "filter_union": {
+    "metrics": {
+      "correct": 8239,
+      "address": 8137,
+      "gross": 14,
+      "refused": 374,
+      "utility": 8086,
+      "p90": 0.0414,
+      "transfer": {
+        "first": 84,
+        "total": 89,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.0,
+          0.48
+        ]
+      },
+      "after_cover": {
+        "first": 24,
+        "total": 30,
+        "lost": 0,
+        "p50_p90_max_s": [
+          0.0,
+          0.961,
+          1.22
+        ]
+      },
+      "covered_emissions": 0,
+      "cost_1_5_10_20": [
+        8212,
+        8156,
+        8086,
+        7946
+      ],
+      "per_kind": [
+        {
+          "correct": 2857,
+          "address": 2823,
+          "gross": 0,
+          "refused": 23,
+          "utility": 2857,
+          "p90": 0.0297
+        },
+        {
+          "correct": 2828,
+          "address": 2786,
+          "gross": 4,
+          "refused": 44,
+          "utility": 2784,
+          "p90": 0.0337
+        },
+        {
+          "correct": 2554,
+          "address": 2528,
+          "gross": 10,
+          "refused": 307,
+          "utility": 2445,
+          "p90": 0.0649
+        }
+      ]
+    },
+    "delta": {
+      "observed": [
+        77,
+        -39,
+        -67,
+        -11
+      ],
+      "ci": [
+        [
+          -28.0,
+          -71.0,
+          -104.0,
+          -27.0
+        ],
+        [
+          226.0,
+          -10.0,
+          -33.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}

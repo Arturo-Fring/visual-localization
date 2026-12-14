@@ -1,0 +1,37 @@
+{
+  "test": {
+    "frames": 80,
+    "correct": 80,
+    "gross": 0,
+    "address": 79,
+    "refused": 0,
+    "same_decision": 80,
+    "transport": 3
+  },
+  "repeat": {
+    "frames": 80,
+    "correct": 73,
+    "gross": 3,
+    "address": 73,
+    "refused": 4,
+    "same_decision": 80,
+    "transport": 5
+  },
+  "blind": {
+    "frames": 384,
+    "correct": 362,
+    "gross": 0,
+    "address": 355,
+    "refused": 22,
+    "same_decision": 384,
+    "transport": 4
+  },
+  "timing_ms": {
+    "first": 1135.37,
+    "p50_p90_p99": [
+      100.05,
+      131.34,
+      174.46
+    ]
+  }
+}

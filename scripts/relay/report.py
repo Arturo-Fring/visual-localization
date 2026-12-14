@@ -21,8 +21,8 @@ def lines(p):
     return [json.loads(x) for x in (ROOT / p).read_text().splitlines()]
 
 
-def stream():
-    rows = lines("interruptions.jsonl")
+def stream(filename="interruptions.jsonl"):
+    rows = lines(filename)
     assert len(rows) == 1440
     q = np.load(ROOT / "eval/repeat.npz")["poses"]
     d = np.load(ROOT / "eval/world.npz")["poses"][::6]

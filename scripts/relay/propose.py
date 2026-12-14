@@ -11,6 +11,8 @@ from visual import ROOT, read
 
 
 def image_file(name, i):
+    if name in ("cut", "east", "blind_filter"):
+        name = "blind"
     if name.startswith("room-"):
         return ROOT.parent / "studio/drives" / name[5:] / "rgb" / f"{i:05}.png"
     if name.startswith("ood-"):

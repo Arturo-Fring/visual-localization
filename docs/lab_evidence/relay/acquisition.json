@@ -1,0 +1,134 @@
+{
+  "cut": {
+    "open": {
+      "covered": 4461,
+      "correct": 4234,
+      "place": 4151,
+      "gross": 3,
+      "refused": 216,
+      "remote": 3714,
+      "emitted_remote": 54,
+      "gross_remote": 54,
+      "correct_remote": 0,
+      "gross_far": 56,
+      "first_correct_covered": 41,
+      "starts_covered": 47
+    },
+    "spatial": {
+      "covered": 4461,
+      "correct": 4083,
+      "place": 4000,
+      "gross": 0,
+      "refused": 374,
+      "remote": 3714,
+      "emitted_remote": 1,
+      "gross_remote": 1,
+      "correct_remote": 0,
+      "gross_far": 1,
+      "first_correct_covered": 26,
+      "starts_covered": 47
+    },
+    "temporal": {
+      "covered": 4461,
+      "correct": 4150,
+      "place": 4067,
+      "gross": 0,
+      "refused": 306,
+      "remote": 3714,
+      "emitted_remote": 27,
+      "gross_remote": 27,
+      "correct_remote": 0,
+      "gross_far": 27,
+      "first_correct_covered": 0,
+      "starts_covered": 47
+    }
+  },
+  "east": {
+    "open": {
+      "covered": 4179,
+      "correct": 3984,
+      "place": 3946,
+      "gross": 12,
+      "refused": 178,
+      "remote": 4279,
+      "emitted_remote": 92,
+      "gross_remote": 73,
+      "correct_remote": 19,
+      "gross_far": 73,
+      "first_correct_covered": 36,
+      "starts_covered": 42
+    },
+    "spatial": {
+      "covered": 4179,
+      "correct": 3899,
+      "place": 3861,
+      "gross": 0,
+      "refused": 275,
+      "remote": 4279,
+      "emitted_remote": 32,
+      "gross_remote": 15,
+      "correct_remote": 17,
+      "gross_far": 15,
+      "first_correct_covered": 32,
+      "starts_covered": 42
+    },
+    "temporal": {
+      "covered": 4179,
+      "correct": 3912,
+      "place": 3875,
+      "gross": 9,
+      "refused": 253,
+      "remote": 4279,
+      "emitted_remote": 52,
+      "gross_remote": 35,
+      "correct_remote": 17,
+      "gross_far": 35,
+      "first_correct_covered": 1,
+      "starts_covered": 42
+    }
+  },
+  "blind": {
+    "open": {
+      "covered": 8640,
+      "correct": 8200,
+      "place": 8070,
+      "gross": 3,
+      "refused": 430,
+      "remote": 0,
+      "emitted_remote": 0,
+      "gross_remote": 0,
+      "correct_remote": 0,
+      "gross_far": 0,
+      "first_correct_covered": 77,
+      "starts_covered": 89
+    },
+    "spatial": {
+      "covered": 8640,
+      "correct": 7935,
+      "place": 7812,
+      "gross": 0,
+      "refused": 701,
+      "remote": 0,
+      "emitted_remote": 0,
+      "gross_remote": 0,
+      "correct_remote": 0,
+      "gross_far": 0,
+      "first_correct_covered": 58,
+      "starts_covered": 89
+    },
+    "temporal": {
+      "covered": 8640,
+      "correct": 8040,
+      "place": 7913,
+      "gross": 1,
+      "refused": 594,
+      "remote": 0,
+      "emitted_remote": 0,
+      "gross_remote": 0,
+      "correct_remote": 0,
+      "gross_far": 0,
+      "first_correct_covered": 1,
+      "starts_covered": 89
+    }
+  }
+}
