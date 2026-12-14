@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 from catalog import BUILDS, paths
-from profiles import CELL, read
+from profiles import CELL, clearance_map, read
 from scipy import ndimage as nd
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
@@ -15,7 +15,14 @@ from skimage.measure import label
 def inspect(key, name):
     folder, c, g = read(key, name)
     a = np.load(paths(key)[0] / "auto.npz")
-    r = np.load(folder / "automatic.npz")["reason"]
+    auto = np.load(folder / "automatic.npz")
+    r = auto["reason"]
+    if "obstacle_edits" in g:
+        delta = g["obstacle_edits"]
+        obs = np.where(delta == 0, auto["obstacle"], delta == -1)
+        np.testing.assert_array_equal(obs, g["obstacle"])
+        r = clearance_map(auto["support_reason"], obs, int(auto["k"]))
+        np.testing.assert_array_equal(r, g["reason"])
     if name == "base":
         np.testing.assert_array_equal(r, a["reason"])
     mask = g["mask"]

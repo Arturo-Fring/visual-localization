@@ -48,9 +48,14 @@ def overlay(key, name, layer):
             i, j = np.where(np.diff(ids, axis=axis) != 0)
             img[i, j] = [255, 255, 255, 240]
     elif layer == "reason":
-        r = a["reason"]
+        r = g.get("reason", a["reason"])
         img[:, :, :3] = PALETTE[r]
         img[:, :, 3] = np.where(r == 1, 88, 225)
+    elif layer in ("obstacle", "original_obs"):
+        img[a["obstacle"]] = [248, 66, 92, 255]
+        if layer == "obstacle" and "obstacle_edits" in g:
+            img[g["obstacle_edits"] == -1] = [255, 197, 72, 255]
+            img[g["obstacle_edits"] == 1] = [*BLUE, 190]
     elif layer == "diff":
         base = profile(key, "base")[1]["mask"]
         img[base & ~g["mask"]] = [*RED, 255]
@@ -92,7 +97,7 @@ def state(key, name):
 
 
 def inspect(key, name, x, y):
-    _, g, a, _ = profile(key, name)
+    c, g, a, _ = profile(key, name)
     grid, _ = scene(key)
     i, j = int(x), int(y)
     if i < 0 or j < 0 or i >= g["mask"].shape[0] or j >= g["mask"].shape[1]:
@@ -102,12 +107,24 @@ def inspect(key, name, x, y):
     for (u, v), portal in zip(g["edges"], g["portals"], strict=True):
         if mid in (u, v):
             links.append([int(u + v - mid), round(float(portal[0]), 3)])
+    k = int(a["k"])
+    lo = np.maximum([i-k, j-k], 0)
+    window = np.s_[lo[0]:i+k+1, lo[1]:j+k+1]
+    obs = g.get("obstacle", a["obstacle"])
+    hits = np.argwhere(obs[window]) + lo
+    unknown = np.argwhere(~a["known"][window]) + lo
+    params = c["parameters"]
     floor = float(grid["floor"][i, j])
     return {
         "place": mid,
         "region": int(g["parents"][i, j]),
         "links": links,
-        "reason": REASONS[a["reason"][i, j]],
+        "reason": REASONS[g.get("reason", a["reason"])[i, j]],
+        "hits": hits.tolist(),
+        "unknown": unknown.tolist(),
+        "outside": obs[window].size != (2*k+1)**2,
+        "half": params["side"] / (2 * CELL),
+        "k": k,
         "allowed": bool(g["mask"][i, j]),
         "edit": int(g["edits"][i, j]),
         "slope": round(float(a["slope"][i, j]), 2),

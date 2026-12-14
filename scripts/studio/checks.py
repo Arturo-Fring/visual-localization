@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import numpy as np
 from catalog import BUILDS, paths
+from desk import inspect as probe
 from desk import observe, overlay
 from evidence import inspect
 from profiles import auto, build, config, inputs, read, restore, topology
@@ -21,7 +22,7 @@ def check():
         )
         for name in ("base", "small"):
             inspect(key, name)
-        for layer in ("mask", "labels", "parents", "reason", "diff"):
+        for layer in ("mask", "labels", "parents", "reason", "diff", "obstacle", "original_obs"):
             assert overlay(key, "base", layer).startswith(b"\x89PNG")
         v = observe(key, 0)
         if v["rows"]:
@@ -36,6 +37,7 @@ def check():
     assert len(topology(mask, ends, 0.426)["path"]) == 17
     _, c, base = read("replica", "base")
     p, out, mode, site = paths("replica")
+    assert probe("replica", "base", 259, 137)["hits"] == [[261, 134], [261, 135]]
     original = (out / "profiles/base/config.json").read_bytes()
     with (
         tempfile.TemporaryDirectory() as tmp,
@@ -54,6 +56,26 @@ def check():
         opened = restore(data)
         assert opened != name and len(read("replica", opened)[2]["path"])
         assert not read("replica", name)[2]["mask"][x, y]
+        cells = [[261, 134], [261, 135]]
+        data["ends"] = base["centers"][[11, 12]].tolist()
+        data["polygons"] = [{"action": "remove", "cells": [q]} for q in cells]
+        joined = restore(data)
+        inspect("replica", joined)
+        folder, _, graph = read("replica", joined)
+        assert restore(json.loads(json.dumps(data))) == joined
+        assert graph["mask"][259, 137] and not graph["edits"].any()
+        assert len(graph["path"]) == 58 and graph["parts"] == 6
+        with np.load(folder / "automatic.npz") as original_map:
+            np.testing.assert_array_equal(
+                np.argwhere(original_map["obstacle"] != graph["obstacle"]), cells
+            )
+            assert original_map["reason"][259, 137] == 5
+        data["polygons"].append({"action": "add", "cells": [cells[0]]})
+        closed = read("replica", restore(data))[2]
+        assert closed["reason"][259, 137] == 5 and not len(closed["path"])
+        data["polygons"] = [{"action": "add", "cells": ring}]
+        blocked = read("replica", restore(data))[2]
+        assert blocked["reason"][x, y] == 4 and not blocked["mask"][x, y]
         data["signature"] = "foreign"
         try:
             restore(data)

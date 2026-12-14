@@ -15,6 +15,8 @@ const advice = {
   photo: "Выберите камеру, затем точку на её снимке.",
   a: "Выберите центр платформы в начале пути.",
   b: "Выберите центр платформы в конце пути.",
+  add: "Добавьте препятствие в клетке или контуре.",
+  remove: "Уберите препятствие в клетке или контуре.",
   pass: "Разрешите участок только после проверки.",
   block: "Отметьте участок, который нужно исключить.",
 };
@@ -34,6 +36,7 @@ let state,
   historyEdits = [];
 let pointer,
   marked,
+  probe,
   active = -1,
   loading = 0;
 function message(s, bad = false) {
@@ -164,13 +167,37 @@ function draw() {
     });
     if (active >= 0) dot(state.cams[active], "#ff606b", 6);
   }
-  for (const p of patch)
-    stroke(p.cells, p.action === "pass" ? "#49c1ff" : "#ff5364", 1.5, true);
+  for (const p of patch) {
+    if (!dirty && ["add", "remove"].includes(p.action)) continue;
+    if ($("layer").value === "original_obs") continue;
+    const color = {pass:"#49c1ff", block:"#ff5364", add:"#ffc548", remove:"#49c1ff"}[p.action];
+    if (p.cells.length === 1) dot(p.cells[0], color, 3);
+    else stroke(p.cells, color, 1.5, true);
+  }
   if (pending.length) {
     stroke(pending, "#fff", 2);
     pending.forEach((q) => dot(q, "#fff", 4));
   }
-  if (marked) dot(marked, "#ffd145", 5);
+  if (marked) {
+    const [x, y] = project(marked);
+    for (const [cells, color] of [[probe.unknown, "#78baff99"], [probe.hits, "#ff174e"]]) {
+      ctx.fillStyle = color;
+      for (const q of cells) {
+        const [u, v] = project(q);
+        ctx.fillRect(u-scale/2, v-scale/2, scale, scale);
+      }
+    }
+    ctx.save();
+    ctx.strokeStyle = "#ffd145";
+    ctx.lineWidth = 2;
+    for (const radius of [probe.half, probe.k + 0.5]) {
+      const r = radius * scale;
+      ctx.strokeRect(x-r, y-r, 2*r, 2*r);
+      ctx.setLineDash([4, 3]);
+    }
+    ctx.restore();
+    dot(marked, "#ffd145", 3);
+  }
   const unit =
     [0.05, 0.1, 0.25, 0.5, 1, 2, 5, 10, 20].find(
       (x) => (x * scale) / state.cell > 45,
@@ -199,6 +226,8 @@ async function layers() {
       ["правка +", "#49c1ff"],
       ["правка −", "#ff5364"],
     ],
+    original_obs: [["авто", "#f8425c"]],
+    obstacle: [["авто", "#f8425c"], ["добавлено", "#ffc548"], ["снято", "#49c1ff"]],
     reason: state.legend.map(([t, c]) => [t, "rgb(" + c + ")"]),
     labels: [
       ["места", "#eab04d"],
@@ -305,11 +334,13 @@ function choose(next) {
   $("help").textContent =
     advice[mode] +
     " " +
-    (["pass", "block"].includes(mode)
+    (["pass", "block", "add", "remove"].includes(mode)
       ? "Щёлкайте по вершинам. Esc сбрасывает контур."
       : "Колесо меняет масштаб. Перетаскивание сдвигает карту.");
   if (mode === "photo") $("cams").checked = true;
-  $("close").disabled = pending.length < 3;
+  const single = ["add", "remove"].includes(mode) && pending.length === 1;
+  $("close").textContent = single ? "Одна клетка" : "Замкнуть";
+  $("close").disabled = !single && pending.length < 3;
   draw();
 }
 function hide() {
@@ -394,10 +425,12 @@ async function pick(q) {
   if (mode === "info") {
     const v = await api("inspect", { name, x, y });
     marked = q;
+    probe = v;
     detail(
       (v.place < 0 ? "Вне мест" : "M" + v.place + " · область " + v.region) +
         (v.allowed ? " · допуск" : " · запрет"),
-      "Автоматически — " +
+      (dirty ? "До пересчёта. " : "") +
+        `[${x}, ${y}] · ` +
         v.reason +
         (v.edit ? " · ручная правка" : "") +
         ". Высота " +
@@ -408,7 +441,11 @@ async function pick(q) {
         v.mm +
         " мм. Запас центра " +
         v.margin +
-        " м.",
+        " м. Контур — корпус, пунктир — проверяемые клетки. " +
+        `Без опоры (голубые) — ${v.unknown.length}${v.outside ? ", край карты" : ""}. ` +
+        `Препятствия (красные) — ${v.hits.length} ` +
+        v.hits.slice(0, 8).map(q => "[" + q.join(", ") + "]").join(" ") +
+        (v.hits.length > 8 ? "…" : ""),
     );
     if (v.links.length)
       $("links").textContent =

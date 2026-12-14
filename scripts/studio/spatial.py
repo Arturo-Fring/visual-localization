@@ -88,7 +88,7 @@ def mapping(key, name):
         ij = np.argwhere(mask)
         dots(path, xy(ij, h), col, radius)
 
-    codes = np.load(folder / "automatic.npz")["reason"]
+    codes = g.get("reason", np.load(folder / "automatic.npz")["reason"])
     for i, reason in enumerate(REASONS):
         # У невидимой опоры показываем только полосу у границы обследованного места.
         visible = codes == i

@@ -96,16 +96,22 @@ def auto(a, data, c):
     reason[residual > c["step"]] = 3
     reason[slope > c["slope"]] = 2
     reason[~nd.minimum_filter(known, 2 * k + 1, mode="constant", cval=0)] = 1
-    reason[nd.maximum_filter(obs, 2 * k + 1)] = 5
-    reason[obs] = 4
     return {
-        "reason": reason,
+        "reason": clearance_map(reason, obs, k),
+        "support_reason": reason,
         "slope": slope.astype("f"),
         "residual": residual.astype("f"),
         "known": known,
         "obstacle": obs,
         "k": k,
     }
+
+
+def clearance_map(support, obs, k):
+    reason = support.copy()
+    reason[nd.maximum_filter(obs, 2 * k + 1)] = 5
+    reason[obs] = 4
+    return reason
 
 
 def split(mask):
@@ -207,18 +213,30 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
         raise ValueError("Проверьте координаты начала и конца")
     ends = ends.astype(int)
     patch = {"version": 1, "signature": str(a["signature"]), "polygons": polygons or []}
+    centers, obstacles = [], []
     for poly in patch["polygons"]:
         pts = np.asarray(poly["cells"])
+        action = poly["action"]
+        obstacle = action in ("add", "remove")
+        single = obstacle and pts.shape == (1, 2)
         if (
-            poly["action"] not in ("block", "pass")
+            action not in ("block", "pass", "add", "remove")
             or not np.issubdtype(pts.dtype, np.integer)
             or pts.ndim != 2
             or pts.shape[1] != 2
-            or len(pts) < 3
-            or np.linalg.matrix_rank(pts - pts[0]) < 2
+            or (not single and (len(pts) < 3 or np.linalg.matrix_rank(pts - pts[0]) < 2))
         ):
             raise ValueError("Нужны три вершины контура с ненулевой площадью")
-    edits = override(a, patch)
+        if obstacle:
+            obstacles.append({
+                "action": "block" if action == "add" else "pass",
+                # Для одной клетки fillPoly получает три совпадающие вершины.
+                "cells": np.repeat(pts, 3, axis=0) if single else pts,
+            })
+        else:
+            centers.append(poly)
+    edits = override(a, {**patch, "polygons": centers})
+    delta = override(a, {**patch, "polygons": obstacles})
     spec = {
         "key": key,
         "signature": patch["signature"],
@@ -237,7 +255,13 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
             raise ValueError("Версия уже существует с другими параметрами")
         return name
     result = auto(a, data, c)
-    mask = ((result["reason"] == 0) | (edits == 1)) & (edits != -1)
+    effective = {}
+    reason = result["reason"]
+    if obstacles:
+        obs = (result["obstacle"] | (delta == -1)) & (delta != 1)
+        reason = clearance_map(result["support_reason"], obs, result["k"])
+        effective = dict(obstacle=obs, obstacle_edits=delta, reason=reason)
+    mask = ((reason == 0) | (edits == 1)) & (edits != -1)
     topo = topology(mask, ends, c["side"] / 2 + c["gap"])
     stats = {
         "area": round(float(mask.sum()) * CELL**2, 3),
@@ -256,7 +280,7 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
     folder.mkdir(exist_ok=True, parents=True)
     np.savez_compressed(folder / "automatic.npz", **result)
     (folder / "edits.json").write_text(json.dumps(patch, indent=2) + "\n")
-    np.savez_compressed(folder / "map.npz", **topo, mask=mask, edits=edits)
+    np.savez_compressed(folder / "map.npz", **topo, **effective, mask=mask, edits=edits)
     (folder / "config.json").write_text(
         json.dumps(spec, indent=2, ensure_ascii=False) + "\n"
     )

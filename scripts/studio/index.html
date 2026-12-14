@@ -22,7 +22,9 @@
           </select>
           <select id="layer">
             <option value="mask">Допуск с правкой</option>
-            <option value="reason">Автоматические коды</option>
+            <option value="reason">Причины запрета</option>
+            <option value="obstacle">Препятствия с правкой</option>
+            <option value="original_obs">Автопрепятствия</option>
             <option value="parents">Области</option>
             <option value="labels">Места</option>
             <option value="diff">Изменения к базе</option>
@@ -54,6 +56,8 @@
           ><button data-mode="b">Цель B</button>
           <button data-mode="block">Запретить</button
           ><button data-mode="pass">Разрешить</button>
+          <button data-mode="add">+ препятствие</button>
+          <button data-mode="remove">− препятствие</button>
           <button id="close" disabled>Замкнуть</button
           ><button id="undo">Отменить</button>
         </nav>
