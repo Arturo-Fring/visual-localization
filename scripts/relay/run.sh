@@ -86,6 +86,7 @@ case "$action" in
     field)
         "$G" "$X/field_test.py" >"$Y/field_test.jsonl"
         "$C" "$X/field_score.py" ;;
+    graph-effect) "$C" "$X/graph_effect.py" "${2:-run}" ;;
     matched) "$C" "$X/matched.py" ;;
     outage) for half in cut east;do bash "$X/outage.sh" "$half";done; "$C" "$X/acquisition.py" cut east blind ;;
     check-guarded)
@@ -105,10 +106,10 @@ case "$action" in
         "$R/python" "$X/flow_check.py" test repeat blind
         for k in test repeat blind;do "$R/rerun" rrd verify "$Y/flow-$k.rrd";done ;;
     complete)
-        for stage in all transport blind matched field outage check-guarded;do bash "$X/run.sh" "$stage";done
+        for stage in all transport blind matched graph-effect field outage check-guarded;do bash "$X/run.sh" "$stage";done
         for k in test repeat blind;do bash "$X/run.sh" record-flow "$k";done
         bash "$X/run.sh" check-flow ;;
     all)
         for stage in data map fit evaluate transfer demos evidence check;do bash "$X/run.sh" "$stage";done ;;
-    *) echo 'weights | guarded | check-guarded | flow | record-flow | blind | transport | matched | field | outage | check-flow | complete | show | live | data | map | fit | evaluate | transfer | demos | record | verify | evidence | check | all' >&2;exit 2 ;;
+    *) echo 'weights | guarded | check-guarded | flow | record-flow | blind | transport | matched | graph-effect | field | outage | check-flow | complete | show | live | data | map | fit | evaluate | transfer | demos | record | verify | evidence | check | all' >&2;exit 2 ;;
 esac

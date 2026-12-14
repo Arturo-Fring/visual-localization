@@ -1,0 +1,461 @@
+{
+  "frames": 8640,
+  "support": {
+    "accepted": 8171,
+    "fixed": 755,
+    "lost": 90,
+    "no_pnp_or_anchor": {
+      "accepted": 337,
+      "correct": 291
+    },
+    "outside_top20": {
+      "accepted": 344,
+      "correct": 321
+    },
+    "outside_both": {
+      "accepted": 193,
+      "correct": 173
+    }
+  },
+  "delta_order": [
+    "utility",
+    "correct",
+    "address",
+    "gross"
+  ],
+  "metrics": {
+    "anchor": {
+      "correct": 8121,
+      "address": 4398,
+      "gross": 30,
+      "refused": 469,
+      "utility": 7801,
+      "p90": 0.0594
+    },
+    "closest_pnp": {
+      "correct": 8121,
+      "address": 7316,
+      "gross": 30,
+      "refused": 469,
+      "utility": 7801,
+      "p90": 0.0594
+    },
+    "all": {
+      "correct": 8121,
+      "address": 4668,
+      "gross": 30,
+      "refused": 469,
+      "utility": 7801,
+      "p90": 0.0594
+    },
+    "base": {
+      "correct": 8121,
+      "address": 7362,
+      "gross": 30,
+      "refused": 469,
+      "utility": 7801,
+      "p90": 0.0594
+    },
+    "photo": {
+      "correct": 8121,
+      "address": 7891,
+      "gross": 30,
+      "refused": 469,
+      "utility": 7801,
+      "p90": 0.0594
+    },
+    "closure": {
+      "correct": 8121,
+      "address": 7981,
+      "gross": 30,
+      "refused": 469,
+      "utility": 7801,
+      "p90": 0.0594
+    },
+    "linked": {
+      "correct": 8189,
+      "address": 8055,
+      "gross": 20,
+      "refused": 401,
+      "utility": 7959,
+      "p90": 0.0489
+    },
+    "pooled": {
+      "correct": 8219,
+      "address": 8110,
+      "gross": 24,
+      "refused": 384,
+      "utility": 7966,
+      "p90": 0.0417
+    },
+    "filter": {
+      "correct": 8239,
+      "address": 8137,
+      "gross": 14,
+      "refused": 374,
+      "utility": 8086,
+      "p90": 0.0414
+    },
+    "time": {
+      "correct": 8200,
+      "address": 8070,
+      "gross": 3,
+      "refused": 430,
+      "utility": 8163,
+      "p90": 0.0441
+    }
+  },
+  "deltas": {
+    "closure-anchor": {
+      "observed": [
+        0,
+        0,
+        3583,
+        0
+      ],
+      "ci": [
+        [
+          0.0,
+          0.0,
+          3026.98,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4127.02,
+          0.0
+        ]
+      ],
+      "both": 8171,
+      "address_shared": [
+        7981,
+        4398
+      ],
+      "address_exclusive": [
+        0,
+        0
+      ],
+      "gross_shared": [
+        30,
+        30
+      ],
+      "gross_exclusive": [
+        0,
+        0
+      ]
+    },
+    "closure-closest_pnp": {
+      "observed": [
+        0,
+        0,
+        665,
+        0
+      ],
+      "ci": [
+        [
+          0.0,
+          0.0,
+          497.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          848.0,
+          0.0
+        ]
+      ],
+      "both": 8171,
+      "address_shared": [
+        7981,
+        7316
+      ],
+      "address_exclusive": [
+        0,
+        0
+      ],
+      "gross_shared": [
+        30,
+        30
+      ],
+      "gross_exclusive": [
+        0,
+        0
+      ]
+    },
+    "closure-base": {
+      "observed": [
+        0,
+        0,
+        619,
+        0
+      ],
+      "ci": [
+        [
+          0.0,
+          0.0,
+          361.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          911.0,
+          0.0
+        ]
+      ],
+      "both": 8171,
+      "address_shared": [
+        7981,
+        7362
+      ],
+      "address_exclusive": [
+        0,
+        0
+      ],
+      "gross_shared": [
+        30,
+        30
+      ],
+      "gross_exclusive": [
+        0,
+        0
+      ]
+    },
+    "closure-photo": {
+      "observed": [
+        0,
+        0,
+        90,
+        0
+      ],
+      "ci": [
+        [
+          0.0,
+          0.0,
+          42.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          148.0,
+          0.0
+        ]
+      ],
+      "both": 8171,
+      "address_shared": [
+        7981,
+        7891
+      ],
+      "address_exclusive": [
+        0,
+        0
+      ],
+      "gross_shared": [
+        30,
+        30
+      ],
+      "gross_exclusive": [
+        0,
+        0
+      ]
+    },
+    "linked-closure": {
+      "observed": [
+        158,
+        68,
+        74,
+        -10
+      ],
+      "ci": [
+        [
+          58.0,
+          30.0,
+          37.0,
+          -20.0
+        ],
+        [
+          277.0,
+          108.0,
+          113.0,
+          -3.0
+        ]
+      ],
+      "both": 8163,
+      "address_shared": [
+        7984,
+        7973
+      ],
+      "address_exclusive": [
+        71,
+        8
+      ],
+      "gross_shared": [
+        20,
+        30
+      ],
+      "gross_exclusive": [
+        0,
+        0
+      ]
+    },
+    "pooled-linked": {
+      "observed": [
+        7,
+        30,
+        55,
+        4
+      ],
+      "ci": [
+        [
+          -201.02,
+          -9.0,
+          12.0,
+          -9.0
+        ],
+        [
+          164.0,
+          76.0,
+          108.0,
+          21.0
+        ]
+      ],
+      "both": 8233,
+      "address_shared": [
+        8090,
+        8049
+      ],
+      "address_exclusive": [
+        20,
+        6
+      ],
+      "gross_shared": [
+        21,
+        20
+      ],
+      "gross_exclusive": [
+        3,
+        0
+      ]
+    },
+    "time-pooled": {
+      "observed": [
+        197,
+        -19,
+        -40,
+        -21
+      ],
+      "ci": [
+        [
+          -1.0,
+          -46.0,
+          -72.0,
+          -47.0
+        ],
+        [
+          465.0,
+          6.0,
+          -11.0,
+          -2.0
+        ]
+      ],
+      "both": 8194,
+      "address_shared": [
+        8054,
+        8057
+      ],
+      "address_exclusive": [
+        16,
+        53
+      ],
+      "gross_shared": [
+        3,
+        17
+      ],
+      "gross_exclusive": [
+        0,
+        7
+      ]
+    },
+    "time-filter": {
+      "observed": [
+        77,
+        -39,
+        -67,
+        -11
+      ],
+      "ci": [
+        [
+          -28.0,
+          -71.0,
+          -104.0,
+          -27.0
+        ],
+        [
+          226.0,
+          -10.0,
+          -33.0,
+          0.0
+        ]
+      ],
+      "both": 8197,
+      "address_shared": [
+        8058,
+        8081
+      ],
+      "address_exclusive": [
+        12,
+        56
+      ],
+      "gross_shared": [
+        3,
+        3
+      ],
+      "gross_exclusive": [
+        0,
+        11
+      ]
+    },
+    "time-closest_pnp": {
+      "observed": [
+        362,
+        79,
+        754,
+        -27
+      ],
+      "ci": [
+        [
+          146.0,
+          29.0,
+          553.98,
+          -53.0
+        ],
+        [
+          635.0,
+          133.0,
+          979.0,
+          -7.0
+        ]
+      ],
+      "both": 8111,
+      "address_shared": [
+        7972,
+        7282
+      ],
+      "address_exclusive": [
+        98,
+        34
+      ],
+      "gross_shared": [
+        3,
+        25
+      ],
+      "gross_exclusive": [
+        0,
+        5
+      ]
+    }
+  }
+}
