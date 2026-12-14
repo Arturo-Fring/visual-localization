@@ -1,0 +1,267 @@
+"""Пересчёт проходимости по поверхности ROOM. Нет доступа к геометрии симулятора."""
+
+import hashlib
+import json
+import re
+import sys
+
+import numpy as np
+from catalog import BUILDS, paths
+from floorplan import override
+from places import partition
+from regions import RasterGraph
+from scipy import ndimage as nd
+from scipy.spatial import cKDTree
+
+CELL = 0.05
+PARAMS = {
+    "side": ("Сторона квадрата, м", 0.852, 0.1, 3, 0.001),
+    "gap": ("Боковой запас, м", 0, 0, 0.8, 0.005),
+    "height": ("Верх габарита, м", 0.65, 0.1, 2.5, 0.005),
+    "clearance": ("Клиренс, м", 0.045, 0, 0.4, 0.001),
+    "slope": ("Уклон, °", 8, 0, 45, 0.1),
+    "step": ("Неровность опоры, м", 0.025, 0, 0.5, 0.001),
+    "fill": ("До замера пола, м", 0.10, 0, 0.5, 0.01),
+    "reach": ("До камеры, м", 3, 0.1, 10, 0.1),
+}
+DEFAULT = {k: v[1] for k, v in PARAMS.items()}
+
+
+def config(values):
+    if set(values) - DEFAULT.keys():
+        raise ValueError("Неизвестный параметр")
+    c = {**DEFAULT, **values}
+    for k, x in c.items():
+        name, _, a, b, _ = PARAMS[k]
+        if type(x) not in (int, float) or not a <= x <= b:
+            raise ValueError(name)
+    if c["clearance"] >= c["height"]:
+        raise ValueError("Клиренс должен быть меньше высоты")
+    return c
+
+
+def inputs(key):
+    p, out, _, _ = paths(key)
+    out.mkdir(exist_ok=True, parents=True)
+    a = dict(np.load(p / "auto.npz"))
+    file = out / "support.npz"
+    if file.exists():
+        data = dict(np.load(file))
+        if data["signature"] == a["signature"]:
+            return a, data
+    f = np.load(p / "frame.npz")
+    mesh = np.load(p / "surface.npz")
+    v = mesh["v"]
+    ij = np.rint((v[:, :2] - a["origin"]) / CELL).astype(int)
+    shape = a["reason"].shape
+    ok = (ij >= 0).all(1) & (ij < shape).all(1)
+    i, j = ij[ok].T
+    grid = np.indices(shape).transpose(1, 2, 0) * CELL + a["origin"]
+    gap = cKDTree(f["xyz"][:, :2]).query(grid)[0]
+    dist = nd.distance_transform_edt(~np.isfinite(a["raw"])) * CELL
+    z = v[ok, 2]
+    data = dict(
+        signature=a["signature"],
+        i=i.astype("i4"),
+        j=j.astype("i4"),
+        z=z,
+        rel=z - a["floor"][i, j],
+        dist=dist,
+        gap=gap,
+    )
+    np.savez(file, **data)
+    return a, data
+
+
+def auto(a, data, c):
+    floor = a["floor"]
+    half = c["side"] / 2 + c["gap"]
+    k = int(np.ceil(half / CELL - 1e-10))
+    sample = [(x, y) for x in (-k, 0, k) for y in (-k, 0, k)]
+    z = np.stack([np.roll(floor, (-x, -y), axis=(0, 1)) for x, y in sample]).reshape(
+        9, -1
+    )
+    design = np.c_[np.array(sample) * CELL, np.ones(9)]
+    plane = np.linalg.pinv(design) @ z
+    slope = np.rad2deg(np.arctan(np.linalg.norm(plane[:2], axis=0))).reshape(
+        floor.shape
+    )
+    residual = np.abs(design @ plane - z).max(0).reshape(floor.shape)
+    known = (data["dist"] <= c["fill"]) & (data["gap"] < c["reach"])
+    obs = np.zeros(floor.shape, bool)
+    valid = (data["rel"] > c["clearance"]) & (data["rel"] < c["height"])
+    obs[data["i"][valid], data["j"][valid]] = True
+    reason = np.zeros(floor.shape, "u1")
+    reason[residual > c["step"]] = 3
+    reason[slope > c["slope"]] = 2
+    reason[~nd.minimum_filter(known, 2 * k + 1, mode="constant", cval=0)] = 1
+    reason[nd.maximum_filter(obs, 2 * k + 1)] = 5
+    reason[obs] = 4
+    return dict(
+        reason=reason,
+        slope=slope.astype("f"),
+        residual=residual.astype("f"),
+        known=known,
+        obstacle=obs,
+        k=k,
+    )
+
+
+def split(mask):
+    if not mask.any():
+        return np.full(mask.shape, -1, "i4"), np.full(mask.shape, -1, "i4")
+    try:
+        labels, parents = partition(mask)
+    except ValueError as exc:
+        if "Нет мест" not in str(exc):
+            raise
+        labels = nd.label(mask)[0] - 1
+        parents = labels.copy()
+    # Нельзя переносить родительскую метку через разрыв или шейку в одну клетку.
+    from skimage.measure import label
+
+    parents = label(parents, background=-1, connectivity=1) - 1
+    return labels, parents
+
+
+def topology(mask, ends, half):
+    labels, parents = split(mask)
+    margin = nd.distance_transform_edt(mask) * CELL
+    centers = (
+        np.asarray(
+            nd.maximum_position(margin, labels, np.arange(labels.max() + 1)), int
+        ).reshape(-1, 2)
+        if mask.any()
+        else np.empty((0, 2), int)
+    )
+    portals = {}
+    for axis in (0, 1):
+        a, b = np.where(np.diff(labels, axis=axis) != 0)
+        x, y = a + (axis == 0), b + (axis == 1)
+        for i, j, u, v in zip(a, b, x, y, strict=True):
+            left, right = labels[i, j], labels[u, v]
+            if min(left, right) < 0:
+                continue
+            key = tuple(sorted((left, right)))
+            weight = min(margin[i, j], margin[u, v])
+            if key not in portals or portals[key][0] < weight:
+                portals[key] = (weight, i, j, u, v)
+    edges = np.array(list(portals), int).reshape(-1, 2)
+    contacts = np.array(list(portals.values())).reshape(-1, 5)
+    comp, n = nd.label(mask)
+    path = np.empty((0, 2), int)
+    if not mask[tuple(ends.T)].all():
+        status = "Конец пути вне допуска"
+    elif len(set(comp[tuple(ends.T)])) > 1:
+        status = "Нет связного пути"
+    else:
+        road = RasterGraph(mask, 1 + (half / np.maximum(margin, CELL)) ** 2)
+        u, v = road.index[tuple(ends.T)]
+        path = road.path(u, v)
+        status = "Путь найден"
+    chain = labels[tuple(path.T)]
+    if len(chain):
+        chain = chain[np.r_[True, np.diff(chain) != 0]]
+    return dict(
+        labels=labels,
+        parents=parents,
+        centers=centers,
+        margin=margin.astype("f"),
+        edges=edges,
+        portals=contacts,
+        path=path,
+        names=chain,
+        parts=n,
+        status=status,
+    )
+
+
+def read(key, name):
+    if key not in BUILDS or not re.fullmatch("[a-z0-9_-]{1,48}", name):
+        raise ValueError("Имя версии")
+    folder = paths(key)[1] / "profiles" / name
+    return (
+        folder,
+        json.loads((folder / "config.json").read_text()),
+        dict(np.load(folder / "map.npz")),
+    )
+
+
+def build(key, values=None, polygons=None, ends=None, *, name=None):
+    if key not in BUILDS:
+        raise ValueError("Неизвестная сцена")
+    p, out, _, _ = paths(key)
+    c = config(values or {})
+    a, data = inputs(key)
+    if ends is None:
+        ends = np.load(p / "places.npz")["path"][[0, -1]]
+    ends = np.array(ends, float)
+    if (
+        ends.shape != (2, 2)
+        or not np.isfinite(ends).all()
+        or not (ends == np.rint(ends)).all()
+        or (ends < 0).any()
+        or (ends >= a["reason"].shape).any()
+    ):
+        raise ValueError("Проверьте координаты начала и конца")
+    ends = ends.astype(int)
+    patch = dict(version=1, signature=str(a["signature"]), polygons=polygons or [])
+    for poly in patch["polygons"]:
+        pts = np.asarray(poly["cells"])
+        if (
+            poly["action"] not in ("block", "pass")
+            or not np.issubdtype(pts.dtype, np.integer)
+            or pts.ndim != 2
+            or pts.shape[1] != 2
+            or len(pts) < 3
+            or np.linalg.matrix_rank(pts - pts[0]) < 2
+        ):
+            raise ValueError("Нужны три вершины контура с ненулевой площадью")
+    edits = override(a, patch)
+    spec = dict(
+        key=key,
+        signature=patch["signature"],
+        parameters=c,
+        ends=ends.tolist(),
+        version=1,
+    )
+    digest = hashlib.sha256(
+        json.dumps([spec, patch], sort_keys=True).encode()
+    ).hexdigest()[:12]
+    name = name or digest
+    folder = out / "profiles" / name
+    if (folder / "config.json").exists():
+        old = json.loads((folder / "config.json").read_text())
+        if old["hash"] != digest:
+            raise ValueError("Версия уже существует с другими параметрами")
+        return name
+    result = auto(a, data, c)
+    mask = ((result["reason"] == 0) | (edits == 1)) & (edits != -1)
+    topo = topology(mask, ends, c["side"] / 2 + c["gap"])
+    stats = dict(
+        area=round(float(mask.sum()) * CELL**2, 3),
+        parts=int(topo["parts"]),
+        places=len(topo["centers"]),
+        parents=int(topo["parents"].max() + 1),
+        edges=len(topo["edges"]),
+        length=round((len(topo["path"]) - 1) * CELL, 2) if len(topo["path"]) else None,
+        status=topo["status"],
+        radius=round(result["k"] * CELL, 3),
+        cells=int(mask.sum()),
+    )
+    spec.update(hash=digest, stats=stats)
+    folder.mkdir(exist_ok=True, parents=True)
+    np.savez_compressed(folder / "automatic.npz", **result)
+    (folder / "edits.json").write_text(json.dumps(patch, indent=2) + "\n")
+    np.savez_compressed(folder / "map.npz", **topo, mask=mask, edits=edits)
+    (folder / "config.json").write_text(
+        json.dumps(spec, indent=2, ensure_ascii=False) + "\n"
+    )
+    print(key, name, stats, flush=True)
+    return name
+
+
+if __name__ == "__main__":
+    for key in sys.argv[1:]:
+        build(key, name="base")
+        build(key, {"side": 0.6}, name="small")
