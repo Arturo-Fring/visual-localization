@@ -1,0 +1,22 @@
+{
+  "checkpoint": "ResNet18_512_eigenplaces.pth",
+  "checkpoint_sha256": "b47ea1efb51041604e9c135508764175bbaa98dece47b47da664517317d0aff3",
+  "layers": "layers.py",
+  "layers_sha256": "f11faa403f384a7e68c7abe24cdd2460727c9c89eceb00d2dfe107c312fe9005",
+  "architecture_sha256": "53fb8bbaa170557c52d7527f05ca8658d54e825a91385ce40cb64b86c6cf53f2",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "resize_hw": [
+    240,
+    320
+  ],
+  "device": "cuda",
+  "threads": 1,
+  "normalization": "ImageNet RGB; descriptor L2",
+  "survey_sha256": "f1a7673b0b54c66102be588520dc2cc32527411d70d57b3ca15d92c35b569e19",
+  "weights_sha256": {
+    "both_time_410.pt": "35f4b3746a5eae02b6c75f6a3c9c4f22f3036f75f7abb3efba640ad3bb21ef66",
+    "both_time_411.pt": "89eac8b7f9c6486b3930c1f9b8574f5657d4477eb1a4d1ac787d60a609fd4a62",
+    "both_time_412.pt": "b9fde2f56e858a27af0ebfb42a7126101c3c9cdb47daebb6cc447f21181f3567"
+  }
+}

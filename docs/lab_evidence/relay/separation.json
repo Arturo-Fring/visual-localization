@@ -1,0 +1,28 @@
+{
+  "cover": [
+    950,
+    2628,
+    1402
+  ],
+  "train": {
+    "images": 3600,
+    "components": 30,
+    "clips": 45
+  },
+  "dev": {
+    "images": 1760,
+    "components": 15,
+    "clips": 22
+  },
+  "test": {
+    "images": 3280,
+    "components": 30,
+    "clips": 41
+  },
+  "repeat": {
+    "images": 7200,
+    "components": 30,
+    "clips": 90,
+    "covered": 360
+  }
+}

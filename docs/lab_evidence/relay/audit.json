@@ -1,0 +1,821 @@
+{
+  "test": {
+    "oracle": {
+      "frame": 3206,
+      "direct_lk": 3244,
+      "union": 3212,
+      "all": 3250
+    },
+    "winning_station": 1391,
+    "eigenplaces_top1": 1438,
+    "high_confidence": {
+      "0.9": {
+        "emitted": 3217,
+        "wrong": 11,
+        "gross": 10
+      },
+      "0.99": {
+        "emitted": 3157,
+        "wrong": 9,
+        "gross": 9
+      }
+    },
+    "gross_frames": [
+      1032,
+      2510,
+      2978,
+      2979,
+      2980,
+      2981,
+      2982,
+      3036,
+      3037,
+      3038,
+      3039
+    ],
+    "dt_s": [
+      0.125,
+      0.25,
+      0.375
+    ],
+    "equal_coverage": {
+      "plain": {
+        "bad80": 0,
+        "gross80": 0,
+        "bad90": 6,
+        "gross90": 6,
+        "bad95": 7,
+        "gross95": 7,
+        "bad98": 8,
+        "gross98": 7,
+        "bad99": 16,
+        "gross99": 11
+      },
+      "unary": {
+        "bad80": 2,
+        "gross80": 2,
+        "bad90": 4,
+        "gross90": 4,
+        "bad95": 8,
+        "gross95": 8,
+        "bad98": 10,
+        "gross98": 10,
+        "bad99": 14,
+        "gross99": 14
+      },
+      "time": {
+        "bad80": 0,
+        "gross80": 0,
+        "bad90": 4,
+        "gross90": 4,
+        "bad95": 9,
+        "gross95": 9,
+        "bad98": 11,
+        "gross98": 10,
+        "bad99": 17,
+        "gross99": 12
+      },
+      "graph": {
+        "bad80": 0,
+        "gross80": 0,
+        "bad90": 3,
+        "gross90": 3,
+        "bad95": 10,
+        "gross95": 10,
+        "bad98": 12,
+        "gross98": 12,
+        "bad99": 20,
+        "gross99": 14
+      },
+      "filter_union": {
+        "bad80": 2,
+        "gross80": 2,
+        "bad90": 5,
+        "gross90": 5,
+        "bad95": 9,
+        "gross95": 9,
+        "bad98": 11,
+        "gross98": 11,
+        "bad99": 13,
+        "gross99": 13
+      },
+      "unary_12": {
+        "bad80": 5,
+        "gross80": 5,
+        "bad90": 5,
+        "gross90": 5,
+        "bad95": 6,
+        "gross95": 6,
+        "bad98": 15,
+        "gross98": 14,
+        "bad99": 19,
+        "gross99": 17
+      }
+    }
+  },
+  "stress": {
+    "oracle": {
+      "frame": 2816,
+      "direct_lk": 2924,
+      "union": 2841,
+      "all": 2945
+    },
+    "winning_station": 1582,
+    "eigenplaces_top1": 1200,
+    "high_confidence": {
+      "0.9": {
+        "emitted": 2845,
+        "wrong": 14,
+        "gross": 13
+      },
+      "0.99": {
+        "emitted": 2728,
+        "wrong": 10,
+        "gross": 9
+      }
+    },
+    "gross_frames": [
+      1552,
+      1553,
+      1554,
+      1555,
+      1588,
+      1926,
+      2978,
+      2979,
+      2980,
+      2981,
+      3036,
+      3037,
+      3038,
+      3039
+    ],
+    "dt_s": [
+      0.125,
+      0.25,
+      0.375
+    ],
+    "equal_coverage": {
+      "plain": {
+        "bad80": 16,
+        "gross80": 10,
+        "bad90": 65,
+        "gross90": 26
+      },
+      "unary": {
+        "bad80": 13,
+        "gross80": 11,
+        "bad90": 52,
+        "gross90": 24
+      },
+      "time": {
+        "bad80": 9,
+        "gross80": 8,
+        "bad90": 46,
+        "gross90": 20
+      },
+      "graph": {
+        "bad80": 8,
+        "gross80": 8,
+        "bad90": 45,
+        "gross90": 20
+      },
+      "filter_union": {
+        "bad80": 8,
+        "gross80": 7,
+        "bad90": 45,
+        "gross90": 20
+      },
+      "unary_12": {
+        "bad80": 15,
+        "gross80": 12,
+        "bad90": 60,
+        "gross90": 24
+      }
+    }
+  },
+  "repeat": {
+    "oracle": {
+      "frame": 6721,
+      "direct_lk": 6774,
+      "union": 6729,
+      "all": 6784
+    },
+    "winning_station": 3218,
+    "eigenplaces_top1": 3260,
+    "high_confidence": {
+      "0.9": {
+        "emitted": 6708,
+        "wrong": 17,
+        "gross": 16
+      },
+      "0.99": {
+        "emitted": 6587,
+        "wrong": 13,
+        "gross": 13
+      }
+    },
+    "gross_frames": [
+      857,
+      858,
+      4512,
+      4780,
+      4980,
+      4981,
+      4982,
+      4983,
+      4984,
+      4985,
+      4986,
+      4991,
+      4992,
+      4993,
+      5239,
+      5240
+    ],
+    "dt_s": [
+      0.09003,
+      0.23947,
+      0.38994
+    ],
+    "equal_coverage": {
+      "plain": {
+        "bad80": 1,
+        "gross80": 1,
+        "bad90": 16,
+        "gross90": 14
+      },
+      "unary": {
+        "bad80": 1,
+        "gross80": 1,
+        "bad90": 9,
+        "gross90": 8
+      },
+      "time": {
+        "bad80": 0,
+        "gross80": 0,
+        "bad90": 12,
+        "gross90": 12
+      },
+      "graph": {
+        "bad80": 3,
+        "gross80": 3,
+        "bad90": 10,
+        "gross90": 9
+      },
+      "filter_union": {
+        "bad80": 2,
+        "gross80": 2,
+        "bad90": 8,
+        "gross90": 7
+      },
+      "unary_12": {
+        "bad80": 3,
+        "gross80": 3,
+        "bad90": 15,
+        "gross90": 13
+      }
+    }
+  },
+  "stream": [
+    {
+      "scene": "repeat",
+      "frames": 160,
+      "duration_s": 38.17,
+      "answers": 143,
+      "correct": 143,
+      "address": 143,
+      "gross": 0,
+      "recovery_s": 0.0
+    },
+    {
+      "scene": "office",
+      "frames": 480,
+      "duration_s": 60.0,
+      "answers": 0
+    },
+    {
+      "scene": "repeat",
+      "frames": 160,
+      "duration_s": 37.367,
+      "answers": 150,
+      "correct": 150,
+      "address": 148,
+      "gross": 0,
+      "recovery_s": 0.0
+    },
+    {
+      "scene": "apartment_0",
+      "frames": 480,
+      "duration_s": 60.0,
+      "answers": 0
+    },
+    {
+      "scene": "repeat",
+      "frames": 160,
+      "duration_s": 37.477,
+      "answers": 151,
+      "correct": 151,
+      "address": 151,
+      "gross": 0,
+      "recovery_s": 0.108
+    }
+  ],
+  "transfer": {
+    "office": {
+      "ROOM": {
+        "correct": 1691,
+        "place": 1624,
+        "gross": 12,
+        "reject": 93,
+        "other": 0,
+        "utility": 1567
+      },
+      "count": {
+        "correct": 1332,
+        "place": 1369,
+        "gross": 235,
+        "reject": 3,
+        "other": 0,
+        "utility": -1248
+      },
+      "corr": {
+        "correct": 1713,
+        "place": 1652,
+        "gross": 28,
+        "reject": 3,
+        "other": 0,
+        "utility": 1377
+      },
+      "count_union": {
+        "correct": 1502,
+        "place": 1504,
+        "gross": 149,
+        "reject": 3,
+        "other": 0,
+        "utility": -134
+      },
+      "frame": {
+        "correct": 1697,
+        "place": 1631,
+        "gross": 2,
+        "reject": 90,
+        "other": 0,
+        "utility": 1666
+      },
+      "plain": {
+        "correct": 1754,
+        "place": 1680,
+        "gross": 5,
+        "reject": 35,
+        "other": 0,
+        "utility": 1698
+      },
+      "fusion": {
+        "correct": 1710,
+        "place": 1642,
+        "gross": 2,
+        "reject": 82,
+        "other": 0,
+        "utility": 1684
+      },
+      "geometry": {
+        "correct": 1759,
+        "place": 1689,
+        "gross": 12,
+        "reject": 20,
+        "other": 0,
+        "utility": 1630
+      },
+      "unary": {
+        "correct": 1760,
+        "place": 1692,
+        "gross": 4,
+        "reject": 27,
+        "other": 0,
+        "utility": 1711
+      },
+      "blind": {
+        "correct": 1757,
+        "place": 1685,
+        "gross": 1,
+        "reject": 41,
+        "other": 0,
+        "utility": 1746
+      },
+      "space": {
+        "correct": 1758,
+        "place": 1688,
+        "gross": 1,
+        "reject": 39,
+        "other": 0,
+        "utility": 1746
+      },
+      "time": {
+        "correct": 1761,
+        "place": 1693,
+        "gross": 3,
+        "reject": 34,
+        "other": 0,
+        "utility": 1729
+      },
+      "graph": {
+        "correct": 1759,
+        "place": 1686,
+        "gross": 1,
+        "reject": 37,
+        "other": 0,
+        "utility": 1746
+      },
+      "filter": {
+        "correct": 1753,
+        "place": 1672,
+        "gross": 7,
+        "reject": 31,
+        "other": 0,
+        "utility": 1674
+      },
+      "filter_union": {
+        "correct": 1759,
+        "place": 1690,
+        "gross": 9,
+        "reject": 23,
+        "other": 0,
+        "utility": 1660
+      },
+      "graph90": {
+        "correct": 1755,
+        "place": 1684,
+        "gross": 0,
+        "reject": 43,
+        "other": 0,
+        "utility": 1753
+      },
+      "seed0": {
+        "correct": 1759,
+        "place": 1685,
+        "gross": 2,
+        "reject": 34,
+        "other": 0,
+        "utility": 1734
+      },
+      "seed1": {
+        "correct": 1759,
+        "place": 1689,
+        "gross": 1,
+        "reject": 38,
+        "other": 0,
+        "utility": 1747
+      },
+      "seed2": {
+        "correct": 1759,
+        "place": 1694,
+        "gross": 1,
+        "reject": 36,
+        "other": 0,
+        "utility": 1745
+      },
+      "consensus": {
+        "correct": 1761,
+        "place": 1695,
+        "gross": 3,
+        "reject": 34,
+        "other": 0,
+        "utility": 1729
+      },
+      "stream_40": {
+        "emitted": 40
+      }
+    },
+    "court": {
+      "ROOM": {
+        "correct": 1663,
+        "place": 1518,
+        "gross": 32,
+        "reject": 103,
+        "other": 0,
+        "utility": 1341
+      },
+      "count": {
+        "correct": 1473,
+        "place": 1341,
+        "gross": 175,
+        "reject": 88,
+        "other": 0,
+        "utility": -341
+      },
+      "corr": {
+        "correct": 1626,
+        "place": 1464,
+        "gross": 71,
+        "reject": 88,
+        "other": 0,
+        "utility": 901
+      },
+      "count_union": {
+        "correct": 1549,
+        "place": 1411,
+        "gross": 144,
+        "reject": 84,
+        "other": 0,
+        "utility": 86
+      },
+      "frame": {
+        "correct": 1604,
+        "place": 1433,
+        "gross": 3,
+        "reject": 178,
+        "other": 0,
+        "utility": 1559
+      },
+      "plain": {
+        "correct": 1645,
+        "place": 1475,
+        "gross": 14,
+        "reject": 131,
+        "other": 0,
+        "utility": 1495
+      },
+      "fusion": {
+        "correct": 1615,
+        "place": 1449,
+        "gross": 3,
+        "reject": 176,
+        "other": 0,
+        "utility": 1579
+      },
+      "geometry": {
+        "correct": 1644,
+        "place": 1486,
+        "gross": 38,
+        "reject": 103,
+        "other": 0,
+        "utility": 1249
+      },
+      "unary": {
+        "correct": 1656,
+        "place": 1499,
+        "gross": 14,
+        "reject": 123,
+        "other": 0,
+        "utility": 1509
+      },
+      "blind": {
+        "correct": 1653,
+        "place": 1494,
+        "gross": 0,
+        "reject": 140,
+        "other": 0,
+        "utility": 1646
+      },
+      "space": {
+        "correct": 1648,
+        "place": 1489,
+        "gross": 7,
+        "reject": 138,
+        "other": 0,
+        "utility": 1571
+      },
+      "time": {
+        "correct": 1649,
+        "place": 1486,
+        "gross": 0,
+        "reject": 142,
+        "other": 0,
+        "utility": 1640
+      },
+      "graph": {
+        "correct": 1652,
+        "place": 1494,
+        "gross": 6,
+        "reject": 136,
+        "other": 0,
+        "utility": 1586
+      },
+      "filter": {
+        "correct": 1645,
+        "place": 1476,
+        "gross": 18,
+        "reject": 127,
+        "other": 0,
+        "utility": 1455
+      },
+      "filter_union": {
+        "correct": 1656,
+        "place": 1499,
+        "gross": 17,
+        "reject": 119,
+        "other": 0,
+        "utility": 1478
+      },
+      "graph90": {
+        "correct": 1648,
+        "place": 1491,
+        "gross": 6,
+        "reject": 141,
+        "other": 0,
+        "utility": 1583
+      },
+      "seed0": {
+        "correct": 1651,
+        "place": 1496,
+        "gross": 6,
+        "reject": 138,
+        "other": 0,
+        "utility": 1586
+      },
+      "seed1": {
+        "correct": 1651,
+        "place": 1486,
+        "gross": 8,
+        "reject": 134,
+        "other": 0,
+        "utility": 1564
+      },
+      "seed2": {
+        "correct": 1654,
+        "place": 1492,
+        "gross": 6,
+        "reject": 135,
+        "other": 0,
+        "utility": 1589
+      },
+      "consensus": {
+        "correct": 1651,
+        "place": 1489,
+        "gross": 0,
+        "reject": 142,
+        "other": 0,
+        "utility": 1644
+      },
+      "stream_40": {
+        "emitted": 40
+      }
+    },
+    "apartment_0": {
+      "ROOM": {
+        "correct": 1799,
+        "place": 1715,
+        "gross": 0,
+        "reject": 1,
+        "other": 0,
+        "utility": 1799
+      },
+      "count": {
+        "correct": 1790,
+        "place": 1710,
+        "gross": 0,
+        "reject": 5,
+        "other": 0,
+        "utility": 1785
+      },
+      "corr": {
+        "correct": 1795,
+        "place": 1718,
+        "gross": 0,
+        "reject": 5,
+        "other": 0,
+        "utility": 1795
+      },
+      "count_union": {
+        "correct": 1790,
+        "place": 1710,
+        "gross": 1,
+        "reject": 3,
+        "other": 0,
+        "utility": 1774
+      },
+      "frame": {
+        "correct": 1787,
+        "place": 1702,
+        "gross": 0,
+        "reject": 13,
+        "other": 0,
+        "utility": 1787
+      },
+      "plain": {
+        "correct": 1790,
+        "place": 1708,
+        "gross": 0,
+        "reject": 10,
+        "other": 0,
+        "utility": 1790
+      },
+      "fusion": {
+        "correct": 1789,
+        "place": 1705,
+        "gross": 0,
+        "reject": 11,
+        "other": 0,
+        "utility": 1789
+      },
+      "geometry": {
+        "correct": 1791,
+        "place": 1708,
+        "gross": 0,
+        "reject": 9,
+        "other": 0,
+        "utility": 1791
+      },
+      "unary": {
+        "correct": 1796,
+        "place": 1712,
+        "gross": 0,
+        "reject": 4,
+        "other": 0,
+        "utility": 1796
+      },
+      "blind": {
+        "correct": 1788,
+        "place": 1707,
+        "gross": 0,
+        "reject": 12,
+        "other": 0,
+        "utility": 1788
+      },
+      "space": {
+        "correct": 1787,
+        "place": 1704,
+        "gross": 0,
+        "reject": 13,
+        "other": 0,
+        "utility": 1787
+      },
+      "time": {
+        "correct": 1794,
+        "place": 1713,
+        "gross": 0,
+        "reject": 6,
+        "other": 0,
+        "utility": 1794
+      },
+      "graph": {
+        "correct": 1789,
+        "place": 1706,
+        "gross": 0,
+        "reject": 11,
+        "other": 0,
+        "utility": 1789
+      },
+      "filter": {
+        "correct": 1790,
+        "place": 1708,
+        "gross": 0,
+        "reject": 10,
+        "other": 0,
+        "utility": 1790
+      },
+      "filter_union": {
+        "correct": 1796,
+        "place": 1712,
+        "gross": 0,
+        "reject": 4,
+        "other": 0,
+        "utility": 1796
+      },
+      "graph90": {
+        "correct": 1789,
+        "place": 1706,
+        "gross": 0,
+        "reject": 11,
+        "other": 0,
+        "utility": 1789
+      },
+      "seed0": {
+        "correct": 1791,
+        "place": 1708,
+        "gross": 0,
+        "reject": 9,
+        "other": 0,
+        "utility": 1791
+      },
+      "seed1": {
+        "correct": 1789,
+        "place": 1709,
+        "gross": 0,
+        "reject": 11,
+        "other": 0,
+        "utility": 1789
+      },
+      "seed2": {
+        "correct": 1790,
+        "place": 1707,
+        "gross": 0,
+        "reject": 10,
+        "other": 0,
+        "utility": 1790
+      },
+      "consensus": {
+        "correct": 1794,
+        "place": 1712,
+        "gross": 0,
+        "reject": 6,
+        "other": 0,
+        "utility": 1794
+      },
+      "stream_40": {
+        "emitted": 40
+      }
+    }
+  }
+}

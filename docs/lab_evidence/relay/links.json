@@ -1,0 +1,178 @@
+{
+  "cycles": [
+    {
+      "cycles": 0,
+      "size": 13319,
+      "nodes": 950,
+      "q": [
+        0.024,
+        26.9821,
+        74.7036
+      ],
+      "angle": [
+        0.1,
+        90.016,
+        179.967
+      ],
+      "bad": 3915
+    },
+    {
+      "cycles": 1,
+      "size": 12130,
+      "nodes": 950,
+      "q": [
+        0.0195,
+        20.825,
+        68.0277
+      ],
+      "angle": [
+        0.088,
+        89.942,
+        179.965
+      ],
+      "bad": 2759
+    },
+    {
+      "cycles": 2,
+      "size": 11416,
+      "nodes": 950,
+      "q": [
+        0.0175,
+        16.2572,
+        62.2933
+      ],
+      "angle": [
+        0.082,
+        89.526,
+        179.96
+      ],
+      "bad": 2098
+    },
+    {
+      "cycles": 3,
+      "size": 10824,
+      "nodes": 948,
+      "q": [
+        0.016,
+        11.858,
+        55.3286
+      ],
+      "angle": [
+        0.077,
+        3.725,
+        179.938
+      ],
+      "bad": 1580
+    }
+  ],
+  "variants": {
+    "base": {
+      "edges": 6883,
+      "bad": 72,
+      "isolated": 9,
+      "addresses": {
+        "dev": 1707,
+        "noisy": 1559,
+        "test": 2876,
+        "stress": 2585,
+        "repeat": 6171
+      }
+    },
+    "photo": {
+      "edges": 8479,
+      "bad": 11,
+      "isolated": 0,
+      "addresses": {
+        "dev": 1732,
+        "noisy": 1580,
+        "test": 3067,
+        "stress": 2742,
+        "repeat": 6586
+      }
+    },
+    "photo_cycle": {
+      "edges": 8967,
+      "bad": 41,
+      "isolated": 0,
+      "addresses": {
+        "dev": 1736,
+        "noisy": 1583,
+        "test": 3036,
+        "stress": 2695,
+        "repeat": 6557
+      }
+    },
+    "photo_strict": {
+      "edges": 8057,
+      "bad": 5,
+      "isolated": 12,
+      "addresses": {
+        "dev": 1724,
+        "noisy": 1577,
+        "test": 3004,
+        "stress": 2713,
+        "repeat": 6463
+      }
+    },
+    "dual": {
+      "edges": 5167,
+      "bad": 105,
+      "isolated": 7,
+      "addresses": {
+        "dev": 1590,
+        "noisy": 1484,
+        "test": 2866,
+        "stress": 2569,
+        "repeat": 6235
+      }
+    },
+    "either": {
+      "edges": 7512,
+      "bad": 172,
+      "isolated": 0,
+      "addresses": {
+        "dev": 1653,
+        "noisy": 1491,
+        "test": 2881,
+        "stress": 2549,
+        "repeat": 6201
+      }
+    },
+    "wide": {
+      "edges": 6376,
+      "bad": 188,
+      "isolated": 0,
+      "addresses": {
+        "dev": 1618,
+        "noisy": 1463,
+        "test": 2843,
+        "stress": 2514,
+        "repeat": 6127
+      }
+    },
+    "all": {
+      "edges": 13319,
+      "bad": 3915,
+      "isolated": 0,
+      "addresses": {
+        "dev": 1121,
+        "noisy": 930,
+        "test": 1951,
+        "stress": 1637,
+        "repeat": 4043
+      }
+    },
+    "closure": {
+      "edges": 10009,
+      "bad": 12,
+      "isolated": 0,
+      "addresses": {
+        "dev": 1742,
+        "noisy": 1589,
+        "test": 3112,
+        "stress": 2767,
+        "repeat": 6647
+      }
+    }
+  }
+}

@@ -5,6 +5,7 @@ source scripts/studio/env.sh
 keys=(replica office dust replica-d office-d replica-m)
 sites=(apartment_0 office court)
 action=${1:-show}
+if [[ "$action" == relay ]]; then exec bash scripts/relay/run.sh "${@:2}";fi
 key=${2:-replica}
 name=${3:-base}
 if [[ "$action" == restore ]];then exec "$C" "$I/profiles.py" --restore "${2:?Нужен файл JSON}";fi
@@ -53,5 +54,5 @@ case "$action" in
       for stage in infer record verify;do bash "$I/run.sh" "$stage" "$build";done
     done
     bash "$I/run.sh" evidence ;;
-  *) echo 'desk | restore | prepare | drives | infer | record | atlas | show | map | verify | check | evidence | all' >&2;exit 2 ;;
+  *) echo 'relay | desk | restore | prepare | drives | infer | record | atlas | show | map | verify | check | evidence | all' >&2;exit 2 ;;
 esac
