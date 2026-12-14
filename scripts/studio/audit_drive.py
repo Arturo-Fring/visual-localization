@@ -36,8 +36,8 @@ def extra(site):
     return p / "survey", poses
 
 
-def reference(key):
-    p, out, mode, site = paths(key)
+def reference(key, *, drive=True):
+    _p, _out, mode, site = paths(key)
     r, t, _ = align(mode, site)
 
     def local(q):
@@ -45,10 +45,11 @@ def reference(key):
             (q[:, :3] - t) @ r.T, q[:, 3] - np.arctan2(r[0, 1], r[0, 0]), q[:, 4]
         ]
 
-    drive = BASE / "drives" / site
-    q = np.load(drive / "eval/poses.npy")
-    folder, more = extra(site)
+    _folder, more = extra(site)
     cams = survey_truth(site)
+    if not drive:
+        return None, local(cams), local(more)
+    q = np.load(BASE / "drives" / site / "eval/poses.npy")
     assert cKDTree(np.vstack([cams, more])).query(q)[0].min() > 1e-8
     assert np.max(np.linalg.norm(np.diff(q[:, :3], axis=0), axis=1)) < 0.2
     assert np.max(abs(np.diff(q[:, 3]))) < 0.25
@@ -78,7 +79,7 @@ def check_images(site, rows):
 
 
 def evaluate(key, profile="base", verify=False):
-    p, out, mode, site = paths(key)
+    p, out, _mode, site = paths(key)
     folder, c, g = read(key, profile)
     a = np.load(p / "auto.npz")
     gt, _, _ = reference(key)
@@ -101,15 +102,15 @@ def evaluate(key, profile="base", verify=False):
         if ok:
             assert pose["xy"] == best["xy"] and best["site"] == pose["site"]
         rows.append(
-            dict(
-                hash=row["hash"],
-                dt=row["dt"],
-                ms=row["ms"],
-                ok=ok,
-                other=ok and pose["site"] != site,
-                xy=pose["xy"] if ok and pose["site"] == site else [0, 0],
-                n=len(row["h"]),
-            )
+            {
+                "hash": row["hash"],
+                "dt": row["dt"],
+                "ms": row["ms"],
+                "ok": ok,
+                "other": ok and pose["site"] != site,
+                "xy": pose["xy"] if ok and pose["site"] == site else [0, 0],
+                "n": len(row["h"]),
+            }
         )
     assert len(rows) == len(gt) == 1800
     dt = np.array([v["dt"] for v in rows])
@@ -123,23 +124,23 @@ def evaluate(key, profile="base", verify=False):
     pred[~ok | other] = -1
     truth = locate(gt)
     true = (truth >= 0) & (pred == truth)
-    summary = dict(
-        frames=len(gt),
-        seconds=float(dt.sum()),
-        length=float(np.linalg.norm(np.diff(gt[:, :2], axis=0), axis=1).sum()),
-        refused=int((~ok).sum()),
-        other=int(other.sum()),
-        gross=int(((err > 2) | other).sum()),
-        xy_quantiles=np.percentile(err[np.isfinite(err)], [50, 90, 99]).tolist()
+    summary = {
+        "frames": len(gt),
+        "seconds": float(dt.sum()),
+        "length": float(np.linalg.norm(np.diff(gt[:, :2], axis=0), axis=1).sum()),
+        "refused": int((~ok).sum()),
+        "other": int(other.sum()),
+        "gross": int(((err > 2) | other).sum()),
+        "xy_quantiles": np.percentile(err[np.isfinite(err)], [50, 90, 99]).tolist()
         if np.isfinite(err).any()
         else [],
-        known=int((truth >= 0).sum()),
-        correct=int(true.sum()),
-        addresses=int((pred >= 0).sum()),
-        outside=int(((truth < 0) & (pred >= 0)).sum()),
-        ms=np.percentile([v["ms"] for v in rows], [50, 90]).tolist(),
-        multi=int(sum(v["n"] > 1 for v in rows)),
-    )
+        "known": int((truth >= 0).sum()),
+        "correct": int(true.sum()),
+        "addresses": int((pred >= 0).sum()),
+        "outside": int(((truth < 0) & (pred >= 0)).sum()),
+        "ms": np.percentile([v["ms"] for v in rows], [50, 90]).tolist(),
+        "multi": int(sum(v["n"] > 1 for v in rows)),
+    }
     if verify:
         summary["distinct_rgb"] = check_images(site, rows)
     np.savez(

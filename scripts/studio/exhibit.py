@@ -23,7 +23,7 @@ from room_data import source
 from spatial import cameras, dots, lines, mapping, mesh
 
 
-def panel(pose, pred, truth, lead, error, i, other):
+def panel(pose, pred, truth, lead, error, i, other, ref_id):
     im = Image.new("RGB", (1080, 152), BG)
     draw = ImageDraw.Draw(im)
 
@@ -45,7 +45,7 @@ def panel(pose, pred, truth, lead, error, i, other):
         RED if error > 0.5 else WHITE,
     )
     field(673, "ОПОРЫ", str(lead["n"]) if lead else "0", WHITE)
-    field(858, "КАДР", str(i), WHITE)
+    field(843, "КАДР / ОПОРА", f"{i} / {ref_id if ref_id is not None else '—'}", WHITE)
     draw.line((20, 91, 1060, 91), fill=(54, 72, 93), width=2)
     for x, color, label in [
         (20, MINT, "решение"),
@@ -73,7 +73,7 @@ def show_matches(rgb, h, b, site, ok):
     tracks = b["track"][idx]
     col = MINT if ok else RED
     # Для пары выбирается опорная камера с максимальным числом общих треков.
-    relevant = np.flatnonzero(np.isin(b["track"], tracks))
+    relevant = np.concatenate([b["rows"][int(t)] for t in np.unique(tracks)])
     j = np.bincount(b["view"][relevant]).argmax()
     obs = relevant[b["view"][relevant] == j]
     _, left, right = np.intersect1d(tracks, b["track"][obs], return_indices=True)
@@ -114,12 +114,17 @@ def show_matches(rgb, h, b, site, ok):
         rr.Points3D(xyz, colors=GOLD, radii=0.032),
         rr.AnyValues(track=tracks),
     )
+    return ref_id
 
 
 def replay(key, folder, bank, rad, limit):
-    p, out, mode, site = paths(key)
+    _p, out, _mode, site = paths(key)
     a = dict(np.load(folder / "audit.npz"))
     gt = a["gt"]
+    # Индекс всех наблюдений трека. Не сканируем весь банк на каждом кадре.
+    order = np.argsort(bank["track"], kind="stable")
+    ids, starts = np.unique(bank["track"][order], return_index=True)
+    bank["rows"] = dict(zip(ids, np.split(order, starts[1:]), strict=True))
     valid = a["ok"] & ~a["other"]
     z = 0.34
     estimate = np.c_[a["xy"], np.full(len(gt), z)]
@@ -134,7 +139,12 @@ def replay(key, folder, bank, rad, limit):
         rad * 1.15,
     )
     dots("оценка/ошибки", estimate[a["error"] > 0.5], RED, rad * 3)
-    for name, color in [("лидер", MINT), ("альтернатива", GOLD), ("порог", RED)]:
+    for name, color in [
+        ("лидер", MINT),
+        ("альтернатива", GOLD),
+        ("порог", RED),
+        ("другая_карта", GREY),
+    ]:
         rr.log("вес/" + name, rr.SeriesLines(colors=color, widths=1.7), static=True)
     rr.log("ошибка/XY", rr.SeriesLines(colors=BLUE, widths=1.7), static=True)
     seconds = 0.0
@@ -152,7 +162,7 @@ def replay(key, folder, bank, rad, limit):
             [h for h in rec["h"] if h["site"] == site], key=lambda h: -h["score"]
         )
         lead = candidates[0] if candidates else None
-        show_matches(rgb, lead, bank, site, valid[i])
+        ref_id = show_matches(rgb, lead, bank, site, valid[i])
         current = panel(
             rec["pose"],
             a["pred"][i],
@@ -161,6 +171,7 @@ def replay(key, folder, bank, rad, limit):
             a["error"][i],
             i,
             a["other"][i],
+            ref_id,
         )
         image("статус", current)
         point = gt[i, :3] + [0, 0, 0.2]
@@ -245,13 +256,17 @@ def replay(key, folder, bank, rad, limit):
             ("лидер", lead["score"] if lead else 0.0),
             ("альтернатива", shown[1]["score"] if len(shown) > 1 else 0.0),
             ("порог", 0.9),
+            (
+                "другая_карта",
+                max((h["score"] for h in rec["h"] if h["site"] != site), default=0.0),
+            ),
         ]:
             rr.log("вес/" + name, rr.Scalars(value))
 
 
 def run(key, name, tab, limit, only_map):
     p, out, mode, site = paths(key)
-    folder, c, g = read(key, name)
+    folder, c, _g = read(key, name)
     full = not only_map
     if full and not (folder / "audit.npz").exists():
         evaluate(key, name)

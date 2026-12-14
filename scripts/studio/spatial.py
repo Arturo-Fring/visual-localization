@@ -5,7 +5,7 @@ import rerun as rr
 from audit_drive import reference
 from catalog import paths
 from control import align
-from display import BLUE, GOLD, MINT, PALETTE, PURPLE, REASONS, RED, REGIONS, WHITE
+from palette import BLUE, GOLD, MINT, PALETTE, PURPLE, REASONS, RED, REGIONS, WHITE
 from profiles import CELL, read
 from roads import control
 from room_data import survey
@@ -70,7 +70,7 @@ def mesh(p, out, original):
 
 
 def mapping(key, name):
-    p, out, mode, site = paths(key)
+    p, _out, mode, site = paths(key)
     folder, c, g = read(key, name)
     _, base, b = read(key, "base")
     a = np.load(p / "auto.npz")
@@ -101,7 +101,7 @@ def mapping(key, name):
             visible,
             PALETTE[i],
             0.09,
-            0.017 if i else 0.025,
+            0.021 if i else 0.032,
         )
     paint("правка/разрешено", g["edits"] == 1, BLUE, 0.14, 0.037)
     paint("правка/запрещено", g["edits"] == -1, RED, 0.14, 0.037)
@@ -185,11 +185,11 @@ def mapping(key, name):
 
 
 def cameras(key, rad):
-    p, out, mode, site = paths(key)
+    p, _out, mode, site = paths(key)
     f = dict(np.load(p / "frame.npz"))
     with np.load(p / "bank.npz") as data:
         b = {k: data[k] for k in ("xyz", "view", "track", "uv", "cams", "ids", "rot")}
-    _, poses, extra = reference(key)
+    _, poses, extra = reference(key, drive=False)
     c = f["xyz"]
     dots("сбор/реконструкция", c, WHITE, rad * 2, frame_id=f["ids"])
     fixed(

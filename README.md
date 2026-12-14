@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+[Пространственный стенд ROOM](docs/STUDIO.md) · 14.12.2026. Проезд в Rerun запускается через `bash scripts/studio/run.sh show replica`, редактор карты через `bash scripts/studio/run.sh desk office`.
+
 **14.12.2026** · [Комната и интерактивный Rerun](docs/ROOM.md) · Из корня research-lab выполните `bash scripts/room/run.sh show stereo apartment_0`.
 
 **13.12.2026** · [Перенос Field и Lattice в Office и Replica, 10 200 кадров и пять записей Rerun](docs/TRANSFER.md). Быстрый просмотр через `bash scripts/transfer/run.sh show test`.

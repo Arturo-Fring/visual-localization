@@ -5,41 +5,19 @@ from functools import lru_cache
 import numpy as np
 import rerun as rr
 import rerun.blueprint as bp
+from palette import (
+    BG,
+    BLUE,
+    GOLD,
+    GREY,
+    MINT,
+    PALETTE,
+    PURPLE,
+    REASONS,
+    RED,
+    WHITE,
+)
 from PIL import Image, ImageDraw, ImageFont
-
-BG = (18, 26, 37)
-WHITE = (234, 240, 249)
-BLUE = (73, 193, 255)
-MINT = (36, 239, 178)
-RED = (255, 83, 100)
-GOLD = (255, 191, 65)
-PURPLE = (194, 143, 255)
-GREY = (145, 166, 193)
-PALETTE = np.array(
-    [
-        [45, 201, 158],
-        [129, 148, 174],
-        [255, 197, 72],
-        [247, 130, 68],
-        [248, 66, 92],
-        [162, 127, 231],
-    ],
-    "u1",
-)
-REASONS = ["доступно", "нет опоры", "уклон", "неровность", "препятствие", "габарит"]
-REGIONS = np.array(
-    [
-        [64, 163, 218],
-        [246, 183, 82],
-        [66, 196, 160],
-        [191, 143, 226],
-        [221, 120, 143],
-        [139, 182, 97],
-        [108, 133, 217],
-        [230, 139, 92],
-    ],
-    "u1",
-)
 
 
 @lru_cache(None)
@@ -72,7 +50,7 @@ def layout(xyz, title, tab, full, stats, before, metric):
 
     def world(name, layers, angle=False, pair=False):
         span = max(extent[1] + 3, (extent[0] + 3) * (1.12 if pair else 0.79))
-        delta = np.array([0.30, -0.60, 1.05]) if angle else np.array([0, -0.0001, 1.24])
+        delta = np.array([0.32, -0.64, 1.22]) if angle else np.array([0, -0.0001, 1.24])
         eye = bp.EyeControls3D(
             position=mid + span * delta,
             look_target=mid,
@@ -130,7 +108,7 @@ def layout(xyz, title, tab, full, stats, before, metric):
                         img("Обследование  ·  общие треки", "опора"),
                         bp.TimeSeriesView(
                             origin="/вес",
-                            name="Оценки  ·  порог 0,90",
+                            name="Оценки  ·  порог 0,90  ·  серый — другая карта",
                             plot_legend=bp.PlotLegend(visible=False),
                             axis_y=bp.ScalarAxis(range=[0, 1.04]),
                         ),
@@ -291,7 +269,7 @@ def legends():
             (MINT, "путь по клеткам"),
             (WHITE, "граница места"),
             (BLUE, "ребро смежности"),
-            (RED, "нарушение в контроле"),
+            (RED, "вне допуска ROOM"),
         ],
     )
     strip(
@@ -327,6 +305,6 @@ def legends():
         [
             (GOLD, "трек RootSIFT"),
             (GREY, "TSDF используется для поверхности и опоры"),
-            (MINT, "выдача строится по левому RGB"),
+            (MINT, "запрос — одна RGB-камера"),
         ],
     )

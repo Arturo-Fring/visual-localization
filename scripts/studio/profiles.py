@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import sys
+from pathlib import Path
 
 import numpy as np
 from catalog import BUILDS, paths
@@ -60,15 +61,15 @@ def inputs(key):
     gap = cKDTree(f["xyz"][:, :2]).query(grid)[0]
     dist = nd.distance_transform_edt(~np.isfinite(a["raw"])) * CELL
     z = v[ok, 2]
-    data = dict(
-        signature=a["signature"],
-        i=i.astype("i4"),
-        j=j.astype("i4"),
-        z=z,
-        rel=z - a["floor"][i, j],
-        dist=dist,
-        gap=gap,
-    )
+    data = {
+        "signature": a["signature"],
+        "i": i.astype("i4"),
+        "j": j.astype("i4"),
+        "z": z,
+        "rel": z - a["floor"][i, j],
+        "dist": dist,
+        "gap": gap,
+    }
     np.savez(file, **data)
     return a, data
 
@@ -97,14 +98,14 @@ def auto(a, data, c):
     reason[~nd.minimum_filter(known, 2 * k + 1, mode="constant", cval=0)] = 1
     reason[nd.maximum_filter(obs, 2 * k + 1)] = 5
     reason[obs] = 4
-    return dict(
-        reason=reason,
-        slope=slope.astype("f"),
-        residual=residual.astype("f"),
-        known=known,
-        obstacle=obs,
-        k=k,
-    )
+    return {
+        "reason": reason,
+        "slope": slope.astype("f"),
+        "residual": residual.astype("f"),
+        "known": known,
+        "obstacle": obs,
+        "k": k,
+    }
 
 
 def split(mask):
@@ -162,29 +163,29 @@ def topology(mask, ends, half):
     chain = labels[tuple(path.T)]
     if len(chain):
         chain = chain[np.r_[True, np.diff(chain) != 0]]
-    return dict(
-        labels=labels,
-        parents=parents,
-        centers=centers,
-        margin=margin.astype("f"),
-        edges=edges,
-        portals=contacts,
-        path=path,
-        names=chain,
-        parts=n,
-        status=status,
-    )
+    return {
+        "labels": labels,
+        "parents": parents,
+        "centers": centers,
+        "margin": margin.astype("f"),
+        "edges": edges,
+        "portals": contacts,
+        "path": path,
+        "names": chain,
+        "parts": n,
+        "status": status,
+    }
 
 
 def read(key, name):
     if key not in BUILDS or not re.fullmatch("[a-z0-9_-]{1,48}", name):
         raise ValueError("Имя версии")
     folder = paths(key)[1] / "profiles" / name
-    return (
-        folder,
-        json.loads((folder / "config.json").read_text()),
-        dict(np.load(folder / "map.npz")),
-    )
+    spec = json.loads((folder / "config.json").read_text())
+    with np.load(paths(key)[0] / "auto.npz") as auto:
+        if spec["signature"] != str(auto["signature"]) or spec["key"] != key:
+            raise ValueError("Версия создана на другой сборке ROOM")
+    return folder, spec, dict(np.load(folder / "map.npz"))
 
 
 def build(key, values=None, polygons=None, ends=None, *, name=None):
@@ -205,7 +206,7 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
     ):
         raise ValueError("Проверьте координаты начала и конца")
     ends = ends.astype(int)
-    patch = dict(version=1, signature=str(a["signature"]), polygons=polygons or [])
+    patch = {"version": 1, "signature": str(a["signature"]), "polygons": polygons or []}
     for poly in patch["polygons"]:
         pts = np.asarray(poly["cells"])
         if (
@@ -218,13 +219,13 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
         ):
             raise ValueError("Нужны три вершины контура с ненулевой площадью")
     edits = override(a, patch)
-    spec = dict(
-        key=key,
-        signature=patch["signature"],
-        parameters=c,
-        ends=ends.tolist(),
-        version=1,
-    )
+    spec = {
+        "key": key,
+        "signature": patch["signature"],
+        "parameters": c,
+        "ends": ends.tolist(),
+        "version": 1,
+    }
     digest = hashlib.sha256(
         json.dumps([spec, patch], sort_keys=True).encode()
     ).hexdigest()[:12]
@@ -238,17 +239,19 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
     result = auto(a, data, c)
     mask = ((result["reason"] == 0) | (edits == 1)) & (edits != -1)
     topo = topology(mask, ends, c["side"] / 2 + c["gap"])
-    stats = dict(
-        area=round(float(mask.sum()) * CELL**2, 3),
-        parts=int(topo["parts"]),
-        places=len(topo["centers"]),
-        parents=int(topo["parents"].max() + 1),
-        edges=len(topo["edges"]),
-        length=round((len(topo["path"]) - 1) * CELL, 2) if len(topo["path"]) else None,
-        status=topo["status"],
-        radius=round(result["k"] * CELL, 3),
-        cells=int(mask.sum()),
-    )
+    stats = {
+        "area": round(float(mask.sum()) * CELL**2, 3),
+        "parts": int(topo["parts"]),
+        "places": len(topo["centers"]),
+        "parents": int(topo["parents"].max() + 1),
+        "edges": len(topo["edges"]),
+        "length": round((len(topo["path"]) - 1) * CELL, 2)
+        if len(topo["path"])
+        else None,
+        "status": topo["status"],
+        "radius": round(result["k"] * CELL, 3),
+        "cells": int(mask.sum()),
+    }
     spec.update(hash=digest, stats=stats)
     folder.mkdir(exist_ok=True, parents=True)
     np.savez_compressed(folder / "automatic.npz", **result)
@@ -261,7 +264,18 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
     return name
 
 
+def restore(data):
+    """Импорт выгрузки редактора. Подпись защищает от смешения систем координат."""
+    key = data["key"]
+    if data["signature"] != str(np.load(paths(key)[0] / "auto.npz")["signature"]):
+        raise ValueError("Другая сборка карты")
+    return build(key, data["parameters"], data["polygons"], data["ends"])
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--restore"]:
+        print(restore(json.loads(Path(sys.argv[2]).read_text())))
+        sys.exit(0)
     for key in sys.argv[1:]:
         build(key, name="base")
         build(key, {"side": 0.6}, name="small")

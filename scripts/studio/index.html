@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>ROOM · Проходимость</title
+  ><link rel="stylesheet" href="/desk.css" />
+  <body>
+    <header>
+      <b>ROOM</b><span>Проходимость</span
+      ><select id="scene" aria-label="Сборка"></select
+      ><select id="version" aria-label="Версия"></select
+      ><span id="status"></span><button id="save">Скачать JSON</button>
+    </header>
+    <main>
+      <section>
+        <nav>
+          <select id="bg">
+            <option value="original">Исходная сцена</option>
+            <option value="surface">Реконструкция</option>
+          </select>
+          <select id="layer">
+            <option value="mask">Допуск с правкой</option>
+            <option value="reason">Автоматические коды</option>
+            <option value="parents">Области</option>
+            <option value="labels">Места</option>
+            <option value="diff">Изменения к базе</option>
+            <option value="">Без заливки</option>
+          </select>
+          <input
+            type="range"
+            min="0"
+            max="1"
+            step=".01"
+            value=".63"
+            id="alpha"
+            aria-label="Непрозрачность"
+          />
+          <label><input type="checkbox" id="graph" />Связи</label
+          ><label><input type="checkbox" id="path" checked />Путь</label
+          ><label><input type="checkbox" id="cams" />Камеры</label>
+          <button id="fit">Вписать</button>
+        </nav>
+        <div id="space">
+          <canvas id="map"></canvas>
+          <div id="legend"></div>
+          <code id="pos"></code>
+        </div>
+        <nav id="tools">
+          <button data-mode="info" class="on">Ячейка</button
+          ><button data-mode="photo">Камера</button>
+          <button data-mode="a">Начало A</button
+          ><button data-mode="b">Цель B</button>
+          <button data-mode="block">Запретить</button
+          ><button data-mode="pass">Разрешить</button>
+          <button id="close" disabled>Замкнуть</button
+          ><button id="undo">Отменить</button>
+        </nav>
+        <div id="help"></div>
+      </section>
+      <aside>
+        <div id="detail" hidden>
+          <button id="hide">×</button>
+          <h2 id="title"></h2>
+          <div id="info"></div>
+          <canvas id="photo" width="480" height="360" hidden></canvas>
+          <div id="links"></div>
+        </div>
+        <h2>Квадратная платформа</h2>
+        <form id="form">
+          <div id="params"></div>
+          <button id="apply">Рассчитать и сохранить</button>
+        </form>
+        <h2>Сравнение с базой</h2>
+        <table id="stats"></table>
+        <p id="route"></p>
+        <div id="sequence"></div>
+        <h2>Открыть в Rerun</h2>
+        <code id="cmd"></code>
+        <p>
+          Правки меняют допуск центра платформы. Проверяйте разрешённые вручную
+          участки на месте.
+        </p>
+      </aside>
+    </main>
+    <script src="/desk.js"></script>
+  </body>
+</html>

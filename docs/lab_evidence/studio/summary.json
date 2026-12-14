@@ -1,0 +1,395 @@
+{
+  "office": {
+    "base": {
+      "area": 404.035,
+      "parts": 10,
+      "places": 160,
+      "parents": 28,
+      "edges": 259,
+      "length": 81.7,
+      "status": "Путь найден",
+      "radius": 0.45,
+      "cells": 161614
+    },
+    "small": {
+      "area": 474.633,
+      "parts": 13,
+      "places": 180,
+      "parents": 36,
+      "edges": 304,
+      "length": 56.4,
+      "status": "Путь найден",
+      "radius": 0.3,
+      "cells": 189853
+    },
+    "audit": {
+      "frames": 1800,
+      "seconds": 225.0,
+      "length": 96.27676632413056,
+      "refused": 93,
+      "other": 0,
+      "gross": 12,
+      "xy_quantiles": [
+        0.05994638638630207,
+        0.13503814743544437,
+        0.34095702038943093
+      ],
+      "known": 1800,
+      "correct": 1624,
+      "addresses": 1707,
+      "outside": 0,
+      "ms": [
+        104.15008450036112,
+        120.21101480031575
+      ],
+      "multi": 1710,
+      "distinct_rgb": [
+        3533,
+        1800
+      ]
+    },
+    "rrd": {
+      "frames": 1800,
+      "poses": 1707,
+      "clears": 93,
+      "alternatives": 2085,
+      "pairs": 1735,
+      "layers": 73
+    },
+    "examples": {
+      "longest_refusal": [
+        872,
+        911
+      ],
+      "largest_xy_frame": 1567,
+      "largest_xy_m": 10.263
+    }
+  },
+  "replica": {
+    "base": {
+      "area": 15.028,
+      "parts": 7,
+      "places": 14,
+      "parents": 7,
+      "edges": 7,
+      "length": 12.95,
+      "status": "Путь найден",
+      "radius": 0.45,
+      "cells": 6011
+    },
+    "small": {
+      "area": 26.58,
+      "parts": 4,
+      "places": 22,
+      "parents": 11,
+      "edges": 23,
+      "length": 12.55,
+      "status": "Путь найден",
+      "radius": 0.3,
+      "cells": 10632
+    },
+    "audit": {
+      "frames": 1800,
+      "seconds": 225.0,
+      "length": 86.83760329839185,
+      "refused": 1,
+      "other": 0,
+      "gross": 0,
+      "xy_quantiles": [
+        0.0150638773614968,
+        0.03415139810633851,
+        0.05156864527773769
+      ],
+      "known": 1731,
+      "correct": 1715,
+      "addresses": 1739,
+      "outside": 12,
+      "ms": [
+        100.20637899970097,
+        122.2111324999787
+      ],
+      "multi": 1799,
+      "distinct_rgb": [
+        688,
+        1800
+      ]
+    },
+    "rrd": {
+      "frames": 1800,
+      "poses": 1799,
+      "clears": 1,
+      "alternatives": 254,
+      "pairs": 1800,
+      "layers": 71
+    },
+    "examples": {
+      "longest_refusal": [
+        1576,
+        1576
+      ],
+      "largest_xy_frame": 1574,
+      "largest_xy_m": 0.119
+    }
+  },
+  "dust": {
+    "base": {
+      "area": 196.783,
+      "parts": 31,
+      "places": 106,
+      "parents": 44,
+      "edges": 143,
+      "length": 35.0,
+      "status": "Путь найден",
+      "radius": 0.45,
+      "cells": 78713
+    },
+    "small": {
+      "area": 228.21,
+      "parts": 70,
+      "places": 149,
+      "parents": 82,
+      "edges": 153,
+      "length": 32.7,
+      "status": "Путь найден",
+      "radius": 0.3,
+      "cells": 91284
+    },
+    "audit": {
+      "frames": 1800,
+      "seconds": 225.0,
+      "length": 86.81301412148616,
+      "refused": 103,
+      "other": 0,
+      "gross": 32,
+      "xy_quantiles": [
+        0.11166808677314159,
+        0.2158314140997198,
+        3.5551266266252752
+      ],
+      "known": 1685,
+      "correct": 1518,
+      "addresses": 1684,
+      "outside": 36,
+      "ms": [
+        71.16865450007026,
+        87.79375610019997
+      ],
+      "multi": 1716,
+      "distinct_rgb": [
+        4828,
+        1800
+      ]
+    },
+    "rrd": {
+      "frames": 1800,
+      "poses": 1697,
+      "clears": 103,
+      "alternatives": 1363,
+      "pairs": 1726,
+      "layers": 72
+    },
+    "examples": {
+      "longest_refusal": [
+        820,
+        912
+      ],
+      "largest_xy_frame": 913,
+      "largest_xy_m": 5.048
+    }
+  },
+  "office-d": {
+    "base": {
+      "area": 430.92,
+      "parts": 4,
+      "places": 151,
+      "parents": 21,
+      "edges": 258,
+      "length": 70.95,
+      "status": "Путь найден",
+      "radius": 0.45,
+      "cells": 172368
+    },
+    "small": {
+      "area": 495.735,
+      "parts": 7,
+      "places": 175,
+      "parents": 27,
+      "edges": 316,
+      "length": 70.05,
+      "status": "Путь найден",
+      "radius": 0.3,
+      "cells": 198294
+    },
+    "audit": {
+      "frames": 1800,
+      "seconds": 225.0,
+      "length": 96.27676632413052,
+      "refused": 44,
+      "other": 0,
+      "gross": 9,
+      "xy_quantiles": [
+        0.021177410636292533,
+        0.07112549530434414,
+        0.29562570804123217
+      ],
+      "known": 1800,
+      "correct": 1707,
+      "addresses": 1756,
+      "outside": 0,
+      "ms": [
+        108.76252699927136,
+        129.87422570004128
+      ],
+      "multi": 1762,
+      "distinct_rgb": [
+        3533,
+        1800
+      ]
+    },
+    "rrd": {
+      "frames": 1800,
+      "poses": 1756,
+      "clears": 44,
+      "alternatives": 1400,
+      "pairs": 1773,
+      "layers": 73
+    },
+    "examples": {
+      "longest_refusal": [
+        883,
+        902
+      ],
+      "largest_xy_frame": 1567,
+      "largest_xy_m": 10.282
+    }
+  },
+  "replica-d": {
+    "base": {
+      "area": 19.48,
+      "parts": 5,
+      "places": 17,
+      "parents": 7,
+      "edges": 15,
+      "length": 14.2,
+      "status": "Путь найден",
+      "radius": 0.45,
+      "cells": 7792
+    },
+    "small": {
+      "area": 30.693,
+      "parts": 8,
+      "places": 20,
+      "parents": 13,
+      "edges": 14,
+      "length": 14.0,
+      "status": "Путь найден",
+      "radius": 0.3,
+      "cells": 12277
+    },
+    "audit": {
+      "frames": 1800,
+      "seconds": 225.0,
+      "length": 86.83760329839187,
+      "refused": 0,
+      "other": 0,
+      "gross": 0,
+      "xy_quantiles": [
+        0.005619838468190062,
+        0.01366930864333443,
+        0.025226225279472648
+      ],
+      "known": 1777,
+      "correct": 1768,
+      "addresses": 1777,
+      "outside": 0,
+      "ms": [
+        95.31815500031371,
+        123.24017640057718
+      ],
+      "multi": 1800,
+      "distinct_rgb": [
+        688,
+        1800
+      ]
+    },
+    "rrd": {
+      "frames": 1800,
+      "poses": 1800,
+      "clears": 0,
+      "alternatives": 153,
+      "pairs": 1800,
+      "layers": 70
+    },
+    "examples": {
+      "longest_refusal": null,
+      "largest_xy_frame": 1574,
+      "largest_xy_m": 0.066
+    }
+  },
+  "replica-m": {
+    "base": {
+      "area": 9.073,
+      "parts": 10,
+      "places": 13,
+      "parents": 11,
+      "edges": 3,
+      "length": 5.85,
+      "status": "Путь найден",
+      "radius": 0.45,
+      "cells": 3629
+    },
+    "small": {
+      "area": 17.808,
+      "parts": 23,
+      "places": 31,
+      "parents": 26,
+      "edges": 8,
+      "length": 5.25,
+      "status": "Путь найден",
+      "radius": 0.3,
+      "cells": 7123
+    },
+    "audit": {
+      "frames": 1800,
+      "seconds": 225.0,
+      "length": 86.83760329839183,
+      "refused": 4,
+      "other": 0,
+      "gross": 0,
+      "xy_quantiles": [
+        0.028201538529997423,
+        0.04553958443693074,
+        0.0645907840426608
+      ],
+      "known": 771,
+      "correct": 750,
+      "addresses": 753,
+      "outside": 0,
+      "ms": [
+        75.90723150042322,
+        94.99365119954746
+      ],
+      "multi": 1796,
+      "distinct_rgb": [
+        688,
+        1800
+      ]
+    },
+    "rrd": {
+      "frames": 1800,
+      "poses": 1796,
+      "clears": 4,
+      "alternatives": 137,
+      "pairs": 1799,
+      "layers": 71
+    },
+    "examples": {
+      "longest_refusal": [
+        1079,
+        1080
+      ],
+      "largest_xy_frame": 1576,
+      "largest_xy_m": 0.281
+    }
+  }
+}
