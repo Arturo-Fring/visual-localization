@@ -24,7 +24,7 @@ def run():
     from online import Localizer
 
     cv2.setNumThreads(1)
-    loc = Localizer()
+    loc = Localizer(transport="--transport" in sys.argv)
     # Непрерывная обработка без сброса. Для расчёта метрик запоминаем источник после вызова.
     for name, start, end in [
         ("repeat", 0, 160),

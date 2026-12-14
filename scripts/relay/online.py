@@ -24,7 +24,7 @@ from visual import ROOT
 
 
 class Localizer:
-    def __init__(self, map_key="world", decoder=None):
+    def __init__(self, map_key="world", decoder=None, transport=True):
         if decoder is None:
             decoder = "closure" if map_key == "world" else "base"
         self.model = model(save=False)
@@ -80,9 +80,19 @@ class Localizer:
                 )
             )
             self.nets.append(net.eval())
+        self.transport = None
+        if transport:
+            from transport import Surface, Transport
+
+            surface = Surface(
+                self.address_graph, None if self.key == "world" else self.mapper
+            )
+            self.transport = Transport(surface, self.mapper.graph, mode="fresh")
         self.reset()
 
     def reset(self):
+        if self.transport is not None:
+            self.transport.reset()
         self.tracker = Tracker(self.mapper)
         self.prev = np.zeros((1, PAD, len(COLUMNS)), "f")
         self.size = 0
@@ -129,13 +139,29 @@ class Localizer:
         )
         values = utility(prob)
         self.trace = {"branches": branches, "prob": prob, "score": values}
-        if not n or values.max() < 0:
-            return None
-        j = int(values.argmax())
-        self.trace["winner"] = j
-        leader = h[j]
+        if self.transport is None:
+            if not n or values.max() < 0:
+                return None
+            j = int(values.argmax())
+            leader = h[j]
+            center, votes = refine(self.mapper.graph, h, values, j)
+            reason = 1
+        else:
+            leader = self.transport.step(h, values, dt, gray=gray)
+            self.trace["flow"] = self.transport.proposal
+            if leader is None:
+                return None
+            j = self.transport.index
+            reason = self.transport.reason
+            center = leader[3:6]
+            # Новая ветвь не проходила через сеть оценки исходных кандидатов.
+            votes = (
+                refine(self.mapper.graph, h, values, j)[1]
+                if j >= 0
+                else int(leader[17])
+            )
+        self.trace["winner"] = j if j >= 0 else None
         station = int(leader[0])
-        center, votes = refine(self.mapper.graph, h, values, j)
         if self.key == "world":
             address = nearest(self.address_graph, station, center)
             site = self.key
@@ -153,7 +179,9 @@ class Localizer:
             "xyz": pos.tolist(),
             "yaw": float(leader[6]),
             "support": votes,
-            "confidence": float(prob[j, 0]),
+            "confidence": float(prob[j, 0]) if j >= 0 else None,
+            "source": {1: "registration", 2: "alternative", 3: "transport"}[reason],
+            "inliers": int(leader[8]),
         }
 
 
@@ -163,7 +191,9 @@ def replay(key, folder, limit, decoder):
     p = Path(folder)
     dt = np.load(p / "dt.npy")
     source = p / "rgb" if (p / "rgb").is_dir() else p
-    loc = Localizer(key, decoder)
+    loc = Localizer(
+        key, None if decoder == "legacy" else decoder, transport=decoder != "legacy"
+    )
     for i, interval in enumerate(dt[:limit]):
         rgb = cv2.cvtColor(cv2.imread(str(source / f"{i:05}.png")), cv2.COLOR_BGR2RGB)
         start = time.monotonic()

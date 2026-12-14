@@ -17,7 +17,7 @@ case "$action" in
     verify)
         "$R/rerun" rrd verify "$Y/demo-$key.rrd"
         "$R/python" "$X/verify.py" "$key" ;;
-    live) exec "$G" "$X/online.py" "${2:-world}" "${3:-$Y/test}" "${4:-160}" ;;
+    live) exec "$G" "$X/online.py" "${2:-world}" "${3:-$Y/test}" "${4:-160}" "${@:5}" ;;
     data)
         "$C" "$X/collect.py" plan
         "$P" "$X/collect.py" render
@@ -42,7 +42,7 @@ case "$action" in
         "$C" "$X/compare.py" dev noisy test stress repeat
         "$C" "$X/sweep.py" dev noisy test stress >"$Y/thresholds.txt"
         "$C" "$X/inspect_address.py" dev noisy test stress repeat >"$Y/addresses.txt"
-        bash "$X/run.sh" live world "$Y/test" 160 >"$Y/live.jsonl"
+        bash "$X/run.sh" live world "$Y/test" 160 legacy >"$Y/live.jsonl"
         "$C" "$X/summary.py" test stress repeat
         "$G" "$X/interruptions.py" >"$Y/interruptions.jsonl" ;;
     transfer)
@@ -52,7 +52,7 @@ case "$action" in
             bash "$X/transfer.sh" "$site"
             model=rooms
             if [[ "$site" == court ]];then model=court;fi
-            bash "$X/run.sh" live "$model" "$V/drives/$site" 40 >"$Y/live-$site.jsonl"
+            bash "$X/run.sh" live "$model" "$V/drives/$site" 40 legacy >"$Y/live-$site.jsonl"
         done ;;
     evidence) "$C" "$X/report.py" ;;
     check)

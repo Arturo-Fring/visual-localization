@@ -10,7 +10,7 @@ from scipy.spatial import cKDTree
 from visual import ROOT
 
 
-def run(tag):
+def run(tag, transport=False, variant="full"):
     name = "room-" + tag
     key = {"office": "office", "court": "dust", "apartment_0": "replica"}[tag]
     p, out, _, _ = paths(key)
@@ -60,6 +60,17 @@ def run(tag):
     result["consensus"] = metrics(
         final["idx"] >= 0, survey["site"][station] != site, pos
     )
+    if transport:
+        obs = np.load(ROOT / f"transport_{name}_{variant}.npz")
+        j = obs["h"][:, 0].astype(int)
+        pos = survey["cams"][j, :2] + obs["h"][:, 3:5]
+        result["transport"] = metrics(
+            obs["address"] >= 0, survey["site"][j] != site, pos
+        )
+        return {
+            key: result[key]
+            for key in ["ROOM", "consensus", "filter_union", "transport"]
+        }
     for title in (
         "ROOM",
         "count",
