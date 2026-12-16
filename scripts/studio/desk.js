@@ -3,6 +3,7 @@ const $ = (id) => document.getElementById(id);
 const map = $("map"),
   ctx = map.getContext("2d");
 const labels = {
+  survey: "Replica · один проход",
   replica: "Replica · стерео",
   office: "Office · стерео",
   dust: "Dust II · Court",
@@ -228,6 +229,10 @@ async function layers() {
     ],
     original_obs: [["авто", "#f8425c"]],
     obstacle: [["авто", "#f8425c"], ["добавлено", "#ffc548"], ["снято", "#49c1ff"]],
+    support: [["измерено", "#2dc99e"], ["интерполяция", "#ffc24a"], ["нет опоры", "#526077"]],
+    slope: [["0°", "#2dc99e"], ["порог профиля", "#ff5364"]],
+    residual: [["0 мм", "#2dc99e"], ["порог профиля", "#ff5364"]],
+    margin: [["граница", "#2dc99e"], ["≥ 0,5 м", "#49c1ff"]],
     reason: state.legend.map(([t, c]) => [t, "rgb(" + c + ")"]),
     labels: [
       ["места", "#eab04d"],

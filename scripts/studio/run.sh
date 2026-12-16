@@ -10,6 +10,7 @@ key=${2:-replica}
 name=${3:-base}
 if [[ "$action" == restore ]];then exec "$C" "$I/profiles.py" --restore "${2:?Нужен файл JSON}";fi
 case "$key" in
+  survey) [[ "$action" == desk ]] || { echo "Для Rerun используйте scripts/survey_lab/run.sh" >&2; exit 2; } ;;
   replica|office|dust|replica-d|office-d|replica-m) ;;
   *) echo "Сборки: ${keys[*]}" >&2;exit 2 ;;
 esac

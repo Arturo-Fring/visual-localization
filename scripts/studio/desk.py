@@ -37,7 +37,7 @@ def profile(key, name):
 
 
 def overlay(key, name, layer):
-    _, g, a, _ = profile(key, name)
+    config, g, a, _ = profile(key, name)
     img = np.zeros((*g["mask"].shape, 4), "u1")
     if layer in ("parents", "labels"):
         ids = g[layer]
@@ -47,6 +47,21 @@ def overlay(key, name, layer):
         for axis in (0, 1):
             i, j = np.where(np.diff(ids, axis=axis) != 0)
             img[i, j] = [255, 255, 255, 240]
+    elif layer == "support":
+        grid, _ = scene(key)
+        img[:] = [82, 96, 119, 164]
+        img[a["known"]] = [255, 194, 74, 215]
+        img[a["known"] & np.isfinite(grid["raw"])] = [45, 201, 158, 215]
+    elif layer in ("slope", "residual", "margin"):
+        if layer == "margin":
+            mask, value, limit, end = g["mask"], g["margin"], 0.5, (73, 193, 255)
+        else:
+            field = "step" if layer == "residual" else "slope"
+            limit = config["parameters"][field]
+            mask, value, end = a["known"], a[layer], (255, 83, 100)
+        t = np.clip(value[mask, None] / max(limit, 1e-6), 0, 1)
+        img[mask, :3] = (1 - t) * (45, 201, 158) + t * end
+        img[mask, 3] = 220
     elif layer == "reason":
         r = g.get("reason", a["reason"])
         img[:, :, :3] = PALETTE[r]

@@ -1,6 +1,7 @@
 """Station-local observations, real or projected from measured RGB-D."""
 
 import cv2
+import json
 import numpy as np
 from functools import lru_cache
 from scipy.spatial.transform import Rotation
@@ -68,7 +69,7 @@ def synthetic(frames, out, m, indices):
     folder = out / "virtual"
     folder.mkdir(exist_ok=True)
     for a, b in zip(indices, indices[1:]):
-        if b - a < 2 or ("component" in m and m["component"][a] != m["component"][b]):
+        if b <= a or ("component" in m and m["component"][a] != m["component"][b]):
             continue
         path = folder / f"{a}-{b}.npz"
         if path.exists():
@@ -108,6 +109,13 @@ def load(site, variant, mode):
     if mode == "budget":
         indices = np.sort(np.r_[indices, indices[:-1] + 1])
     refs = []
+    if mode == "stable":
+        observed = [set() for _ in m["ids"]]
+        for edge in json.loads((out / "links.json").read_text()):
+            i, j = edge["i"], edge["j"]
+            a, b = np.array(edge["matches"]).T
+            observed[i].update(a)
+            observed[j].update(b)
     for j in indices:
         i = m["ids"][j]
         p, d, _ = features(frames, i, kind)
@@ -115,10 +123,13 @@ def load(site, variant, mode):
         ok = (x[:, 2] > 0.25) & (x[:, 2] < 10)
         if mode == "semantic":
             ok &= ~persons(frames.rgb(i), p)
+        if mode == "stable" and len(observed[j]) >= 35:
+            idx = np.flatnonzero(ok)
+            ok[idx] = np.isin(np.arange(len(idx)), list(observed[j]))
         if mode == "compact":
             ok[np.flatnonzero(ok)[192:]] = False
         refs.append((int(j), False, p[ok], d[ok], x[ok]))
-    if mode in ("hybrid", "virtual"):
+    if mode in ("hybrid", "virtual", "extra"):
         synthetic(frames, out, m, indices)
         if mode == "virtual":
             refs = []

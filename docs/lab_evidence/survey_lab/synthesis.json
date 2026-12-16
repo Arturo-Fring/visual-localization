@@ -1,0 +1,221 @@
+{
+  "1_room": {
+    "local": {
+      "n": 18,
+      "median_matches": 203.0,
+      "median_aligned": 94.5,
+      "visible": {
+        "coverage": 0.5433825231481482,
+        "psnr": 17.704283432432277,
+        "within": 0.9379021994264674
+      },
+      "confirmed": {
+        "coverage": 0.08021412037037037,
+        "psnr": 20.906999996789807,
+        "within": 0.9818649517684888
+      }
+    },
+    "offset": {
+      "n": 18,
+      "median_matches": 182.5,
+      "median_aligned": 51.0,
+      "visible": {
+        "coverage": 0.5305092592592593,
+        "psnr": 15.292127730627236,
+        "within": 0.8859675036945955
+      },
+      "confirmed": {
+        "coverage": 0.04441840277777778,
+        "psnr": 19.845631767574904,
+        "within": 0.9839519676793689
+      }
+    },
+    "optimized": {
+      "n": 18,
+      "median_matches": 202.0,
+      "median_aligned": 88.0,
+      "visible": {
+        "coverage": 0.5411197916666666,
+        "psnr": 17.551511698911533,
+        "within": 0.9338297462952898
+      },
+      "confirmed": {
+        "coverage": 0.08369791666666666,
+        "psnr": 20.520209995050422,
+        "within": 0.984879876570421
+      }
+    },
+    "oracle": {
+      "n": 18,
+      "median_matches": 200.5,
+      "median_aligned": 64.5,
+      "visible": {
+        "coverage": 0.5450028935185185,
+        "psnr": 16.51607855790253,
+        "within": 0.8913924643340768
+      },
+      "confirmed": {
+        "coverage": 0.06517361111111111,
+        "psnr": 19.0710445932902,
+        "within": 0.9699037494612843
+      }
+    },
+    "single": {
+      "n": 18,
+      "median_matches": 176.5,
+      "median_aligned": 73.0,
+      "visible": {
+        "coverage": 0.4172251157407407,
+        "psnr": 18.144590992395642,
+        "within": 0.9398283163517684
+      }
+    },
+    "turns": 4
+  },
+  "apartment_0": {
+    "local": {
+      "n": 41,
+      "median_matches": 193.0,
+      "median_aligned": 108.0,
+      "visible": {
+        "coverage": 0.7057523148148148,
+        "psnr": 27.10101272730091,
+        "within": 0.9833953726005401
+      },
+      "confirmed": {
+        "coverage": 0.21042245370370372,
+        "psnr": 30.445468684934674,
+        "within": 0.9983041544072306
+      }
+    },
+    "offset": {
+      "n": 41,
+      "median_matches": 173.0,
+      "median_aligned": 46.0,
+      "visible": {
+        "coverage": 0.7049884259259259,
+        "psnr": 20.191938843266225,
+        "within": 0.8627131139987098
+      },
+      "confirmed": {
+        "coverage": 0.0986400462962963,
+        "psnr": 27.83578526601088,
+        "within": 0.9924358302119474
+      }
+    },
+    "optimized": {
+      "n": 41,
+      "median_matches": 185.0,
+      "median_aligned": 106.0,
+      "visible": {
+        "coverage": 0.7034259259259259,
+        "psnr": 24.839723028024142,
+        "within": 0.9689229389950691
+      },
+      "confirmed": {
+        "coverage": 0.2088599537037037,
+        "psnr": 27.49828568041852,
+        "within": 0.9938207709816029
+      }
+    },
+    "oracle": {
+      "n": 41,
+      "median_matches": 199.0,
+      "median_aligned": 117.0,
+      "visible": {
+        "coverage": 0.7044097222222222,
+        "psnr": 28.73065368904797,
+        "within": 0.9872372747533905
+      },
+      "confirmed": {
+        "coverage": 0.21027199074074074,
+        "psnr": 31.589430713291062,
+        "within": 0.998204781065172
+      }
+    },
+    "single": {
+      "n": 41,
+      "median_matches": 138.0,
+      "median_aligned": 39.0,
+      "visible": {
+        "coverage": 0.5507175925925926,
+        "psnr": 26.53974943377532,
+        "within": 0.9823420917364618
+      }
+    },
+    "turns": 1
+  },
+  "chess": {
+    "local": {
+      "n": 9,
+      "median_matches": 203.0,
+      "median_aligned": 88.0,
+      "visible": {
+        "coverage": 0.6829050925925926,
+        "psnr": 19.368330892644273,
+        "within": 0.8929393463180786
+      },
+      "confirmed": {
+        "coverage": 0.2047974537037037,
+        "psnr": 19.390240373044872,
+        "within": 0.9821561622375484
+      }
+    },
+    "offset": {
+      "n": 9,
+      "median_matches": 183.0,
+      "median_aligned": 35.0,
+      "visible": {
+        "coverage": 0.6852951388888889,
+        "psnr": 16.760450399707082,
+        "within": 0.8478043413023907
+      },
+      "confirmed": {
+        "coverage": 0.13695023148148147,
+        "psnr": 17.647244043421626,
+        "within": 0.9614853460181065
+      }
+    },
+    "optimized": {
+      "n": 9,
+      "median_matches": 198.0,
+      "median_aligned": 81.0,
+      "visible": {
+        "coverage": 0.685300925925926,
+        "psnr": 18.739969865129144,
+        "within": 0.8867900578346516
+      },
+      "confirmed": {
+        "coverage": 0.20976273148148147,
+        "psnr": 19.272541898464034,
+        "within": 0.9774582673327648
+      }
+    },
+    "oracle": {
+      "n": 9,
+      "median_matches": 196.0,
+      "median_aligned": 71.0,
+      "visible": {
+        "coverage": 0.677505787037037,
+        "psnr": 18.372149565817782,
+        "within": 0.89350535353443
+      },
+      "confirmed": {
+        "coverage": 0.1913599537037037,
+        "psnr": 19.14263745421148,
+        "within": 0.9811897057489339
+      }
+    },
+    "single": {
+      "n": 9,
+      "median_matches": 162.0,
+      "median_aligned": 25.0,
+      "visible": {
+        "coverage": 0.5238657407407408,
+        "psnr": 18.975120549090867,
+        "within": 0.916239401996689
+      }
+    },
+    "turns": 0
+  }
+}

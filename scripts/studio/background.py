@@ -26,7 +26,7 @@ def run(name):
     w, h = size * scale
     center = np.r_[a["origin"] + (size - 1) * 0.025, 5000.0]
     cam = camera(center, np.diag([1, -1, -1]), np.diag([5000 * scale / 0.05] * 3), w, h)
-    for original in (True, False):
+    for original in ((True,) if name == "survey" else (True, False)):
         m = layers(p, out, original)
         xyz = np.ascontiguousarray(m["v"], "f")
         tri = np.ascontiguousarray(m["tri"], "i4")

@@ -1,0 +1,488 @@
+{
+  "room-apartment_0": {
+    "ROOM": {
+      "correct": 1799,
+      "place": 1715,
+      "gross": 0,
+      "reject": 1,
+      "other": 0,
+      "utility": 1799
+    },
+    "count": {
+      "correct": 1790,
+      "place": 1710,
+      "gross": 0,
+      "reject": 5,
+      "other": 0,
+      "utility": 1785
+    },
+    "corr": {
+      "correct": 1795,
+      "place": 1718,
+      "gross": 0,
+      "reject": 5,
+      "other": 0,
+      "utility": 1795
+    },
+    "count_union": {
+      "correct": 1790,
+      "place": 1710,
+      "gross": 1,
+      "reject": 3,
+      "other": 0,
+      "utility": 1774
+    },
+    "frame": {
+      "correct": 1787,
+      "place": 1702,
+      "gross": 0,
+      "reject": 13,
+      "other": 0,
+      "utility": 1787
+    },
+    "plain": {
+      "correct": 1790,
+      "place": 1708,
+      "gross": 0,
+      "reject": 10,
+      "other": 0,
+      "utility": 1790
+    },
+    "fusion": {
+      "correct": 1789,
+      "place": 1705,
+      "gross": 0,
+      "reject": 11,
+      "other": 0,
+      "utility": 1789
+    },
+    "geometry": {
+      "correct": 1791,
+      "place": 1708,
+      "gross": 0,
+      "reject": 9,
+      "other": 0,
+      "utility": 1791
+    },
+    "unary": {
+      "correct": 1796,
+      "place": 1712,
+      "gross": 0,
+      "reject": 4,
+      "other": 0,
+      "utility": 1796
+    },
+    "blind": {
+      "correct": 1788,
+      "place": 1707,
+      "gross": 0,
+      "reject": 12,
+      "other": 0,
+      "utility": 1788
+    },
+    "space": {
+      "correct": 1787,
+      "place": 1704,
+      "gross": 0,
+      "reject": 13,
+      "other": 0,
+      "utility": 1787
+    },
+    "time": {
+      "correct": 1794,
+      "place": 1713,
+      "gross": 0,
+      "reject": 6,
+      "other": 0,
+      "utility": 1794
+    },
+    "graph": {
+      "correct": 1789,
+      "place": 1706,
+      "gross": 0,
+      "reject": 11,
+      "other": 0,
+      "utility": 1789
+    },
+    "filter": {
+      "correct": 1790,
+      "place": 1708,
+      "gross": 0,
+      "reject": 10,
+      "other": 0,
+      "utility": 1790
+    },
+    "filter_union": {
+      "correct": 1796,
+      "place": 1712,
+      "gross": 0,
+      "reject": 4,
+      "other": 0,
+      "utility": 1796
+    },
+    "graph90": {
+      "correct": 1789,
+      "place": 1706,
+      "gross": 0,
+      "reject": 11,
+      "other": 0,
+      "utility": 1789
+    },
+    "seed0": {
+      "correct": 1791,
+      "place": 1708,
+      "gross": 0,
+      "reject": 9,
+      "other": 0,
+      "utility": 1791
+    },
+    "seed1": {
+      "correct": 1789,
+      "place": 1709,
+      "gross": 0,
+      "reject": 11,
+      "other": 0,
+      "utility": 1789
+    },
+    "seed2": {
+      "correct": 1790,
+      "place": 1707,
+      "gross": 0,
+      "reject": 10,
+      "other": 0,
+      "utility": 1790
+    },
+    "consensus": {
+      "correct": 1794,
+      "place": 1712,
+      "gross": 0,
+      "reject": 6,
+      "other": 0,
+      "utility": 1794
+    }
+  },
+  "room-court": {
+    "ROOM": {
+      "correct": 1663,
+      "place": 1518,
+      "gross": 32,
+      "reject": 103,
+      "other": 0,
+      "utility": 1341
+    },
+    "count": {
+      "correct": 1473,
+      "place": 1341,
+      "gross": 175,
+      "reject": 88,
+      "other": 0,
+      "utility": -341
+    },
+    "corr": {
+      "correct": 1626,
+      "place": 1464,
+      "gross": 71,
+      "reject": 88,
+      "other": 0,
+      "utility": 901
+    },
+    "count_union": {
+      "correct": 1549,
+      "place": 1411,
+      "gross": 144,
+      "reject": 84,
+      "other": 0,
+      "utility": 86
+    },
+    "frame": {
+      "correct": 1604,
+      "place": 1433,
+      "gross": 3,
+      "reject": 178,
+      "other": 0,
+      "utility": 1559
+    },
+    "plain": {
+      "correct": 1645,
+      "place": 1475,
+      "gross": 14,
+      "reject": 131,
+      "other": 0,
+      "utility": 1495
+    },
+    "fusion": {
+      "correct": 1615,
+      "place": 1449,
+      "gross": 3,
+      "reject": 176,
+      "other": 0,
+      "utility": 1579
+    },
+    "geometry": {
+      "correct": 1644,
+      "place": 1486,
+      "gross": 38,
+      "reject": 103,
+      "other": 0,
+      "utility": 1249
+    },
+    "unary": {
+      "correct": 1656,
+      "place": 1499,
+      "gross": 14,
+      "reject": 123,
+      "other": 0,
+      "utility": 1509
+    },
+    "blind": {
+      "correct": 1653,
+      "place": 1494,
+      "gross": 0,
+      "reject": 140,
+      "other": 0,
+      "utility": 1646
+    },
+    "space": {
+      "correct": 1648,
+      "place": 1489,
+      "gross": 7,
+      "reject": 138,
+      "other": 0,
+      "utility": 1571
+    },
+    "time": {
+      "correct": 1649,
+      "place": 1486,
+      "gross": 0,
+      "reject": 142,
+      "other": 0,
+      "utility": 1640
+    },
+    "graph": {
+      "correct": 1652,
+      "place": 1494,
+      "gross": 6,
+      "reject": 136,
+      "other": 0,
+      "utility": 1586
+    },
+    "filter": {
+      "correct": 1645,
+      "place": 1476,
+      "gross": 18,
+      "reject": 127,
+      "other": 0,
+      "utility": 1455
+    },
+    "filter_union": {
+      "correct": 1656,
+      "place": 1499,
+      "gross": 17,
+      "reject": 119,
+      "other": 0,
+      "utility": 1478
+    },
+    "graph90": {
+      "correct": 1648,
+      "place": 1491,
+      "gross": 6,
+      "reject": 141,
+      "other": 0,
+      "utility": 1583
+    },
+    "seed0": {
+      "correct": 1651,
+      "place": 1496,
+      "gross": 6,
+      "reject": 138,
+      "other": 0,
+      "utility": 1586
+    },
+    "seed1": {
+      "correct": 1651,
+      "place": 1486,
+      "gross": 8,
+      "reject": 134,
+      "other": 0,
+      "utility": 1564
+    },
+    "seed2": {
+      "correct": 1654,
+      "place": 1492,
+      "gross": 6,
+      "reject": 135,
+      "other": 0,
+      "utility": 1589
+    },
+    "consensus": {
+      "correct": 1651,
+      "place": 1489,
+      "gross": 0,
+      "reject": 142,
+      "other": 0,
+      "utility": 1644
+    }
+  },
+  "room-office": {
+    "ROOM": {
+      "correct": 1691,
+      "place": 1624,
+      "gross": 12,
+      "reject": 93,
+      "other": 0,
+      "utility": 1567
+    },
+    "count": {
+      "correct": 1332,
+      "place": 1369,
+      "gross": 235,
+      "reject": 3,
+      "other": 0,
+      "utility": -1248
+    },
+    "corr": {
+      "correct": 1713,
+      "place": 1652,
+      "gross": 28,
+      "reject": 3,
+      "other": 0,
+      "utility": 1377
+    },
+    "count_union": {
+      "correct": 1502,
+      "place": 1504,
+      "gross": 149,
+      "reject": 3,
+      "other": 0,
+      "utility": -134
+    },
+    "frame": {
+      "correct": 1697,
+      "place": 1631,
+      "gross": 2,
+      "reject": 90,
+      "other": 0,
+      "utility": 1666
+    },
+    "plain": {
+      "correct": 1754,
+      "place": 1680,
+      "gross": 5,
+      "reject": 35,
+      "other": 0,
+      "utility": 1698
+    },
+    "fusion": {
+      "correct": 1710,
+      "place": 1642,
+      "gross": 2,
+      "reject": 82,
+      "other": 0,
+      "utility": 1684
+    },
+    "geometry": {
+      "correct": 1759,
+      "place": 1689,
+      "gross": 12,
+      "reject": 20,
+      "other": 0,
+      "utility": 1630
+    },
+    "unary": {
+      "correct": 1760,
+      "place": 1692,
+      "gross": 4,
+      "reject": 27,
+      "other": 0,
+      "utility": 1711
+    },
+    "blind": {
+      "correct": 1757,
+      "place": 1685,
+      "gross": 1,
+      "reject": 41,
+      "other": 0,
+      "utility": 1746
+    },
+    "space": {
+      "correct": 1758,
+      "place": 1688,
+      "gross": 1,
+      "reject": 39,
+      "other": 0,
+      "utility": 1746
+    },
+    "time": {
+      "correct": 1761,
+      "place": 1693,
+      "gross": 3,
+      "reject": 34,
+      "other": 0,
+      "utility": 1729
+    },
+    "graph": {
+      "correct": 1759,
+      "place": 1686,
+      "gross": 1,
+      "reject": 37,
+      "other": 0,
+      "utility": 1746
+    },
+    "filter": {
+      "correct": 1753,
+      "place": 1672,
+      "gross": 7,
+      "reject": 31,
+      "other": 0,
+      "utility": 1674
+    },
+    "filter_union": {
+      "correct": 1759,
+      "place": 1690,
+      "gross": 9,
+      "reject": 23,
+      "other": 0,
+      "utility": 1660
+    },
+    "graph90": {
+      "correct": 1755,
+      "place": 1684,
+      "gross": 0,
+      "reject": 43,
+      "other": 0,
+      "utility": 1753
+    },
+    "seed0": {
+      "correct": 1759,
+      "place": 1685,
+      "gross": 2,
+      "reject": 34,
+      "other": 0,
+      "utility": 1734
+    },
+    "seed1": {
+      "correct": 1759,
+      "place": 1689,
+      "gross": 1,
+      "reject": 38,
+      "other": 0,
+      "utility": 1747
+    },
+    "seed2": {
+      "correct": 1759,
+      "place": 1694,
+      "gross": 1,
+      "reject": 36,
+      "other": 0,
+      "utility": 1745
+    },
+    "consensus": {
+      "correct": 1761,
+      "place": 1695,
+      "gross": 3,
+      "reject": 34,
+      "other": 0,
+      "utility": 1729
+    }
+  }
+}

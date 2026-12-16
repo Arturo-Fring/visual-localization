@@ -36,6 +36,11 @@ def dictionary(refs):
 def verify(ref, p, d, K, rank, similarity):
     j, virtual, pixels, desc, xyz = ref
     i, k = match(desc, d).T
+    return fit_pairs(ref, p, i, k, K, rank, similarity)
+
+
+def fit_pairs(ref, p, i, k, K, rank, similarity):
+    j, virtual, _, _, xyz = ref
     solution = solve(xyz[i], p[k], K)
     if solution is None:
         return None
@@ -56,6 +61,27 @@ def verify(ref, p, d, K, rank, similarity):
         score=float(score),
         matches=np.c_[i[ok], k[ok]].tolist(),
     )
+
+
+def propagate(prev, image, refs, K):
+    gray, h, p = prev
+    a, b = np.array(h["matches"]).T
+    uv = np.ascontiguousarray(p[b], dtype="f")
+    flow = cv2.calcOpticalFlowPyrLK
+    y, ok, err = flow(gray, image, uv, None)
+    x, back, _ = flow(image, gray, y, None)
+    valid = (
+        (ok[:, 0] > 0)
+        & (back[:, 0] > 0)
+        & (err[:, 0] < 18)
+        & (np.linalg.norm(x - uv, axis=1) < 1)
+    )
+    ids = np.flatnonzero(valid)
+    result = fit_pairs(refs[h["ref"]], y, a[ids], ids, K, 0, -2.0)
+    if result and result["score"] >= 12 and result["area"] >= 0.04:
+        result.update(ref=h["ref"], flow=True)
+        return image, result, y
+    return None
 
 
 def perturb(image, mode, i):
@@ -88,10 +114,37 @@ def run(site, variant, mode):
     setup = time.perf_counter() - start
     rows = []
     previous = None
+    state = None
     for t, i in enumerate(q.queries()):
         if t % 30 == 0:
             previous = None
-        if mode in ("stress", "outage"):
+        live = mode in ("flow", "black", "live", "jump")
+        if live:
+            tick = time.perf_counter()
+            if mode == "jump" and t % 30 >= 13:
+                i = q.queries()[(t + len(q.queries()) // 2) % len(q.queries())]
+            image = perturb(q.rgb(i), "outage" if mode == "black" else mode, t)
+            gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+            if mode != "live" and t % 5 and state is not None:
+                state = propagate(state, gray, refs, q.K)
+                if state:
+                    h = state[1]
+                    rows.append(
+                        dict(
+                            i=i,
+                            clip=t // 30,
+                            features=0.0,
+                            search=time.perf_counter() - tick,
+                            attempts=[h["ref"]],
+                            global_search=False,
+                            h=[h],
+                        )
+                    )
+                    continue
+            p, d = extract(image, kind)
+            d = d.astype("e").astype("f")
+            cost = time.perf_counter() - tick
+        elif mode in ("stress", "outage"):
             image = perturb(q.rgb(i), mode, t)
             tick = time.perf_counter()
             p, d = extract(image, kind)
@@ -137,6 +190,8 @@ def run(site, variant, mode):
             else None
         )
         prev_station = best["j"] if best else None
+        if live:
+            state = (gray, best, p) if previous is not None else None
         rows.append(
             dict(
                 i=i,

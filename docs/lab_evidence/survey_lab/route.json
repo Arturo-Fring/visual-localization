@@ -1,0 +1,42 @@
+{
+  "route": {
+    "cells": 244,
+    "margin_25": 243,
+    "margin_45": 231,
+    "min_m": 0.20615528523921967
+  },
+  "map": {
+    "cells": 10294,
+    "margin_25": 9971,
+    "margin_45": 6961,
+    "min_m": 0.0
+  },
+  "goal": 15,
+  "status": {
+    "ok": 170,
+    "no localization": 82,
+    "outside support": 48
+  },
+  "same_place": 156,
+  "valid_25": 170,
+  "frame": 30,
+  "length": 20.25,
+  "door": {
+    "cell": [
+      129,
+      163
+    ],
+    "radius_cells": 6,
+    "status": "ok",
+    "alternative": 21.05
+  },
+  "furniture": {
+    "cell": [
+      127,
+      142
+    ],
+    "radius_cells": 3,
+    "status": "ok",
+    "alternative": 21.05
+  }
+}
