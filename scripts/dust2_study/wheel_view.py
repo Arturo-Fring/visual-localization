@@ -10,7 +10,11 @@ import rerun.blueprint as bp
 
 
 def main():
-    data=read(OUT/"wheel-linked.json")
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--variant",choices=["wheel","dust-only","local"],default="wheel")
+    mode=parser.parse_args().variant
+    data=read(OUT/("wheel-linked.json" if mode=="wheel" else f"wheel-{mode}.json"))
     net=Network(data)
     groups=labels(net)
     ids=Counter(groups.values()).most_common()
@@ -44,8 +48,8 @@ def main():
         if len(routes)==5:
             break
     print([(r["name"],r["length"]) for r in routes],flush=True)
-    write_json(OUT/"wheel-report.json",dict(clusters=dict(clusters),sizes=ids,routes=routes))
-    rr.init("dust2.wheel",strict=True)
+    write_json(OUT/f"{mode}-report.json",dict(clusters=dict(clusters),sizes=ids,routes=routes))
+    rr.init("dust2."+mode,strict=True)
     rr.log("/world",rr.ViewCoordinates.RFU,static=True)
     rr.log(MAP,rr.Transform3D(mat3x3=GLTF_TO_WORLD),rr.Asset3D(path=LAB/".lab/rerun/dust2-textured-lite.glb"),static=True)
     parts=defaultdict(list)
@@ -56,7 +60,23 @@ def main():
     rr.log("/world/nodes",rr.Points3D([np.array(v["xyz_m"])+[0,0,.32] for v in survey.values()],
            labels=list(nodes),show_labels=True,radii=.21,colors=[color(order[groups[k]]) if k else (130,130,130) for k in nodes.values()]),static=True)
     camera=top([24,16,0],159)
-    views=[scene("Dust II",[MAP,"/world/roads/**","/world/nodes"],camera)]
+    views=[scene("Dust II",[MAP,"/world/roads/**","/world/nodes","/world/local/**"],camera)]
+    details=[]
+    for patch in data["edges"]:
+        if "zone" not in patch:
+            continue
+        root="/world/local/"+patch["zone"]
+        p=np.array(patch["xyz"])
+        title=patch["zone"]
+        if "ramp" in patch:
+            title+=" · пандус"
+            rr.log(root+"/surface",rr.Mesh3D(vertex_positions=patch["ramp"],
+                   triangle_indices=[[0,2,1],[1,2,3],[2,4,3],[3,4,5]],
+                   vertex_colors=[(230,160,52)]*6),static=True)
+        lines(root+"/crossing",[p],(255,118,20),.075)
+        details.append(scene(title,[MAP,"/world/roads/**",root+"/**"],top(p.mean(0),8)))
+    if details:
+        views.append(bp.Tabs(*details,name="Исправления · прежние ID"))
     table=["| Группа | Центры | Узлы |","|---|---:|---|"]
     for i,(_,n) in enumerate(ids):
         if n>=50 or i in clusters:
@@ -78,8 +98,8 @@ def main():
         points=[r[1:] for r in data["rejected"] if r[0]==reason]
         rr.log("/world/issues/"+reason,rr.Points3D(points,radii=.09,colors=color(i+1)),static=True)
         issues.append(scene(names[reason],["/world/issues/"+reason,"/world/roads/**"],camera))
-    views.append(bp.Tabs(*issues,name="Причины разрывов"))
-    rr.save(OUT/"dust2-wheel.rrd",default_blueprint=bp.Blueprint(bp.Tabs(*views),bp.TimePanel(state="hidden"),auto_layout=False,auto_views=False))
+    views.append(bp.Tabs(*issues,name="Причины разрывов" if mode=="wheel" else "Отказы до исправлений"))
+    rr.save(OUT/f"dust2-{mode}.rrd",default_blueprint=bp.Blueprint(bp.Tabs(*views),bp.TimePanel(state="hidden"),auto_layout=False,auto_views=False))
     rr.get_data_recording().flush()
 
 
