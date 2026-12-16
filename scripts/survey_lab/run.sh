@@ -6,7 +6,7 @@ folder="$E/rerun"
 case "${1:-open}" in
   open)
     shift || true
-    if ((!$#)); then set -- map-base stations query edges-apartment_0 office-submaps-base edges-office; fi
+    if ((!$#)); then set -- map-base stations query mixed edges-apartment_0 office-submaps-base edges-office; fi
     files=()
     for item in "$@"; do files+=("$folder/$item.rrd"); done
     exec "$R/rerun" "${files[@]}" ;;
@@ -34,6 +34,7 @@ case "${1:-open}" in
     exec "$R/rerun" "$folder/$name-$frame.rrd" ;;
   record) shift; exec "$R/python" "$Z/viewer.py" "$@" ;;
   record-all)
+    "$R/python" "$Z/mixed_view.py"
     "$R/python" "$Z/viewer.py" map
     "$R/python" "$Z/viewer.py" stations
     "$R/python" "$Z/viewer.py" edges

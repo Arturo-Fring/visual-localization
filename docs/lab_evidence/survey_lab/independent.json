@@ -1,0 +1,82 @@
+{
+  "always": {
+    "unknown": 90,
+    "false": 0,
+    "known": 200,
+    "answered": 198,
+    "correct": 198,
+    "gross": 0,
+    "addresses": 160,
+    "after_return": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "online": {
+    "unknown": 90,
+    "false": 0,
+    "known": 200,
+    "answered": 198,
+    "correct": 198,
+    "gross": 0,
+    "addresses": 167,
+    "after_return": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "focal": {
+    "unknown": 90,
+    "false": 0,
+    "known": 200,
+    "answered": 199,
+    "correct": 197,
+    "gross": 0,
+    "addresses": 120,
+    "after_return": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "trained": {
+    "unknown": 90,
+    "false": 0,
+    "known": 200,
+    "answered": 194,
+    "correct": 194,
+    "gross": 0,
+    "addresses": null,
+    "after_return": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

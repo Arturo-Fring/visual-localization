@@ -14,6 +14,10 @@ for path in sorted(ROOT.glob("*.rrd")):
         axis = "запрос"
         tracks = ["/decision", "/matches", "/candidates", "/rgb", "/history", "/chosen"]
         n = sum(map(len, json.loads(index.read_text()).values()))
+    elif path.stem == "mixed":
+        axis = "поток"
+        tracks = ["/stream", "/source", "/result", "/error/online", "/error/focal"]
+        n = 290
     elif path.stem == "stations":
         axis = "станция"
         tracks = [
