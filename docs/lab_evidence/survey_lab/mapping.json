@@ -153,6 +153,20 @@
     "feature_seconds": 11.251724978996208,
     "build_cached": 5.702404538002156
   },
+  "apartment_0/no_turn": {
+    "components": 1,
+    "site": "apartment_0",
+    "variant": "no_turn",
+    "seen": 331,
+    "selected": 99,
+    "skipped": 0,
+    "last": 324,
+    "end": 326,
+    "loops": 9,
+    "accepted": 5,
+    "feature_seconds": 15.198034727007325,
+    "build_cached": 4.399629430998175
+  },
   "apartment_0/partial": {
     "site": "apartment_0",
     "variant": "partial",
@@ -166,6 +180,20 @@
     "feature_seconds": 6.855981765984325,
     "build_cached": 3.079014227998414,
     "components": 1
+  },
+  "apartment_0/schedule": {
+    "components": 1,
+    "site": "apartment_0",
+    "variant": "schedule",
+    "seen": 331,
+    "selected": 121,
+    "skipped": 0,
+    "last": 326,
+    "end": 326,
+    "loops": 19,
+    "accepted": 14,
+    "feature_seconds": 15.198034727007325,
+    "build_cached": 5.891326689998095
   },
   "apartment_0/sgbm": {
     "components": 1,

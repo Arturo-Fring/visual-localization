@@ -89,7 +89,7 @@ def build(site, variant):
     ids = frames.survey(variant == "partial")
     if variant == "thin":
         ids = ids[::3]
-    if variant in ("variable", "fixed"):
+    if variant in ("variable", "fixed", "schedule", "no_turn"):
         ids = [
             i
             for k, i in enumerate(ids)
@@ -135,7 +135,14 @@ def build(site, variant):
                 continue
             if variant != "fixed" and relative:
                 T, n, _, _ = relative
-                if np.linalg.norm(T[:3, 3]) < 0.32 and angle(T) < 14 and n >= 22:
+                skip = (
+                    np.linalg.norm(T[:3, 3]) < 0.32
+                    and (variant == "no_turn" or angle(T) < 14)
+                    and n >= 22
+                )
+                if variant == "schedule":
+                    skip = pos % 3 != 0
+                if skip:
                     reserve = (i, ref, relative)
                     continue
         graph.add_node(k)

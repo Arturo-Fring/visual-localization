@@ -12,6 +12,8 @@ VARIANTS = (
     "full",
     "variable",
     "fixed",
+    "schedule",
+    "no_turn",
     "partial",
     "sgbm",
     "mono",

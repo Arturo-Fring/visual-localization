@@ -68,7 +68,10 @@ def evaluate(path):
             [r["i"] for r in report["rows"]],
         )
     )
-    survey = truth(frames, frames.survey(report["variant"] == "partial"))
+    survey_ids = frames.survey(report["variant"] == "partial")
+    if report["variant"] in ("variable", "fixed", "schedule", "no_turn"):
+        survey_ids = [i for k, i in enumerate(survey_ids) if k % 11 not in (4, 8)]
+    survey = truth(frames, survey_ids)
     if report["variant"] == "thin":
         survey = survey[::3]
     disconnected = np.max(m.get("component", 0)) > 0
