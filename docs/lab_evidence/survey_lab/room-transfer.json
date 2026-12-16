@@ -1,0 +1,116 @@
+{
+  "office": {
+    "training": 3602,
+    "source-apartment_0": {
+      "n": 1200,
+      "known": 1194,
+      "accepted": 1040,
+      "correct": 1040,
+      "place": 1027,
+      "false": 0,
+      "gross": 0
+    },
+    "source-apartment_1": {
+      "n": 600,
+      "known": 0,
+      "accepted": 0,
+      "correct": 0,
+      "place": 0,
+      "false": 0,
+      "gross": 0
+    },
+    "both-apartment_0": {
+      "n": 1200,
+      "known": 1194,
+      "accepted": 1112,
+      "correct": 1105,
+      "place": 1094,
+      "false": 5,
+      "gross": 0
+    },
+    "both-apartment_1": {
+      "n": 600,
+      "known": 0,
+      "accepted": 0,
+      "correct": 0,
+      "place": 0,
+      "false": 0,
+      "gross": 0
+    },
+    "rule-apartment_0": {
+      "n": 1200,
+      "known": 1194,
+      "accepted": 1045,
+      "correct": 1043,
+      "place": 1028,
+      "false": 2,
+      "gross": 0
+    },
+    "rule-apartment_1": {
+      "n": 600,
+      "known": 0,
+      "accepted": 0,
+      "correct": 0,
+      "place": 0,
+      "false": 0,
+      "gross": 0
+    }
+  },
+  "apartment_0": {
+    "training": 8457,
+    "source-office": {
+      "n": 1200,
+      "known": 932,
+      "accepted": 745,
+      "correct": 681,
+      "place": 653,
+      "false": 46,
+      "gross": 12
+    },
+    "source-apartment_1": {
+      "n": 600,
+      "known": 0,
+      "accepted": 0,
+      "correct": 0,
+      "place": 0,
+      "false": 0,
+      "gross": 0
+    },
+    "both-office": {
+      "n": 1200,
+      "known": 932,
+      "accepted": 790,
+      "correct": 749,
+      "place": 720,
+      "false": 36,
+      "gross": 1
+    },
+    "both-apartment_1": {
+      "n": 600,
+      "known": 0,
+      "accepted": 0,
+      "correct": 0,
+      "place": 0,
+      "false": 0,
+      "gross": 0
+    },
+    "rule-office": {
+      "n": 1200,
+      "known": 932,
+      "accepted": 559,
+      "correct": 549,
+      "place": 519,
+      "false": 10,
+      "gross": 0
+    },
+    "rule-apartment_1": {
+      "n": 600,
+      "known": 0,
+      "accepted": 0,
+      "correct": 0,
+      "place": 0,
+      "false": 0,
+      "gross": 0
+    }
+  }
+}

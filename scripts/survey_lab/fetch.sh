@@ -11,3 +11,8 @@ for id in 1_desk 1_desk2 1_room 3_sitting_xyz 3_walking_xyz; do
     fi
     sha256sum "$name.tgz"
 done
+cd ..
+repo=https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/master
+curl -fsSL "$repo/deploy.prototxt" -o deploy.prototxt
+curl -fsSL "$repo/mobilenet_iter_73000.caffemodel" -o mobile.caffemodel
+sha256sum deploy.prototxt mobile.caffemodel
