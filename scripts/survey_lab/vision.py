@@ -33,7 +33,7 @@ def features(frames, i, kind):
         / "cache"
         / kind
         / frames.site
-        / ("query" if frames.query else "map")
+        / (frames.stream or ("query" if frames.query else "map"))
         / f"{i}.npz"
     )
     if not path.exists():

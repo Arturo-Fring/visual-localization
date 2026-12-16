@@ -1,0 +1,1674 @@
+{
+  "fit": {
+    "w": [
+      -7.412496088145621,
+      2.0355361274171813,
+      -0.08652623778865633,
+      4.1862523188087915,
+      -4.562549099948922,
+      1.5204270356696665,
+      2.9082341443401996
+    ],
+    "n": 1869,
+    "positive": 1552
+  },
+  "apartment_0/full": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          22,
+          13,
+          7,
+          10,
+          11,
+          9,
+          12,
+          9,
+          7,
+          6
+        ],
+        "delta": 106,
+        "gains": 107,
+        "losses": 1,
+        "interval": [
+          83.0,
+          137.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          1,
+          0,
+          4,
+          1,
+          0,
+          2,
+          0,
+          1,
+          6,
+          4
+        ],
+        "delta": 19,
+        "gains": 22,
+        "losses": 3,
+        "interval": [
+          8.0,
+          32.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 1,
+        "gains": 2,
+        "losses": 1,
+        "interval": [
+          -3.0,
+          6.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 1,
+        "losses": 1,
+        "interval": [
+          -3.0,
+          3.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 312,
+        "median": [
+          0.008285714517740506,
+          0.21857891315973177
+        ],
+        "bad": []
+      },
+      "loop": {
+        "n": 9,
+        "median": [
+          0.01231033506507597,
+          0.360564694485333
+        ],
+        "bad": []
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 213,
+        "correct": 211,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 200,
+        "correct": 199,
+        "gross": [
+          88
+        ],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 191,
+        "correct": 191,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 166,
+        "correct": 166,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 206,
+        "correct": 206,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stress": {
+      "rule": {
+        "accepted": 158,
+        "correct": 158,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 165,
+        "correct": 165,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 156,
+        "correct": 156,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 126,
+        "correct": 126,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 163,
+        "correct": 163,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stream": {
+      "median": [
+        0.02647569469363191,
+        0.5481234649063742
+      ],
+      "p90": [
+        0.10491014509081782,
+        1.7857059474529522
+      ],
+      "addresses": 158,
+      "tight": 159,
+      "correct": 216,
+      "updated": 0,
+      "fresh": 0,
+      "ms": 0.0
+    },
+    "single": {
+      "median": [
+        0.022970274602515522,
+        0.444785372212386
+      ],
+      "p90": [
+        0.08267208530873948,
+        1.249331608093087
+      ],
+      "addresses": 160,
+      "tight": 169,
+      "correct": 216,
+      "updated": 206,
+      "fresh": 22.0,
+      "ms": 5.28418850080925
+    },
+    "neighbors": {
+      "median": [
+        0.01972002970570852,
+        0.3874809512043673
+      ],
+      "p90": [
+        0.0828469431628326,
+        1.254131287406197
+      ],
+      "addresses": 156,
+      "tight": 178,
+      "correct": 216,
+      "updated": 205,
+      "fresh": 81.0,
+      "ms": 9.54497450038616
+    },
+    "black": {
+      "delays": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "during": 0
+    },
+    "jump": {
+      "delays": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "during": 40
+    }
+  },
+  "apartment_0/partial": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          16,
+          13,
+          0,
+          5,
+          5,
+          1,
+          9,
+          9,
+          3,
+          3
+        ],
+        "delta": 64,
+        "gains": 66,
+        "losses": 2,
+        "interval": [
+          36.0,
+          96.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 1,
+        "gains": 1,
+        "losses": 0,
+        "interval": [
+          0.0,
+          3.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 3,
+        "gains": 3,
+        "losses": 0,
+        "interval": [
+          0.0,
+          6.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 3,
+        "gains": 3,
+        "losses": 0,
+        "interval": [
+          0.0,
+          7.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 161,
+        "median": [
+          0.008474786261180846,
+          0.23831695378913045
+        ],
+        "bad": []
+      },
+      "loop": {
+        "n": 9,
+        "median": [
+          0.01231033506507597,
+          0.360564694485333
+        ],
+        "bad": []
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 114,
+        "correct": 107,
+        "gross": [],
+        "unknown": [
+          3
+        ]
+      },
+      "trained": {
+        "accepted": 110,
+        "correct": 106,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 104,
+        "correct": 100,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 88,
+        "correct": 85,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 113,
+        "correct": 108,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stream": {
+      "median": [
+        0.021871548656820866,
+        0.5208988379402467
+      ],
+      "p90": [
+        0.065565315064756,
+        1.730526327362789
+      ],
+      "addresses": 110,
+      "tight": 99,
+      "correct": 114,
+      "updated": 0,
+      "fresh": 0,
+      "ms": 0.0
+    },
+    "single": {
+      "median": [
+        0.019084848111376375,
+        0.3884313043822616
+      ],
+      "p90": [
+        0.054169528495585276,
+        1.2673801689757909
+      ],
+      "addresses": 111,
+      "tight": 102,
+      "correct": 114,
+      "updated": 110,
+      "fresh": 21.5,
+      "ms": 5.166276998352259
+    },
+    "neighbors": {
+      "median": [
+        0.015469137117376356,
+        0.36621026066472107
+      ],
+      "p90": [
+        0.053188027602085554,
+        1.0436488357938922
+      ],
+      "addresses": 108,
+      "tight": 99,
+      "correct": 114,
+      "updated": 113,
+      "fresh": 77.0,
+      "ms": 9.11695800095913
+    }
+  },
+  "office/submaps": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          0,
+          4,
+          7,
+          1,
+          6,
+          4,
+          6,
+          9,
+          0,
+          0
+        ],
+        "delta": 37,
+        "gains": 37,
+        "losses": 0,
+        "interval": [
+          18.0,
+          56.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          0,
+          0,
+          2,
+          4,
+          -2,
+          2,
+          2,
+          3,
+          0,
+          0
+        ],
+        "delta": 11,
+        "gains": 15,
+        "losses": 4,
+        "interval": [
+          0.0,
+          21.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 1,
+        "gains": 1,
+        "losses": 0,
+        "interval": [
+          0.0,
+          3.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 1,
+        "losses": 1,
+        "interval": [
+          -3.0,
+          3.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 1924,
+        "median": [
+          0.015741984814920083,
+          0.2610890166135029
+        ],
+        "bad": [
+          [
+            79,
+            81,
+            0.564,
+            5.5
+          ],
+          [
+            169,
+            171,
+            0.822,
+            13.2
+          ],
+          [
+            230,
+            233,
+            0.784,
+            4.6
+          ],
+          [
+            435,
+            437,
+            1.098,
+            1.1
+          ],
+          [
+            436,
+            438,
+            1.069,
+            0.7
+          ],
+          [
+            477,
+            481,
+            0.729,
+            9.7
+          ],
+          [
+            509,
+            513,
+            1.297,
+            0.4
+          ],
+          [
+            645,
+            649,
+            0.518,
+            4.8
+          ],
+          [
+            651,
+            653,
+            0.768,
+            13.1
+          ],
+          [
+            775,
+            779,
+            1.622,
+            1.1
+          ]
+        ]
+      },
+      "loop": {
+        "n": 56,
+        "median": [
+          0.042794424797059166,
+          0.46070626550168736
+        ],
+        "bad": [
+          [
+            102,
+            844,
+            14.998,
+            179.7
+          ],
+          [
+            102,
+            845,
+            14.723,
+            179.8
+          ],
+          [
+            102,
+            846,
+            14.431,
+            179.7
+          ],
+          [
+            103,
+            844,
+            14.988,
+            179.5
+          ],
+          [
+            103,
+            845,
+            14.724,
+            179.6
+          ],
+          [
+            103,
+            846,
+            14.444,
+            179.3
+          ],
+          [
+            104,
+            845,
+            14.734,
+            179.9
+          ],
+          [
+            104,
+            846,
+            14.407,
+            179.9
+          ]
+        ]
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 129,
+        "correct": 100,
+        "gross": [
+          123,
+          143
+        ],
+        "unknown": [
+          267,
+          268,
+          269
+        ]
+      },
+      "trained": {
+        "accepted": 93,
+        "correct": 75,
+        "gross": [
+          37,
+          123
+        ],
+        "unknown": [
+          269
+        ]
+      },
+      "support": {
+        "accepted": 87,
+        "correct": 70,
+        "gross": [
+          123
+        ],
+        "unknown": [
+          269
+        ]
+      },
+      "persistent": {
+        "accepted": 83,
+        "correct": 65,
+        "gross": [],
+        "unknown": [
+          268,
+          269
+        ]
+      },
+      "guard": {
+        "accepted": 110,
+        "correct": 88,
+        "gross": [
+          123
+        ],
+        "unknown": [
+          268,
+          269
+        ]
+      }
+    },
+    "stream": {
+      "median": [
+        0.06882578423420965,
+        0.604233636578362
+      ],
+      "p90": [
+        0.2163570903353115,
+        2.462806924501027
+      ],
+      "addresses": 47,
+      "tight": 41,
+      "correct": 103,
+      "updated": 0,
+      "fresh": 0,
+      "ms": 0.0
+    },
+    "single": {
+      "median": [
+        0.06837748606489769,
+        0.6282477125149479
+      ],
+      "p90": [
+        0.2316421803824779,
+        2.6239548754970685
+      ],
+      "addresses": 44,
+      "tight": 40,
+      "correct": 103,
+      "updated": 89,
+      "fresh": 27.0,
+      "ms": 5.380603499361314
+    },
+    "neighbors": {
+      "median": [
+        0.05289425723268744,
+        0.5473661343699954
+      ],
+      "p90": [
+        0.2191085691723665,
+        1.7536886581759803
+      ],
+      "addresses": 45,
+      "tight": 50,
+      "correct": 103,
+      "updated": 88,
+      "fresh": 75.0,
+      "ms": 9.725443002025713
+    }
+  },
+  "chess/submaps": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          17,
+          6,
+          18,
+          17,
+          6,
+          -3,
+          0
+        ],
+        "delta": 61,
+        "gains": 75,
+        "losses": 14,
+        "interval": [
+          20.0,
+          101.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          -2,
+          0,
+          -2,
+          -1,
+          -2,
+          5,
+          3
+        ],
+        "delta": 1,
+        "gains": 9,
+        "losses": 8,
+        "interval": [
+          -11.0,
+          16.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "delta": 3,
+        "gains": 3,
+        "losses": 0,
+        "interval": [
+          1.0,
+          6.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "delta": 2,
+        "gains": 2,
+        "losses": 0,
+        "interval": [
+          0.0,
+          4.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 73,
+        "median": [
+          0.056377323466220534,
+          1.6694805300878888
+        ],
+        "bad": []
+      },
+      "loop": {
+        "n": 4,
+        "median": [
+          0.05030821280821364,
+          1.4311615799249582
+        ],
+        "bad": []
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 155,
+        "correct": 155,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 167,
+        "correct": 167,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 163,
+        "correct": 163,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 154,
+        "correct": 154,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 164,
+        "correct": 164,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stress": {
+      "rule": {
+        "accepted": 137,
+        "correct": 137,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 159,
+        "correct": 159,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 154,
+        "correct": 154,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 146,
+        "correct": 146,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 156,
+        "correct": 156,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stream": {
+      "median": [
+        0.0483256564999411,
+        1.6999313838841705
+      ],
+      "p90": [
+        0.09340569451355599,
+        3.069516497105704
+      ],
+      "addresses": 124,
+      "tight": 89,
+      "correct": 164,
+      "updated": 0,
+      "fresh": 0,
+      "ms": 0.0
+    },
+    "single": {
+      "median": [
+        0.04782636899354681,
+        1.6739383543287856
+      ],
+      "p90": [
+        0.08368271521162658,
+        2.8507918509964356
+      ],
+      "addresses": 126,
+      "tight": 87,
+      "correct": 164,
+      "updated": 164,
+      "fresh": 23.0,
+      "ms": 5.230212498645415
+    },
+    "neighbors": {
+      "median": [
+        0.049158828544583456,
+        1.7380908537060198
+      ],
+      "p90": [
+        0.08699010629460069,
+        3.010930222216703
+      ],
+      "addresses": 126,
+      "tight": 86,
+      "correct": 164,
+      "updated": 164,
+      "fresh": 77.0,
+      "ms": 9.640182997827651
+    },
+    "black": {
+      "delays": [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        null
+      ],
+      "during": 0
+    },
+    "jump": {
+      "delays": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "during": 28
+    }
+  },
+  "1_room/submaps": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          0,
+          5,
+          2,
+          4,
+          11,
+          0
+        ],
+        "delta": 22,
+        "gains": 28,
+        "losses": 6,
+        "interval": [
+          6.0,
+          42.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          0,
+          6,
+          1,
+          2,
+          6,
+          0
+        ],
+        "delta": 15,
+        "gains": 17,
+        "losses": 2,
+        "interval": [
+          3.0,
+          27.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "losses": 0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "losses": 0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 103,
+        "median": [
+          0.03544518129505595,
+          1.5770581313719636
+        ],
+        "bad": []
+      },
+      "loop": {
+        "n": 13,
+        "median": [
+          0.030025284514132642,
+          2.4153551139474945
+        ],
+        "bad": []
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 116,
+        "correct": 116,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 114,
+        "correct": 114,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 109,
+        "correct": 109,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 109,
+        "correct": 109,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 114,
+        "correct": 114,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stress": {
+      "rule": {
+        "accepted": 109,
+        "correct": 109,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 111,
+        "correct": 111,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 108,
+        "correct": 108,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 105,
+        "correct": 105,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 112,
+        "correct": 112,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stream": {
+      "median": [
+        0.020757115405002663,
+        1.4638992330006244
+      ],
+      "p90": [
+        0.04833735856514807,
+        2.5813925877126613
+      ],
+      "addresses": 86,
+      "tight": 106,
+      "correct": 116,
+      "updated": 0,
+      "fresh": 0,
+      "ms": 0.0
+    },
+    "single": {
+      "median": [
+        0.019709764049068778,
+        1.461232030895003
+      ],
+      "p90": [
+        0.05004968084733748,
+        2.745500640882069
+      ],
+      "addresses": 86,
+      "tight": 103,
+      "correct": 116,
+      "updated": 116,
+      "fresh": 20.5,
+      "ms": 5.3144049998081755
+    },
+    "neighbors": {
+      "median": [
+        0.023055152115787538,
+        1.5193606561846835
+      ],
+      "p90": [
+        0.04906083927013989,
+        2.781522526319513
+      ],
+      "addresses": 87,
+      "tight": 106,
+      "correct": 116,
+      "updated": 116,
+      "fresh": 75.0,
+      "ms": 9.28516750173003
+    }
+  },
+  "1_desk/full": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          3,
+          5,
+          -8
+        ],
+        "delta": 0,
+        "gains": 14,
+        "losses": 14,
+        "interval": [
+          -24.0,
+          15.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          0,
+          1,
+          0
+        ],
+        "delta": 1,
+        "gains": 1,
+        "losses": 0,
+        "interval": [
+          0.0,
+          3.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "losses": 0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          0,
+          2,
+          0
+        ],
+        "delta": 2,
+        "gains": 2,
+        "losses": 0,
+        "interval": [
+          0.0,
+          6.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 34,
+        "median": [
+          0.03866697509656486,
+          1.653479613343181
+        ],
+        "bad": []
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 70,
+        "correct": 70,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 69,
+        "correct": 69,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 67,
+        "correct": 67,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 69,
+        "correct": 69,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 72,
+        "correct": 72,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stress": {
+      "rule": {
+        "accepted": 65,
+        "correct": 65,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 66,
+        "correct": 66,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 64,
+        "correct": 64,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 65,
+        "correct": 65,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 69,
+        "correct": 69,
+        "gross": [],
+        "unknown": []
+      }
+    }
+  },
+  "1_desk2/submaps": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          19,
+          7,
+          0
+        ],
+        "delta": 26,
+        "gains": 27,
+        "losses": 1,
+        "interval": [
+          0.0,
+          57.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "losses": 0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          1,
+          1,
+          0
+        ],
+        "delta": 2,
+        "gains": 2,
+        "losses": 0,
+        "interval": [
+          0.0,
+          3.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          1,
+          1,
+          0
+        ],
+        "delta": 2,
+        "gains": 2,
+        "losses": 0,
+        "interval": [
+          0.0,
+          3.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 47,
+        "median": [
+          0.032725293064466664,
+          1.5852402094386946
+        ],
+        "bad": []
+      },
+      "loop": {
+        "n": 6,
+        "median": [
+          0.033689331797972635,
+          1.3992326011943685
+        ],
+        "bad": []
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 68,
+        "correct": 68,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 72,
+        "correct": 72,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 71,
+        "correct": 71,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 68,
+        "correct": 68,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 71,
+        "correct": 71,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stress": {
+      "rule": {
+        "accepted": 66,
+        "correct": 66,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 70,
+        "correct": 70,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 67,
+        "correct": 67,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 64,
+        "correct": 64,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 68,
+        "correct": 68,
+        "gross": [],
+        "unknown": []
+      }
+    }
+  },
+  "3_walking_xyz/submaps": {
+    "paired": {
+      "local-isolated": {
+        "blocks": [
+          3,
+          3,
+          12,
+          1
+        ],
+        "delta": 19,
+        "gains": 20,
+        "losses": 1,
+        "interval": [
+          6.0,
+          39.0
+        ]
+      },
+      "global-local": {
+        "blocks": [
+          -11,
+          8,
+          -6,
+          -10
+        ],
+        "delta": -19,
+        "gains": 9,
+        "losses": 28,
+        "interval": [
+          -42.0,
+          14.0
+        ]
+      },
+      "graph-local": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "losses": 0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "stream-graph": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "delta": 0,
+        "gains": 0,
+        "losses": 0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "edges": {
+      "near": {
+        "n": 33,
+        "median": [
+          0.06106744699910814,
+          1.2167545586402257
+        ],
+        "bad": [
+          [
+            10,
+            13,
+            0.529,
+            10.5
+          ]
+        ]
+      }
+    },
+    "base": {
+      "rule": {
+        "accepted": 101,
+        "correct": 101,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 101,
+        "correct": 100,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 99,
+        "correct": 99,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 97,
+        "correct": 97,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 101,
+        "correct": 101,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stress": {
+      "rule": {
+        "accepted": 90,
+        "correct": 90,
+        "gross": [],
+        "unknown": []
+      },
+      "trained": {
+        "accepted": 94,
+        "correct": 94,
+        "gross": [],
+        "unknown": []
+      },
+      "support": {
+        "accepted": 95,
+        "correct": 95,
+        "gross": [],
+        "unknown": []
+      },
+      "persistent": {
+        "accepted": 93,
+        "correct": 93,
+        "gross": [],
+        "unknown": []
+      },
+      "guard": {
+        "accepted": 99,
+        "correct": 99,
+        "gross": [],
+        "unknown": []
+      }
+    },
+    "stream": {
+      "median": [
+        0.02173454903619917,
+        0.5515102208537987
+      ],
+      "p90": [
+        0.0959442239642428,
+        2.0043498712388654
+      ],
+      "addresses": 62,
+      "tight": 77,
+      "correct": 101,
+      "updated": 0,
+      "fresh": 0,
+      "ms": 0.0
+    },
+    "single": {
+      "median": [
+        0.023764780090701817,
+        0.5451246628099403
+      ],
+      "p90": [
+        0.08252956947329661,
+        1.6860279461053276
+      ],
+      "addresses": 60,
+      "tight": 77,
+      "correct": 101,
+      "updated": 99,
+      "fresh": 11.0,
+      "ms": 4.295956998248585
+    },
+    "neighbors": {
+      "median": [
+        0.03146280326892628,
+        0.64305973883048
+      ],
+      "p90": [
+        0.06077190826280585,
+        1.3926043089918327
+      ],
+      "addresses": 60,
+      "tight": 78,
+      "correct": 101,
+      "updated": 99,
+      "fresh": 50.0,
+      "ms": 6.931855001312215
+    }
+  }
+}

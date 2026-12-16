@@ -1,0 +1,156 @@
+{
+  "apartment_0/full": {
+    "near_none": [
+      312,
+      0
+    ],
+    "near_depth": [
+      308,
+      0
+    ],
+    "near_cycle": [
+      312,
+      0
+    ],
+    "near_combined": [
+      308,
+      0
+    ],
+    "loop_none": [
+      9,
+      0
+    ],
+    "loop_depth": [
+      9,
+      0
+    ],
+    "loop_cycle": [
+      9,
+      0
+    ],
+    "loop_combined": [
+      9,
+      0
+    ]
+  },
+  "chess/submaps": {
+    "near_none": [
+      73,
+      0
+    ],
+    "near_depth": [
+      43,
+      0
+    ],
+    "near_cycle": [
+      73,
+      0
+    ],
+    "near_combined": [
+      43,
+      0
+    ],
+    "loop_none": [
+      4,
+      0
+    ],
+    "loop_depth": [
+      2,
+      0
+    ],
+    "loop_cycle": [
+      4,
+      0
+    ],
+    "loop_combined": [
+      2,
+      0
+    ]
+  },
+  "1_room/submaps": {
+    "near_none": [
+      103,
+      0
+    ],
+    "near_depth": [
+      85,
+      0
+    ],
+    "near_cycle": [
+      102,
+      0
+    ],
+    "near_combined": [
+      84,
+      0
+    ],
+    "loop_none": [
+      13,
+      0
+    ],
+    "loop_depth": [
+      10,
+      0
+    ],
+    "loop_cycle": [
+      13,
+      0
+    ],
+    "loop_combined": [
+      10,
+      0
+    ]
+  },
+  "3_walking_xyz/submaps": {
+    "near_none": [
+      32,
+      1
+    ],
+    "near_depth": [
+      2,
+      0
+    ],
+    "near_cycle": [
+      30,
+      1
+    ],
+    "near_combined": [
+      1,
+      0
+    ]
+  },
+  "office/submaps": {
+    "near_none": [
+      1914,
+      10
+    ],
+    "near_depth": [
+      1698,
+      0
+    ],
+    "near_cycle": [
+      1882,
+      6
+    ],
+    "near_combined": [
+      1694,
+      0
+    ],
+    "loop_none": [
+      48,
+      8
+    ],
+    "loop_depth": [
+      35,
+      0
+    ],
+    "loop_cycle": [
+      48,
+      8
+    ],
+    "loop_combined": [
+      35,
+      0
+    ]
+  }
+}

@@ -110,7 +110,11 @@ def run(site, variant, mode):
     out = ROOT / site / variant
     poses = m["poses"]
     groups = m.get("component", np.zeros(len(poses), int))
-    q = Frames("apartment_1" if mode == "foreign" else site, True)
+    q = Frames(
+        "apartment_1" if mode == "foreign" else site,
+        True,
+        mode if mode in ("new", "door", "chair") else None,
+    )
     setup = time.perf_counter() - start
     rows = []
     previous = None

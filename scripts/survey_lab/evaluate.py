@@ -58,7 +58,14 @@ def evaluate(path):
     query = (
         [None] * len(report["rows"])
         if foreign
-        else truth(Frames(site, True), [r["i"] for r in report["rows"]])
+        else truth(
+            Frames(
+                site,
+                True,
+                report["mode"] if report["mode"] in ("new", "door", "chair") else None,
+            ),
+            [r["i"] for r in report["rows"]],
+        )
     )
     survey = truth(frames, frames.survey(report["variant"] == "partial"))
     if report["variant"] == "thin":

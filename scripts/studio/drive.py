@@ -7,13 +7,13 @@ from catalog import BASE, SCENES
 from room_data import OLD
 
 
-def plan(site):
+def plan(site, seed=141214, root=BASE):
     from regions import RasterGraph, component
     from scipy import ndimage as nd
     from scipy.sparse.csgraph import dijkstra
     from survey import domain
 
-    rng = np.random.default_rng(141214 + SCENES.index(site))
+    rng = np.random.default_rng(seed + SCENES.index(site))
     if site == "court":
         p = OLD.parent / "dust2/topology/court"
         audit = dict(np.load(p / "eval/physical.npz"))
@@ -66,7 +66,7 @@ def plan(site):
     pitch = 0.08 + 0.112 * np.cos(0.32 * t)
     poses = np.c_[xy, floor + 0.55 + 0.026 * np.sin(0.67 * t), yaw, pitch]
     assert np.isfinite(poses).all()
-    folder = BASE / "drives" / site
+    folder = root / "drives" / site
     (folder / "eval").mkdir(parents=True, exist_ok=True)
     file = folder / "eval/poses.npy"
     if file.exists():

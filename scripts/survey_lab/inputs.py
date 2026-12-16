@@ -14,7 +14,12 @@ def closest(t, values):
 
 
 class Frames:
-    def __init__(self, site, query=False):
+    def __init__(self, site, query=False, stream=None):
+        self.stream = stream
+        if stream and (
+            not query or site != "office" or stream not in ("new", "door", "chair")
+        ):
+            raise ValueError(stream)
         self.site = site
         self.query = query
         self.tum = site[0].isdigit()
@@ -42,6 +47,8 @@ class Frames:
             self.K[:2] *= 0.75
         else:
             self.base = Path(".lab/room/test") / site if query else source(site)
+            if stream:
+                self.base = ROOT / "drives" / site / stream
             self.files = sorted((self.base / "rgb").glob("*.png"))
             self.K = np.load(
                 source("apartment_0" if site == "apartment_1" else site) / "K.npy"
@@ -77,6 +84,8 @@ class Frames:
         return list(range(0, stop, 3 if self.tum or self.site == "chess" else 1))
 
     def queries(self):
+        if self.stream:
+            return list(range(len(self.files)))
         n = len(self.files)
         if self.tum:
             return list(range(int(0.65 * n), n, 3))
