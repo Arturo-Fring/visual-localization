@@ -13,6 +13,9 @@ def closest(t, values):
     return int(np.argmin(np.abs(values - t)))
 
 
+DEPTHS = ("mono", "ffs", "sgbm")
+
+
 class Frames:
     def __init__(self, site, query=False, stream=None):
         self.stream = stream
@@ -61,7 +64,18 @@ class Frames:
         )
 
     def depth(self, i):
-        assert not self.query
+        if self.query:
+            raise PermissionError("RGB-only query")
+        if getattr(self, "alternative", None) in DEPTHS:
+            path = (
+                Path(".lab/room")
+                / self.alternative
+                / "atlas"
+                / self.site
+                / "depth"
+                / f"{i:05}.npy"
+            )
+            return np.load(path).astype("f") * 0.001
         if not self.tum and self.site != "chess":
             return np.load(self.base / "depth" / f"{i:05}.npy").astype("f") * 0.001
         file = self.depths[i] if self.tum else self.base / f"frame-{i:06}.depth.png"

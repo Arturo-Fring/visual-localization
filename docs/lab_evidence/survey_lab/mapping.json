@@ -41,6 +41,20 @@
     "feature_seconds": 7.654087395978422,
     "build_cached": 11.361260904999654
   },
+  "3_walking_xyz/masked": {
+    "components": 1,
+    "site": "3_walking_xyz",
+    "variant": "masked",
+    "seen": 158,
+    "selected": 21,
+    "skipped": 0,
+    "last": 465,
+    "end": 471,
+    "loops": 18,
+    "accepted": 2,
+    "feature_seconds": 4.68623959800243,
+    "build_cached": 6.1422870220012555
+  },
   "3_walking_xyz/submaps": {
     "components": 1,
     "site": "3_walking_xyz",
@@ -54,6 +68,20 @@
     "accepted": 0,
     "feature_seconds": 4.68623959800243,
     "build_cached": 6.232157284001005
+  },
+  "apartment_0/ffs": {
+    "components": 24,
+    "site": "apartment_0",
+    "variant": "ffs",
+    "seen": 327,
+    "selected": 147,
+    "skipped": 0,
+    "last": 325,
+    "end": 326,
+    "loops": 6,
+    "accepted": 2,
+    "feature_seconds": 11.251724978996208,
+    "build_cached": 6.562549451999075
   },
   "apartment_0/fixed": {
     "site": "apartment_0",
@@ -83,6 +111,20 @@
     "build_cached": 7.35378506899724,
     "components": 1
   },
+  "apartment_0/mono": {
+    "components": 138,
+    "site": "apartment_0",
+    "variant": "mono",
+    "seen": 327,
+    "selected": 225,
+    "skipped": 0,
+    "last": 325,
+    "end": 326,
+    "loops": 12,
+    "accepted": 0,
+    "feature_seconds": 11.251724978996208,
+    "build_cached": 5.702404538002156
+  },
   "apartment_0/partial": {
     "site": "apartment_0",
     "variant": "partial",
@@ -96,6 +138,20 @@
     "feature_seconds": 6.855981765984325,
     "build_cached": 3.079014227998414,
     "components": 1
+  },
+  "apartment_0/sgbm": {
+    "components": 1,
+    "site": "apartment_0",
+    "variant": "sgbm",
+    "seen": 327,
+    "selected": 125,
+    "skipped": 0,
+    "last": 325,
+    "end": 326,
+    "loops": 10,
+    "accepted": 2,
+    "feature_seconds": 11.251724978996208,
+    "build_cached": 5.2252558970030805
   },
   "apartment_0/thin": {
     "components": 7,

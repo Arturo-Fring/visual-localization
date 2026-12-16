@@ -8,7 +8,7 @@ import numpy as np
 from scipy.optimize import least_squares
 from scipy.sparse import lil_matrix
 from scipy.spatial.transform import Rotation
-from inputs import Frames, ROOT
+from inputs import Frames, ROOT, DEPTHS
 from vision import angle, features, move, match, lift, solve
 
 
@@ -83,6 +83,7 @@ def optimize(graph, initial):
 def build(site, variant):
     begin = time.perf_counter()
     frames = Frames(site)
+    frames.alternative = variant
     K = frames.K
     ids = frames.survey(variant == "partial")
     if variant == "thin":
@@ -107,6 +108,10 @@ def build(site, variant):
         feature_cost += cost
         xyz = lift(p, frames.depth(i), K)
         good = (xyz[:, 2] > 0.25) & (xyz[:, 2] < 10)
+        if variant == "masked":
+            from bank import persons
+
+            good &= ~persons(frames.rgb(i), p)
         ref = (xyz[good], d[good])
         k = len(chosen)
         if k:
@@ -140,7 +145,7 @@ def build(site, variant):
                 T, n, err, matches = result
                 accepted.append((j, T, n, err, matches))
         if k and not accepted:
-            if variant in ("submaps", "thin"):
+            if variant in ("submaps", "thin", "masked", *DEPTHS):
                 component_start = k
             else:
                 graph.remove_node(k)
@@ -190,7 +195,7 @@ def build(site, variant):
         component[keys] = label
         if len(keys) < 2:
             continue
-        if variant not in ("submaps", "thin"):
+        if variant not in ("submaps", "thin", "masked", *DEPTHS):
             poses = optimize(graph, raw)
             break
         tree = nx.minimum_spanning_tree(graph.subgraph(keys), weight="loop")

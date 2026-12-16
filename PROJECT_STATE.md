@@ -940,3 +940,9 @@ XFeat дал 625/640, 8 отказов, 3 ошибки дальше 2 м. 640 р
 не гарантирована, см. [аудит](docs/lab_evidence/survey_lab/route.json).
 Добавлены [синтез](docs/lab_evidence/survey_lab/synthesis.json),
 [перенос соответствий и контроль CPU](docs/lab_evidence/survey_lab/metrics.json).
+
+17.12.2026 · [Survey Lab](scripts/survey_lab/run.sh) · открытие карт,
+станций, рёбер и запросов. Проверено обратным чтением RRD.
+[Новая траектория Office](docs/lab_evidence/survey_lab/replay.json)
+дала 272 вместо 258 адресов при отбрасывании противоречивых замыканий.
+[Изменения](docs/lab_evidence/survey_lab/changes.json) проверены парно.

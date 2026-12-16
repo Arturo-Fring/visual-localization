@@ -5,7 +5,18 @@ from pathlib import Path
 from inputs import ROOT
 
 OUT = Path("docs/lab_evidence/survey_lab")
-VARIANTS = ("submaps", "thin", "full", "variable", "fixed", "partial")
+VARIANTS = (
+    "submaps",
+    "thin",
+    "full",
+    "variable",
+    "fixed",
+    "partial",
+    "sgbm",
+    "mono",
+    "ffs",
+    "masked",
+)
 
 
 def write(key, data):

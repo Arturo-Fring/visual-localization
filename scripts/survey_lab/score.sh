@@ -2,7 +2,7 @@
 set -eu
 source scripts/survey_lab/env.sh
 jobs=()
-for file in "$E"/*/{submaps,full,thin,partial,fixed,variable}/*.json; do
+for file in "$E"/*/{submaps,full,thin,partial,fixed,variable,sgbm,ffs,mono,masked}/*.json; do
     case "$file" in *.metrics.json|*.scored.json|*/summary.json|*/links.json) continue;; esac
     [[ -f "$file" ]] || continue
     job=${file#"$E"/}

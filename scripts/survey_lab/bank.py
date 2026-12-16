@@ -101,6 +101,7 @@ def synthetic(frames, out, m, indices):
 
 def load(site, variant, mode):
     frames = Frames(site)
+    frames.alternative = variant
     out = ROOT / site / variant
     m = dict(np.load(out / "map.npz"))
     kind = "sift" if mode == "sift" else "xfeat"
@@ -121,7 +122,7 @@ def load(site, variant, mode):
         p, d, _ = features(frames, i, kind)
         x = lift(p, frames.depth(i), frames.K)
         ok = (x[:, 2] > 0.25) & (x[:, 2] < 10)
-        if mode == "semantic":
+        if mode == "semantic" or variant == "masked":
             ok &= ~persons(frames.rgb(i), p)
         if mode == "stable" and len(observed[j]) >= 35:
             idx = np.flatnonzero(ok)

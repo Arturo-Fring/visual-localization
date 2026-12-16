@@ -1,0 +1,422 @@
+{
+  "apartment_0/full/base": {
+    "plain": {
+      "components": 1,
+      "accepted": 218,
+      "poses": 216,
+      "addresses": 158,
+      "gross": [],
+      "unknown": []
+    },
+    "none": {
+      "components": 1,
+      "accepted": 218,
+      "poses": 216,
+      "addresses": 125,
+      "gross": [],
+      "unknown": []
+    },
+    "all": {
+      "components": 1,
+      "accepted": 218,
+      "poses": 216,
+      "addresses": 156,
+      "gross": [],
+      "unknown": []
+    },
+    "loops": {
+      "components": 1,
+      "accepted": 218,
+      "poses": 216,
+      "addresses": 158,
+      "gross": [],
+      "unknown": []
+    },
+    "caution": {
+      "components": 1,
+      "accepted": 218,
+      "poses": 216,
+      "addresses": 158,
+      "gross": [],
+      "unknown": []
+    }
+  },
+  "chess/submaps/base": {
+    "plain": {
+      "components": 1,
+      "accepted": 164,
+      "poses": 164,
+      "addresses": 124,
+      "gross": [],
+      "unknown": []
+    },
+    "none": {
+      "components": 1,
+      "accepted": 164,
+      "poses": 164,
+      "addresses": 126,
+      "gross": [],
+      "unknown": []
+    },
+    "all": {
+      "components": 2,
+      "accepted": 164,
+      "poses": 164,
+      "addresses": 123,
+      "gross": [],
+      "unknown": []
+    },
+    "loops": {
+      "components": 1,
+      "accepted": 164,
+      "poses": 164,
+      "addresses": 124,
+      "gross": [],
+      "unknown": []
+    },
+    "caution": {
+      "components": 1,
+      "accepted": 163,
+      "poses": 163,
+      "addresses": 123,
+      "gross": [],
+      "unknown": []
+    }
+  },
+  "1_room/submaps/base": {
+    "plain": {
+      "components": 1,
+      "accepted": 116,
+      "poses": 116,
+      "addresses": 86,
+      "gross": [],
+      "unknown": []
+    },
+    "none": {
+      "components": 1,
+      "accepted": 116,
+      "poses": 116,
+      "addresses": 90,
+      "gross": [],
+      "unknown": []
+    },
+    "all": {
+      "components": 4,
+      "accepted": 116,
+      "poses": 116,
+      "addresses": 92,
+      "gross": [],
+      "unknown": []
+    },
+    "loops": {
+      "components": 1,
+      "accepted": 116,
+      "poses": 116,
+      "addresses": 86,
+      "gross": [],
+      "unknown": []
+    },
+    "caution": {
+      "components": 1,
+      "accepted": 116,
+      "poses": 116,
+      "addresses": 86,
+      "gross": [],
+      "unknown": []
+    }
+  },
+  "3_walking_xyz/submaps/base": {
+    "plain": {
+      "components": 1,
+      "accepted": 101,
+      "poses": 101,
+      "addresses": 62,
+      "gross": [],
+      "unknown": []
+    },
+    "none": {
+      "components": 1,
+      "accepted": 101,
+      "poses": 101,
+      "addresses": 62,
+      "gross": [],
+      "unknown": []
+    },
+    "all": {
+      "components": 14,
+      "accepted": 101,
+      "poses": 101,
+      "addresses": 45,
+      "gross": [],
+      "unknown": []
+    },
+    "loops": {
+      "components": 1,
+      "accepted": 101,
+      "poses": 101,
+      "addresses": 62,
+      "gross": [],
+      "unknown": []
+    },
+    "caution": {
+      "components": 1,
+      "accepted": 101,
+      "poses": 101,
+      "addresses": 62,
+      "gross": [],
+      "unknown": []
+    }
+  },
+  "office/submaps/base": {
+    "plain": {
+      "components": 34,
+      "accepted": 133,
+      "poses": 103,
+      "addresses": 47,
+      "gross": [
+        123,
+        143
+      ],
+      "unknown": [
+        267,
+        268,
+        269
+      ]
+    },
+    "none": {
+      "components": 39,
+      "accepted": 133,
+      "poses": 103,
+      "addresses": 49,
+      "gross": [
+        123,
+        143
+      ],
+      "unknown": [
+        267,
+        268,
+        269
+      ]
+    },
+    "all": {
+      "components": 51,
+      "accepted": 133,
+      "poses": 103,
+      "addresses": 49,
+      "gross": [
+        123,
+        143
+      ],
+      "unknown": [
+        267,
+        268,
+        269
+      ]
+    },
+    "loops": {
+      "components": 36,
+      "accepted": 133,
+      "poses": 103,
+      "addresses": 50,
+      "gross": [
+        123,
+        143
+      ],
+      "unknown": [
+        267,
+        268,
+        269
+      ]
+    },
+    "caution": {
+      "components": 36,
+      "accepted": 129,
+      "poses": 102,
+      "addresses": 50,
+      "gross": [
+        143
+      ],
+      "unknown": [
+        268,
+        269
+      ]
+    }
+  },
+  "office/submaps/new": {
+    "plain": {
+      "components": 34,
+      "accepted": 380,
+      "poses": 358,
+      "addresses": 258,
+      "gross": [
+        135,
+        292,
+        296
+      ],
+      "unknown": []
+    },
+    "none": {
+      "components": 39,
+      "accepted": 380,
+      "poses": 358,
+      "addresses": 271,
+      "gross": [
+        135,
+        292,
+        296
+      ],
+      "unknown": []
+    },
+    "all": {
+      "components": 51,
+      "accepted": 380,
+      "poses": 358,
+      "addresses": 292,
+      "gross": [
+        135,
+        292,
+        296
+      ],
+      "unknown": []
+    },
+    "loops": {
+      "components": 36,
+      "accepted": 380,
+      "poses": 358,
+      "addresses": 272,
+      "gross": [
+        135,
+        292,
+        296
+      ],
+      "unknown": []
+    },
+    "caution": {
+      "components": 36,
+      "accepted": 365,
+      "poses": 344,
+      "addresses": 272,
+      "gross": [
+        135,
+        292,
+        296
+      ],
+      "unknown": []
+    }
+  },
+  "office/submaps/door": {
+    "plain": {
+      "components": 34,
+      "accepted": 287,
+      "poses": 266,
+      "addresses": 205,
+      "gross": [
+        224,
+        287,
+        296
+      ],
+      "unknown": []
+    },
+    "none": {
+      "components": 39,
+      "accepted": 286,
+      "poses": 265,
+      "addresses": 211,
+      "gross": [
+        287,
+        296
+      ],
+      "unknown": []
+    },
+    "all": {
+      "components": 51,
+      "accepted": 287,
+      "poses": 267,
+      "addresses": 219,
+      "gross": [
+        287,
+        296
+      ],
+      "unknown": []
+    },
+    "loops": {
+      "components": 36,
+      "accepted": 287,
+      "poses": 267,
+      "addresses": 216,
+      "gross": [
+        287,
+        296
+      ],
+      "unknown": []
+    },
+    "caution": {
+      "components": 36,
+      "accepted": 284,
+      "poses": 266,
+      "addresses": 216,
+      "gross": [
+        287,
+        296
+      ],
+      "unknown": []
+    }
+  },
+  "office/submaps/chair": {
+    "plain": {
+      "components": 34,
+      "accepted": 345,
+      "poses": 324,
+      "addresses": 236,
+      "gross": [
+        296,
+        359
+      ],
+      "unknown": []
+    },
+    "none": {
+      "components": 39,
+      "accepted": 345,
+      "poses": 324,
+      "addresses": 245,
+      "gross": [
+        296,
+        359
+      ],
+      "unknown": []
+    },
+    "all": {
+      "components": 51,
+      "accepted": 345,
+      "poses": 324,
+      "addresses": 267,
+      "gross": [
+        296,
+        359
+      ],
+      "unknown": []
+    },
+    "loops": {
+      "components": 36,
+      "accepted": 345,
+      "poses": 324,
+      "addresses": 248,
+      "gross": [
+        296,
+        359
+      ],
+      "unknown": []
+    },
+    "caution": {
+      "components": 36,
+      "accepted": 337,
+      "poses": 318,
+      "addresses": 248,
+      "gross": [
+        296,
+        359
+      ],
+      "unknown": []
+    }
+  }
+}

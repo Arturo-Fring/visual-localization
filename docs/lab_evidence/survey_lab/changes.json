@@ -1,0 +1,35 @@
+{
+  "new": {
+    "samples": 135418,
+    "changed": 0,
+    "flag": 1437,
+    "tp": 0,
+    "repeated": 154,
+    "tp_repeated": 0,
+    "suspect_points": 87
+  },
+  "door": {
+    "samples": 105778,
+    "changed": 17005,
+    "flag": 6840,
+    "tp": 5436,
+    "repeated": 2451,
+    "tp_repeated": 2267,
+    "suspect_points": 741,
+    "exposed": 314,
+    "before": 262,
+    "after": 177
+  },
+  "chair": {
+    "samples": 124943,
+    "changed": 7916,
+    "flag": 4688,
+    "tp": 3298,
+    "repeated": 1271,
+    "tp_repeated": 997,
+    "suspect_points": 462,
+    "exposed": 123,
+    "before": 101,
+    "after": 85
+  }
+}
