@@ -1,12 +1,12 @@
 """Compare rejected loop policies without retraining, rebuilding banks or moving anchors."""
 
 import json
+
 import networkx as nx
-import numpy as np
-from inputs import ROOT
-from infer import Policy
 from audit import error, examples
 from evidence import write
+from infer import Policy
+from inputs import ROOT
 
 
 def replay(name, mode, kind):
@@ -33,14 +33,14 @@ def replay(name, mode, kind):
                 p.last = None
         results.append(decision)
     scored, base = examples(folder, mode)
-    out = dict(
-        components=nx.number_connected_components(p.links),
-        accepted=0,
-        poses=0,
-        addresses=0,
-        gross=[],
-        unknown=[],
-    )
+    out = {
+        "components": nx.number_connected_components(p.links),
+        "accepted": 0,
+        "poses": 0,
+        "addresses": 0,
+        "gross": [],
+        "unknown": [],
+    }
     for i, (r, h) in enumerate(zip(scored, results, strict=True)):
         if not h:
             continue

@@ -1,13 +1,14 @@
 """Refine the same accepted RGB hypotheses with fresh guided associations."""
 
-import time
-import sys
 import json
+import sys
+import time
+
 import numpy as np
-from scipy.spatial import cKDTree
 from bank import load
+from infer import Policy, infer
 from inputs import ROOT, Frames
-from infer import infer, Policy
+from scipy.spatial import cKDTree
 from vision import angle, features, move, solve
 
 
@@ -58,16 +59,16 @@ def guided(h, bank, policy, p, d, K, neighbors):
         return
     active = qidx[keep]
     witnesses = [[int(k), *pairs[k][:2]] for k in active]
-    return dict(
-        j=j,
-        T=refined.tolist(),
-        pairs=witnesses,
-        error=err,
-        fresh=len(set(active) - set(np.asarray(h["matches"])[:, 1])),
-        address=min(
+    return {
+        "j": j,
+        "T": refined.tolist(),
+        "pairs": witnesses,
+        "error": err,
+        "fresh": len(set(active) - set(np.asarray(h["matches"])[:, 1])),
+        "address": min(
             near, key=lambda l: np.linalg.norm(near[l][:3, 3] - refined[:3, 3])
         ),
-    )
+    }
 
 
 def process(site, variant):

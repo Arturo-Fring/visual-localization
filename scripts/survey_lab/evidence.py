@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+
 from inputs import ROOT
 
 OUT = Path("docs/lab_evidence/survey_lab")

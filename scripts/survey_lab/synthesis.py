@@ -2,12 +2,13 @@
 
 import json
 import sys
+
 import numpy as np
 from bank import project
-from inputs import Frames, ROOT
-from vision import angle, extract, features, match
-from infer import Policy
 from evaluate import truth
+from infer import Policy
+from inputs import ROOT, Frames
+from vision import angle, extract, features, match
 
 
 def measure(site, variant):
@@ -42,33 +43,33 @@ def measure(site, variant):
             valid = (votes > 0) & (z > 0.25) & (z < 10)
             error = np.mean((rgb.astype(float) - image) ** 2, axis=2)
 
-            def stats(mask):
+            def stats(mask, error=error, depth=depth, z=z):
                 if not mask.any():
                     return None
-                return dict(
-                    coverage=mask.mean(),
-                    psnr=10 * np.log10(255**2 / max(0.001, error[mask].mean())),
-                    within=0.0 + np.mean(abs(depth[mask] - z[mask]) < 0.08),
-                )
+                return {
+                    "coverage": mask.mean(),
+                    "psnr": 10 * np.log10(255**2 / max(0.001, error[mask].mean())),
+                    "within": 0.0 + np.mean(abs(depth[mask] - z[mask]) < 0.08),
+                }
 
             trials.append(
-                dict(
-                    a=a,
-                    method=method,
-                    visible=stats(valid),
-                    confirmed=stats(valid & (votes > 1)),
-                    pairs=len(i),
-                    good=int((np.linalg.norm(p[i] - uv[j], axis=1) < 4).sum()),
-                )
+                {
+                    "a": a,
+                    "method": method,
+                    "visible": stats(valid),
+                    "confirmed": stats(valid & (votes > 1)),
+                    "pairs": len(i),
+                    "good": int((np.linalg.norm(p[i] - uv[j], axis=1) < 4).sum()),
+                }
             )
     summary = {}
     for method in sorted({r["method"] for r in trials}):
         rows = [r for r in trials if r["method"] == method]
-        summary[method] = dict(
-            n=len(rows),
-            median_matches=np.median([r["pairs"] for r in rows]),
-            median_aligned=np.median([r["good"] for r in rows]),
-        )
+        summary[method] = {
+            "n": len(rows),
+            "median_matches": np.median([r["pairs"] for r in rows]),
+            "median_aligned": np.median([r["good"] for r in rows]),
+        }
         for key in ("visible", "confirmed"):
             values = [r[key] for r in rows if r[key]]
             if values:
@@ -81,7 +82,7 @@ def measure(site, variant):
     )
     print(site, summary, flush=True)
     (ROOT / f"{site}-synthesis.json").write_text(
-        json.dumps(dict(summary=summary, trials=trials))
+        json.dumps({"summary": summary, "trials": trials})
     )
 
 

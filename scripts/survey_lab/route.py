@@ -2,10 +2,12 @@
 
 import json
 import sys
+
 import numpy as np
-from scipy import ndimage as nd
+from infer import infer
+from navigation import CELL, DIR, KEY, paths, read
 from regions import RasterGraph
-from navigation import DIR, KEY, paths, read, CELL
+from scipy import ndimage as nd
 
 
 class Planner:
@@ -56,13 +58,18 @@ class Planner:
 if __name__ == "__main__":
     name = sys.argv[1]
     planner = Planner(name)
-    rows = json.loads((DIR / "base.scored.json").read_text())["rows"]
+    rows = infer(DIR / "base.json")["rows"]
     decision = rows[int(sys.argv[2])]["decisions"].get("stream")
     status, ij = planner.plan(decision, int(sys.argv[3]))
     path = paths(KEY)[1] / "profiles" / name / "request.json"
     path.write_text(
         json.dumps(
-            dict(frame=int(sys.argv[2]), goal=int(sys.argv[3]), status=status, ij=ij)
+            {
+                "frame": int(sys.argv[2]),
+                "goal": int(sys.argv[3]),
+                "status": status,
+                "ij": ij,
+            }
         )
     )
     print(status, round(max(0, len(ij) - 1) * CELL, 2), "m", path)

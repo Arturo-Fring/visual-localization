@@ -1,12 +1,13 @@
 """Re-estimate ROOM weights on one development building only."""
 
 import json
+
 import numpy as np
-from scipy.special import expit
-from decision import matrix, records, allowed
-from labels import Labels
-from train import fit
+from decision import allowed, matrix, records
 from inputs import ROOT
+from labels import Labels
+from scipy.special import expit
+from train import fit
 
 
 def samples(split):
@@ -47,9 +48,15 @@ def main():
         result = {"training": len(yy)}
         for name, model in [("source", w), ("both", original), ("rule", None)]:
             for tag in [other, "apartment_1"]:
-                counts = dict(
-                    n=0, known=0, accepted=0, correct=0, place=0, false=0, gross=0
-                )
+                counts = {
+                    "n": 0,
+                    "known": 0,
+                    "accepted": 0,
+                    "correct": 0,
+                    "place": 0,
+                    "false": 0,
+                    "gross": 0,
+                }
                 for s, t, rows, x, errors in test:
                     if s != tag:
                         continue

@@ -8,23 +8,24 @@ sys.path.extend(
         for name in ("cpu-geometry", "local-matching", "da3-small-cpu")
     ]
 )
-import json
 import argparse
+import json
+
 import numpy as np
 import rerun as rr
 import rerun.blueprint as bp
-from scipy import ndimage as nd
-from PIL import Image, ImageDraw
-from display import BG, BLUE, GOLD, GREY, MINT, RED, WHITE, font
-from palette import REGIONS
-from spatial import dots, lines, mesh, mapping
-from profiles import CELL, read
-from catalog import paths
 from bank import load
-from inputs import ROOT, Frames
-from infer import Policy
-from vision import features, match
 from build import register
+from catalog import paths
+from display import BG, BLUE, GOLD, GREY, MINT, RED, WHITE, font
+from infer import Policy
+from inputs import ROOT, Frames
+from palette import REGIONS
+from PIL import Image, ImageDraw
+from profiles import CELL, read
+from scipy import ndimage as nd
+from spatial import dots, lines, mapping, mesh
+from vision import features, match
 
 DEST = ROOT / "rerun"
 V = bp.Vertical
@@ -482,7 +483,7 @@ def query(job, frame=None):
         photo("chosen", refpic)
         p, d, _ = features(q, row["i"], "xfeat")
         pairs = match(desc, d)
-        good = set(tuple(pair) for pair in top["matches"]) if top else set()
+        good = {tuple(pair) for pair in top["matches"]} if top else set()
         mask = np.array([tuple(pair) in good for pair in pairs], bool)
         photo("matches", paired(rgb, refpic, p[pairs[:, 1]], uv[pairs[:, 0]], mask))
         board = Image.new("RGB", (880, 336), BG)
@@ -622,7 +623,7 @@ def edges(job):
         else:
             T, n, err, accepted = result
             outcome = "менее 15 инлайеров" if n < 15 else "нет подтверждающего цикла"
-        index.append(dict(t=t, i=i, j=j, status=outcome))
+        index.append({"t": t, "i": i, "j": j, "status": outcome})
         good = set(map(tuple, accepted)) if accepted is not None else set()
         photo(
             "pair",

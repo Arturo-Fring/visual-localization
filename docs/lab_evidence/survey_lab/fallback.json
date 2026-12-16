@@ -1,0 +1,105 @@
+{
+  "apartment_0/full": {
+    "virtual": {
+      "attempted": 107,
+      "accepted": 4,
+      "correct": 3,
+      "tight": 2,
+      "gross": 0,
+      "frames": [
+        140,
+        207,
+        229
+      ]
+    },
+    "hybrid": {
+      "attempted": 107,
+      "accepted": 1,
+      "correct": 1,
+      "tight": 0,
+      "gross": 0,
+      "frames": [
+        229
+      ]
+    },
+    "budget": {
+      "attempted": 107,
+      "accepted": 18,
+      "correct": 18,
+      "tight": 9,
+      "gross": 0,
+      "frames": [
+        1,
+        76,
+        90,
+        106,
+        140,
+        157,
+        167,
+        183,
+        193,
+        213,
+        229,
+        240,
+        241,
+        242,
+        259,
+        281,
+        285,
+        286
+      ]
+    }
+  },
+  "chess/submaps": {
+    "virtual": {
+      "attempted": 56,
+      "accepted": 1,
+      "correct": 1,
+      "tight": 0,
+      "gross": 0,
+      "frames": [
+        80
+      ]
+    },
+    "hybrid": {
+      "attempted": 56,
+      "accepted": 1,
+      "correct": 1,
+      "tight": 0,
+      "gross": 0,
+      "frames": [
+        80
+      ]
+    },
+    "budget": {
+      "attempted": 56,
+      "accepted": 21,
+      "correct": 21,
+      "tight": 4,
+      "gross": 0,
+      "frames": [
+        26,
+        27,
+        28,
+        33,
+        34,
+        35,
+        43,
+        52,
+        54,
+        55,
+        56,
+        64,
+        66,
+        67,
+        68,
+        69,
+        80,
+        95,
+        170,
+        173,
+        187
+      ]
+    }
+  }
+}

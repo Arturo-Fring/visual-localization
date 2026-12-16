@@ -1,14 +1,15 @@
 """Paired graph contrasts, loop failure audit and transfer of a six-DoF verifier."""
 
 import json
+
 import numpy as np
-from scipy.special import expit
-from inputs import ROOT, Frames
-from vision import angle
-from infer import Policy
 from evaluate import truth
-from train import fit
 from evidence import write
+from infer import Policy
+from inputs import ROOT, Frames
+from scipy.special import expit
+from train import fit
+from vision import angle
 
 
 def contrast(rows, left, right):
@@ -19,13 +20,13 @@ def contrast(rows, left, right):
     delta = np.array([correct(r, right) - correct(r, left) for r in rows])
     blocks = np.array([sum(delta[i : i + 30]) for i in range(0, len(delta), 30)])
     draws = np.random.default_rng(42).choice(blocks, (5000, len(blocks))).sum(1)
-    return dict(
-        blocks=blocks.tolist(),
-        delta=int(delta.sum()),
-        gains=int((delta > 0).sum()),
-        losses=int((delta < 0).sum()),
-        interval=np.percentile(draws, [2.5, 97.5]).tolist(),
-    )
+    return {
+        "blocks": blocks.tolist(),
+        "delta": int(delta.sum()),
+        "gains": int((delta > 0).sum()),
+        "losses": int((delta < 0).sum()),
+        "interval": np.percentile(draws, [2.5, 97.5]).tolist(),
+    }
 
 
 def error(h, r, poses):
@@ -89,32 +90,44 @@ def verify(rows, poses, w):
                     continue
             d, a = error(h, r, poses)
             accepted.append((r["known"], d, a, i))
-        results[mode] = dict(
-            accepted=len(accepted),
-            correct=sum(
+        results[mode] = {
+            "accepted": len(accepted),
+            "correct": sum(
                 int(k == 1 and d <= 0.5 and a <= 20) for k, d, a, _ in accepted
             ),
-            gross=[i for k, d, a, i in accepted if k == 1 and (d > 2 or a > 60)],
-            unknown=[i for k, d, a, i in accepted if k == -1],
-        )
+            "gross": [i for k, d, a, i in accepted if k == 1 and (d > 2 or a > 60)],
+            "unknown": [i for k, d, a, i in accepted if k == -1],
+        }
     return results
 
 
 def audit(folder, w):
     rows, poses = examples(folder)
     policy = Policy(folder)
+    # Keep exactly the same accepted frames and pose. Only change the address.
+    for row in rows:
+        if "isolated" not in row["decisions"]:
+            continue
+        eligible = [
+            h
+            for h in row["h"]
+            if h["score"] >= 9 and h["n"] >= 9 and h["area"] >= 0.025
+        ]
+        nearest = min(eligible, key=lambda h: np.linalg.norm(np.array(h["T"])[:3, 3]))
+        row["decisions"]["nearest"] = {"address": nearest["j"]}
     tag = folder.parent.name + "-" + folder.name
-    result = dict(
-        paired={
+    result = {
+        "paired": {
             b + "-" + a: contrast(rows, a, b)
             for a, b in [
                 ("isolated", "local"),
+                ("nearest", "local"),
                 ("local", "global"),
                 ("local", "graph"),
                 ("graph", "stream"),
             ]
         }
-    )
+    }
     links = {}
     for i, j, e in policy.links.edges(data=True):
         delta = np.linalg.inv(poses[j]) @ poses[i] @ policy.transform[i, j]
@@ -122,15 +135,15 @@ def audit(folder, w):
             (np.linalg.norm(delta[:3, 3]), angle(delta), i, j)
         )
     result["edges"] = {
-        kind: dict(
-            n=len(edges),
-            median=np.median(np.array(edges)[:, :2], axis=0).tolist(),
-            bad=[
+        kind: {
+            "n": len(edges),
+            "median": np.median(np.array(edges)[:, :2], axis=0).tolist(),
+            "bad": [
                 (i, j, round(float(d), 3), round(float(a), 1))
                 for d, a, i, j in edges
                 if d > 0.5 or a > 20
             ],
-        )
+        }
         for kind, edges in links.items()
     }
     for mode in ("base", "stress"):
@@ -153,16 +166,16 @@ def audit(folder, w):
                 times.append(x.get(method + "_seconds", 0) * 1000)
                 err.append(error(d, r, poses))
                 addr += int(d["address"] == r["truth"])
-            result[method] = dict(
-                median=np.median(err, axis=0).tolist(),
-                p90=np.percentile(err, 90, axis=0).tolist(),
-                addresses=addr,
-                tight=sum(int(d <= 0.05 and a <= 5) for d, a in err),
-                correct=sum(int(d <= 0.5 and a <= 20) for d, a in err),
-                updated=len(additional),
-                fresh=float(np.median(additional)) if additional else 0,
-                ms=float(np.median(times)),
-            )
+            result[method] = {
+                "median": np.median(err, axis=0).tolist(),
+                "p90": np.percentile(err, 90, axis=0).tolist(),
+                "addresses": addr,
+                "tight": sum(int(d <= 0.05 and a <= 5) for d, a in err),
+                "correct": sum(int(d <= 0.5 and a <= 20) for d, a in err),
+                "updated": len(additional),
+                "fresh": float(np.median(additional)) if additional else 0,
+                "ms": float(np.median(times)),
+            }
     for mode in ("black", "jump"):
         if not (folder / (mode + ".scored.json")).exists():
             continue
@@ -176,13 +189,13 @@ def audit(folder, w):
                     delay = j
                     break
             delays.append(delay)
-        result[mode] = dict(
-            delays=delays,
-            during=sum(
+        result[mode] = {
+            "delays": delays,
+            "during": sum(
                 int("stream" in r["decisions"] and 8 <= i % 30 < 13)
                 for i, r in enumerate(cur)
             ),
-        )
+        }
     return result
 
 

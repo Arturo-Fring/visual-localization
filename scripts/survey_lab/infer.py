@@ -1,9 +1,11 @@
 """Causal station decisions, independent of the scoring frame."""
 
+import itertools
 import json
 import time
-import numpy as np
+
 import networkx as nx
+import numpy as np
 from vision import angle
 
 
@@ -35,7 +37,7 @@ class Policy:
             )
             for k, path in paths.items():
                 T = np.eye(4)
-                for a, b in zip(path, path[1:]):
+                for a, b in itertools.pairwise(path):
                     T = T @ self.transform[a, b]
                 nearby[k] = T
             self.local[j] = nearby
@@ -48,7 +50,12 @@ class Policy:
         hs = row["h"]
         first = refs[row["attempts"][0]][0]
         output = {
-            "retrieval": dict(j=first, address=first, T=np.eye(4).tolist(), score=0)
+            "retrieval": {
+                "j": first,
+                "address": first,
+                "T": np.eye(4).tolist(),
+                "score": 0,
+            }
         }
         if not hs:
             self.last = None
@@ -98,9 +105,13 @@ class Policy:
                     neighborhood,
                     key=lambda k: np.linalg.norm(neighborhood[k][:3, 3] - p),
                 )
-            output[mode] = dict(
-                j=j, address=address, T=h["T"], ref=h["ref"], score=h[field]
-            )
+            output[mode] = {
+                "j": j,
+                "address": address,
+                "T": h["T"],
+                "ref": h["ref"],
+                "score": h[field],
+            }
         self.last = output.get("stream")
         return output
 

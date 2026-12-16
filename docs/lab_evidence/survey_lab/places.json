@@ -1,0 +1,65 @@
+{
+  "retrieval": {
+    "known": 235,
+    "correct": 126,
+    "wrong": 66,
+    "outside": 32,
+    "abstained": 76
+  },
+  "isolated": {
+    "known": 235,
+    "correct": 113,
+    "wrong": 19,
+    "outside": 19,
+    "abstained": 149
+  },
+  "local": {
+    "known": 235,
+    "correct": 136,
+    "wrong": 5,
+    "outside": 13,
+    "abstained": 146
+  },
+  "global": {
+    "known": 235,
+    "correct": 146,
+    "wrong": 4,
+    "outside": 16,
+    "abstained": 134
+  },
+  "graph": {
+    "known": 235,
+    "correct": 138,
+    "wrong": 5,
+    "outside": 14,
+    "abstained": 143
+  },
+  "stream": {
+    "known": 235,
+    "correct": 141,
+    "wrong": 5,
+    "outside": 14,
+    "abstained": 140
+  },
+  "projection": {
+    "known": 235,
+    "correct": 152,
+    "wrong": 4,
+    "outside": 10,
+    "abstained": 134
+  },
+  "stream_xy": {
+    "known": 235,
+    "correct": 156,
+    "wrong": 4,
+    "outside": 10,
+    "abstained": 130
+  },
+  "fresh_xy": {
+    "known": 235,
+    "correct": 153,
+    "wrong": 4,
+    "outside": 9,
+    "abstained": 134
+  }
+}

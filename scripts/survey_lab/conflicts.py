@@ -2,12 +2,13 @@
 
 import json
 import sys
+
 import numpy as np
-from vision import move, lift, angle
-from infer import Policy
-from inputs import ROOT, Frames
 from evaluate import truth
 from evidence import write
+from infer import Policy
+from inputs import ROOT, Frames
+from vision import angle, lift, move
 
 
 def cross(i, j, T, depth, K):
@@ -57,15 +58,15 @@ def inspect(name):
             delta = np.linalg.inv(T) @ policy.transform[i, k] @ policy.transform[k, j]
             cycles.append(np.linalg.norm(delta[:3, 3]) < 0.15 and angle(delta) < 6)
         records.append(
-            dict(
-                i=i,
-                j=j,
-                loop=e["loop"],
-                n=int(n),
-                ratio=float(mismatch / max(1, n)),
-                cycles=len(cycles),
-                agree=int(sum(cycles)),
-            )
+            {
+                "i": i,
+                "j": j,
+                "loop": e["loop"],
+                "n": int(n),
+                "ratio": float(mismatch / max(1, n)),
+                "cycles": len(cycles),
+                "agree": int(sum(cycles)),
+            }
         )
     (ROOT / (name.replace("/", "-") + "-conflicts.json")).write_text(
         json.dumps(records)

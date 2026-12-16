@@ -1,18 +1,19 @@
 """Supply the existing ROOM floor estimator and Studio with measured survey data."""
 
 import json
+
 import cv2
 import numpy as np
+from bank import load
+from catalog import paths
+from floorplan import compute
+from inputs import ROOT
+from profiles import CELL, auto, build, config, inputs, read
 from scipy import ndimage as nd
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 from scipy.spatial.transform import Rotation
-from catalog import paths
-from floorplan import compute
-from profiles import auto, build, inputs, config, CELL, read
-from bank import load
-from inputs import ROOT
-from vision import move, lift
+from vision import lift, move
 
 KEY = "survey"
 DIR = ROOT / "apartment_0/full"
@@ -84,13 +85,13 @@ def prepare():
     compute(mode, site)
     grid, data = inputs(KEY)
     # Two deterministic endpoints in the largest measured component.
-    cfg = dict(side=0.45, height=0.52, clearance=0.075, slope=12, step=0.045)
+    cfg = {"side": 0.45, "height": 0.52, "clearance": 0.075, "slope": 12, "step": 0.045}
     result = auto(grid, data, config(cfg))
     labels, _ = nd.label(result["reason"] == 0)
     ij = np.argwhere(labels == np.bincount(labels.ravel())[1:].argmax() + 1)
     ends = [ij[0], ij[-1]]
     build(KEY, cfg, ends=ends, name="base")
-    folder, meta, g = read(KEY, "base")
+    _folder, meta, g = read(KEY, "base")
     print(meta["stats"], "cells", len(g["path"]))
     # The editor uses a top-down preview only. Compute from measured colors.
     size = np.array(grid["floor"].shape) * 4

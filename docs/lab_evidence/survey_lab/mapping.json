@@ -41,6 +41,34 @@
     "feature_seconds": 7.654087395978422,
     "build_cached": 11.361260904999654
   },
+  "3_sitting_xyz/masked": {
+    "components": 5,
+    "site": "3_sitting_xyz",
+    "variant": "masked",
+    "seen": 231,
+    "selected": 84,
+    "skipped": 0,
+    "last": 690,
+    "end": 690,
+    "loops": 128,
+    "accepted": 46,
+    "feature_seconds": 5.831065825004771,
+    "build_cached": 9.361636023997562
+  },
+  "3_sitting_xyz/submaps": {
+    "components": 1,
+    "site": "3_sitting_xyz",
+    "variant": "submaps",
+    "seen": 231,
+    "selected": 7,
+    "skipped": 0,
+    "last": 672,
+    "end": 690,
+    "loops": 3,
+    "accepted": 2,
+    "feature_seconds": 5.831065825004771,
+    "build_cached": 7.512212672001624
+  },
   "3_walking_xyz/masked": {
     "components": 1,
     "site": "3_walking_xyz",

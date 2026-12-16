@@ -2,7 +2,7 @@
 
 import json
 from pathlib import Path
-import numpy as np
+
 from rerun.experimental import RrdReader
 
 ROOT = Path(".lab/survey_lab/rerun")

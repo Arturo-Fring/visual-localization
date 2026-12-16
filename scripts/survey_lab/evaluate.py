@@ -2,10 +2,11 @@
 
 import json
 import sys
+
 import numpy as np
-from scipy.spatial.transform import Rotation
-from inputs import Frames, ROOT, closest
 from infer import infer
+from inputs import ROOT, Frames, closest
+from scipy.spatial.transform import Rotation
 from vision import angle
 
 
@@ -91,12 +92,12 @@ def evaluate(path):
             for name, mats in [("local", base), ("world", poses), ("raw", raw)]:
                 delta = np.linalg.inv(q) @ mats[j] @ d["T"]
                 d[name] = [float(np.linalg.norm(delta[:3, 3])), float(angle(delta))]
-    summary = dict(
-        errors=None if disconnected else errors,
-        bytes=report["bank_bytes"],
-        refs=len(report["refs"]),
-        setup=report["setup"],
-    )
+    summary = {
+        "errors": None if disconnected else errors,
+        "bytes": report["bank_bytes"],
+        "refs": len(report["refs"]),
+        "setup": report["setup"],
+    }
     rows = report["rows"]
     summary.update(
         total=len(rows),
@@ -106,7 +107,12 @@ def evaluate(path):
         attempts=np.mean([len(r["attempts"]) for r in rows]),
         ms=np.percentile(
             [
-                1000 * (r["features"] + r["search"] + r["decision_seconds"])
+                1000
+                * (
+                    r["features"]
+                    + r["search"]
+                    + (0 if "logged" in r else r["decision_seconds"])
+                )
                 for r in rows
             ],
             [50, 95],
@@ -117,21 +123,21 @@ def evaluate(path):
         known = [r for r in accepted if r["known"] == 1]
         decisions = [r["decisions"][method] for r in known]
 
-        def hits(key):
+        def hits(key, decisions=decisions):
             return sum(d[key][0] <= 0.5 and d[key][1] <= 20 for d in decisions)
 
-        summary[method] = dict(
-            accepted=len(accepted),
-            known_answers=len(known),
-            addresses=sum(
+        summary[method] = {
+            "accepted": len(accepted),
+            "known_answers": len(known),
+            "addresses": sum(
                 r["decisions"][method]["address"] == r["truth"] for r in known
             ),
-            local=hits("local"),
-            world=None if disconnected else hits("world"),
-            raw=None if disconnected else hits("raw"),
-            gross=sum(d["local"][0] > 2 or d["local"][1] > 60 for d in decisions),
-            false=sum(r["known"] == -1 for r in accepted),
-        )
+            "local": hits("local"),
+            "world": None if disconnected else hits("world"),
+            "raw": None if disconnected else hits("raw"),
+            "gross": sum(d["local"][0] > 2 or d["local"][1] > 60 for d in decisions),
+            "false": sum(r["known"] == -1 for r in accepted),
+        }
     report["summary"] = summary
     path.with_suffix(".scored.json").write_text(json.dumps(report, allow_nan=False))
     path.with_suffix(".metrics.json").write_text(json.dumps(summary, indent=2))

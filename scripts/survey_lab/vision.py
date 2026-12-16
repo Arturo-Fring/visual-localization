@@ -1,7 +1,8 @@
 """CPU descriptors and geometry shared by mapping and RGB localization."""
 
-from functools import lru_cache
 import time
+from functools import lru_cache
+
 import cv2
 import numpy as np
 from inputs import ROOT
@@ -101,6 +102,7 @@ def angle(T):
 
 if __name__ == "__main__":
     import sys
+
     from inputs import Frames
 
     for site in sys.argv[2:]:

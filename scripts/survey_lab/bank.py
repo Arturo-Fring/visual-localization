@@ -1,11 +1,13 @@
 """Station-local observations, real or projected from measured RGB-D."""
 
-import cv2
+import itertools
 import json
-import numpy as np
 from functools import lru_cache
-from scipy.spatial.transform import Rotation
+
+import cv2
+import numpy as np
 from inputs import ROOT, Frames
+from scipy.spatial.transform import Rotation
 from vision import extract, features, lift, move
 
 
@@ -68,7 +70,7 @@ def project(frames, ids, poses, target):
 def synthetic(frames, out, m, indices):
     folder = out / "virtual"
     folder.mkdir(exist_ok=True)
-    for a, b in zip(indices, indices[1:]):
+    for a, b in itertools.pairwise(indices):
         if b <= a or ("component" in m and m["component"][a] != m["component"][b]):
             continue
         path = folder / f"{a}-{b}.npz"
@@ -134,7 +136,7 @@ def load(site, variant, mode):
         synthetic(frames, out, m, indices)
         if mode == "virtual":
             refs = []
-        for a, b in zip(indices, indices[1:]):
+        for a, b in itertools.pairwise(indices):
             if "component" in m and m["component"][a] != m["component"][b]:
                 continue
             with np.load(out / "virtual" / f"{a}-{b}.npz") as r:

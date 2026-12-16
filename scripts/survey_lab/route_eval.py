@@ -2,10 +2,11 @@
 
 import json
 from collections import Counter
+
 import numpy as np
 from control import align
-from route import Planner, DIR, CELL
 from inputs import ROOT
+from route import CELL, DIR, Planner
 
 
 def audit():
@@ -24,12 +25,12 @@ def audit():
     out = {}
     for key, ij in [("route", p.g["path"]), ("map", np.argwhere(p.cc > 0))]:
         d = clearance(ij)
-        out[key] = dict(
-            cells=len(d),
-            margin_25=int(sum(d >= 0.25)),
-            margin_45=int(sum(d >= 0.45)),
-            min_m=float(d.min()),
-        )
+        out[key] = {
+            "cells": len(d),
+            "margin_25": int(sum(d >= 0.25)),
+            "margin_45": int(sum(d >= 0.45)),
+            "min_m": float(d.min()),
+        }
     rows = json.loads((DIR / "base.scored.json").read_text())["rows"]
     # A distant endpoint in the principal connected region.
     goal = int(p.g["names"][-1])
@@ -63,12 +64,12 @@ def audit():
         x, y = center
         occ[x - rad : x + rad + 1, y - rad : y + rad + 1] = True
         code, alt = Planner(blocked=occ).plan(h, goal)
-        out[label] = dict(
-            cell=center.tolist(),
-            radius_cells=rad,
-            status=code,
-            alternative=(len(alt) - 1) * CELL if alt else None,
-        )
+        out[label] = {
+            "cell": center.tolist(),
+            "radius_cells": rad,
+            "status": code,
+            "alternative": (len(alt) - 1) * CELL if alt else None,
+        }
     print(out)
     (ROOT / "route.json").write_text(json.dumps(out, indent=2))
 

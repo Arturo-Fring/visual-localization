@@ -1,15 +1,16 @@
 """RGB-D survey. A station is an observed keyframe with its own camera coordinates."""
 
+import json
 import sys
 import time
-import json
+
 import networkx as nx
 import numpy as np
+from inputs import DEPTHS, ROOT, Frames
 from scipy.optimize import least_squares
 from scipy.sparse import lil_matrix
 from scipy.spatial.transform import Rotation
-from inputs import Frames, ROOT, DEPTHS
-from vision import angle, features, move, match, lift, solve
+from vision import angle, features, lift, match, move, solve
 
 
 def register(a, b, K):
@@ -209,34 +210,34 @@ def build(site, variant):
     out = ROOT / site / variant
     out.mkdir(exist_ok=True, parents=True)
     links = [
-        dict(
-            i=int(i),
-            j=int(j),
-            T=e["T"].tolist(),
-            inliers=e["n"],
-            residual=e["err"],
-            loop=e["loop"],
-            matches=e["matches"].tolist(),
-        )
+        {
+            "i": int(i),
+            "j": int(j),
+            "T": e["T"].tolist(),
+            "inliers": e["n"],
+            "residual": e["err"],
+            "loop": e["loop"],
+            "matches": e["matches"].tolist(),
+        }
         for i, j, e in graph.edges(data=True)
     ]
     np.savez(
         out / "map.npz", K=K, ids=chosen, raw=raw, poses=poses, component=component
     )
-    info = dict(
-        components=int(component.max() + 1),
-        site=site,
-        variant=variant,
-        seen=len(ids),
-        selected=len(chosen),
-        skipped=skipped,
-        last=chosen[-1],
-        end=ids[-1],
-        loops=len(loops),
-        accepted=sum(e["loop"] for e in links),
-        feature_seconds=feature_cost,
-        build_cached=time.perf_counter() - begin,
-    )
+    info = {
+        "components": int(component.max() + 1),
+        "site": site,
+        "variant": variant,
+        "seen": len(ids),
+        "selected": len(chosen),
+        "skipped": skipped,
+        "last": chosen[-1],
+        "end": ids[-1],
+        "loops": len(loops),
+        "accepted": sum(e["loop"] for e in links),
+        "feature_seconds": feature_cost,
+        "build_cached": time.perf_counter() - begin,
+    }
     (out / "links.json").write_text(json.dumps(links))
     (out / "summary.json").write_text(json.dumps(info))
     print({**info, "skipped": len(skipped)}, flush=True)

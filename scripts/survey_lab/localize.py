@@ -3,11 +3,12 @@
 import json
 import sys
 import time
+
 import cv2
 import numpy as np
-from inputs import ROOT, Frames
-from vision import features, extract, match, solve
 from bank import load, persons
+from inputs import ROOT, Frames
+from vision import extract, features, match, solve
 
 
 def vlad(d, centers):
@@ -34,7 +35,7 @@ def dictionary(refs):
 
 
 def verify(ref, p, d, K, rank, similarity):
-    j, virtual, pixels, desc, xyz = ref
+    _j, _virtual, _pixels, desc, _xyz = ref
     i, k = match(desc, d).T
     return fit_pairs(ref, p, i, k, K, rank, similarity)
 
@@ -48,19 +49,19 @@ def fit_pairs(ref, p, i, k, K, rank, similarity):
     area = np.prod(np.ptp(p[k[ok]], axis=0)) / (480 * 360)
     n = len(ok)
     score = n * np.sqrt(n / len(i)) * min(1, area / 0.08) / (1 + err / 3)
-    return dict(
-        j=j,
-        v=virtual,
-        T=pose.tolist(),
-        n=n,
-        total=len(i),
-        err=err,
-        area=float(area),
-        rank=rank,
-        sim=float(similarity),
-        score=float(score),
-        matches=np.c_[i[ok], k[ok]].tolist(),
-    )
+    return {
+        "j": j,
+        "v": virtual,
+        "T": pose.tolist(),
+        "n": n,
+        "total": len(i),
+        "err": err,
+        "area": float(area),
+        "rank": rank,
+        "sim": float(similarity),
+        "score": float(score),
+        "matches": np.c_[i[ok], k[ok]].tolist(),
+    }
 
 
 def propagate(prev, image, refs, K):
@@ -99,7 +100,7 @@ def perturb(image, mode, i):
 def run(site, variant, mode):
     start = time.perf_counter()
     cv2.setRNGSeed(42)
-    f, m, refs, kind = load(site, variant, mode)
+    _f, m, refs, kind = load(site, variant, mode)
     centers = dictionary(refs)
     index = np.array([vlad(r[3], centers) for r in refs])
     nbytes = (
@@ -119,6 +120,7 @@ def run(site, variant, mode):
     rows = []
     previous = None
     state = None
+    prev_station = None
     for t, i in enumerate(q.queries()):
         if t % 30 == 0:
             previous = None
@@ -134,15 +136,15 @@ def run(site, variant, mode):
                 if state:
                     h = state[1]
                     rows.append(
-                        dict(
-                            i=i,
-                            clip=t // 30,
-                            features=0.0,
-                            search=time.perf_counter() - tick,
-                            attempts=[h["ref"]],
-                            global_search=False,
-                            h=[h],
-                        )
+                        {
+                            "i": i,
+                            "clip": t // 30,
+                            "features": 0.0,
+                            "search": time.perf_counter() - tick,
+                            "attempts": [h["ref"]],
+                            "global_search": False,
+                            "h": [h],
+                        }
                     )
                     continue
             p, d = extract(image, kind)
@@ -197,25 +199,25 @@ def run(site, variant, mode):
         if live:
             state = (gray, best, p) if previous is not None else None
         rows.append(
-            dict(
-                i=i,
-                clip=t // 30,
-                features=cost,
-                search=time.perf_counter() - tick,
-                attempts=attempts,
-                global_search=bool(stage),
-                h=hypotheses,
-            )
+            {
+                "i": i,
+                "clip": t // 30,
+                "features": cost,
+                "search": time.perf_counter() - tick,
+                "attempts": attempts,
+                "global_search": bool(stage),
+                "h": hypotheses,
+            }
         )
-    report = dict(
-        site=site,
-        variant=variant,
-        mode=mode,
-        bank_bytes=nbytes,
-        setup=setup,
-        refs=[(j, v) for j, v, *_ in refs],
-        rows=rows,
-    )
+    report = {
+        "site": site,
+        "variant": variant,
+        "mode": mode,
+        "bank_bytes": nbytes,
+        "setup": setup,
+        "refs": [(j, v) for j, v, *_ in refs],
+        "rows": rows,
+    }
     (out / (mode + ".json")).write_text(json.dumps(report, allow_nan=False))
     print(
         site,

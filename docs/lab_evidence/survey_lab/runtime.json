@@ -1,0 +1,134 @@
+{
+  "1_room/submaps/always": {
+    "setup": 0.6131736509996699,
+    "n": 159,
+    "median": 57.380174002901185,
+    "mean": 57.447215836553184,
+    "p95": 59.694079102700925,
+    "rss_mib": 341.4609375,
+    "package_bytes": 4267033,
+    "global_searches": 159,
+    "flow": 0
+  },
+  "1_room/submaps/four": {
+    "setup": 0.6159309559989197,
+    "n": 159,
+    "median": 39.67051999643445,
+    "mean": 39.64062027681971,
+    "p95": 41.55265470108134,
+    "rss_mib": 341.80078125,
+    "package_bytes": 4267033,
+    "global_searches": 159,
+    "flow": 0
+  },
+  "1_room/submaps/online": {
+    "setup": 0.6236214519994974,
+    "n": 159,
+    "median": 8.243801999924472,
+    "mean": 29.373515270347085,
+    "p95": 57.39802299904113,
+    "rss_mib": 338.15625,
+    "package_bytes": 4267033,
+    "global_searches": 68,
+    "flow": 83
+  },
+  "apartment_0/full/always": {
+    "setup": 0.7704537960016751,
+    "n": 300,
+    "median": 58.30230100036715,
+    "mean": 58.474564503291425,
+    "p95": 61.89416204997542,
+    "rss_mib": 365.203125,
+    "package_bytes": 10563483,
+    "global_searches": 300,
+    "flow": 0
+  },
+  "apartment_0/full/four": {
+    "setup": 0.6260720219979703,
+    "n": 300,
+    "median": 39.01480750027986,
+    "mean": 38.9620016133631,
+    "p95": 41.07201605056616,
+    "rss_mib": 361.08203125,
+    "package_bytes": 10563483,
+    "global_searches": 300,
+    "flow": 0
+  },
+  "apartment_0/full/online": {
+    "setup": 0.6268250729990541,
+    "n": 300,
+    "median": 53.00586500015925,
+    "mean": 42.60280214331336,
+    "p95": 70.76696969870682,
+    "rss_mib": 358.5078125,
+    "package_bytes": 10563483,
+    "global_searches": 175,
+    "flow": 69
+  },
+  "chess/submaps/always": {
+    "setup": 0.6629409150009451,
+    "n": 200,
+    "median": 61.289316499824054,
+    "mean": 61.41929902483753,
+    "p95": 65.11081845055742,
+    "rss_mib": 343.6875,
+    "package_bytes": 2266698,
+    "global_searches": 200,
+    "flow": 0
+  },
+  "chess/submaps/four": {
+    "setup": 0.651665552999475,
+    "n": 200,
+    "median": 44.55377799968119,
+    "mean": 44.51785737999671,
+    "p95": 46.9515828499425,
+    "rss_mib": 342.89453125,
+    "package_bytes": 2266698,
+    "global_searches": 200,
+    "flow": 0
+  },
+  "chess/submaps/online": {
+    "setup": 0.6202199500003189,
+    "n": 200,
+    "median": 9.310360499512171,
+    "mean": 28.516282004929963,
+    "p95": 63.81596794944925,
+    "rss_mib": 339.0078125,
+    "package_bytes": 2266698,
+    "global_searches": 72,
+    "flow": 121
+  },
+  "office/submaps/always": {
+    "setup": 0.7842818289973366,
+    "n": 300,
+    "median": 56.05330350044824,
+    "mean": 56.39033802331445,
+    "p95": 59.54340204734763,
+    "rss_mib": 459.34765625,
+    "package_bytes": 67515500,
+    "global_searches": 300,
+    "flow": 0
+  },
+  "office/submaps/four": {
+    "setup": 0.7406240890013578,
+    "n": 300,
+    "median": 38.636975001281826,
+    "mean": 38.94706532000176,
+    "p95": 41.59679575222981,
+    "rss_mib": 459.7109375,
+    "package_bytes": 67515500,
+    "global_searches": 300,
+    "flow": 0
+  },
+  "office/submaps/online": {
+    "setup": 0.7547087330021895,
+    "n": 300,
+    "median": 55.4856849994394,
+    "mean": 49.58720019991839,
+    "p95": 71.4664837501914,
+    "rss_mib": 459.55078125,
+    "package_bytes": 67515500,
+    "global_searches": 230,
+    "flow": 37
+  }
+}

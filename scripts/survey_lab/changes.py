@@ -2,13 +2,14 @@
 
 import json
 from collections import Counter
+
 import cv2
 import numpy as np
-from inputs import ROOT, Frames
-from infer import infer
 from bank import load
-from vision import move
 from evidence import write
+from infer import infer
+from inputs import ROOT, Frames
+from vision import move
 
 FOLDER = ROOT / "office/submaps"
 

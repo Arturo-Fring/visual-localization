@@ -1,10 +1,11 @@
 """Fresh Office route. Only this simulator and evaluation can access poses."""
 
-import sys
 import json
+import sys
 from pathlib import Path
-import numpy as np
+
 import cv2
+import numpy as np
 
 ROOT = Path(".lab/survey_lab")
 DIR = ROOT / "drives/office"
@@ -39,8 +40,8 @@ def panel(rgb, z, K, pose, clip, kind):
 
 
 def render():
-    from render import camera
     from raster import optical
+    from render import camera
 
     cam = camera("office")
     poses = np.load(DIR / "eval/poses.npy")[::4]
@@ -53,7 +54,7 @@ def render():
         summary[mode] = []
     for i, p in enumerate(poses):
         rgb, z = cam.capture(p[:3], optical(*p[3:]))
-        for mode in summary:
+        for mode, coverage in summary.items():
             img, frac = (
                 (rgb, 0)
                 if mode == "new"
@@ -61,7 +62,7 @@ def render():
                     rgb, z, cam.k, p, poses[i // 30 * 30 : i // 30 * 30 + 30], mode
                 )
             )
-            summary[mode].append(frac)
+            coverage.append(frac)
             file = DIR / mode / "rgb" / f"{i:05}.png"
             assert cv2.imwrite(
                 str(file), img[:, :, ::-1], [cv2.IMWRITE_PNG_COMPRESSION, 1]

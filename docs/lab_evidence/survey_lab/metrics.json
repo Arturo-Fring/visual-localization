@@ -755,6 +755,90 @@
       "false": 0
     }
   },
+  "1_room/submaps/always": {
+    "errors": {
+      "map": [
+        0.11340334455641787,
+        0.2073742961820929
+      ],
+      "chain": [
+        0.1070333899502583,
+        0.14538752804652982
+      ]
+    },
+    "bytes": 4267033,
+    "refs": 57,
+    "setup": 0.6131736509996699,
+    "total": 159,
+    "known": 159,
+    "unknown": 0,
+    "globals": 159,
+    "attempts": 8.0,
+    "ms": [
+      57.380174002901185,
+      59.694079102700925
+    ],
+    "retrieval": {
+      "accepted": 159,
+      "known_answers": 159,
+      "addresses": 45,
+      "local": 92,
+      "world": 51,
+      "raw": 40,
+      "gross": 31,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 64,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 86,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 101,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 86,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 86,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    }
+  },
   "1_room/submaps/base": {
     "errors": {
       "map": [
@@ -1007,6 +1091,174 @@
       "false": 0
     }
   },
+  "1_room/submaps/four": {
+    "errors": {
+      "map": [
+        0.11340334455641787,
+        0.2073742961820929
+      ],
+      "chain": [
+        0.1070333899502583,
+        0.14538752804652982
+      ]
+    },
+    "bytes": 4267033,
+    "refs": 57,
+    "setup": 0.6159309559989197,
+    "total": 159,
+    "known": 159,
+    "unknown": 0,
+    "globals": 159,
+    "attempts": 4.0,
+    "ms": [
+      39.67051999643445,
+      41.55265470108134
+    ],
+    "retrieval": {
+      "accepted": 159,
+      "known_answers": 159,
+      "addresses": 45,
+      "local": 92,
+      "world": 51,
+      "raw": 40,
+      "gross": 31,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 64,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 86,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 99,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 86,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 116,
+      "known_answers": 116,
+      "addresses": 86,
+      "local": 116,
+      "world": 116,
+      "raw": 116,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "1_room/submaps/online": {
+    "errors": {
+      "map": [
+        0.11340334455641787,
+        0.2073742961820929
+      ],
+      "chain": [
+        0.1070333899502583,
+        0.14538752804652982
+      ]
+    },
+    "bytes": 4267033,
+    "refs": 57,
+    "setup": 0.6236214519994974,
+    "total": 159,
+    "known": 159,
+    "unknown": 0,
+    "globals": 68,
+    "attempts": 4.150943396226415,
+    "ms": [
+      8.243801999924472,
+      57.39802299904113
+    ],
+    "retrieval": {
+      "accepted": 159,
+      "known_answers": 159,
+      "addresses": 53,
+      "local": 76,
+      "world": 42,
+      "raw": 32,
+      "gross": 31,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 118,
+      "known_answers": 118,
+      "addresses": 57,
+      "local": 118,
+      "world": 118,
+      "raw": 118,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 118,
+      "known_answers": 118,
+      "addresses": 88,
+      "local": 118,
+      "world": 118,
+      "raw": 118,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 118,
+      "known_answers": 118,
+      "addresses": 102,
+      "local": 118,
+      "world": 118,
+      "raw": 118,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 118,
+      "known_answers": 118,
+      "addresses": 88,
+      "local": 118,
+      "world": 118,
+      "raw": 118,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 119,
+      "known_answers": 119,
+      "addresses": 89,
+      "local": 119,
+      "world": 119,
+      "raw": 119,
+      "gross": 0,
+      "false": 0
+    }
+  },
   "1_room/submaps/stable": {
     "errors": {
       "map": [
@@ -1171,6 +1423,501 @@
       "local": 112,
       "world": 112,
       "raw": 112,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "3_sitting_xyz/masked/semantic": {
+    "errors": null,
+    "bytes": 2971200,
+    "refs": 84,
+    "setup": 2.570144399000128,
+    "total": 148,
+    "known": 148,
+    "unknown": 0,
+    "globals": 148,
+    "attempts": 8.0,
+    "ms": [
+      78.45751599597861,
+      80.26494239929889
+    ],
+    "retrieval": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 16,
+      "local": 89,
+      "world": null,
+      "raw": null,
+      "gross": 0,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 109,
+      "known_answers": 109,
+      "addresses": 9,
+      "local": 109,
+      "world": null,
+      "raw": null,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 109,
+      "known_answers": 109,
+      "addresses": 34,
+      "local": 109,
+      "world": null,
+      "raw": null,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 109,
+      "known_answers": 109,
+      "addresses": 38,
+      "local": 109,
+      "world": null,
+      "raw": null,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 143,
+      "known_answers": 143,
+      "addresses": 39,
+      "local": 143,
+      "world": null,
+      "raw": null,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 147,
+      "known_answers": 147,
+      "addresses": 41,
+      "local": 147,
+      "world": null,
+      "raw": null,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "3_sitting_xyz/submaps/base": {
+    "errors": {
+      "map": [
+        0.020890686299475127,
+        0.04141831171210153
+      ],
+      "chain": [
+        0.024842227874849812,
+        0.04142156434436825
+      ]
+    },
+    "bytes": 684096,
+    "refs": 7,
+    "setup": 0.03518446700036293,
+    "total": 148,
+    "known": 148,
+    "unknown": 0,
+    "globals": 148,
+    "attempts": 7.0,
+    "ms": [
+      51.101082004606724,
+      52.52970509882289
+    ],
+    "retrieval": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 102,
+      "local": 141,
+      "world": 139,
+      "raw": 142,
+      "gross": 0,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 108,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 127,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 139,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 127,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 127,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "3_sitting_xyz/submaps/flow": {
+    "errors": {
+      "map": [
+        0.020890686299475127,
+        0.04141831171210153
+      ],
+      "chain": [
+        0.024842227874849812,
+        0.04142156434436825
+      ]
+    },
+    "bytes": 684096,
+    "refs": 7,
+    "setup": 0.027744190003431868,
+    "total": 148,
+    "known": 148,
+    "unknown": 0,
+    "globals": 30,
+    "attempts": 2.2162162162162162,
+    "ms": [
+      6.465025500801858,
+      51.61977589941671
+    ],
+    "retrieval": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 103,
+      "local": 142,
+      "world": 140,
+      "raw": 143,
+      "gross": 0,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 104,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 125,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 142,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 125,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 125,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "3_sitting_xyz/submaps/semantic": {
+    "errors": {
+      "map": [
+        0.020890686299475127,
+        0.04141831171210153
+      ],
+      "chain": [
+        0.024842227874849812,
+        0.04142156434436825
+      ]
+    },
+    "bytes": 303648,
+    "refs": 7,
+    "setup": 0.2651334449983551,
+    "total": 148,
+    "known": 148,
+    "unknown": 0,
+    "globals": 148,
+    "attempts": 7.0,
+    "ms": [
+      73.61625200064736,
+      74.75496564966306
+    ],
+    "retrieval": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 43,
+      "local": 113,
+      "world": 112,
+      "raw": 114,
+      "gross": 0,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 41,
+      "known_answers": 41,
+      "addresses": 2,
+      "local": 41,
+      "world": 41,
+      "raw": 41,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 41,
+      "known_answers": 41,
+      "addresses": 39,
+      "local": 41,
+      "world": 41,
+      "raw": 41,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 41,
+      "known_answers": 41,
+      "addresses": 38,
+      "local": 41,
+      "world": 41,
+      "raw": 41,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 127,
+      "known_answers": 127,
+      "addresses": 120,
+      "local": 127,
+      "world": 127,
+      "raw": 127,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 142,
+      "known_answers": 142,
+      "addresses": 129,
+      "local": 142,
+      "world": 142,
+      "raw": 142,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "3_sitting_xyz/submaps/stable": {
+    "errors": {
+      "map": [
+        0.020890686299475127,
+        0.04141831171210153
+      ],
+      "chain": [
+        0.024842227874849812,
+        0.04142156434436825
+      ]
+    },
+    "bytes": 345408,
+    "refs": 7,
+    "setup": 0.06360207799662021,
+    "total": 148,
+    "known": 148,
+    "unknown": 0,
+    "globals": 148,
+    "attempts": 7.0,
+    "ms": [
+      47.77684500004398,
+      48.839398051495664
+    ],
+    "retrieval": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 39,
+      "local": 131,
+      "world": 131,
+      "raw": 131,
+      "gross": 0,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 59,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 130,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 141,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 130,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 130,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "3_sitting_xyz/submaps/stress": {
+    "errors": {
+      "map": [
+        0.020890686299475127,
+        0.04141831171210153
+      ],
+      "chain": [
+        0.024842227874849812,
+        0.04142156434436825
+      ]
+    },
+    "bytes": 684096,
+    "refs": 7,
+    "setup": 0.02763450400016154,
+    "total": 148,
+    "known": 148,
+    "unknown": 0,
+    "globals": 148,
+    "attempts": 7.0,
+    "ms": [
+      46.586338998167776,
+      47.262444650732505
+    ],
+    "retrieval": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 102,
+      "local": 141,
+      "world": 139,
+      "raw": 142,
+      "gross": 0,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 96,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 115,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 136,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 116,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 148,
+      "known_answers": 148,
+      "addresses": 116,
+      "local": 148,
+      "world": 148,
+      "raw": 148,
       "gross": 0,
       "false": 0
     }
@@ -1922,6 +2669,90 @@
       "false": 0
     }
   },
+  "apartment_0/full/always": {
+    "errors": {
+      "map": [
+        0.046130979606449865,
+        0.20726198984296526
+      ],
+      "chain": [
+        0.05213150773356497,
+        0.10859975444638277
+      ]
+    },
+    "bytes": 10563483,
+    "refs": 124,
+    "setup": 0.7704537960016751,
+    "total": 300,
+    "known": 300,
+    "unknown": 0,
+    "globals": 300,
+    "attempts": 8.0,
+    "ms": [
+      58.30230100036715,
+      61.89416204997542
+    ],
+    "retrieval": {
+      "accepted": 300,
+      "known_answers": 300,
+      "addresses": 44,
+      "local": 46,
+      "world": 43,
+      "raw": 42,
+      "gross": 76,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 213,
+      "known_answers": 213,
+      "addresses": 51,
+      "local": 211,
+      "world": 210,
+      "raw": 210,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 213,
+      "known_answers": 213,
+      "addresses": 157,
+      "local": 211,
+      "world": 210,
+      "raw": 210,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 213,
+      "known_answers": 213,
+      "addresses": 176,
+      "local": 211,
+      "world": 210,
+      "raw": 210,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 216,
+      "known_answers": 216,
+      "addresses": 158,
+      "local": 214,
+      "world": 213,
+      "raw": 213,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 218,
+      "known_answers": 218,
+      "addresses": 158,
+      "local": 216,
+      "world": 215,
+      "raw": 215,
+      "gross": 0,
+      "false": 0
+    }
+  },
   "apartment_0/full/base": {
     "errors": {
       "map": [
@@ -2510,6 +3341,90 @@
       "false": 0
     }
   },
+  "apartment_0/full/four": {
+    "errors": {
+      "map": [
+        0.046130979606449865,
+        0.20726198984296526
+      ],
+      "chain": [
+        0.05213150773356497,
+        0.10859975444638277
+      ]
+    },
+    "bytes": 10563483,
+    "refs": 124,
+    "setup": 0.6260720219979703,
+    "total": 300,
+    "known": 300,
+    "unknown": 0,
+    "globals": 300,
+    "attempts": 4.0,
+    "ms": [
+      39.01480750027986,
+      41.07201605056616
+    ],
+    "retrieval": {
+      "accepted": 300,
+      "known_answers": 300,
+      "addresses": 44,
+      "local": 46,
+      "world": 43,
+      "raw": 42,
+      "gross": 76,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 202,
+      "known_answers": 202,
+      "addresses": 48,
+      "local": 200,
+      "world": 199,
+      "raw": 199,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 202,
+      "known_answers": 202,
+      "addresses": 154,
+      "local": 200,
+      "world": 199,
+      "raw": 199,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 202,
+      "known_answers": 202,
+      "addresses": 171,
+      "local": 200,
+      "world": 199,
+      "raw": 199,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 206,
+      "known_answers": 206,
+      "addresses": 157,
+      "local": 204,
+      "world": 203,
+      "raw": 203,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 209,
+      "known_answers": 209,
+      "addresses": 158,
+      "local": 207,
+      "world": 206,
+      "raw": 206,
+      "gross": 0,
+      "false": 0
+    }
+  },
   "apartment_0/full/hybrid": {
     "errors": {
       "map": [
@@ -2758,6 +3673,90 @@
       "local": 216,
       "world": 215,
       "raw": 215,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "apartment_0/full/online": {
+    "errors": {
+      "map": [
+        0.046130979606449865,
+        0.20726198984296526
+      ],
+      "chain": [
+        0.05213150773356497,
+        0.10859975444638277
+      ]
+    },
+    "bytes": 10563483,
+    "refs": 124,
+    "setup": 0.6268250729990541,
+    "total": 300,
+    "known": 300,
+    "unknown": 0,
+    "globals": 175,
+    "attempts": 5.903333333333333,
+    "ms": [
+      53.00586500015925,
+      70.76696969870682
+    ],
+    "retrieval": {
+      "accepted": 300,
+      "known_answers": 300,
+      "addresses": 55,
+      "local": 34,
+      "world": 33,
+      "raw": 34,
+      "gross": 92,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 217,
+      "known_answers": 217,
+      "addresses": 49,
+      "local": 216,
+      "world": 215,
+      "raw": 215,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 217,
+      "known_answers": 217,
+      "addresses": 157,
+      "local": 216,
+      "world": 215,
+      "raw": 215,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 217,
+      "known_answers": 217,
+      "addresses": 179,
+      "local": 216,
+      "world": 215,
+      "raw": 215,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 219,
+      "known_answers": 219,
+      "addresses": 158,
+      "local": 218,
+      "world": 217,
+      "raw": 217,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 219,
+      "known_answers": 219,
+      "addresses": 158,
+      "local": 218,
+      "world": 217,
+      "raw": 217,
       "gross": 0,
       "false": 0
     }
@@ -3743,6 +4742,90 @@
       "false": 0
     }
   },
+  "chess/submaps/always": {
+    "errors": {
+      "map": [
+        0.08119234334717401,
+        0.13883724280049473
+      ],
+      "chain": [
+        0.07589389336726096,
+        0.12297716485486186
+      ]
+    },
+    "bytes": 2266698,
+    "refs": 30,
+    "setup": 0.6629409150009451,
+    "total": 200,
+    "known": 200,
+    "unknown": 0,
+    "globals": 200,
+    "attempts": 8.0,
+    "ms": [
+      61.289316499824054,
+      65.11081845055742
+    ],
+    "retrieval": {
+      "accepted": 200,
+      "known_answers": 200,
+      "addresses": 43,
+      "local": 63,
+      "world": 62,
+      "raw": 63,
+      "gross": 12,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 155,
+      "known_answers": 155,
+      "addresses": 58,
+      "local": 155,
+      "world": 155,
+      "raw": 155,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 155,
+      "known_answers": 155,
+      "addresses": 119,
+      "local": 155,
+      "world": 155,
+      "raw": 155,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 155,
+      "known_answers": 155,
+      "addresses": 120,
+      "local": 155,
+      "world": 155,
+      "raw": 155,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 160,
+      "known_answers": 160,
+      "addresses": 122,
+      "local": 160,
+      "world": 160,
+      "raw": 160,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 164,
+      "known_answers": 164,
+      "addresses": 124,
+      "local": 164,
+      "world": 164,
+      "raw": 164,
+      "gross": 0,
+      "false": 0
+    }
+  },
   "chess/submaps/base": {
     "errors": {
       "map": [
@@ -4247,6 +5330,90 @@
       "false": 0
     }
   },
+  "chess/submaps/four": {
+    "errors": {
+      "map": [
+        0.08119234334717401,
+        0.13883724280049473
+      ],
+      "chain": [
+        0.07589389336726096,
+        0.12297716485486186
+      ]
+    },
+    "bytes": 2266698,
+    "refs": 30,
+    "setup": 0.651665552999475,
+    "total": 200,
+    "known": 200,
+    "unknown": 0,
+    "globals": 200,
+    "attempts": 4.0,
+    "ms": [
+      44.55377799968119,
+      46.9515828499425
+    ],
+    "retrieval": {
+      "accepted": 200,
+      "known_answers": 200,
+      "addresses": 43,
+      "local": 63,
+      "world": 62,
+      "raw": 63,
+      "gross": 12,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 154,
+      "known_answers": 154,
+      "addresses": 55,
+      "local": 154,
+      "world": 154,
+      "raw": 154,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 154,
+      "known_answers": 154,
+      "addresses": 118,
+      "local": 154,
+      "world": 154,
+      "raw": 154,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 154,
+      "known_answers": 154,
+      "addresses": 120,
+      "local": 154,
+      "world": 154,
+      "raw": 154,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 158,
+      "known_answers": 158,
+      "addresses": 120,
+      "local": 158,
+      "world": 158,
+      "raw": 158,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 163,
+      "known_answers": 163,
+      "addresses": 122,
+      "local": 163,
+      "world": 163,
+      "raw": 163,
+      "gross": 0,
+      "false": 0
+    }
+  },
   "chess/submaps/hybrid": {
     "errors": {
       "map": [
@@ -4495,6 +5662,90 @@
       "local": 164,
       "world": 164,
       "raw": 164,
+      "gross": 0,
+      "false": 0
+    }
+  },
+  "chess/submaps/online": {
+    "errors": {
+      "map": [
+        0.08119234334717401,
+        0.13883724280049473
+      ],
+      "chain": [
+        0.07589389336726096,
+        0.12297716485486186
+      ]
+    },
+    "bytes": 2266698,
+    "refs": 30,
+    "setup": 0.6202199500003189,
+    "total": 200,
+    "known": 200,
+    "unknown": 0,
+    "globals": 72,
+    "attempts": 3.685,
+    "ms": [
+      9.310360499512171,
+      63.81596794944925
+    ],
+    "retrieval": {
+      "accepted": 200,
+      "known_answers": 200,
+      "addresses": 60,
+      "local": 51,
+      "world": 54,
+      "raw": 54,
+      "gross": 12,
+      "false": 0
+    },
+    "isolated": {
+      "accepted": 163,
+      "known_answers": 163,
+      "addresses": 54,
+      "local": 163,
+      "world": 163,
+      "raw": 163,
+      "gross": 0,
+      "false": 0
+    },
+    "local": {
+      "accepted": 163,
+      "known_answers": 163,
+      "addresses": 120,
+      "local": 163,
+      "world": 163,
+      "raw": 163,
+      "gross": 0,
+      "false": 0
+    },
+    "global": {
+      "accepted": 163,
+      "known_answers": 163,
+      "addresses": 125,
+      "local": 163,
+      "world": 163,
+      "raw": 163,
+      "gross": 0,
+      "false": 0
+    },
+    "graph": {
+      "accepted": 166,
+      "known_answers": 166,
+      "addresses": 123,
+      "local": 166,
+      "world": 166,
+      "raw": 166,
+      "gross": 0,
+      "false": 0
+    },
+    "stream": {
+      "accepted": 169,
+      "known_answers": 169,
+      "addresses": 125,
+      "local": 169,
+      "world": 169,
+      "raw": 169,
       "gross": 0,
       "false": 0
     }
@@ -5171,6 +6422,81 @@
       "false": 0
     }
   },
+  "office/submaps/always": {
+    "errors": null,
+    "bytes": 67515500,
+    "refs": 852,
+    "setup": 0.7842818289973366,
+    "total": 300,
+    "known": 209,
+    "unknown": 60,
+    "globals": 300,
+    "attempts": 8.0,
+    "ms": [
+      56.05330350044824,
+      59.54340204734763
+    ],
+    "retrieval": {
+      "accepted": 300,
+      "known_answers": 209,
+      "addresses": 7,
+      "local": 4,
+      "world": null,
+      "raw": null,
+      "gross": 131,
+      "false": 60
+    },
+    "isolated": {
+      "accepted": 129,
+      "known_answers": 104,
+      "addresses": 9,
+      "local": 100,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "local": {
+      "accepted": 129,
+      "known_answers": 104,
+      "addresses": 46,
+      "local": 100,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "global": {
+      "accepted": 129,
+      "known_answers": 104,
+      "addresses": 57,
+      "local": 100,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "graph": {
+      "accepted": 130,
+      "known_answers": 105,
+      "addresses": 47,
+      "local": 101,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "stream": {
+      "accepted": 133,
+      "known_answers": 108,
+      "addresses": 47,
+      "local": 103,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    }
+  },
   "office/submaps/base": {
     "errors": null,
     "bytes": 126026688,
@@ -5621,6 +6947,81 @@
       "false": 3
     }
   },
+  "office/submaps/four": {
+    "errors": null,
+    "bytes": 67515500,
+    "refs": 852,
+    "setup": 0.7406240890013578,
+    "total": 300,
+    "known": 209,
+    "unknown": 60,
+    "globals": 300,
+    "attempts": 4.0,
+    "ms": [
+      38.636975001281826,
+      41.59679575222981
+    ],
+    "retrieval": {
+      "accepted": 300,
+      "known_answers": 209,
+      "addresses": 7,
+      "local": 4,
+      "world": null,
+      "raw": null,
+      "gross": 131,
+      "false": 60
+    },
+    "isolated": {
+      "accepted": 119,
+      "known_answers": 95,
+      "addresses": 9,
+      "local": 91,
+      "world": null,
+      "raw": null,
+      "gross": 1,
+      "false": 3
+    },
+    "local": {
+      "accepted": 119,
+      "known_answers": 95,
+      "addresses": 44,
+      "local": 91,
+      "world": null,
+      "raw": null,
+      "gross": 1,
+      "false": 3
+    },
+    "global": {
+      "accepted": 119,
+      "known_answers": 95,
+      "addresses": 54,
+      "local": 91,
+      "world": null,
+      "raw": null,
+      "gross": 1,
+      "false": 3
+    },
+    "graph": {
+      "accepted": 120,
+      "known_answers": 96,
+      "addresses": 45,
+      "local": 91,
+      "world": null,
+      "raw": null,
+      "gross": 1,
+      "false": 3
+    },
+    "stream": {
+      "accepted": 123,
+      "known_answers": 99,
+      "addresses": 45,
+      "local": 93,
+      "world": null,
+      "raw": null,
+      "gross": 1,
+      "false": 3
+    }
+  },
   "office/submaps/new": {
     "errors": null,
     "bytes": 126026688,
@@ -5694,6 +7095,81 @@
       "raw": null,
       "gross": 3,
       "false": 0
+    }
+  },
+  "office/submaps/online": {
+    "errors": null,
+    "bytes": 67515500,
+    "refs": 852,
+    "setup": 0.7547087330021895,
+    "total": 300,
+    "known": 209,
+    "unknown": 60,
+    "globals": 230,
+    "attempts": 6.946666666666666,
+    "ms": [
+      55.4856849994394,
+      71.4664837501914
+    ],
+    "retrieval": {
+      "accepted": 300,
+      "known_answers": 209,
+      "addresses": 16,
+      "local": 1,
+      "world": null,
+      "raw": null,
+      "gross": 125,
+      "false": 60
+    },
+    "isolated": {
+      "accepted": 133,
+      "known_answers": 107,
+      "addresses": 9,
+      "local": 101,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "local": {
+      "accepted": 133,
+      "known_answers": 107,
+      "addresses": 46,
+      "local": 101,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "global": {
+      "accepted": 133,
+      "known_answers": 107,
+      "addresses": 53,
+      "local": 101,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "graph": {
+      "accepted": 134,
+      "known_answers": 108,
+      "addresses": 47,
+      "local": 102,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
+    },
+    "stream": {
+      "accepted": 138,
+      "known_answers": 112,
+      "addresses": 48,
+      "local": 105,
+      "world": null,
+      "raw": null,
+      "gross": 2,
+      "false": 3
     }
   },
   "office/submaps/stable": {

@@ -1,0 +1,74 @@
+{
+  "apartment_0/full": {
+    "map": 327,
+    "unique": 327,
+    "queries": 300,
+    "unique_queries": 300,
+    "duplicates": 0,
+    "turns": 1
+  },
+  "office/submaps": {
+    "map": 1517,
+    "unique": 1517,
+    "queries": 300,
+    "unique_queries": 300,
+    "duplicates": 0,
+    "turns": 4
+  },
+  "1_desk/full": {
+    "map": 113,
+    "unique": 113,
+    "queries": 72,
+    "unique_queries": 72,
+    "duplicates": 0,
+    "turns": 0
+  },
+  "1_desk2/submaps": {
+    "map": 118,
+    "unique": 118,
+    "queries": 75,
+    "unique_queries": 75,
+    "duplicates": 0,
+    "turns": 1
+  },
+  "1_room/submaps": {
+    "map": 250,
+    "unique": 250,
+    "queries": 159,
+    "unique_queries": 159,
+    "duplicates": 0,
+    "turns": 2
+  },
+  "3_walking_xyz/submaps": {
+    "map": 158,
+    "unique": 158,
+    "queries": 101,
+    "unique_queries": 101,
+    "duplicates": 0,
+    "turns": 0
+  },
+  "3_sitting_xyz/submaps": {
+    "map": 231,
+    "unique": 231,
+    "queries": 148,
+    "unique_queries": 148,
+    "duplicates": 0,
+    "turns": 0
+  },
+  "chess/submaps": {
+    "map": 334,
+    "unique": 334,
+    "queries": 200,
+    "unique_queries": 200,
+    "duplicates": 0,
+    "turns": 0
+  },
+  "office/new": {
+    "map": 1517,
+    "unique": 1517,
+    "queries": 450,
+    "unique_queries": 450,
+    "duplicates": 0,
+    "turns": 4
+  }
+}
