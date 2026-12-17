@@ -1,5 +1,7 @@
 # Survey Lab · один проход и локализация по RGB
 
+[Совместная проверка физической карты, графа и RGB-запросов](joint/README.md) · `bash scripts/survey_lab/joint/run.sh open`.
+
 [Выводы и числа](../../docs/SURVEY_LAB.md) · [Протокол до опытов](PROTOCOL.md) · [Машиночитаемые результаты](../../docs/lab_evidence/survey_lab)
 
 Все команды выполняются **из research-lab**. Просмотр существующих записей не требует вычисления признаков.

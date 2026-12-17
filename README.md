@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+17.12.2026 · [Survey Lab · общая карта и локальные опоры](docs/SURVEY_JOINT.md). [Запуск Rerun и STUDIO](scripts/survey_lab/joint/README.md) — `bash scripts/survey_lab/joint/run.sh open`.
+
 14.12.2026 · [Вклад графов в локализацию](docs/RELAY.md#вклад-графов-в-локализацию). При одних и тех же позах граф станций добавил 665 верных адресов на 8640 кадрах.
 
 14.12.2026 · [Relay и локализация на графе станций](docs/RELAY.md). Запуск разбора повторяющейся стены в Rerun через `bash scripts/studio/run.sh relay flow test`. На 8640 новых наблюдениях 8200 верных поз, 8070 адресов и 3 грубые ошибки.
