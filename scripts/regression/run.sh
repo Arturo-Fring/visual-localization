@@ -6,6 +6,36 @@ export J="$Z/joint" B="$E/joint" A=scripts/regression O=.lab/regression
 export PYTHONPATH="$A:$J:$PYTHONPATH"
 mkdir -p "$O" docs/lab_evidence/regression
 case "${1:-open}" in
+field) exec "$R/rerun" "$B/wheel/wheel-survey.rrd" ;;
+wheel-route) shift; exec "$C" "$J/wheel_map.py" route "$@" ;;
+wheel-guide) shift; exec "$C" "$J/wheel_map.py" guide "$A/passive.json" "$@" ;;
+field-record) "$R/python" "$A/field_view.py" ;;
+field-check)
+  "$C" "$A/field_score.py" check
+  "$R/rerun" rrd verify "$B/wheel/wheel-survey.rrd"
+  "$R/python" "$A/field_view.py" check ;;
+field-map)
+  "$C" "$A/wheel_survey.py" plan
+  "$P" "$A/wheel_survey.py" render
+  "$G" "$A/wheel_survey.py" cache
+  for stage in raw build review dense link physical free; do "$C" "$J/wheel_map.py" "$stage"; done
+  "$C" "$J/wheel_map.py" predict "$A/passive.json"
+  blender -b ../assets/dust2/dust2_layers.blend -t 3 --python-exit-code 1 --python "$A/wheel_control.py"
+  "$C" "$A/field_score.py" dust
+  "$C" "$A/budget.py"
+  bash "$0" field-record ;;
+corridor)
+  for id in 4 2; do "$C" "$A/loris.py" "$id"; done
+  "$C" "$A/loris.py" root
+  for name in corridor corridor2; do "$C" "$A/field_score.py" "$name"; done ;;
+field-controls)
+  "$C" "$A/renew.py"
+  "$C" "$A/renew.py" fallback
+  "$C" "$A/causal.py"
+  "$C" "$A/factors.py" intervene
+  "$C" "$A/confidence.py"
+  "$C" "$A/confidence.py" corridor2
+  "$C" "$A/confidence.py" noise ;;
 passive) exec "$R/rerun" "$B/181201/passive-office.rrd" "$B/181201/wheel-levels.rrd" ;;
 route|pack|live) exec "$C" "$A/sequence.py" "$@" ;;
 stairs)

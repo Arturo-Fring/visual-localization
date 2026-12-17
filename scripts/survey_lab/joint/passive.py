@@ -18,7 +18,7 @@ def patch(image, depth, K):
     return x[valid].astype("f"), gray[v, u]
 
 
-def agreement(template, gray, K, T):
+def agreement(template, gray, K, T, *, detail=False):
     """Корреляция по областям видимой части. Пустые области не голосуют."""
     x, ref = template
     p = move(x, np.linalg.inv(T)) @ K.T
@@ -44,10 +44,25 @@ def agreement(template, gray, K, T):
     bb = sums(b**2) - sums(b) ** 2 / den
     valid = (n >= 16) & (aa > 25 * n) & (bb > 25 * n)
     corr = ab[valid] / np.sqrt(aa[valid] * bb[valid])
+    if detail:
+        tiles = np.full(24, np.nan)
+        tiles[valid] = corr
+        return tiles
     return int(valid.sum()), float(np.median(corr)) if len(corr) else 0.0
 
 
-def information(x, K, T):
+def peak(template, gray, K, T):
+    """В скольких областях положение лучше четырёх сдвинутых альтернатив."""
+    tiles = agreement(template, gray, K, T, detail=True)
+    rivals = []
+    for dx, dy in [(12, 0), (-12, 0), (0, 12), (0, -12)]:
+        other = K.copy()
+        other[:2, 2] += [dx, dy]
+        rivals.append(agreement(template, gray, other, T, detail=True))
+    return int((tiles > np.max(rivals, axis=0)).sum())
+
+
+def information(x, K, T, *, propagate_noise=False):
     """Локальное приближение для правого возмущения камеры [м, рад]."""
     q = move(x, np.linalg.inv(T))
     z = q[:, 2]
@@ -56,7 +71,22 @@ def information(x, K, T):
     J[:, 1, 1] = K[1, 1] / z
     J[:, :, 2] = -q[:, :2] * K.diagonal()[:2] / z[:, None] ** 2
     A = np.concatenate([-J, J @ skew(q)], axis=2).reshape(-1, 6)
-    return A.T @ A / 1.5**2
+    if not propagate_noise:
+        return A.T @ A / 1.5**2
+    # Для невзвешенного PnP линеаризуем тот же оцениватель, не меняя инлайеры.
+    # Столбцы B — возмущения опорной точки от пикселя и дальности в её камере.
+    B = np.zeros((len(x), 3, 3))
+    B[:, 0, 0] = 1.5 * x[:, 2] / K[0, 0]
+    B[:, 1, 1] = 1.5 * x[:, 2] / K[1, 1]
+    B[:, :, 2] = x / x[:, 2:] * (0.008 + 0.002 * x[:, 2:] ** 2)
+    L = J @ np.asarray(T)[:3, :3].T @ B
+    G = np.linalg.pinv(A).reshape(6, len(x), 2).transpose(1, 0, 2)
+    pixel = 1.5**2 * np.einsum("nik,njk->ij", G, G)
+    effect = G @ L
+    independent = pixel + np.einsum("nik,njk->ij", effect, effect)
+    # Один и тот же сдвиг калибровки и масштаба глубины для всего опорного кадра.
+    common = effect.sum(0)
+    return pixel, independent, independent + common @ common.T
 
 
 class Geometry:
@@ -187,11 +217,53 @@ def select(bank, ordered, threshold=DEFAULT_LOGIT):
     return best, "single"
 
 
+def reseed(prior, gray, bank):
+    """Новые углы на прошлом RGB получают глубину из видимых шаблонов карты."""
+    from localize import fit_pairs
+    from optical import correspond
+    from scipy.spatial import cKDTree
+
+    last, h, _ = prior
+    pairs = correspond(last, gray)
+    if len(pairs) < 12:
+        return
+    j = h["j"]
+    prev = bank.P[j] @ h["T"]
+    rel = np.linalg.inv(prev) @ bank.P
+    use = (bank.components == bank.components[j]) & (rel[:, 2, 2] > 0.5)
+    delta = np.linalg.norm(rel[:, :3, 3], axis=1) + 2 * (1 - rel[:, 2, 2])
+    ids = np.flatnonzero(use)
+    ids = ids[np.argsort(delta[ids])[:3]]
+    if not len(ids):
+        return
+    xyz = np.vstack([move(bank.templates[k][0], rel[k]) for k in ids])
+    p = xyz[xyz[:, 2] > 0.25] @ bank.K.T
+    if len(p) < 3:
+        return
+    distance, i = cKDTree(p[:, :2] / p[:, 2:]).query(pairs[:, :2], k=3)
+    z = p[i, 2]
+    depth = np.median(z, axis=1)
+    valid = (distance[:, -1] < 9) & (np.ptp(z, axis=1) < 0.05 + 0.025 * depth)
+    start, end = np.split(pairs[valid], 2, axis=1)
+    if len(start) < 12:
+        return
+    rays = np.c_[start, np.ones(len(start))] @ np.linalg.inv(bank.K).T
+    x = move(rays * depth[valid, None], np.asarray(h["T"]))
+    idx = np.arange(len(x))
+    result = fit_pairs((j, False, None, None, x), end, idx, idx, bank.K, 0, -2.0)
+    if result and result["score"] >= 12 and result["area"] >= 0.04:
+        result.update(ref=j, flow=True, renewed=True)
+        return gray, result, end
+
+
 class Passive:
     """История хранит проверенные привязки. Прогноз сам по себе не публикуется."""
 
-    def __init__(self, bank, weights, flow=True):
+    def __init__(self, bank, weights, flow=True, *, renew=False):
         self.bank, self.weights, self.flow = bank, weights, flow
+        if renew not in (True, False, "fallback"):
+            raise ValueError(renew)
+        self.renew = renew
         self.reset()
 
     def reset(self):
@@ -223,16 +295,24 @@ class Passive:
             if candidate is not None:
                 best, reason = candidate, "linked"
             elif self.flow and self.age + dt <= 1.5:
-                proposal = propagate(prior, gray, bank.refs, bank.K)
-                if proposal:
-                    h = proposal[1]
-                    trace["lk"] = compact(h)
-                    if 2 * h["n"] - h["total"] > 1.645 * np.sqrt(
-                        h["total"]
-                    ) and bank.close(prior[1], h, dt):
-                        self.age += dt
-                        self.state = proposal
-                        return h, dict(trace, reason="flow", age=self.age)
+                modes = (False, True) if self.renew == "fallback" else (self.renew,)
+                for new in modes:
+                    if not new and prior[1].get("renewed"):
+                        continue
+                    proposal = (
+                        reseed(prior, gray, bank)
+                        if new
+                        else propagate(prior, gray, bank.refs, bank.K)
+                    )
+                    if proposal:
+                        h = proposal[1]
+                        trace["renew" if new else "lk"] = compact(h)
+                        if 2 * h["n"] - h["total"] > 1.645 * np.sqrt(
+                            h["total"]
+                        ) and bank.close(prior[1], h, dt):
+                            self.age += dt
+                            self.state = proposal
+                            return h, dict(trace, reason="flow", age=self.age)
         self.confirmed = consistent or reason == "linked"
         self.state = (gray, best, uv) if best is not None else None
         self.age = 0.0
@@ -251,13 +331,13 @@ class Passive:
 class Guided:
     """Привязка результата локализации к выбранной версии STUDIO Office."""
 
-    def __init__(self, path, profile="base"):
+    def __init__(self, path, profile="base", *, renew=False):
         from catalog import paths
         from profiles import read
         from route import Planner
 
         bank, weights = Observations.load(path)
-        self.model = Passive(bank, weights)
+        self.model = Passive(bank, weights, renew=renew)
         self.plan = Planner(profile, key="joint-office")
         n = len(self.plan.poses)
         np.testing.assert_array_equal(self.plan.poses, bank.P[:n])

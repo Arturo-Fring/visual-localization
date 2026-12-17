@@ -3,7 +3,7 @@
 import sys
 
 import numpy as np
-from relations import PAD, pack, reset
+from relations import pack, reset
 from visual import ROOT
 
 
@@ -51,12 +51,12 @@ def pick(score, allowed):
     return idx, take
 
 
-def forward(name, prob, valid, g):
+def forward(name, prob, valid, g, *, persistence=0.9, uniform_links=False):
     # Дискретный фильтр с явной массой вне представленных состояний.
     # Переход на равномерную глобальную инициализацию сохраняет шанс после переноса.
     n = len(valid)
     out = np.zeros_like(prob)
-    prior = np.zeros(PAD)
+    prior = np.zeros(valid.shape[1])
     starts = reset(name, n)
     for i in range(n):
         if starts[i]:
@@ -72,10 +72,10 @@ def forward(name, prob, valid, g):
         cost = (np.expm1(edge[:, :, 0]) / 10) ** 2 / (0.25**2 + dt**2) + (
             np.expm1(edge[:, :, 1]) / 10
         ) ** 2 / (0.15**2 + dt**2)
-        kernel = np.exp(-0.5 * cost) * link
+        kernel = link.astype(float) if uniform_links else np.exp(-0.5 * cost) * link
         kernel /= np.maximum(1, kernel.sum(0))
         motion = kernel @ prior
-        base = 0.9 * motion + (1 - 0.9 * motion.sum()) / ok.sum()
+        base = persistence * motion + (1 - persistence * motion.sum()) / ok.sum()
         post = prob[i].copy()
         post[:, 0] *= base * ok.sum()
         post /= post.sum(1, keepdims=True).clip(1e-10)

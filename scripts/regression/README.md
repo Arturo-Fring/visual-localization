@@ -79,3 +79,57 @@ bash scripts/regression/run.sh sequence
 Первая команда скачивает и проверяет [Stairs](https://www.microsoft.com/en-us/research/project/rgb-d-dataset-7-scenes/). Вторая повторяет вычисления, включая построение нового проезда, калибровку, пересборку пакета, измерение времени и контроль Rerun. Дополнительно к данным аудита нужны `.lab/dust2/global-survey`, `.lab/dust2/study/wheel-linked.json`, парные снимки и глубины досъёмки, признаки и matches Relay room-office, веса both, карта room_rooms. Отдельные режимы `pack`, `live`, `sequence-record` пересобирают пакет, рабочую последовательность или RRD. `sequence-check` сверяет готовые журналы с контрольными значениями, проверяет геометрию, физический путь, совпадение гипотез нескольких обходов, содержимое и все 450 тактов RRD. После изменения алгоритма сначала пересчитать предсказания. Не переиспользовать кэш при смене содержания кадров или весов под тем же именем.
 
 Стенд CPU Python 3.12.14, NumPy 1.26.4, SciPy 1.17.1, OpenCV 4.11.0, PyTorch 2.14.1+cpu. [XFeat e92685f](https://github.com/verlab/accelerated_features/tree/e92685f57f8318b18725c5c8c0bd28c7fe188d9a), SHA-256 весов `0f5187fd7bedd26c7fe6acc9685444493a165a35ecc087b33c2db3627f3ea10b`. Локальные журналы с хешами, входами и гипотезами в `.lab/survey_lab/joint/181201`. В Git только код, веса логистики и [численные сводки](../../docs/lab_evidence/regression/).
+
+<a id="field"></a>
+## Полная сеть Wheel и OpenLORIS · 18 декабря
+
+[Измерения и границы применимости](../../docs/FIELD_TRANSFER.md). Команды из корня research-lab. На рабочей машине уже подготовлены карты, ответы, контроль Blender и RRD. Для нового старта на Dust II нужны RGB 480×360, горизонтальный угол 80°, BGR при вызове API. Номера станций не совпадают с вершинами исходной сети.
+
+```bash
+A=scripts/regression/run.sh
+bash "$A" field
+bash "$A" wheel-guide .lab/survey_lab/joint/wheel/query/000008.png 442
+bash "$A" wheel-route 8 442
+bash "$A" wheel-route 8 311 free
+bash "$A" field-check
+bash "$A" sequence-check
+```
+
+В Rerun на шкале «кадр» выберите 8 для старта на станции 538, 968 для пары уровней, 1224 для движения. Вкладки показывают выбор опоры, проходимость с независимым контролем и дефицит наблюдений. Красные рёбра в просмотре **оставлены в плане**, так как результат проверки симулятором недоступен роботу. Зелёный путь до 442 выбран после сверки как демонстрация. Прохождение планов приводами не проверялось.
+
+* `wheel-guide` читает переданный файл с нуля, загружает VLAD и подгружает нужные опоры карты. Для потока создавать один `wheel_map.WheelGuide(weights)` и вызывать `step(image, dt, target)`. Здесь weights — массив `all` из [passive.json](passive.json). При новом старте сбросить `guide.model.reset()`. Для Office тот же резерв доступен через `passive.Guided(package, renew="fallback")`.
+* `wheel-route` использует сохранённый ответ по номеру запроса. Для обоих режимов стандартная геометрия — checked. Альтернативы для повтора по номеру — map, linked, free. Путь начинается в дискретном адресе. Подъезд от текущей точки к его центру не проверяется. `unknown` означает отсутствие позы, `disconnected` — нет маршрута.
+* В `.lab/survey_lab/joint/wheel/review.csv` отсортированы все 7 026 направлений. Номер файла RGB равен шести номерам станции плюс номер направления от нуля, то есть `6*station + yaw_deg/60`. Компонента здесь относится к предварительной карте map. Для изолированной станции bridge означает снять промежуточную позицию, repeat — проверить соседний ракурс с параллаксом, check — проверить запас ориентиров, supported — много совпадений. При смене сборки использовать номер станции.
+
+### Данные и повтор с нуля
+
+Нужны окружения [Survey Lab](../survey_lab/README.md), Blender 5.0.1, активы Dust II из предыдущих опытов, wheel-linked.json, локальные пакеты и результаты `sequence` для старых проездов. Воспроизведение полной карты требует EGL и CUDA. SHA-256 исходных файлов и зафиксированных ответов приведены в [field.sha256](../../docs/lab_evidence/regression/field.sha256). Для чистого пересчёта использовать отдельный каталог эксперимента без старых wheel, cache/xfeat/wheel и cache/*/corridor. Кэш привязан к плану и шагу выборки.
+
+Коридор получен по [инструкции авторов](https://github.com/lifelong-robotic-vision/OpenLORIS-Scene/blob/master/download.md) из [архива](https://huggingface.co/datasets/shixuesong/openloris-scene/tree/cbc03108723d08322b23d0338680bffa9404cce9/package). Нужны три члена tar без повторного скачивания остальных сцен. Учесть лицензию авторов. В Git нет RGB, весов, геометрии, архивов или RRD.
+
+```bash
+mkdir -p .lab/loris
+(
+  set -e
+  cd .lab/loris
+  url=https://huggingface.co/datasets/shixuesong/openloris-scene/resolve/cbc03108723d08322b23d0338680bffa9404cce9/package/corridor1-2_5-package.tar
+  for spec in 3:6075167744-9575025299 4:9575026176-12802380340 2:512-6075166922; do
+    i=${spec%:*}
+    if [[ ! -s $i.7z ]]; then
+      curl -fsSL --retry 4 -r "${spec#*:}" "$url?session=$i" -o "$i.7z.part"
+      mv "$i.7z.part" "$i.7z"
+    fi
+    grep "  .lab/loris/$i.7z$" ../../docs/lab_evidence/regression/field.sha256 | sed 's|.lab/loris/||' | sha256sum -c
+    extra=()
+    if [[ $i = 3 ]]; then extra+=("corridor1-3/aligned_depth/*"); fi
+    7z x -aos "$i.7z" "corridor1-$i/*.txt" "corridor1-$i/*.yaml" "corridor1-$i/color/*" "${extra[@]}"
+  done
+)
+A=scripts/regression/run.sh
+bash "$A" corridor
+bash "$A" field-controls
+bash "$A" field-map
+bash "$A" field-check
+```
+
+Для обновления только RRD есть `field-record`. Для проверки отдельных чисел использовать агрегаты в [lab_evidence/regression](../../docs/lab_evidence/regression/). Поэлементные ответы и контрольные позы сохраняются раздельно в `.lab/survey_lab/joint/`. Время работы не входит в критерии повторяемости. Различия BLAS, OpenCV, GPU могут изменить пограничные кандидаты. Полная запись `wheel/answers.json` содержит также замеры времени, её хеш относится к этому запуску.

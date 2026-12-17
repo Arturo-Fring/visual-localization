@@ -63,9 +63,9 @@ def segment(a,b,trees):
     return None
 
 
-def main():
+def scene_trees(source_graph=BASE/"grid-connected.json"):
     source,groups,_,_,props=rf.audit_assets(LAB.parent/"assets/dust2")
-    old=rf.read(BASE/"grid-connected.json")
+    old=rf.read(source_graph)
     assert old["scene_sha256"]==source["sha256"]["dust2_layers.blend"]
     physical,_=rf.classify(bpy.data.collections["COLLISION"].objects,groups)
     transform=np.eye(4)
@@ -79,6 +79,11 @@ def main():
     visual=[o for o in bpy.data.collections["VISUAL"].objects if o.type=="MESH"]
     visible=rf.tree(rf.mesh_layer(visual))
     trees=[("physical",world),("visual",visible)]+[("entity",rf.tree(layer)) for layer in props]
+    return world,visible,trees,old,source
+
+
+def main():
+    world,visible,trees,old,source=scene_trees()
     nav=rf.mesh_layer(list(bpy.data.collections["NAVIGATION"].objects))
     origin=np.array(old["origin_xy_m"])
     grid=rf.sample_grid(nav,STEP,origin)

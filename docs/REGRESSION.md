@@ -1,5 +1,7 @@
 # Аудит регрессий визуальной топологической локализации
 
+18.12.2026 · [Продолжение после 2acf6f6](FIELD_TRANSFER.md) — фильтр Relay, новые пары, шум ориентиров, контроль BA, полная Dust II и OpenLORIS.
+
 [Продолжение 18 декабря · банк, сопровождение, Stairs и Dust II](#passive)
 
 17 декабря 2026 · база 096f1e0 · [история и карта развития](REGRESSION_HISTORY.md) · [физические ограничения](REGRESSION_PHYSICS.md) · [протокол](../scripts/regression/PROTOCOL.md) · [запуск и Rerun](../scripts/regression/README.md) · [первичные таблицы](lab_evidence/regression/)

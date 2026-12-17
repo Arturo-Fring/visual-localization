@@ -1,0 +1,513 @@
+{
+ "relay": {
+  "unary": {
+   "ok": 437,
+   "gross": 0,
+   "reject": 12
+  },
+  "half": {
+   "ok": 440,
+   "gross": 0,
+   "reject": 9,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 3,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 441,
+   "gross": 0,
+   "reject": 8,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 4,
+   "lost": 0
+  },
+  "binary": {
+   "ok": 439,
+   "gross": 0,
+   "reject": 10,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 2,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 436,
+   "gross": 0,
+   "reject": 12,
+   "fixed": 0,
+   "spoiled": 1,
+   "recovered": 0,
+   "lost": 0
+  },
+  "no_reset": {
+   "ok": 441,
+   "gross": 0,
+   "reject": 8,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 4,
+   "lost": 0
+  },
+  "global": {
+   "ok": 441,
+   "gross": 0,
+   "reject": 8,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 4,
+   "lost": 0
+  },
+  "single_unary": {
+   "ok": 426,
+   "gross": 0,
+   "reject": 23,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 11
+  },
+  "single_filter": {
+   "ok": 427,
+   "gross": 0,
+   "reject": 21,
+   "fixed": 0,
+   "spoiled": 1,
+   "recovered": 1,
+   "lost": 10
+  },
+  "fusion_unary": {
+   "ok": 430,
+   "gross": 0,
+   "reject": 19,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 7
+  },
+  "fusion_filter": {
+   "ok": 433,
+   "gross": 0,
+   "reject": 15,
+   "fixed": 0,
+   "spoiled": 1,
+   "recovered": 3,
+   "lost": 6
+  },
+  "direct_unary": {
+   "ok": 433,
+   "gross": 0,
+   "reject": 16,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 4
+  },
+  "direct_filter": {
+   "ok": 433,
+   "gross": 0,
+   "reject": 15,
+   "fixed": 0,
+   "spoiled": 1,
+   "recovered": 1,
+   "lost": 4
+  },
+  "single_oracle": {
+   "available": 449,
+   "ok": 434
+  },
+  "fusion_oracle": {
+   "available": 449,
+   "ok": 437
+  },
+  "direct_oracle": {
+   "available": 449,
+   "ok": 438
+  },
+  "all_oracle": {
+   "available": 450,
+   "ok": 442
+  }
+ },
+ "new": {
+  "unary": {
+   "ok": 364,
+   "gross": 0,
+   "reject": 78
+  },
+  "half": {
+   "ok": 370,
+   "gross": 0,
+   "reject": 74,
+   "fixed": 2,
+   "spoiled": 0,
+   "recovered": 4,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 372,
+   "gross": 0,
+   "reject": 72,
+   "fixed": 2,
+   "spoiled": 0,
+   "recovered": 6,
+   "lost": 0
+  },
+  "binary": {
+   "ok": 364,
+   "gross": 0,
+   "reject": 78,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 353,
+   "gross": 0,
+   "reject": 87,
+   "fixed": 1,
+   "spoiled": 2,
+   "recovered": 3,
+   "lost": 13
+  },
+  "no_reset": {
+   "ok": 372,
+   "gross": 0,
+   "reject": 72,
+   "fixed": 2,
+   "spoiled": 0,
+   "recovered": 6,
+   "lost": 0
+  }
+ },
+ "hold": {
+  "unary": {
+   "ok": 377,
+   "gross": 3,
+   "reject": 66
+  },
+  "half": {
+   "ok": 384,
+   "gross": 4,
+   "reject": 57,
+   "fixed": 0,
+   "spoiled": 1,
+   "recovered": 8,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 385,
+   "gross": 3,
+   "reject": 57,
+   "fixed": 1,
+   "spoiled": 1,
+   "recovered": 9,
+   "lost": 1
+  },
+  "binary": {
+   "ok": 377,
+   "gross": 3,
+   "reject": 66,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 369,
+   "gross": 4,
+   "reject": 72,
+   "fixed": 0,
+   "spoiled": 2,
+   "recovered": 2,
+   "lost": 8
+  },
+  "no_reset": {
+   "ok": 385,
+   "gross": 3,
+   "reject": 57,
+   "fixed": 1,
+   "spoiled": 1,
+   "recovered": 9,
+   "lost": 1
+  }
+ },
+ "stairs01": {
+  "unary": {
+   "ok": 5,
+   "gross": 0,
+   "reject": 95
+  },
+  "half": {
+   "ok": 5,
+   "gross": 0,
+   "reject": 95,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 6,
+   "gross": 0,
+   "reject": 94,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 1,
+   "lost": 0
+  },
+  "binary": {
+   "ok": 5,
+   "gross": 0,
+   "reject": 95,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 6,
+   "gross": 0,
+   "reject": 94,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 1,
+   "lost": 0
+  },
+  "no_reset": {
+   "ok": 6,
+   "gross": 0,
+   "reject": 94,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 1,
+   "lost": 0
+  }
+ },
+ "stairs04": {
+  "unary": {
+   "ok": 67,
+   "gross": 0,
+   "reject": 32
+  },
+  "half": {
+   "ok": 68,
+   "gross": 0,
+   "reject": 31,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 1,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 68,
+   "gross": 0,
+   "reject": 31,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 2,
+   "lost": 1
+  },
+  "binary": {
+   "ok": 67,
+   "gross": 0,
+   "reject": 32,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 69,
+   "gross": 0,
+   "reject": 31,
+   "fixed": 1,
+   "spoiled": 0,
+   "recovered": 1,
+   "lost": 0
+  },
+  "no_reset": {
+   "ok": 68,
+   "gross": 0,
+   "reject": 31,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 2,
+   "lost": 1
+  }
+ },
+ "joined-stairs01": {
+  "unary": {
+   "ok": 58,
+   "gross": 0,
+   "reject": 41
+  },
+  "half": {
+   "ok": 62,
+   "gross": 0,
+   "reject": 37,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 4,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 69,
+   "gross": 0,
+   "reject": 30,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 11,
+   "lost": 0
+  },
+  "binary": {
+   "ok": 58,
+   "gross": 0,
+   "reject": 41,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 56,
+   "gross": 0,
+   "reject": 43,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 5,
+   "lost": 7
+  },
+  "no_reset": {
+   "ok": 69,
+   "gross": 0,
+   "reject": 30,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 11,
+   "lost": 0
+  }
+ },
+ "joined-stairs04": {
+  "unary": {
+   "ok": 80,
+   "gross": 0,
+   "reject": 19
+  },
+  "half": {
+   "ok": 82,
+   "gross": 0,
+   "reject": 17,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 2,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 83,
+   "gross": 0,
+   "reject": 16,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 3,
+   "lost": 0
+  },
+  "binary": {
+   "ok": 79,
+   "gross": 0,
+   "reject": 20,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 1
+  },
+  "shuffled": {
+   "ok": 76,
+   "gross": 0,
+   "reject": 24,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 1,
+   "lost": 5
+  },
+  "no_reset": {
+   "ok": 83,
+   "gross": 0,
+   "reject": 16,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 3,
+   "lost": 0
+  }
+ },
+ "studio": {
+  "unary": {
+   "ok": 385,
+   "gross": 0,
+   "reject": 58
+  },
+  "half": {
+   "ok": 387,
+   "gross": 2,
+   "reject": 54,
+   "fixed": 0,
+   "spoiled": 2,
+   "recovered": 4,
+   "lost": 0
+  },
+  "filter": {
+   "ok": 389,
+   "gross": 2,
+   "reject": 52,
+   "fixed": 1,
+   "spoiled": 2,
+   "recovered": 5,
+   "lost": 0
+  },
+  "binary": {
+   "ok": 385,
+   "gross": 0,
+   "reject": 58,
+   "fixed": 0,
+   "spoiled": 0,
+   "recovered": 0,
+   "lost": 0
+  },
+  "shuffled": {
+   "ok": 377,
+   "gross": 0,
+   "reject": 65,
+   "fixed": 0,
+   "spoiled": 1,
+   "recovered": 3,
+   "lost": 10
+  },
+  "no_reset": {
+   "ok": 388,
+   "gross": 2,
+   "reject": 53,
+   "fixed": 1,
+   "spoiled": 2,
+   "recovered": 5,
+   "lost": 1
+  },
+  "oracle": {
+   "ok": 416,
+   "available": 450
+  },
+  "slow": {
+   "ok": 407,
+   "gross": 0,
+   "reject": 35,
+   "beyond": 11
+  },
+  "fallback": {
+   "ok": 411,
+   "gross": 0,
+   "reject": 31,
+   "beyond": 14
+  }
+ }
+}

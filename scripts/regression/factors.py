@@ -40,7 +40,7 @@ def check():
     return maximum
 
 
-def compare(site):
+def compare(site, intervention=False):
     g = Policy(B / site)
     m = g.map
     for _, _, h in g.links.edges(data=True):
@@ -67,6 +67,49 @@ def compare(site):
         "legacy": report(m["ba"]),
         "tracks": len(x),
     }
+    if intervention:
+        # Контрфактические измерения. Этот режим запрещён при построении рабочей карты.
+        Y = align(truth, P)
+        xyz = np.zeros_like(x)
+        np.add.at(xyz, j, (Y[i, :3, :3] @ p[:, :, None])[:, :, 0] + Y[i, :3, 3])
+        xyz /= np.bincount(j)[:, None]
+        camera = (Y[i, :3, :3].transpose(0, 2, 1) @ (xyz[j] - Y[i, :3, 3])[:, :, None])[
+            :, :, 0
+        ]
+        ideal = np.c_[
+            camera[:, :2] * K.diagonal()[:2] / camera[:, 2:] + K[:2, 2], camera[:, 2]
+        ]
+        err = obs[:, 2:] - ideal
+        out["abs_uvz"] = np.percentile(abs(err), [50, 90, 99], axis=0)
+        out["obs"] = len(obs)
+        out["behind"] = int((ideal[:, 2] <= 0).sum())
+        # Смещение относительно центра в направлении движения изображения между видами.
+        mean_uv = np.zeros((len(x), 2))
+        np.add.at(mean_uv, j, ideal[:, :2])
+        shift = ideal[:, :2] - mean_uv[j] / np.bincount(j)[j, None]
+        mag = np.linalg.norm(shift, axis=1)
+        use_shift = mag > 10
+        along = np.sum(err[:, :2] * shift, axis=1) / np.maximum(mag, 1.0)
+        out["along_px"] = np.percentile(along[use_shift], [10, 50, 90])
+        out["fraction_inward"] = (along[use_shift] < 0).mean()
+        cases = {
+            "ideal": ideal,
+            "pixels": ideal + err * [1, 1, 0],
+            "depth": ideal + err * [0, 0, 1],
+            "real": obs[:, 2:],
+            "reverse": ideal - err,
+        }
+        for seed in range(3):
+            rng = np.random.default_rng(seed)
+            cases[f"flip_track_{seed}"] = (
+                ideal + err * rng.choice([-1, 1], (len(x), 1))[j]
+            )
+            cases[f"flip_ray_{seed}"] = ideal + err * rng.choice([-1, 1], (len(obs), 1))
+        for key, z in cases.items():
+            Q, _ = optimize(g.links, P, K, roots, np.c_[obs[:, :2], z], x, exact=True)
+            out[key] = report(Q)
+        print(site, out, flush=True)
+        return out
     for key, depth, mask in [
         ("exact", True, np.ones(len(x), bool)),
         ("rgb", False, np.ones(len(x), bool)),
@@ -89,6 +132,11 @@ def compare(site):
 
 
 if __name__ == "__main__":
+    import sys
+
+    if "intervene" in sys.argv:
+        write("intervene", {s: compare(s, True) for s in ("apartment_0", "office")})
+        sys.exit()
     write(
         "factors",
         {
