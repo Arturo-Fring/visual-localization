@@ -9,8 +9,9 @@ from collections import Counter, defaultdict
 import networkx as nx
 import numpy as np
 from build import register
+from evaluate import align
 from infer import Policy
-from measure import actual, align, error, quant, values
+from measure import actual, error, quant, values
 from rigid import adj, direct, evidence, image, summary
 from sensors import B, Sensor, bank, folder, write
 from spectral import spectral
@@ -95,6 +96,8 @@ def quality(site):
     )
 
     def ate(p, ok):
+        if not ok.any():
+            return []
         return quant(np.linalg.norm((align(p[ok], t[ok]) - t[ok])[:, :3, 3], axis=1))
 
     res["ate"] = {

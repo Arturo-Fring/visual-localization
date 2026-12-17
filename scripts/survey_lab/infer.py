@@ -21,7 +21,7 @@ class Policy:
             i, j = edge["i"], edge["j"]
             T = np.array(edge["T"])
             self.links.add_edge(
-                i, j, cost=0.01 + edge["residual"] + 1 / edge["inliers"], **edge
+                i, j, cost=0.01 + edge["residual"] + 1 / max(1, edge["inliers"]), **edge
             )
             self.transform[i, j] = T
             self.transform[j, i] = np.linalg.inv(T)

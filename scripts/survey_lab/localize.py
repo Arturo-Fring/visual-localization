@@ -21,11 +21,11 @@ def vlad(d, centers):
     return sums.ravel() / max(np.linalg.norm(sums), 0.001)
 
 
-def dictionary(refs):
+def dictionary(refs, words=48):
     rng = np.random.default_rng(42)
     pool = np.vstack([d[::4] for _, _, _, d, _ in refs])
     pool = pool[rng.choice(len(pool), min(12000, len(pool)), replace=False)]
-    c = pool[:48].copy()
+    c = pool[:words].copy()
     for _ in range(6):
         label = (pool @ c.T).argmax(1)
         means = np.zeros_like(c)
