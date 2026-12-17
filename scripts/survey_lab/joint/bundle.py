@@ -46,6 +46,21 @@ def observations(graph, refs, poses):
     )
 
 
+def edge_jacobian(r):
+    """Производная [t, log R] по левому приращению преобразования ошибки."""
+    J = np.tile(np.eye(6), (len(r), 1, 1))
+    J[:, :3, 3:] = -skew(r[:, :3])
+    w = r[:, 3:]
+    W = skew(w)
+    angle = np.linalg.norm(w, axis=1)
+    c = 1 / 12 + angle**2 / 720
+    mask = angle > 1e-3
+    a = angle[mask]
+    c[mask] = (1 - 0.5 * a / np.tan(0.5 * a)) / a**2
+    J[:, 3:, 3:] += -0.5 * W + c[:, None, None] * (W @ W)
+    return J
+
+
 def optimize(
     graph,
     poses,
@@ -58,6 +73,8 @@ def optimize(
     iterations=8,
     track_weight=1.0,
     trace=None,
+    exact=False,
+    use_depth=True,
 ):
     P = poses.copy()
     X = points.copy() if points is not None else np.empty((0, 3))
@@ -110,9 +127,10 @@ def optimize(
         if trace is not None:
             edge_cost = 9 * np.log1p(np.sum((W @ r[:, :, None]) ** 2, axis=1) / 9).sum()
             track_cost = 0.0
+        derivative = weight @ edge_jacobian(r) if exact else weight
         block(
             (weight @ r[:, :, None])[:, :, 0],
-            [(a * 6, -weight), (b * 6, weight @ np.stack([adj(t) for t in D]))],
+            [(a * 6, -derivative), (b * 6, derivative @ np.stack([adj(t) for t in D]))],
         )
         if len(X):
             i, j = obs[:, :2].astype(int).T
@@ -122,6 +140,8 @@ def optimize(
             pred = np.c_[q[:, :2] * K.diagonal()[:2] / z[:, None] + K[:2, 2], z]
             sigma = np.full_like(pred, 1.5)
             sigma[:, 2] = 0.008 + 0.002 * obs[:, 4] ** 2
+            if not use_depth:
+                sigma[:, 2] = np.inf
             e = (pred - obs[:, 2:]) / sigma
             if trace is not None:
                 track_cost = 9 * np.log1p(np.sum(e * e, axis=1) / 9).sum()

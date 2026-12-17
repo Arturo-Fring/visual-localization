@@ -35,18 +35,19 @@ def folder(site):
 
 class Sensor(Frames):
     def __init__(self, site, query=False):
-        if site not in ("dust", "office2"):
+        if site not in ("dust", "global_dust", "office2"):
             super().__init__(site, query)
             return
         self.site = site
         self.query = query
         self.tum = False
         self.stream = None
-        if site == "dust":
-            self.base = DUST / ("query" if query else "reference")
+        if site in ("dust", "global_dust"):
+            root = DUST if site == "dust" else DUST.parents[1] / "global-survey/sensor"
+            self.base = root / ("query" if query else "reference")
             self.files = sorted(self.base.glob("*/rgb.png"))
             self.K = np.array(
-                json.loads((DUST / "camera.json").read_text())["K"]
+                json.loads((root / "camera.json").read_text())["K"]
             ).reshape(3, 3)
             self.K[:2] *= 1.5
             self.K[:2, 2] += 0.25
@@ -55,10 +56,15 @@ class Sensor(Frames):
             self.base = B / "drives/office"
             self.files = sorted((self.base / "rgb").glob("*.png"))
             self.K = Frames("office").K
-        assert len(self.files) == ({"dust": 73, "office2": 450}[site] if query else 70)
+        expected = (
+            112
+            if site == "global_dust"
+            else ({"dust": 73, "office2": 450}[site] if query else 70)
+        )
+        assert len(self.files) == expected
 
     def depth(self, i):
-        if self.site != "dust" or self.query:
+        if self.site not in ("dust", "global_dust") or self.query:
             return super().depth(i)
         z = np.load(self.files[i].parent / "depth_m.npy")
         return cv2.resize(
@@ -66,12 +72,12 @@ class Sensor(Frames):
         )
 
     def survey(self, partial=False):
-        if self.site == "dust":
-            return list(range(70))
+        if self.site in ("dust", "global_dust"):
+            return list(range(len(self.files)))
         return super().survey(partial)
 
     def queries(self):
-        if self.site in ("office2", "dust"):
+        if self.site in ("office2", "dust", "global_dust"):
             return list(range(len(self.files)))
         return super().queries()
 

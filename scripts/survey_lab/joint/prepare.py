@@ -7,10 +7,13 @@ import cv2
 import numpy as np
 
 root = Path(".lab/survey_lab/joint")
+seed = int(sys.argv[2]) if len(sys.argv) > 2 else 171227
+if seed != 171227:
+    root = root / str(seed)
 if sys.argv[1] == "plan":
     from drive import plan
 
-    plan("office", 171227, root)
+    plan("office", seed, root)
 else:
     from raster import optical
     from render import camera

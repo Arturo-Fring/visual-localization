@@ -17,7 +17,7 @@ def truth(frames, ids):
         assert np.max(abs(rows[:, 0] - frames.times[ids])) < 0.12
         xyz = rows[:, 1:4]
         R = Rotation.from_quat(rows[:, 4:]).as_matrix()
-    elif frames.site == "chess":
+    elif frames.site == "chess" or frames.site.startswith("stairs"):
         return np.array(
             [np.loadtxt(frames.base / f"frame-{i:06}.pose.txt") for i in ids]
         )

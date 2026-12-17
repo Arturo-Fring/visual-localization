@@ -44,8 +44,10 @@ class Frames:
                 else np.array([[535.4, 0, 320.1], [0, 539.2, 247.6], [0, 0, 1.0]])
             )
             self.K[:2] *= 0.75
-        elif site == "chess":
+        elif site == "chess" or site.startswith("stairs"):
             self.base = ROOT / "chess" / ("seq-03" if query else "seq-01")
+            if site.startswith("stairs"):
+                self.base = ROOT / "stairs" / ("seq-" + site[-2:])
             self.files = sorted(self.base.glob("*.color.png"))
             self.K = np.array([[525.0, 0, 320], [0, 525.0, 240], [0, 0, 1.0]])
             self.K[:2] *= 0.75
@@ -77,7 +79,7 @@ class Frames:
                 / f"{i:05}.npy"
             )
             return np.load(path).astype("f") * 0.001
-        if not self.tum and self.site != "chess":
+        if not self.tum and self.site != "chess" and not self.site.startswith("stairs"):
             return np.load(self.base / "depth" / f"{i:05}.npy").astype("f") * 0.001
         file = self.depths[i] if self.tum else self.base / f"frame-{i:06}.depth.png"
         z = cv2.imread(str(file), -1)
@@ -90,13 +92,21 @@ class Frames:
         n = len(self.files)
         if self.tum:
             stop = int(n * 0.55)
-        elif self.site == "chess":
+        elif self.site == "chess" or self.site.startswith("stairs"):
             stop = n
         else:
             stop = n // 2
         if partial:
             stop = stop // 2
-        return list(range(0, stop, 3 if self.tum or self.site == "chess" else 1))
+        return list(
+            range(
+                0,
+                stop,
+                3
+                if self.tum or (self.site == "chess" or self.site.startswith("stairs"))
+                else 1,
+            )
+        )
 
     def queries(self):
         if self.stream:
@@ -104,6 +114,6 @@ class Frames:
         n = len(self.files)
         if self.tum:
             return list(range(int(0.65 * n), n, 3))
-        if self.site == "chess":
+        if self.site == "chess" or self.site.startswith("stairs"):
             return list(range(0, n, 5))
         return list(range(0, n, 4))
