@@ -46,7 +46,7 @@ def observations(graph, refs, poses):
     )
 
 
-def optimize(graph, poses, K, anchors, obs=None, points=None, information=True):
+def optimize(graph, poses, K, anchors, obs=None, points=None, information=True, *, iterations=8, track_weight=1.0, trace=None):
     P = poses.copy()
     X = points.copy() if points is not None else np.empty((0, 3))
     n = 6 * len(P)
@@ -66,7 +66,7 @@ def optimize(graph, poses, K, anchors, obs=None, points=None, information=True):
     )
     free = np.ones(size, bool)
     free[(6 * np.array(anchors)[:, None] + np.arange(6)).ravel()] = False
-    for _ in range(8):
+    for _ in range(iterations):
         rows = []
         cols = []
         vals = []
@@ -95,6 +95,9 @@ def optimize(graph, poses, K, anchors, obs=None, points=None, information=True):
         weight = W / np.sqrt(
             1 + np.sum((W @ r[:, :, None]) ** 2, axis=1, keepdims=True) / 9
         )
+        if trace is not None:
+            edge_cost=9*np.log1p(np.sum((W @ r[:, :, None])**2,axis=1)/9).sum()
+            track_cost=0.
         block(
             (weight @ r[:, :, None])[:, :, 0],
             [(a * 6, -weight), (b * 6, weight @ np.stack([adj(t) for t in D]))],
@@ -108,7 +111,9 @@ def optimize(graph, poses, K, anchors, obs=None, points=None, information=True):
             sigma = np.full_like(pred, 1.5)
             sigma[:, 2] = 0.008 + 0.002 * obs[:, 4] ** 2
             e = (pred - obs[:, 2:]) / sigma
-            robust = 1 / np.sqrt(1 + np.sum(e * e, axis=1) / 9)
+            if trace is not None:
+                track_cost=9*np.log1p(np.sum(e*e,axis=1)/9).sum()
+            robust = np.sqrt(track_weight) / np.sqrt(1 + np.sum(e * e, axis=1) / 9)
             J = np.zeros((len(i), 3, 3))
             J[:, 0, 0] = K[0, 0] / z
             J[:, 1, 1] = K[1, 1] / z
@@ -135,6 +140,8 @@ def optimize(graph, poses, K, anchors, obs=None, points=None, information=True):
         P[:, :3, 3] += (P[:, :3, :3] @ step[:, :3, None])[:, :, 0]
         P[:, :3, :3] = P[:, :3, :3] @ Rotation.from_rotvec(step[:, 3:]).as_matrix()
         X += dx[n:].reshape(-1, 3)
+        if trace is not None:
+            trace.append([edge_cost,track_cost,edge_cost+track_weight*track_cost,abs(dx).max()])
         if abs(dx).max() < 1e-5:
             break
     return P, X
