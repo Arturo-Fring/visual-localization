@@ -1,0 +1,18 @@
+{
+ "1False": [
+  "wrong ok skip skip skip skip ok ok ok skip ok skip skip skip ok ok ok ok ok ok wrong skip skip skip ok other ok",
+  "wrong skip skip skip ok other ok"
+ ],
+ "5False": [
+  "wrong wrong skip skip skip skip ok ok ok skip ok skip skip skip ok ok ok ok ok ok wrong skip skip skip ok other ok",
+  "wrong skip skip skip ok other ok"
+ ],
+ "5True": [
+  "wrong wrong skip skip skip skip ok ok ok skip ok skip skip skip ok ok ok ok ok ok wrong skip skip skip ok other ok",
+  "wrong skip skip skip ok other ok"
+ ],
+ "12True": [
+  "wrong wrong skip skip skip skip ok ok ok skip ok skip skip skip ok ok ok ok ok ok ok skip skip skip ok other ok",
+  "wrong skip skip skip ok other ok"
+ ]
+}

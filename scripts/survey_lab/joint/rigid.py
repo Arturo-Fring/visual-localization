@@ -132,12 +132,12 @@ def evidence(T, one, two, K):
 
 def check(T, a, b, K):
     n, bad, good, rgb = evidence(T, a, b, K) + evidence(np.linalg.inv(T), b, a, K)
-    return dict(
-        rays=int(n),
-        conflict=float(bad / max(n, 1)),
-        hit=float(good / max(n, 1)),
-        photo=float(rgb / max(n, 1)),
-    )
+    return {
+        "rays": int(n),
+        "conflict": float(bad / max(n, 1)),
+        "hit": float(good / max(n, 1)),
+        "photo": float(rgb / max(n, 1)),
+    }
 
 
 def refine(T, one, two, K):
@@ -158,7 +158,10 @@ def refine(T, one, two, K):
     )
     normal /= np.linalg.norm(normal, axis=2, keepdims=True).clip(1e-8)
     for blur, gate in [(5, 0.36), (2, 0.15), (0.8, 0.065)]:
-        smooth = lambda im: cv2.GaussianBlur(im.astype("f"), (0, 0), blur)
+
+        def smooth(im, blur=blur):
+            return cv2.GaussianBlur(im.astype("f"), (0, 0), blur)
+
         img = smooth(g)
         target = smooth(h)[v[:, 1], v[:, 0]]
         gy, gx = np.gradient(img)
@@ -199,14 +202,14 @@ def cells(p):
 
 
 def summary(a, res):
-    T, n, r, m = res
+    _, n, r, m = res
     x = a[0][m[:, 0]]
     C = covariance(x, r)
-    return dict(
-        n=n,
-        median=r,
-        cells=cells(a[2][m[:, 0]]),
-        sigma_t=float(np.sqrt(np.trace(C[:3, :3]))),
-        sigma_R=float(np.degrees(np.sqrt(np.trace(C[3:, 3:])))),
-        shape=float(np.linalg.svd(x - x.mean(0), compute_uv=False)[1] / np.sqrt(n)),
-    )
+    return {
+        "n": n,
+        "median": r,
+        "cells": cells(a[2][m[:, 0]]),
+        "sigma_t": float(np.sqrt(np.trace(C[:3, :3]))),
+        "sigma_R": float(np.degrees(np.sqrt(np.trace(C[3:, 3:])))),
+        "shape": float(np.linalg.svd(x - x.mean(0), compute_uv=False)[1] / np.sqrt(n)),
+    }

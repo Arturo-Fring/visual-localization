@@ -127,13 +127,13 @@ def assemble(site):
         chain=chain_pose,
         chain_component=component,
     )
-    info = dict(
-        seconds=times,
-        shared=shared,
-        points=len(points),
-        obs=len(obs),
-        features=sum(len(a[4]) for a in refs),
-    )
+    info = {
+        "seconds": times,
+        "shared": shared,
+        "points": len(points),
+        "obs": len(obs),
+        "features": sum(len(a[4]) for a in refs),
+    }
     (out / "stats.json").write_text(json.dumps(info))
     print(site, len(anchors), len(links), info, flush=True)
 

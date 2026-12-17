@@ -3,6 +3,8 @@ const $ = (id) => document.getElementById(id);
 const map = $("map"),
   ctx = map.getContext("2d");
 const labels = {
+  joint: "Replica · локальные опоры",
+  "joint-office": "Office · локальные опоры",
   survey: "Replica · один проход",
   replica: "Replica · стерео",
   office: "Office · стерео",
@@ -324,7 +326,12 @@ async function load(k, n, reset) {
   $("route").textContent =
     "* С запасом и округлением вверх. " + c.stats.status + ".";
   $("sequence").textContent = data.names.map((x) => "M" + x).join(" → ");
-  $("cmd").textContent = "bash scripts/studio/run.sh show " + key + " " + name;
+  const command = {
+    joint: "bash scripts/survey_lab/joint/run.sh map apartment_0",
+    "joint-office": "bash scripts/survey_lab/joint/run.sh map office",
+    survey: "bash scripts/survey_lab/run.sh route",
+  }[key] || "bash scripts/studio/run.sh show " + key;
+  $("cmd").textContent = command + " " + name;
   if (reset) fit();
   await layers();
   message("Контуров в версии · " + patch.length);

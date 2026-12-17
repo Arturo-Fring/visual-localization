@@ -1,0 +1,513 @@
+{
+ "n": 450,
+ "known": 416,
+ "unknown": 1,
+ "duplicates": 0,
+ "prefix_known": 102,
+ "scores": {
+  "stream": {
+   "ok": 270,
+   "gross": 22,
+   "all_ok": 294,
+   "answered": 326,
+   "known_answers": 300,
+   "unknown": 1,
+   "raw": 269,
+   "raw_gross": 22,
+   "poses": 270,
+   "poses_gross": 22,
+   "ba": 217,
+   "ba_gross": 22,
+   "errors": [
+    [
+     0.05322,
+     0.4782
+    ],
+    [
+     0.48465,
+     2.86746
+    ]
+   ]
+  },
+  "old": {
+   "ok": 265,
+   "gross": 19,
+   "all_ok": 289,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 265,
+   "raw_gross": 19,
+   "poses": 266,
+   "poses_gross": 19,
+   "ba": 212,
+   "ba_gross": 19,
+   "errors": [
+    [
+     0.05282,
+     0.48526
+    ],
+    [
+     0.39183,
+     2.30845
+    ]
+   ]
+  },
+  "trained": {
+   "ok": 227,
+   "gross": 18,
+   "all_ok": 241,
+   "answered": 265,
+   "known_answers": 248,
+   "unknown": 1,
+   "raw": 227,
+   "raw_gross": 18,
+   "poses": 227,
+   "poses_gross": 18,
+   "ba": 181,
+   "ba_gross": 18,
+   "errors": [
+    [
+     0.04829,
+     0.38784
+    ],
+    [
+     0.21536,
+     1.80459
+    ]
+   ]
+  },
+  "pnp": {
+   "ok": 265,
+   "gross": 19,
+   "all_ok": 289,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 265,
+   "raw_gross": 19,
+   "poses": 266,
+   "poses_gross": 19,
+   "ba": 212,
+   "ba_gross": 19,
+   "errors": [
+    [
+     0.05282,
+     0.48526
+    ],
+    [
+     0.39183,
+     2.30845
+    ]
+   ]
+  },
+  "short": {
+   "ok": 248,
+   "gross": 11,
+   "all_ok": 268,
+   "answered": 285,
+   "known_answers": 263,
+   "unknown": 1,
+   "raw": 248,
+   "raw_gross": 11,
+   "poses": 248,
+   "poses_gross": 11,
+   "ba": 197,
+   "ba_gross": 11,
+   "errors": [
+    [
+     0.05097,
+     0.47115
+    ],
+    [
+     0.23005,
+     1.97035
+    ]
+   ]
+  },
+  "expand": {
+   "ok": 273,
+   "gross": 15,
+   "all_ok": 298,
+   "answered": 324,
+   "known_answers": 298,
+   "unknown": 1,
+   "raw": 273,
+   "raw_gross": 15,
+   "poses": 273,
+   "poses_gross": 15,
+   "ba": 211,
+   "ba_gross": 15,
+   "errors": [
+    [
+     0.05481,
+     0.50048
+    ],
+    [
+     0.30089,
+     2.15054
+    ]
+   ]
+  },
+  "evidence": {
+   "ok": 267,
+   "gross": 17,
+   "all_ok": 289,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 267,
+   "raw_gross": 17,
+   "poses": 268,
+   "poses_gross": 17,
+   "ba": 209,
+   "ba_gross": 17,
+   "errors": [
+    [
+     0.06145,
+     0.56588
+    ],
+    [
+     0.37236,
+     2.87818
+    ]
+   ]
+  },
+  "refine": {
+   "ok": 267,
+   "gross": 17,
+   "all_ok": 289,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 267,
+   "raw_gross": 17,
+   "poses": 268,
+   "poses_gross": 17,
+   "ba": 208,
+   "ba_gross": 17,
+   "errors": [
+    [
+     0.04283,
+     0.36553
+    ],
+    [
+     0.37236,
+     2.66791
+    ]
+   ]
+  },
+  "soft": {
+   "ok": 265,
+   "gross": 19,
+   "all_ok": 289,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 265,
+   "raw_gross": 19,
+   "poses": 266,
+   "poses_gross": 19,
+   "ba": 212,
+   "ba_gross": 19,
+   "errors": [
+    [
+     0.05282,
+     0.48526
+    ],
+    [
+     0.39183,
+     2.30845
+    ]
+   ]
+  },
+  "hard": {
+   "ok": 261,
+   "gross": 10,
+   "all_ok": 285,
+   "answered": 303,
+   "known_answers": 278,
+   "unknown": 1,
+   "raw": 261,
+   "raw_gross": 10,
+   "poses": 261,
+   "poses_gross": 10,
+   "ba": 210,
+   "ba_gross": 10,
+   "errors": [
+    [
+     0.05092,
+     0.45074
+    ],
+    [
+     0.25128,
+     1.62003
+    ]
+   ]
+  },
+  "abstain": {
+   "ok": 113,
+   "gross": 6,
+   "all_ok": 115,
+   "answered": 121,
+   "known_answers": 119,
+   "unknown": 0,
+   "raw": 113,
+   "raw_gross": 6,
+   "poses": 113,
+   "poses_gross": 6,
+   "ba": 84,
+   "ba_gross": 6,
+   "errors": [
+    [
+     0.05336,
+     0.49232
+    ],
+    [
+     0.17613,
+     1.67384
+    ]
+   ]
+  },
+  "single": {
+   "ok": 272,
+   "gross": 13,
+   "all_ok": 297,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 272,
+   "raw_gross": 13,
+   "poses": 273,
+   "poses_gross": 13,
+   "ba": 216,
+   "ba_gross": 13,
+   "errors": [
+    [
+     0.04909,
+     0.41467
+    ],
+    [
+     0.26994,
+     1.91063
+    ]
+   ]
+  },
+  "multi": {
+   "ok": 272,
+   "gross": 12,
+   "all_ok": 296,
+   "answered": 318,
+   "known_answers": 293,
+   "unknown": 1,
+   "raw": 272,
+   "raw_gross": 12,
+   "poses": 273,
+   "poses_gross": 12,
+   "ba": 216,
+   "ba_gross": 12,
+   "errors": [
+    [
+     0.04612,
+     0.4119
+    ],
+    [
+     0.23961,
+     1.67115
+    ]
+   ]
+  }
+ },
+ "addresses": {
+  "anchor": 37,
+  "anchor_M": {
+   "eligible": 444,
+   "correct": 114,
+   "wrong": 190,
+   "outside": 4
+  },
+  "nearest": 59,
+  "nearest_M": {
+   "eligible": 444,
+   "correct": 126,
+   "wrong": 177,
+   "outside": 4
+  },
+  "local": 130,
+  "local_M": {
+   "eligible": 444,
+   "correct": 170,
+   "wrong": 144,
+   "outside": 4
+  },
+  "global_map": 246,
+  "global_map_M": {
+   "eligible": 444,
+   "correct": 209,
+   "wrong": 104,
+   "outside": 4
+  },
+  "projection_M": {
+   "eligible": 444,
+   "correct": 282,
+   "wrong": 23
+  }
+ },
+ "paired": {
+  "stream": {
+   "gain": 6,
+   "lost": 1,
+   "interval": [
+    -1.0,
+    14.0
+   ]
+  },
+  "old": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "trained": {
+   "gain": 6,
+   "lost": 44,
+   "interval": [
+    -55.0,
+    -22.0
+   ]
+  },
+  "short": {
+   "gain": 7,
+   "lost": 24,
+   "interval": [
+    -33.0,
+    -3.0
+   ]
+  },
+  "expand": {
+   "gain": 12,
+   "lost": 4,
+   "interval": [
+    -1.0,
+    19.0
+   ]
+  },
+  "evidence": {
+   "gain": 7,
+   "lost": 5,
+   "interval": [
+    -4.0,
+    10.0
+   ]
+  },
+  "refine": {
+   "gain": 7,
+   "lost": 5,
+   "interval": [
+    -4.0,
+    10.0
+   ]
+  },
+  "soft": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "hard": {
+   "gain": 0,
+   "lost": 4,
+   "interval": [
+    -9.0,
+    0.0
+   ]
+  },
+  "abstain": {
+   "gain": 3,
+   "lost": 155,
+   "interval": [
+    -207.0,
+    -97.0
+   ]
+  },
+  "single": {
+   "gain": 8,
+   "lost": 1,
+   "interval": [
+    1.0,
+    16.0
+   ]
+  },
+  "multi": {
+   "gain": 8,
+   "lost": 1,
+   "interval": [
+    1.0,
+    16.0
+   ]
+  }
+ },
+ "address_delta": {
+  "gain": 72,
+  "lost": 1,
+  "interval": [
+   43.0,
+   101.0
+  ]
+ },
+ "challenge_ms": [
+  45.03645,
+  72.99197
+ ],
+ "surface_ms": [
+  24.52982,
+  48.7543
+ ],
+ "evidence": {
+  "trials": 800,
+  "new": 64471,
+  "refined": 699,
+  "physical": {
+   "free": 749,
+   "height": 23,
+   "clearance": 14,
+   "unknown": 12,
+   "obstacle": 2
+  }
+ },
+ "physical": {
+  "base": {
+   "area": 480.065,
+   "parts": 12,
+   "places": 180,
+   "parents": 38,
+   "edges": 314,
+   "length": 62.75,
+   "status": "Путь найден",
+   "radius": 0.25,
+   "cells": 192026
+  },
+  "wide": {
+   "area": 431.338,
+   "parts": 7,
+   "places": 156,
+   "parents": 33,
+   "edges": 266,
+   "length": null,
+   "status": "Конец пути вне допуска",
+   "radius": 0.35,
+   "cells": 172535
+  }
+ },
+ "route": {
+  "query": 0,
+  "start": 8,
+  "truth": 8,
+  "target": 170,
+  "meters": 56.5
+ }
+}

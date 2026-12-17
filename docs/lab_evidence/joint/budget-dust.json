@@ -1,0 +1,180 @@
+{
+ "n": 73,
+ "known": 73,
+ "unknown": 0,
+ "duplicates": 6,
+ "prefix_known": 73,
+ "search": {
+  "base": {
+   "stations": 67,
+   "coverage": [
+    70,
+    70
+   ],
+   "reasons": null,
+   "mb": 6.935,
+   "setup": 0.107,
+   "ms": [
+    122.60059,
+    145.6592
+   ],
+   "retrieve_ms": [
+    1.4369,
+    2.12645
+   ],
+   "recall_1m": 53,
+   "nearest": 18,
+   "all_ok": 46,
+   "answered": 46,
+   "ok": 46,
+   "bad": 0,
+   "answered_known": 46,
+   "prefix_ok": 46
+  },
+  "cover0.5": {
+   "stations": 35,
+   "coverage": [
+    62,
+    70
+   ],
+   "reasons": {
+    "unlinked": 5,
+    "uncertainty": 5,
+    "spread": 24,
+    "overlap": 1
+   },
+   "mb": 3.284,
+   "setup": 0.043,
+   "ms": [
+    114.14484,
+    131.95178
+   ],
+   "retrieve_ms": [
+    1.26702,
+    1.64129
+   ],
+   "recall_1m": 55,
+   "nearest": 31,
+   "all_ok": 44,
+   "answered": 44,
+   "ok": 44,
+   "bad": 0,
+   "answered_known": 44,
+   "prefix_ok": 44
+  },
+  "cover1.5": {
+   "stations": 46,
+   "coverage": [
+    70,
+    70
+   ],
+   "reasons": {
+    "unlinked": 6,
+    "uncertainty": 16,
+    "overlap": 11,
+    "spread": 13
+   },
+   "mb": 4.468,
+   "setup": 0.059,
+   "ms": [
+    115.57307,
+    135.01455
+   ],
+   "retrieve_ms": [
+    1.27642,
+    2.10965
+   ],
+   "recall_1m": 56,
+   "nearest": 23,
+   "all_ok": 41,
+   "answered": 42,
+   "ok": 41,
+   "bad": 1,
+   "answered_known": 42,
+   "prefix_ok": 41
+  },
+  "cover1": {
+   "stations": 40,
+   "coverage": [
+    70,
+    70
+   ],
+   "reasons": {
+    "unlinked": 6,
+    "uncertainty": 12,
+    "spread": 17,
+    "overlap": 5
+   },
+   "mb": 3.978,
+   "setup": 0.056,
+   "ms": [
+    113.65042,
+    137.55902
+   ],
+   "retrieve_ms": [
+    1.28747,
+    1.80299
+   ],
+   "recall_1m": 59,
+   "nearest": 32,
+   "all_ok": 45,
+   "answered": 45,
+   "ok": 45,
+   "bad": 0,
+   "answered_known": 45,
+   "prefix_ok": 45
+  },
+  "half": {
+   "stations": 34,
+   "coverage": [
+    55,
+    70
+   ],
+   "reasons": null,
+   "mb": 3.512,
+   "setup": 0.068,
+   "ms": [
+    121.96438,
+    151.27492
+   ],
+   "retrieve_ms": [
+    1.34036,
+    1.91544
+   ],
+   "recall_1m": 56,
+   "nearest": 28,
+   "all_ok": 42,
+   "answered": 42,
+   "ok": 42,
+   "bad": 0,
+   "answered_known": 42,
+   "prefix_ok": 42
+  },
+  "prefix": {
+   "stations": 34,
+   "coverage": [
+    36,
+    70
+   ],
+   "reasons": null,
+   "mb": 3.564,
+   "setup": 0.046,
+   "ms": [
+    114.50148,
+    141.21435
+   ],
+   "retrieve_ms": [
+    1.3575,
+    1.92039
+   ],
+   "recall_1m": 50,
+   "nearest": 33,
+   "all_ok": 27,
+   "answered": 27,
+   "ok": 27,
+   "bad": 0,
+   "answered_known": 27,
+   "prefix_ok": 27
+  }
+ }
+}

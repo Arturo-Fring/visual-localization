@@ -1,0 +1,379 @@
+{
+ "n": 200,
+ "known": 200,
+ "unknown": 0,
+ "duplicates": 0,
+ "prefix_known": 200,
+ "search": {
+  "all": {
+   "stations": 334,
+   "coverage": [
+    334,
+    334
+   ],
+   "reasons": null,
+   "mb": 44.191,
+   "setup": 0.454,
+   "ms": [
+    120.32462,
+    150.06772
+   ],
+   "retrieve_ms": [
+    2.15517,
+    4.0887
+   ],
+   "recall_1m": 175,
+   "nearest": 40,
+   "all_ok": 159,
+   "answered": 159,
+   "ok": 159,
+   "bad": 0,
+   "answered_known": 159,
+   "prefix_ok": 159
+  },
+  "base": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 4.083,
+   "setup": 0.025,
+   "ms": [
+    42.48752,
+    48.12108
+   ],
+   "retrieve_ms": [
+    0.55486,
+    1.01558
+   ],
+   "recall_1m": 196,
+   "nearest": 132,
+   "all_ok": 155,
+   "answered": 155,
+   "ok": 155,
+   "bad": 0,
+   "answered_known": 155,
+   "prefix_ok": 155
+  },
+  "cover0.5": {
+   "stations": 55,
+   "coverage": [
+    334,
+    334
+   ],
+   "reasons": {
+    "unlinked": 55
+   },
+   "mb": 7.275,
+   "setup": 0.034,
+   "ms": [
+    45.74898,
+    67.95352
+   ],
+   "retrieve_ms": [
+    0.62349,
+    1.13529
+   ],
+   "recall_1m": 194,
+   "nearest": 114,
+   "all_ok": 158,
+   "answered": 158,
+   "ok": 158,
+   "bad": 0,
+   "answered_known": 158,
+   "prefix_ok": 158
+  },
+  "cover1.5": {
+   "stations": 55,
+   "coverage": [
+    334,
+    334
+   ],
+   "reasons": {
+    "unlinked": 55
+   },
+   "mb": 7.275,
+   "setup": 0.05,
+   "ms": [
+    47.17585,
+    64.39354
+   ],
+   "retrieve_ms": [
+    0.60704,
+    1.09366
+   ],
+   "recall_1m": 194,
+   "nearest": 114,
+   "all_ok": 158,
+   "answered": 158,
+   "ok": 158,
+   "bad": 0,
+   "answered_known": 158,
+   "prefix_ok": 158
+  },
+  "cover1": {
+   "stations": 55,
+   "coverage": [
+    334,
+    334
+   ],
+   "reasons": {
+    "unlinked": 55
+   },
+   "mb": 7.275,
+   "setup": 0.045,
+   "ms": [
+    51.26077,
+    69.24986
+   ],
+   "retrieve_ms": [
+    0.67083,
+    1.22532
+   ],
+   "recall_1m": 194,
+   "nearest": 114,
+   "all_ok": 158,
+   "answered": 158,
+   "ok": 158,
+   "bad": 0,
+   "answered_known": 158,
+   "prefix_ok": 158
+  },
+  "half": {
+   "stations": 15,
+   "coverage": [
+    94,
+    334
+   ],
+   "reasons": null,
+   "mb": 2.087,
+   "setup": 0.01,
+   "ms": [
+    67.62148,
+    90.44868
+   ],
+   "retrieve_ms": [
+    0.84595,
+    1.61826
+   ],
+   "recall_1m": 200,
+   "nearest": 163,
+   "all_ok": 148,
+   "answered": 148,
+   "ok": 148,
+   "bad": 0,
+   "answered_known": 148,
+   "prefix_ok": 148
+  },
+  "long": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 4.083,
+   "setup": 0.064,
+   "ms": [
+    167.01702,
+    196.3426
+   ],
+   "retrieve_ms": [
+    1.40397,
+    2.00162
+   ],
+   "recall_1m": 200,
+   "nearest": 168,
+   "all_ok": 157,
+   "answered": 157,
+   "ok": 157,
+   "bad": 0,
+   "answered_known": 157,
+   "prefix_ok": 157
+  },
+  "mean": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 3.71,
+   "setup": 0.001,
+   "ms": [
+    43.71168,
+    52.39054
+   ],
+   "retrieve_ms": [
+    0.15211,
+    0.41307
+   ],
+   "recall_1m": 188,
+   "nearest": 86,
+   "all_ok": 138,
+   "answered": 138,
+   "ok": 138,
+   "bad": 0,
+   "answered_known": 138,
+   "prefix_ok": 138
+  },
+  "medium": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 3.064,
+   "setup": 0.014,
+   "ms": [
+    35.22789,
+    48.02834
+   ],
+   "retrieve_ms": [
+    0.34927,
+    0.54235
+   ],
+   "recall_1m": 197,
+   "nearest": 137,
+   "all_ok": 143,
+   "answered": 143,
+   "ok": 143,
+   "bad": 0,
+   "answered_known": 143,
+   "prefix_ok": 143
+  },
+  "prefix": {
+   "stations": 15,
+   "coverage": [
+    98,
+    334
+   ],
+   "reasons": null,
+   "mb": 2.051,
+   "setup": 0.023,
+   "ms": [
+    66.46544,
+    81.1457
+   ],
+   "retrieve_ms": [
+    0.73526,
+    1.12916
+   ],
+   "recall_1m": 198,
+   "nearest": 145,
+   "all_ok": 123,
+   "answered": 123,
+   "ok": 123,
+   "bad": 0,
+   "answered_known": 123,
+   "prefix_ok": 123
+  },
+  "short": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 4.083,
+   "setup": 0.073,
+   "ms": [
+    17.22193,
+    19.45181
+   ],
+   "retrieve_ms": [
+    1.21041,
+    1.39496
+   ],
+   "recall_1m": 182,
+   "nearest": 91,
+   "all_ok": 148,
+   "answered": 148,
+   "ok": 148,
+   "bad": 0,
+   "answered_known": 148,
+   "prefix_ok": 148
+  },
+  "small": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 1.994,
+   "setup": 0.015,
+   "ms": [
+    31.91817,
+    54.18983
+   ],
+   "retrieve_ms": [
+    0.25077,
+    0.40753
+   ],
+   "recall_1m": 198,
+   "nearest": 129,
+   "all_ok": 106,
+   "answered": 106,
+   "ok": 106,
+   "bad": 0,
+   "answered_known": 106,
+   "prefix_ok": 106
+  },
+  "words16": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 3.829,
+   "setup": 0.038,
+   "ms": [
+    95.14012,
+    135.8186
+   ],
+   "retrieve_ms": [
+    0.87079,
+    1.27933
+   ],
+   "recall_1m": 193,
+   "nearest": 122,
+   "all_ok": 153,
+   "answered": 153,
+   "ok": 153,
+   "bad": 0,
+   "answered_known": 153,
+   "prefix_ok": 153
+  },
+  "words96": {
+   "stations": 30,
+   "coverage": [
+    187,
+    334
+   ],
+   "reasons": null,
+   "mb": 4.464,
+   "setup": 0.042,
+   "ms": [
+    100.08135,
+    138.57639
+   ],
+   "retrieve_ms": [
+    1.28869,
+    2.09792
+   ],
+   "recall_1m": 195,
+   "nearest": 133,
+   "all_ok": 155,
+   "answered": 155,
+   "ok": 155,
+   "bad": 0,
+   "answered_known": 155,
+   "prefix_ok": 155
+  }
+ }
+}

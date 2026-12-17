@@ -33,11 +33,11 @@ def pairs(x, y):
     d = b - a
     blocks = [d[i : i + 30].sum() for i in range(0, len(d), 30)]
     draws = np.random.default_rng(42).choice(blocks, (5000, len(blocks))).sum(1)
-    return dict(
-        gain=sum(d > 0),
-        lost=sum(d < 0),
-        interval=np.percentile(draws, [2.5, 97.5]).tolist(),
-    )
+    return {
+        "gain": sum(d > 0),
+        "lost": sum(d < 0),
+        "interval": np.percentile(draws, [2.5, 97.5]).tolist(),
+    }
 
 
 def evaluate(test):
@@ -59,9 +59,12 @@ def evaluate(test):
     nearest = cdist(query[:, :3, 3], t[:, :3, 3]).argmin(1)
     known = dist.min(1) <= 1
     unknown = dist.min(1) > 1.5
-    info = dict(
-        n=len(rows), known=known.sum(), unknown=unknown.sum(), duplicates=len(overlap)
-    )
+    info = {
+        "n": len(rows),
+        "known": known.sum(),
+        "unknown": unknown.sum(),
+        "duplicates": len(overlap),
+    }
     matrix = {}
     for path in sorted(B.glob(test + "-search-*.json")):
         data = json.loads(path.read_text())
@@ -113,6 +116,8 @@ def evaluate(test):
     signals = {}
     cases = []
     for name in rows[0]["choices"]:
+        if plan is None and name in ("hard", "soft"):
+            continue
         counts = Counter(
             ok=0, gross=0, all_ok=0, answered=0, known_answers=0, unknown=0
         )
@@ -133,13 +138,13 @@ def evaluate(test):
             flags.append(int(correct and known[i]))
             if name == "pnp":
                 cases.append(
-                    dict(
-                        index=i,
-                        anchor=j,
-                        error=error(E),
-                        gross=bad,
-                        known=bool(known[i]),
-                    )
+                    {
+                        "index": i,
+                        "anchor": j,
+                        "error": error(E),
+                        "gross": bad,
+                        "known": bool(known[i]),
+                    }
                 )
             if not known[i]:
                 continue
@@ -192,12 +197,12 @@ def evaluate(test):
         [r["surface_s"] * 1000 for r in rows if r.get("address") and "surface_s" in r]
     )
     trials = [h for r in rows for h in r["h"] if "expected" in h]
-    result["evidence"] = dict(
-        trials=len(trials),
-        new=sum(len(h["additional"]) for h in trials),
-        refined=sum(h["refined"] is not None for h in trials),
-        physical=Counter(h["physical"] for h in trials),
-    )
+    result["evidence"] = {
+        "trials": len(trials),
+        "new": sum(len(h["additional"]) for h in trials),
+        "refined": sum(h["refined"] is not None for h in trials),
+        "physical": Counter(h["physical"] for h in trials),
+    }
     if plan:
         result["physical"] = {k: read(key, k)[1]["stats"] for k in ("base", "wide")}
         valid = np.array(
@@ -229,13 +234,13 @@ def evaluate(test):
             status, path = plan.plan(h, goal)
             if status == "ok":
                 assert all(plan.g["mask"][tuple(x)] for x in path)
-                result["route"] = dict(
-                    query=i,
-                    start=place(plan, xy),
-                    truth=regions[i],
-                    target=goal,
-                    meters=0.05 * (len(path) - 1),
-                )
+                result["route"] = {
+                    "query": i,
+                    "start": place(plan, xy),
+                    "truth": regions[i],
+                    "target": goal,
+                    "meters": 0.05 * (len(path) - 1),
+                }
                 break
     (B / (test + "-cases.json")).write_text(json.dumps(cases))
     write("scores-" + test, result)

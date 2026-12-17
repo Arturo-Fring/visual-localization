@@ -49,7 +49,7 @@ def estimate(a, b, x, y, K):
         if T is not None:
             candidates.append((quality(T), mode, T))
     if not candidates:
-        return dict(ok=False)
+        return {"ok": False}
     score, mode, T = min(candidates, key=lambda u: u[0])
     c = check(T, x, y, K)
     i, j = match(a[1], b[1]).T

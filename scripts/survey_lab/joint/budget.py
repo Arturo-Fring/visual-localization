@@ -120,7 +120,7 @@ def run(test):
             dictionary(refs, w) if w else np.array([a[3].mean(0) for a in refs]).mean(0)
         )
 
-        def describe(d):
+        def describe(d, w=w, center=center):
             if w:
                 return vlad(d, center)
             a = d.mean(0) - center
@@ -155,14 +155,14 @@ def run(test):
                     hs.append(h)
                 runtime += elapsed
             trials.append(
-                dict(
-                    i=q.queries()[t],
-                    attempts=top.tolist(),
-                    clip=t // 30,
-                    h=hs,
-                    retrieval=retrieve,
-                    search=runtime,
-                )
+                {
+                    "i": q.queries()[t],
+                    "attempts": top.tolist(),
+                    "clip": t // 30,
+                    "h": hs,
+                    "retrieval": retrieve,
+                    "search": runtime,
+                }
             )
         covered = set(sub)
         support = sum(
@@ -177,15 +177,15 @@ def run(test):
             for i, r in enumerate(rows)
             if i not in covered
         )
-        record = dict(
-            ids=frames[list(sub)].tolist(),
-            covered=len(covered) + support,
-            seen=len(frames),
-            reasons=reasons.get(tag),
-            setup=setup,
-            mb=mb,
-            rows=trials,
-        )
+        record = {
+            "ids": frames[list(sub)].tolist(),
+            "covered": len(covered) + support,
+            "seen": len(frames),
+            "reasons": reasons.get(tag),
+            "setup": setup,
+            "mb": mb,
+            "rows": trials,
+        }
         dest.write_text(json.dumps(record))
         print(test, tag, len(sub), round(time.perf_counter() - begin, 2), flush=True)
 

@@ -44,6 +44,11 @@ def pack(site, variant):
 
 
 class Runtime:
+    period = 5
+
+    def refresh(self, K):
+        """Дополнительная проверка сопровождения для экспериментов с новыми точками."""
+
     def __init__(self, package, mode):
         self.mode = mode
         self.policy = Policy(package)
@@ -70,11 +75,12 @@ class Runtime:
         self.age += 1
         gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
         previous = self.policy.last
-        active = self.mode == "online" and t % 5 and previous is not None
+        active = self.mode == "online" and t % self.period and previous is not None
         row = {"clip": 0, "h": [], "attempts": [], "global_search": False}
         if active and self.state:
             self.state = propagate(self.state, gray, self.refs, K)
             if self.state:
+                self.refresh(K)
                 h = self.state[1]
                 row.update(h=[h], attempts=[h["ref"]])
                 return row, self.policy.predict(row, self.ids)

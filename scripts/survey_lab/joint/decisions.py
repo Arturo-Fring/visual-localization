@@ -113,20 +113,20 @@ def challenge(h, graph, refs, p, d, K):
     dissent = tiles(against - used)
     # Логарифм отношения правдоподобий по занятым областям, условная модель.
     extra_log = extra * np.log(0.6 / 0.2) + dissent * np.log(0.4 / 0.8)
-    return dict(
-        expected=len(expected),
-        extra=extra,
-        conflicts=dissent,
-        additional=[[r, i, k] for r, i, k, _ in fresh],
-        refined=refined,
-        log_support=float(extra_log),
-    )
+    return {
+        "expected": len(expected),
+        "extra": extra,
+        "conflicts": dissent,
+        "additional": [[r, i, k] for r, i, k, _ in fresh],
+        "refined": refined,
+        "log_support": float(extra_log),
+    }
 
 
 def compact(h):
     if h is None:
         return None
-    return dict(j=h["j"], T=h["T"])
+    return {"j": h["j"], "T": h["T"]}
 
 
 def infer(test):
@@ -158,12 +158,12 @@ def infer(test):
         trained_h = max(hs, key=lambda h: trained(h, w), default=None)
         if trained_h and trained(trained_h, w) < 0.90:
             trained_h = None
-        choices = dict(
-            stream=initial.get("stream"),
-            old=initial.get("isolated"),
-            trained=trained_h,
-            pnp=choose(hs),
-        )
+        choices = {
+            "stream": initial.get("stream"),
+            "old": initial.get("isolated"),
+            "trained": trained_h,
+            "pnp": choose(hs),
+        }
         p, d, _ = features(q, row["i"], "xfeat")
         tick = time.perf_counter()
         first = [h for h in hs if h["rank"] < 3]
@@ -216,17 +216,17 @@ def infer(test):
             same = np.flatnonzero(g.component == g.component[h["j"]])
             P = g.map["raw"]
             world = move(x, P[h["j"]])
-            row["address"] = dict(
-                anchor=h["j"],
-                nearest=min(
+            row["address"] = {
+                "anchor": h["j"],
+                "nearest": min(
                     [v for v in hs if eligible(v)],
                     key=lambda a: np.linalg.norm(np.array(a["T"])[:3, 3]),
                 )["j"],
-                local=min(near, key=lambda j: np.linalg.norm(x - near[j][:3, 3])),
-                global_map=int(
+                "local": min(near, key=lambda j: np.linalg.norm(x - near[j][:3, 3])),
+                "global_map": int(
                     same[np.argmin(np.linalg.norm(P[same, :3, 3] - world, axis=1))]
                 ),
-            )
+            }
         row["choices"] = {k: compact(v) for k, v in choices.items()}
     (B / (test + "-decisions.json")).write_text(json.dumps(base, allow_nan=False))
     print(test, len(base["rows"]), round(time.perf_counter() - start, 1), flush=True)

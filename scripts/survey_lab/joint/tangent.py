@@ -15,7 +15,7 @@ from vision import match, move
 def slide(r, a, b, x, y, K):
     if "T" not in r:
         return r
-    p, n = sample(x[0], K)
+    _, n = sample(x[0], K)
     eig, V = np.linalg.eigh(n.T @ n / len(n))
     if r["ok"] and (eig[0] > 0.025 or (r["score"] < 1 and r["n"] > 50)):
         return r
@@ -28,7 +28,7 @@ def slide(r, a, b, x, y, K):
     original = best
     for axis in range(1 if r["ok"] else 2):
 
-        def attempt(dt):
+        def attempt(dt, T=T, axis=axis):
             t = T.copy()
             t[:3, 3] += V[:, axis] * dt
             return cost(t), t

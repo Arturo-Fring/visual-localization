@@ -1,0 +1,319 @@
+{
+ "n": 73,
+ "known": 73,
+ "unknown": 0,
+ "duplicates": 6,
+ "prefix_known": 73,
+ "scores": {
+  "stream": {
+   "ok": 48,
+   "gross": 0,
+   "all_ok": 48,
+   "answered": 48,
+   "known_answers": 48,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03931,
+     0.36322
+    ],
+    [
+     0.16139,
+     1.80408
+    ]
+   ]
+  },
+  "old": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03931,
+     0.35305
+    ],
+    [
+     0.22485,
+     1.80522
+    ]
+   ]
+  },
+  "trained": {
+   "ok": 37,
+   "gross": 0,
+   "all_ok": 37,
+   "answered": 37,
+   "known_answers": 37,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02714,
+     0.21193
+    ],
+    [
+     0.11458,
+     1.82989
+    ]
+   ]
+  },
+  "pnp": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03931,
+     0.35305
+    ],
+    [
+     0.22485,
+     1.80522
+    ]
+   ]
+  },
+  "short": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03931,
+     0.37643
+    ],
+    [
+     0.22485,
+     1.80522
+    ]
+   ]
+  },
+  "expand": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03931,
+     0.35305
+    ],
+    [
+     0.22485,
+     1.80522
+    ]
+   ]
+  },
+  "evidence": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.04278,
+     0.50197
+    ],
+    [
+     0.23128,
+     1.93877
+    ]
+   ]
+  },
+  "refine": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03684,
+     0.30166
+    ],
+    [
+     0.19415,
+     1.93877
+    ]
+   ]
+  },
+  "abstain": {
+   "ok": 36,
+   "gross": 0,
+   "all_ok": 36,
+   "answered": 36,
+   "known_answers": 36,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02982,
+     0.39978
+    ],
+    [
+     0.13683,
+     1.26868
+    ]
+   ]
+  },
+  "single": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03569,
+     0.31205
+    ],
+    [
+     0.18948,
+     1.80522
+    ]
+   ]
+  },
+  "multi": {
+   "ok": 46,
+   "gross": 0,
+   "all_ok": 46,
+   "answered": 46,
+   "known_answers": 46,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03569,
+     0.31205
+    ],
+    [
+     0.1342,
+     1.5789
+    ]
+   ]
+  }
+ },
+ "addresses": {
+  "anchor": 9,
+  "nearest": 15,
+  "local": 17,
+  "global_map": 17
+ },
+ "paired": {
+  "stream": {
+   "gain": 2,
+   "lost": 0,
+   "interval": [
+    0.0,
+    6.0
+   ]
+  },
+  "old": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "trained": {
+   "gain": 3,
+   "lost": 12,
+   "interval": [
+    -27.0,
+    6.0
+   ]
+  },
+  "short": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "expand": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "evidence": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "refine": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "abstain": {
+   "gain": 0,
+   "lost": 10,
+   "interval": [
+    -18.0,
+    -6.0
+   ]
+  },
+  "single": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "multi": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "address_delta": {
+  "gain": 2,
+  "lost": 0,
+  "interval": [
+   0.0,
+   3.0
+  ]
+ },
+ "challenge_ms": [
+  13.67616,
+  22.6227
+ ],
+ "surface_ms": [
+  6.15906,
+  10.27574
+ ],
+ "evidence": {
+  "trials": 115,
+  "new": 12788,
+  "refined": 97,
+  "physical": {
+   "unknown": 115
+  }
+ }
+}

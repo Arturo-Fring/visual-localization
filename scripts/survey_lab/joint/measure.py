@@ -37,12 +37,12 @@ def quant(x):
 
 def values(rows):
     a = np.asarray(rows).reshape(-1, 2)
-    return dict(
-        n=len(a),
-        bad=int(((a[:, 0] > 0.5) | (a[:, 1] > 20)).sum()),
-        tight=int(((a[:, 0] <= 0.05) & (a[:, 1] <= 3)).sum()),
-        q=quant(a),
-    )
+    return {
+        "n": len(a),
+        "bad": int(((a[:, 0] > 0.5) | (a[:, 1] > 20)).sum()),
+        "tight": int(((a[:, 0] <= 0.05) & (a[:, 1] <= 3)).sum()),
+        "q": quant(a),
+    }
 
 
 def dense(site):

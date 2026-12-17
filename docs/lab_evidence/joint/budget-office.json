@@ -1,0 +1,432 @@
+{
+ "n": 300,
+ "known": 209,
+ "unknown": 60,
+ "duplicates": 0,
+ "prefix_known": 104,
+ "search": {
+  "base": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 122.817,
+   "setup": 0.481,
+   "ms": [
+    45.9675,
+    55.97109
+   ],
+   "retrieve_ms": [
+    2.50682,
+    9.80929
+   ],
+   "recall_1m": 74,
+   "nearest": 26,
+   "all_ok": 122,
+   "answered": 129,
+   "ok": 100,
+   "bad": 2,
+   "answered_known": 104,
+   "prefix_ok": 65,
+   "unknown": 3
+  },
+  "common": {
+   "stations": 418,
+   "coverage": [
+    null,
+    1517
+   ],
+   "reasons": null,
+   "mb": 61.457,
+   "setup": 0.403,
+   "ms": [
+    117.78617,
+    144.39905
+   ],
+   "retrieve_ms": [
+    2.16663,
+    6.276
+   ],
+   "recall_1m": 52,
+   "nearest": 49,
+   "all_ok": 73,
+   "answered": 84,
+   "ok": 54,
+   "bad": 5,
+   "answered_known": 61,
+   "prefix_ok": 34,
+   "unknown": 4
+  },
+  "cover0.5": {
+   "stations": 328,
+   "coverage": [
+    1292,
+    1517
+   ],
+   "reasons": {
+    "unlinked": 155,
+    "spread": 118,
+    "overlap": 15,
+    "uncertainty": 33,
+    "parallax": 7
+   },
+   "mb": 47.392,
+   "setup": 0.419,
+   "ms": [
+    79.028,
+    126.18386
+   ],
+   "retrieve_ms": [
+    1.93608,
+    5.17683
+   ],
+   "recall_1m": 51,
+   "nearest": 40,
+   "all_ok": 107,
+   "answered": 115,
+   "ok": 88,
+   "bad": 1,
+   "answered_known": 92,
+   "prefix_ok": 59,
+   "unknown": 4
+  },
+  "cover1.5": {
+   "stations": 519,
+   "coverage": [
+    1517,
+    1517
+   ],
+   "reasons": {
+    "unlinked": 43,
+    "uncertainty": 209,
+    "overlap": 161,
+    "parallax": 56,
+    "spread": 50
+   },
+   "mb": 74.255,
+   "setup": 0.251,
+   "ms": [
+    46.31828,
+    63.13026
+   ],
+   "retrieve_ms": [
+    2.18064,
+    8.88972
+   ],
+   "recall_1m": 58,
+   "nearest": 32,
+   "all_ok": 111,
+   "answered": 116,
+   "ok": 96,
+   "bad": 1,
+   "answered_known": 98,
+   "prefix_ok": 63,
+   "unknown": 2
+  },
+  "cover1": {
+   "stations": 404,
+   "coverage": [
+    1517,
+    1517
+   ],
+   "reasons": {
+    "unlinked": 87,
+    "uncertainty": 122,
+    "overlap": 77,
+    "parallax": 26,
+    "spread": 92
+   },
+   "mb": 57.841,
+   "setup": 0.208,
+   "ms": [
+    47.09644,
+    73.91365
+   ],
+   "retrieve_ms": [
+    1.73722,
+    6.11982
+   ],
+   "recall_1m": 53,
+   "nearest": 30,
+   "all_ok": 107,
+   "answered": 116,
+   "ok": 90,
+   "bad": 1,
+   "answered_known": 95,
+   "prefix_ok": 58,
+   "unknown": 4
+  },
+  "half": {
+   "stations": 426,
+   "coverage": [
+    1382,
+    1517
+   ],
+   "reasons": null,
+   "mb": 61.384,
+   "setup": 0.241,
+   "ms": [
+    42.22496,
+    48.31269
+   ],
+   "retrieve_ms": [
+    1.3736,
+    4.57473
+   ],
+   "recall_1m": 67,
+   "nearest": 45,
+   "all_ok": 109,
+   "answered": 119,
+   "ok": 95,
+   "bad": 1,
+   "answered_known": 100,
+   "prefix_ok": 63,
+   "unknown": 3
+  },
+  "long": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 122.817,
+   "setup": 0.527,
+   "ms": [
+    93.82384,
+    109.93526
+   ],
+   "retrieve_ms": [
+    2.80134,
+    10.41085
+   ],
+   "recall_1m": 80,
+   "nearest": 35,
+   "all_ok": 128,
+   "answered": 135,
+   "ok": 106,
+   "bad": 1,
+   "answered_known": 110,
+   "prefix_ok": 69,
+   "unknown": 3
+  },
+  "mean": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 112.554,
+   "setup": 0.063,
+   "ms": [
+    41.17912,
+    48.89553
+   ],
+   "retrieve_ms": [
+    0.25101,
+    0.6058
+   ],
+   "recall_1m": 32,
+   "nearest": 13,
+   "all_ok": 55,
+   "answered": 62,
+   "ok": 51,
+   "bad": 0,
+   "answered_known": 55,
+   "prefix_ok": 38,
+   "unknown": 2
+  },
+  "medium": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 86.789,
+   "setup": 0.365,
+   "ms": [
+    54.59769,
+    81.02825
+   ],
+   "retrieve_ms": [
+    2.77807,
+    9.4028
+   ],
+   "recall_1m": 69,
+   "nearest": 28,
+   "all_ok": 114,
+   "answered": 124,
+   "ok": 95,
+   "bad": 0,
+   "answered_known": 102,
+   "prefix_ok": 64,
+   "unknown": 3
+  },
+  "prefix": {
+   "stations": 426,
+   "coverage": [
+    756,
+    1517
+   ],
+   "reasons": null,
+   "mb": 60.317,
+   "setup": 0.206,
+   "ms": [
+    43.92029,
+    71.22734
+   ],
+   "retrieve_ms": [
+    1.45884,
+    4.99014
+   ],
+   "recall_1m": 26,
+   "nearest": 17,
+   "all_ok": 87,
+   "answered": 95,
+   "ok": 68,
+   "bad": 0,
+   "answered_known": 73,
+   "prefix_ok": 66,
+   "unknown": 3
+  },
+  "salad": {
+   "stations": 418,
+   "coverage": [
+    null,
+    1517
+   ],
+   "reasons": null,
+   "mb": 70.434,
+   "setup": 0.335,
+   "ms": [
+    175.09865,
+    229.1374
+   ],
+   "retrieve_ms": [
+    62.72941,
+    86.3284
+   ],
+   "recall_1m": 50,
+   "nearest": 40,
+   "all_ok": 77,
+   "answered": 91,
+   "ok": 56,
+   "bad": 6,
+   "answered_known": 63,
+   "prefix_ok": 37,
+   "unknown": 7
+  },
+  "short": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 122.817,
+   "setup": 0.455,
+   "ms": [
+    16.43748,
+    19.74123
+   ],
+   "retrieve_ms": [
+    0.72681,
+    1.17332
+   ],
+   "recall_1m": 52,
+   "nearest": 16,
+   "all_ok": 105,
+   "answered": 112,
+   "ok": 86,
+   "bad": 1,
+   "answered_known": 90,
+   "prefix_ok": 55,
+   "unknown": 3
+  },
+  "small": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 56.285,
+   "setup": 0.204,
+   "ms": [
+    37.14948,
+    45.66913
+   ],
+   "retrieve_ms": [
+    2.78767,
+    9.25146
+   ],
+   "recall_1m": 65,
+   "nearest": 30,
+   "all_ok": 94,
+   "answered": 98,
+   "ok": 76,
+   "bad": 0,
+   "answered_known": 79,
+   "prefix_ok": 51,
+   "unknown": 1
+  },
+  "words16": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 115.829,
+   "setup": 0.354,
+   "ms": [
+    66.64616,
+    87.12789
+   ],
+   "retrieve_ms": [
+    1.80451,
+    5.92577
+   ],
+   "recall_1m": 65,
+   "nearest": 22,
+   "all_ok": 111,
+   "answered": 118,
+   "ok": 94,
+   "bad": 2,
+   "answered_known": 98,
+   "prefix_ok": 60,
+   "unknown": 2
+  },
+  "words96": {
+   "stations": 852,
+   "coverage": [
+    1505,
+    1517
+   ],
+   "reasons": null,
+   "mb": 133.299,
+   "setup": 0.639,
+   "ms": [
+    53.52609,
+    83.47603
+   ],
+   "retrieve_ms": [
+    5.30838,
+    12.46979
+   ],
+   "recall_1m": 67,
+   "nearest": 27,
+   "all_ok": 122,
+   "answered": 129,
+   "ok": 101,
+   "bad": 0,
+   "answered_known": 104,
+   "prefix_ok": 65,
+   "unknown": 4
+  }
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "n": 101,
+ "known": 101,
+ "unknown": 0,
+ "duplicates": 0,
+ "prefix_known": 101,
+ "scores": {
+  "stream": {
+   "ok": 101,
+   "gross": 0,
+   "all_ok": 101,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02173,
+     0.55151
+    ],
+    [
+     0.09594,
+     2.00435
+    ]
+   ]
+  },
+  "old": {
+   "ok": 101,
+   "gross": 0,
+   "all_ok": 101,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02143,
+     0.48772
+    ],
+    [
+     0.09485,
+     1.75362
+    ]
+   ]
+  },
+  "trained": {
+   "ok": 100,
+   "gross": 0,
+   "all_ok": 100,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03097,
+     0.82902
+    ],
+    [
+     0.14512,
+     3.10422
+    ]
+   ]
+  },
+  "pnp": {
+   "ok": 101,
+   "gross": 0,
+   "all_ok": 101,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02143,
+     0.48772
+    ],
+    [
+     0.09485,
+     1.75362
+    ]
+   ]
+  },
+  "short": {
+   "ok": 96,
+   "gross": 0,
+   "all_ok": 96,
+   "answered": 96,
+   "known_answers": 96,
+   "unknown": 0,
+   "errors": [
+    [
+     0.03559,
+     0.97238
+    ],
+    [
+     0.17283,
+     3.56236
+    ]
+   ]
+  },
+  "expand": {
+   "ok": 101,
+   "gross": 0,
+   "all_ok": 101,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.0181,
+     0.44809
+    ],
+    [
+     0.08642,
+     1.43755
+    ]
+   ]
+  },
+  "evidence": {
+   "ok": 100,
+   "gross": 0,
+   "all_ok": 100,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02895,
+     0.67835
+    ],
+    [
+     0.11093,
+     2.05717
+    ]
+   ]
+  },
+  "refine": {
+   "ok": 100,
+   "gross": 0,
+   "all_ok": 100,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02649,
+     0.54927
+    ],
+    [
+     0.07519,
+     1.34876
+    ]
+   ]
+  },
+  "abstain": {
+   "ok": 100,
+   "gross": 0,
+   "all_ok": 100,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02895,
+     0.67835
+    ],
+    [
+     0.11093,
+     2.05717
+    ]
+   ]
+  },
+  "single": {
+   "ok": 101,
+   "gross": 0,
+   "all_ok": 101,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02381,
+     0.61183
+    ],
+    [
+     0.0923,
+     1.78315
+    ]
+   ]
+  },
+  "multi": {
+   "ok": 101,
+   "gross": 0,
+   "all_ok": 101,
+   "answered": 101,
+   "known_answers": 101,
+   "unknown": 0,
+   "errors": [
+    [
+     0.02765,
+     0.70275
+    ],
+    [
+     0.0923,
+     2.01667
+    ]
+   ]
+  }
+ },
+ "addresses": {
+  "anchor": 43,
+  "nearest": 41,
+  "local": 55,
+  "global_map": 51
+ },
+ "paired": {
+  "stream": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "old": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "trained": {
+   "gain": 0,
+   "lost": 1,
+   "interval": [
+    -3.0,
+    0.0
+   ]
+  },
+  "short": {
+   "gain": 0,
+   "lost": 5,
+   "interval": [
+    -10.0,
+    0.0
+   ]
+  },
+  "expand": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "evidence": {
+   "gain": 0,
+   "lost": 1,
+   "interval": [
+    -3.0,
+    0.0
+   ]
+  },
+  "refine": {
+   "gain": 0,
+   "lost": 1,
+   "interval": [
+    -3.0,
+    0.0
+   ]
+  },
+  "abstain": {
+   "gain": 0,
+   "lost": 1,
+   "interval": [
+    -3.0,
+    0.0
+   ]
+  },
+  "single": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  },
+  "multi": {
+   "gain": 0,
+   "lost": 0,
+   "interval": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "address_delta": {
+  "gain": 21,
+  "lost": 7,
+  "interval": [
+   2.0,
+   22.0
+  ]
+ },
+ "challenge_ms": [
+  5.30086,
+  10.82602
+ ],
+ "surface_ms": [
+  7.23092,
+  14.35103
+ ],
+ "evidence": {
+  "trials": 275,
+  "new": 9021,
+  "refined": 165,
+  "physical": {
+   "unknown": 275
+  }
+ }
+}

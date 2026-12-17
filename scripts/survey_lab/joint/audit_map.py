@@ -202,16 +202,16 @@ def compare(site):
             common.append("break")
         for noise in (0, 0.02):
 
-            def perturb(X):
+            def perturb(X, noise=noise):
                 x, d, p = X
                 return x * (1 + rng.normal(0, noise, (len(x), 1))), d, p
 
             x, y = (perturb(a), perturb(b)) if noise else (a, b)
             for name, fn in [
-                ("pnp", lambda: register(x[:2], y[:2], f.K)),
-                ("svd", lambda: direct(x, y)),
-                ("weighted", lambda: direct(x, y, True)),
-                ("spectral", lambda: spectral(x[:2], y[:2])),
+                ("pnp", lambda x=x, y=y: register(x[:2], y[:2], f.K)),
+                ("svd", lambda x=x, y=y: direct(x, y)),
+                ("weighted", lambda x=x, y=y: direct(x, y, True)),
+                ("spectral", lambda x=x, y=y: spectral(x[:2], y[:2])),
             ]:
                 tic = time.perf_counter()
                 r = fn()

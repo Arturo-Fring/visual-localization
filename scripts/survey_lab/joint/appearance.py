@@ -124,28 +124,28 @@ def global_index(site):
                 if (h := verify(refs[j], p, d, q.K, r, score[j]))
             ]
             rows.append(
-                dict(
-                    i=k,
-                    h=hs,
-                    attempts=top.tolist(),
-                    search=time.perf_counter() - tic,
-                    retrieval=retrieve,
-                )
+                {
+                    "i": k,
+                    "h": hs,
+                    "attempts": top.tolist(),
+                    "search": time.perf_counter() - tic,
+                    "retrieval": retrieve,
+                }
             )
         size = (
             index.nbytes
             + sum(a[3].nbytes + a[4].nbytes for a in refs)
             + (0 if name == "salad" else code.nbytes)
         )
-        data = dict(
-            rows=rows,
-            setup=setup,
-            ids=ids.tolist(),
-            mb=size / 1e6,
-            covered=None,
-            seen=len(f.survey()),
-            reasons=None,
-        )
+        data = {
+            "rows": rows,
+            "setup": setup,
+            "ids": ids.tolist(),
+            "mb": size / 1e6,
+            "covered": None,
+            "seen": len(f.survey()),
+            "reasons": None,
+        }
         (B / (site + "-search-" + name + ".json")).write_text(json.dumps(data))
         print(site, name, len(ids), flush=True)
 

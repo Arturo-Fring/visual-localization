@@ -20,7 +20,7 @@ def observations(graph, refs, poses):
     tracks = []
     for group in groups.to_sets():
         ids = sorted(group)
-        if len(set(j for j, k in ids)) != len(ids):
+        if len({j for j, k in ids}) != len(ids):
             continue
         xyz = np.stack([move(refs[j][4][k], poses[j]) for j, k in ids])
         if np.max(np.linalg.norm(xyz - xyz.mean(0), axis=1)) < 0.12:
@@ -72,7 +72,7 @@ def optimize(graph, poses, K, anchors, obs=None, points=None, information=True):
         vals = []
         errors = []
 
-        def block(error, terms):
+        def block(error, terms, rows=rows, cols=cols, vals=vals, errors=errors):
             start = sum(len(e) for e in errors)
             errors.append(error.ravel())
             for index, J in terms:
