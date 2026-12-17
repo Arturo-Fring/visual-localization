@@ -7,6 +7,8 @@ from room_data import bundle
 BASE = Path(".lab/studio")
 SCENES = ("office", "apartment_0", "court")
 BUILDS = {
+    "joint": ("joint", "apartment_0"),
+    "joint-office": ("joint", "office"),
     "survey": ("survey", "apartment_0"),
     "office": ("stereo", "office"),
     "replica": ("stereo", "apartment_0"),

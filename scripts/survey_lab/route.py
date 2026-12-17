@@ -11,12 +11,14 @@ from scipy import ndimage as nd
 
 
 class Planner:
-    def __init__(self, name="base", blocked=None):
-        p = paths(KEY)[0]
+    def __init__(self, name="base", blocked=None, key=KEY):
+        p = paths(key)[0]
         self.origin = np.load(p / "auto.npz")["origin"]
         f = np.load(p / "frame.npz")
-        self.poses = f["T"] @ np.load(DIR / "map.npz")["poses"]
-        _, cfg, self.g = read(KEY, name)
+        self.poses = np.tile(np.eye(4), (len(f["xyz"]), 1, 1))
+        self.poses[:, :3, 3] = f["xyz"]
+        self.poses[:, :3, :3] = f["rot"]
+        _, cfg, self.g = read(key, name)
         mask = self.g["mask"].copy()
         self.pad = int(cfg["stats"]["radius"] / CELL + 0.5)
         if blocked is not None:

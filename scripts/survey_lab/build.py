@@ -81,9 +81,9 @@ def optimize(graph, initial):
     return unpack(result.x)
 
 
-def build(site, variant):
+def build(site, variant, sensor=Frames):
     begin = time.perf_counter()
-    frames = Frames(site)
+    frames = sensor(site)
     frames.alternative = variant
     K = frames.K
     ids = frames.survey(variant == "partial")

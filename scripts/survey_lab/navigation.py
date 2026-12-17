@@ -19,8 +19,8 @@ KEY = "survey"
 DIR = ROOT / "apartment_0/full"
 
 
-def surface(f, m, poses):
-    y, x = np.mgrid[0:360:4, 0:480:4]
+def surface(f, m, poses, stride=4):
+    y, x = np.mgrid[0:360:stride, 0:480:stride]
     uv = np.c_[x.ravel(), y.ravel()]
     for idx, T in zip(m["ids"], poses):
         z = f.depth(idx)
@@ -33,10 +33,12 @@ def surface(f, m, poses):
         )
 
 
-def tracks(refs):
+def tracks(refs, directory=DIR):
     offset = np.cumsum([0] + [len(r[2]) for r in refs])
     edges = []
-    for edge in json.loads((DIR / "links.json").read_text()):
+    for edge in json.loads((directory / "links.json").read_text()):
+        if not edge["matches"]:
+            continue
         edges.extend(np.array(edge["matches"]) + offset[[edge["i"], edge["j"]]])
     graph = coo_matrix(
         (np.ones(len(edges)), np.array(edges).T), shape=(offset[-1],) * 2
@@ -44,10 +46,13 @@ def tracks(refs):
     return connected_components(graph, directed=False)[1]
 
 
-def prepare():
-    p, out, mode, site = paths(KEY)
+def prepare(key=KEY, directory=DIR, stride=4):
+    p, out, mode, site = paths(key)
     p.mkdir(exist_ok=True, parents=True)
-    f, m, refs, _ = load(site, "full", "base")
+    f, m, refs, _ = load(site, "submaps" if site == "office" else "full", "base")
+    if directory != DIR:
+        m = dict(np.load(directory / "map.npz"))
+        m["poses"] = m["raw"]
     assert not np.max(m.get("component", 0))
     # Camera RDF, approximately horizontal mobile rig. Infer up from the survey.
     up = -np.median(m["poses"][:, :3, 1], axis=0)
@@ -71,11 +76,11 @@ def prepare():
         cams=poses[:, :3, 3],
         rot=poses[:, :3, :3],
         view=np.concatenate([np.full(len(r[2]), r[0]) for r in refs]),
-        track=tracks(refs),
+        track=tracks(refs, directory),
         uv=np.vstack([r[2] for r in refs]),
         xyz=np.vstack([move(r[4], poses[r[0]]) for r in refs]),
     )
-    cloud = np.vstack(list(surface(f, m, poses)))
+    cloud = np.vstack(list(surface(f, m, poses, stride)))
     np.savez(
         p / "surface.npz",
         v=cloud[:, :3],
@@ -83,15 +88,15 @@ def prepare():
         color=cloud[:, 6:].astype("u1"),
     )
     compute(mode, site)
-    grid, data = inputs(KEY)
+    grid, data = inputs(key)
     # Two deterministic endpoints in the largest measured component.
     cfg = {"side": 0.45, "height": 0.52, "clearance": 0.075, "slope": 12, "step": 0.045}
     result = auto(grid, data, config(cfg))
     labels, _ = nd.label(result["reason"] == 0)
     ij = np.argwhere(labels == np.bincount(labels.ravel())[1:].argmax() + 1)
     ends = [ij[0], ij[-1]]
-    build(KEY, cfg, ends=ends, name="base")
-    _folder, meta, g = read(KEY, "base")
+    build(key, cfg, ends=ends, name="base")
+    _folder, meta, g = read(key, "base")
     print(meta["stats"], "cells", len(g["path"]))
     # The editor uses a top-down preview only. Compute from measured colors.
     size = np.array(grid["floor"].shape) * 4
