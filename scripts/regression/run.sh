@@ -7,11 +7,28 @@ export PYTHONPATH="$A:$J:$PYTHONPATH"
 mkdir -p "$O" docs/lab_evidence/regression
 case "${1:-open}" in
 field) exec "$R/rerun" "$B/wheel/wheel-survey.rrd" ;;
-wheel-route) shift; exec "$C" "$J/wheel_map.py" route "$@" ;;
-wheel-guide) shift; exec "$C" "$J/wheel_map.py" guide "$A/passive.json" "$@" ;;
+wheel-route) shift; exec "$C" "$J/wheel_relay.py" route "$@" ;;
+wheel-guide) shift; exec "$C" "$J/wheel_relay.py" guide "$@" ;;
+joint-route) shift; exec "$C" "$J/wheel_map.py" route "$@" ;;
+joint-guide) shift; exec "$C" "$J/wheel_map.py" guide "$A/passive.json" "$@" ;;
+field-relay)
+  "$G" "$A/wheel_index.py"
+  "$C" "$J/wheel_relay.py" build
+  "$C" "$J/wheel_relay.py" predict
+  "$C" "$J/wheel_relay.py" single
+  "$C" "$J/wheel_map.py" predict "$A/passive.json" checked
+  "$G" "$A/wheel_index.py" exhaustive
+  "$C" "$A/wheel_compare.py"
+  "$C" "$A/wheel_compare.py" legacy
+  "$C" "$A/wheel_score.py" known
+  "$C" "$A/wheel_score.py"
+  "$C" "$A/field_geometry.py" original
+  "$C" "$A/field_geometry.py" surfaces
+  bash "$0" field-record ;;
 field-record) "$R/python" "$A/field_view.py" ;;
 field-check)
   "$C" "$A/field_score.py" check
+  "$C" "$A/wheel_score.py" check
   "$R/rerun" rrd verify "$B/wheel/wheel-survey.rrd"
   "$R/python" "$A/field_view.py" check ;;
 field-map)
@@ -23,7 +40,7 @@ field-map)
   blender -b ../assets/dust2/dust2_layers.blend -t 3 --python-exit-code 1 --python "$A/wheel_control.py"
   "$C" "$A/field_score.py" dust
   "$C" "$A/budget.py"
-  bash "$0" field-record ;;
+  bash "$0" field-relay ;;
 corridor)
   for id in 4 2; do "$C" "$A/loris.py" "$id"; done
   "$C" "$A/loris.py" root

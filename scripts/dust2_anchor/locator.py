@@ -184,7 +184,7 @@ class Locator:
             and proposal["thickness"] > 0.03
         )
 
-    def fit(self, p, k, ix, ratio):
+    def fit(self, p, k, ix, ratio, *, full_rotation=False):
         ids = np.argsort(ratio)[: max(35, int((ratio < 0.87).sum()))]
         # Одна 3D-опора не должна считаться несколько раз.
         ids = ids[np.unique(ix[ids], return_index=True)[1]]
@@ -206,6 +206,7 @@ class Locator:
                     -1
                 ] / np.sqrt(len(cloud))
                 return {
+                    **({"rotation": r.tolist()} if full_rotation else {}),
                     "thickness": float(thickness),
                     "node": int(self.label[v]),
                     "center": center.tolist(),

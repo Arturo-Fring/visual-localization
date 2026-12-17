@@ -54,6 +54,7 @@ class Proposal:
     xyz: np.ndarray
     residual: np.ndarray
     sources: np.ndarray
+    rotation: np.ndarray | None = None
 
 
 class Surface:
@@ -140,7 +141,7 @@ class Surface:
         out[8:11] = good.sum(), len(end), np.median(residual[good])
         out[14] = cv2.contourArea(cv2.convexHull(end[good])) / (480 * 360)
         out[17] = len(np.unique(stations[good]))
-        return Proposal(out, start, end, xyz, residual, stations)
+        return Proposal(out, start, end, xyz, residual, stations, rot)
 
 
 class Transport:

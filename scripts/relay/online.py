@@ -71,6 +71,10 @@ class Localizer:
             if map_key != "world":
                 raise ValueError("У ROOM своя топология")
             self.address_graph = atlas(decoder)
+        self.configure(transport)
+
+    def configure(self, transport=True, surface=None):
+        """Общий декодер для живого RGB и ранее сохранённых соответствий."""
         self.nets = []
         for seed in (410, 411, 412):
             net = Network("time")
@@ -84,7 +88,7 @@ class Localizer:
         if transport:
             from transport import Surface, Transport
 
-            surface = Surface(
+            surface = surface or Surface(
                 self.address_graph, None if self.key == "world" else self.mapper
             )
             self.transport = Transport(surface, self.mapper.graph, mode="fresh")
@@ -106,12 +110,17 @@ class Localizer:
             or dt <= 0
         ):
             raise ValueError("Ожидается RGB uint8 480×360 и dt в секундах")
-        tensor = self.model.transform(Image.fromarray(rgb))[None].cuda()
+        device = self.index.vec.device
+        tensor = self.model.transform(Image.fromarray(rgb))[None].to(device)
         vec = self.model.model.aggregation(self.model.model.backbone(tensor))
         p, d = local(rgb)
-        desc = torch.tensor(padded(d, 648)[None], device="cuda")
+        desc = torch.tensor(padded(d, 648)[None], device=device)
         m = {k: v[0].cpu().numpy() for k, v in self.index.match(vec, desc).items()}
         gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+        return self.observe(gray, p, m, dt)
+
+    @torch.inference_mode()
+    def observe(self, gray, p, m, dt):
         h, branches = self.tracker.step(gray, p, m, dt)
         n = len(h)
         # Только предыдущий набор поз и текущее наблюдение.
@@ -161,6 +170,9 @@ class Localizer:
                 else int(leader[17])
             )
         self.trace["winner"] = j if j >= 0 else None
+        self.trace["rotation"] = (
+            branches[j][1][2] if j >= 0 else self.transport.proposal.rotation
+        )
         station = int(leader[0])
         if self.key == "world":
             address = nearest(self.address_graph, station, center)

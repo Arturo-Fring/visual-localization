@@ -9,7 +9,7 @@ from control import align
 from room_data import OLD
 
 
-def gltf(site, transform, lo, hi):
+def gltf(site, transform, lo, hi, *, select=None):
     from raster import RAW, geometry, load_export
 
     filename = (
@@ -24,6 +24,8 @@ def gltf(site, transform, lo, hi):
         v = vertices.reshape(-1, 3, 7)
         xyz = transform(v[:, :, :3])
         keep = ((xyz.min(1) <= hi) & (xyz.max(1) >= lo)).all(1)
+        if select is not None:
+            keep &= select(xyz)
         if not keep.any():
             continue
         v = v[keep]

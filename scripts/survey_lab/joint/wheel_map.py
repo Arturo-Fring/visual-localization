@@ -220,10 +220,10 @@ def build(raw=False):
     )
 
 
-def localize(weights):
+def localize(weights, version="map"):
     t = time.perf_counter()
     f, q = Wheel(), Wheel(True)
-    m = np.load(ROOT / "map.npz")
+    m = geometry(version)
     groups = np.load(ROOT / "sensor.npz")["group"]
     assert len(groups) == len(q.files)
     P, components = cameras(f, m)
@@ -263,7 +263,8 @@ def localize(weights):
         "load": load,
         "seconds": time.perf_counter() - t,
     }
-    (ROOT / "answers.json").write_text(
+    dest = "answers.json" if version == "map" else f"answers_{version}.json"
+    (ROOT / dest).write_text(
         json.dumps(out, default=lambda v: v.tolist(), allow_nan=False)
     )
 
@@ -653,7 +654,7 @@ if __name__ == "__main__":
     elif sys.argv[1] == "predict":
         from pathlib import Path
 
-        localize(json.loads(Path(sys.argv[2]).read_text())["all"])
+        localize(json.loads(Path(sys.argv[2]).read_text())["all"], *sys.argv[3:])
     else:
         {
             "build": build,

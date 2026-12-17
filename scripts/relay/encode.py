@@ -18,17 +18,17 @@ from uirs.methods.vpr import ResNetGeMEncoder
 ROOT = Path(".lab/relay")
 
 
-def model(save=True):
+def model(save=True, device="cuda"):
     hub = Path.home() / ".cache/torch/hub"
     m = ResNetGeMEncoder(
         hub / "checkpoints/ResNet18_512_eigenplaces.pth",
         hub / "gmberton_eigenplaces_main/eigenplaces_model",
         threads=1,
     )
-    m.model.to("cuda")
+    m.model.to(device)
     if save:
         (ROOT / "model.json").write_text(
-            json.dumps({**m.metadata, "device": "cuda"}, indent=2)
+            json.dumps({**m.metadata, "device": device}, indent=2)
         )
     return m
 

@@ -68,7 +68,7 @@ def match(d, e):
     return np.c_[ids, best[ids]]
 
 
-def solve(x, p, K):
+def solve(x, p, K, *, method=cv2.SOLVEPNP_EPNP):
     if len(x) < 7:
         return None
     ok, r, t, idx = cv2.solvePnPRansac(
@@ -79,7 +79,7 @@ def solve(x, p, K):
         iterationsCount=120,
         reprojectionError=3.0,
         confidence=0.999,
-        flags=cv2.SOLVEPNP_EPNP,
+        flags=method,
     )
     if not ok or idx is None or len(idx) < 7:
         return None
