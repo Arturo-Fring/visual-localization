@@ -11,21 +11,21 @@ from catalog import BUILDS, paths
 from floorplan import override
 from places import partition
 from regions import RasterGraph
+from robot_profiles import CELL, profile
 from scipy import ndimage as nd
 from scipy.spatial import cKDTree
 
-CELL = 0.05
+DEFAULT = profile("room")
 PARAMS = {
-    "side": ("Сторона квадрата, м", 0.852, 0.1, 3, 0.001),
-    "gap": ("Боковой запас, м", 0, 0, 0.8, 0.005),
-    "height": ("Верх габарита, м", 0.65, 0.1, 2.5, 0.005),
-    "clearance": ("Клиренс, м", 0.045, 0, 0.4, 0.001),
-    "slope": ("Уклон, °", 8, 0, 45, 0.1),
-    "step": ("Неровность опоры, м", 0.025, 0, 0.5, 0.001),
-    "fill": ("До замера пола, м", 0.10, 0, 0.5, 0.01),
-    "reach": ("До камеры, м", 3, 0.1, 10, 0.1),
+    "side": ("Сторона квадрата, м", DEFAULT["side"], 0.1, 3, 0.001),
+    "gap": ("Боковой запас, м", DEFAULT["gap"], 0, 0.8, 0.005),
+    "height": ("Верх габарита, м", DEFAULT["height"], 0.1, 2.5, 0.005),
+    "clearance": ("Клиренс, м", DEFAULT["clearance"], 0, 0.4, 0.001),
+    "slope": ("Уклон, °", DEFAULT["slope"], 0, 45, 0.1),
+    "step": ("Неровность опоры, м", DEFAULT["step"], 0, 0.5, 0.001),
+    "fill": ("До замера пола, м", DEFAULT["fill"], 0, 0.5, 0.01),
+    "reach": ("До камеры, м", DEFAULT["reach"], 0.1, 10, 0.1),
 }
-DEFAULT = {k: v[1] for k, v in PARAMS.items()}
 
 
 def config(values):
@@ -39,6 +39,32 @@ def config(values):
     if c["clearance"] >= c["height"]:
         raise ValueError("Клиренс должен быть меньше высоты")
     return c
+
+
+def configured(name, variant="base", **changes):
+    """Новые исследования выбирают модель явно. config сохраняет API редактора."""
+    values = profile(name, variant)
+    if set(values) != set(PARAMS):
+        raise ValueError(name)
+    return config({**values, **changes})
+
+
+def profile_for(key):
+    # Режимы новых карт объявляются явно. Пропущенный режим вызывает KeyError.
+    return {
+        "sensor": "room",
+        "stereo": "room",
+        "sfm": "room",
+        "dust": "room",
+        "survey": "joint",
+        "joint": "joint",
+    }[BUILDS[key][0]]
+
+
+def revisions(key):
+    if key == "survey":
+        return ("base",)
+    return ("base", "wide" if profile_for(key) == "joint" else "small")
 
 
 def inputs(key):
@@ -198,7 +224,7 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
     if key not in BUILDS:
         raise ValueError("Неизвестная сцена")
     p, out, _, _ = paths(key)
-    c = config(values or {})
+    c = configured(profile_for(key), **(values or {}))
     a, data = inputs(key)
     if ends is None:
         ends = np.load(p / "places.npz")["path"][[0, -1]]
@@ -224,15 +250,19 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
             or not np.issubdtype(pts.dtype, np.integer)
             or pts.ndim != 2
             or pts.shape[1] != 2
-            or (not single and (len(pts) < 3 or np.linalg.matrix_rank(pts - pts[0]) < 2))
+            or (
+                not single and (len(pts) < 3 or np.linalg.matrix_rank(pts - pts[0]) < 2)
+            )
         ):
             raise ValueError("Нужны три вершины контура с ненулевой площадью")
         if obstacle:
-            obstacles.append({
-                "action": "block" if action == "add" else "pass",
-                # Для одной клетки fillPoly получает три совпадающие вершины.
-                "cells": np.repeat(pts, 3, axis=0) if single else pts,
-            })
+            obstacles.append(
+                {
+                    "action": "block" if action == "add" else "pass",
+                    # Для одной клетки fillPoly получает три совпадающие вершины.
+                    "cells": np.repeat(pts, 3, axis=0) if single else pts,
+                }
+            )
         else:
             centers.append(poly)
     edits = override(a, {**patch, "polygons": centers})
@@ -260,7 +290,7 @@ def build(key, values=None, polygons=None, ends=None, *, name=None):
     if obstacles:
         obs = (result["obstacle"] | (delta == -1)) & (delta != 1)
         reason = clearance_map(result["support_reason"], obs, result["k"])
-        effective = dict(obstacle=obs, obstacle_edits=delta, reason=reason)
+        effective = {"obstacle": obs, "obstacle_edits": delta, "reason": reason}
     mask = ((reason == 0) | (edits == 1)) & (edits != -1)
     topo = topology(mask, ends, c["side"] / 2 + c["gap"])
     stats = {
@@ -301,5 +331,8 @@ if __name__ == "__main__":
         print(restore(json.loads(Path(sys.argv[2]).read_text())))
         sys.exit(0)
     for key in sys.argv[1:]:
-        build(key, name="base")
-        build(key, {"side": 0.6}, name="small")
+        # Здесь концы задаёт ROOM. У Survey их выбирает navigation.prepare.
+        if profile_for(key) != "room":
+            raise ValueError("Для этой сборки используйте подготовку Survey Lab")
+        for version in revisions(key):
+            build(key, configured(profile_for(key), version), name=version)

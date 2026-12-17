@@ -5,7 +5,16 @@ from pathlib import Path
 
 import numpy as np
 from catalog import BUILDS, paths
-from profiles import CELL, clearance_map, read
+from profiles import (
+    CELL,
+    clearance_map,
+    configured,
+    inputs,
+    profile_for,
+    read,
+    revisions,
+)
+from profiles import auto as compute_auto
 from scipy import ndimage as nd
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
@@ -24,7 +33,12 @@ def inspect(key, name):
         r = clearance_map(auto["support_reason"], obs, int(auto["k"]))
         np.testing.assert_array_equal(r, g["reason"])
     if name == "base":
-        np.testing.assert_array_equal(r, a["reason"])
+        # На Survey уже другой габарит и полный диапазон Z.
+        np.testing.assert_array_equal(
+            r, compute_auto(*inputs(key), configured(profile_for(key)))["reason"]
+        )
+        if profile_for(key) == "room":
+            np.testing.assert_array_equal(r, a["reason"])
     mask = g["mask"]
     np.testing.assert_array_equal(
         mask, ((r == 0) | (g["edits"] == 1)) & (g["edits"] != -1)
@@ -87,7 +101,10 @@ def run():
     for key in BUILDS:
         root = paths(key)[1] / "profiles"
         folder = root / "base"
-        row = {name: inspect(key, name) for name in ("base", "small")}
+        row = {name: inspect(key, name) for name in revisions(key)}
+        if profile_for(key) != "room":
+            # У Survey свой протокол запросов и свои записи. Исторический отчёт ROOM — шесть сборок.
+            continue
         row["audit"] = json.loads((folder / "audit.json").read_text())
         row["rrd"] = json.loads((folder / "verified.json").read_text())
         row["examples"] = cases(folder)

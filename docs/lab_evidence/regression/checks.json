@@ -1,0 +1,8 @@
+{
+ "goal": 179,
+ "frames": 450,
+ "starts": {
+  "joint": 366,
+  "target": 389
+ }
+}

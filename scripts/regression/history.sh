@@ -17,3 +17,11 @@ for split in ["test","repeat"]:
     assert data==saved
     print(split,"совпало")
 PY
+source scripts/dust2_atlas/env.sh
+"$G" scripts/dust2_anchor/test_anchor.py
+"$C" "$S/check_motion.py"
+for s in mid court vault;do MOTION_ROOT=$B/$s "$C" "$T/check.py";done
+bash scripts/dust2_topology/run.sh test
+bash scripts/dust2_field/run.sh test
+python3 scripts/dust2_field/summary_field.py
+python3 scripts/dust2_lattice/summary.py

@@ -36,13 +36,19 @@ def trained(h, w):
     return float(expit(np.dot(x, w)))
 
 
-def projection(planner, h):
+def projection(planner, h, *, surface=None):
     T = planner.poses[h["j"]] @ h["T"]
     ij = planner.cell(T[:2, 3])
     if ij is None:
         return "unknown"
-    if abs(T[2, 3] - 0.55) > 0.25:
-        return "height"
+    from robot_profiles import height_status
+
+    if surface is None:
+        status = height_status(T[2, 3], 0, True)  # Контроль 096f1e0.
+    else:
+        status = height_status(T[2, 3], surface["floor"][ij], surface["known"][ij])
+    if status != "ok":
+        return status
     if planner.cc[ij]:
         return "free"
     code = planner.reasons[ij]

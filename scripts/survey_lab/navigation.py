@@ -8,7 +8,8 @@ from bank import load
 from catalog import paths
 from floorplan import compute
 from inputs import ROOT
-from profiles import CELL, auto, build, config, inputs, read
+from profiles import CELL, auto, build, configured, inputs, read
+from robot_profiles import CAMERA
 from scipy import ndimage as nd
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
@@ -60,7 +61,7 @@ def prepare(key=KEY, directory=DIR, stride=4):
     R = Rotation.align_vectors([[0, 0, 1]], [up])[0].as_matrix()
     T = np.eye(4)
     T[:3, :3] = R
-    T[2, 3] = 0.55 - np.median((R @ m["poses"][:, :3, 3].T)[2])
+    T[2, 3] = CAMERA - np.median((R @ m["poses"][:, :3, 3].T)[2])
     poses = T @ m["poses"]
     np.savez(
         p / "frame.npz",
@@ -90,8 +91,8 @@ def prepare(key=KEY, directory=DIR, stride=4):
     compute(mode, site)
     grid, data = inputs(key)
     # Two deterministic endpoints in the largest measured component.
-    cfg = {"side": 0.45, "height": 0.52, "clearance": 0.075, "slope": 12, "step": 0.045}
-    result = auto(grid, data, config(cfg))
+    cfg = configured("joint")
+    result = auto(grid, data, cfg)
     labels, _ = nd.label(result["reason"] == 0)
     ij = np.argwhere(labels == np.bincount(labels.ravel())[1:].argmax() + 1)
     ends = [ij[0], ij[-1]]

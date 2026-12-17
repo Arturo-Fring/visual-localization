@@ -10,7 +10,17 @@ from catalog import BUILDS, paths
 from desk import inspect as probe
 from desk import observe, overlay
 from evidence import inspect
-from profiles import auto, build, config, inputs, read, restore, topology
+from profiles import (
+    auto,
+    build,
+    configured,
+    inputs,
+    profile_for,
+    read,
+    restore,
+    revisions,
+    topology,
+)
 
 
 def check():
@@ -18,11 +28,23 @@ def check():
         a, source = inputs(key)
         # Пересчитываем с нуля, сравниваем с сохранёнными кодами исходной карты.
         np.testing.assert_array_equal(
-            auto(a, source, config({}))["reason"], a["reason"]
+            auto(a, source, configured(profile_for(key)))["reason"],
+            np.load(read(key, "base")[0] / "automatic.npz")["reason"],
         )
-        for name in ("base", "small"):
+        for name in revisions(key):
+            assert (
+                configured(profile_for(key), name) == read(key, name)[1]["parameters"]
+            )
             inspect(key, name)
-        for layer in ("mask", "labels", "parents", "reason", "diff", "obstacle", "original_obs"):
+        for layer in (
+            "mask",
+            "labels",
+            "parents",
+            "reason",
+            "diff",
+            "obstacle",
+            "original_obs",
+        ):
             assert overlay(key, "base", layer).startswith(b"\x89PNG")
         v = observe(key, 0)
         if v["rows"]:
@@ -86,7 +108,7 @@ def check():
         assert base["mask"][x, y] and build("replica", {"side": 0.6})
     assert (out / "profiles/base/config.json").read_bytes() == original
     print(
-        "Проверены шесть сборок, два габарита, пустая карта, разрыв, узкая связь и правки"
+        "Проверены девять сборок, варианты габарита, пустая карта, разрыв, узкая связь и правки"
     )
 
 

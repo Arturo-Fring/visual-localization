@@ -1,0 +1,494 @@
+{
+ "studio": {
+  "joint_joint-office": {
+   "n": 450,
+   "ok": 375,
+   "tight": 268,
+   "gross": 14,
+   "reject": 47,
+   "zone": 379,
+   "eligible": 446,
+   "M": 366,
+   "wrong_M": 26
+  },
+  "joint_local": {
+   "n": 450,
+   "ok": 377,
+   "tight": 283,
+   "gross": 13,
+   "reject": 47,
+   "zone": 380,
+   "eligible": 446,
+   "M": 369,
+   "wrong_M": 24
+  },
+  "target_joint-office": {
+   "n": 450,
+   "ok": 383,
+   "tight": 276,
+   "gross": 14,
+   "reject": 42,
+   "zone": 384,
+   "eligible": 446,
+   "M": 372,
+   "wrong_M": 25
+  },
+  "target_local": {
+   "n": 450,
+   "ok": 385,
+   "tight": 291,
+   "gross": 13,
+   "reject": 42,
+   "zone": 384,
+   "eligible": 446,
+   "M": 375,
+   "wrong_M": 23
+  },
+  "room_first_office-d": {
+   "n": 450,
+   "ok": 383,
+   "tight": 281,
+   "gross": 13,
+   "reject": 46,
+   "zone": 379,
+   "eligible": 446,
+   "M": 366,
+   "wrong_M": 29
+  },
+  "room_first_local": {
+   "n": 450,
+   "ok": 384,
+   "tight": 287,
+   "gross": 13,
+   "reject": 46,
+   "zone": 378,
+   "eligible": 446,
+   "M": 368,
+   "wrong_M": 27
+  },
+  "room_first_office": {
+   "n": 450,
+   "ok": 382,
+   "tight": 214,
+   "gross": 13,
+   "reject": 46,
+   "zone": 374,
+   "eligible": 446,
+   "M": 370,
+   "wrong_M": 25
+  },
+  "room_both_office-d": {
+   "n": 450,
+   "ok": 414,
+   "tight": 338,
+   "gross": 8,
+   "reject": 22,
+   "zone": 406,
+   "eligible": 446,
+   "M": 398,
+   "wrong_M": 23
+  },
+  "room_both_local": {
+   "n": 450,
+   "ok": 415,
+   "tight": 339,
+   "gross": 8,
+   "reject": 22,
+   "zone": 406,
+   "eligible": 446,
+   "M": 397,
+   "wrong_M": 24
+  },
+  "room_both_office": {
+   "n": 450,
+   "ok": 414,
+   "tight": 295,
+   "gross": 8,
+   "reject": 22,
+   "zone": 400,
+   "eligible": 446,
+   "M": 397,
+   "wrong_M": 24
+  },
+  "ROOM_office": {
+   "n": 450,
+   "ok": 424,
+   "tight": 324,
+   "gross": 2,
+   "reject": 23,
+   "zone": 414,
+   "eligible": 446,
+   "M": 406,
+   "wrong_M": 17
+  },
+  "ROOM_office-d": {
+   "n": 450,
+   "ok": 436,
+   "tight": 414,
+   "gross": 2,
+   "reject": 10,
+   "zone": 435,
+   "eligible": 446,
+   "M": 421,
+   "wrong_M": 14
+  },
+  "Relay_fresh": {
+   "n": 450,
+   "ok": 441,
+   "tight": 356,
+   "gross": 0,
+   "reject": 8,
+   "zone": 433,
+   "eligible": 446,
+   "M": 425,
+   "wrong_M": 13
+  },
+  "Relay_full": {
+   "n": 450,
+   "ok": 441,
+   "tight": 356,
+   "gross": 3,
+   "reject": 5,
+   "zone": 433,
+   "eligible": 446,
+   "M": 425,
+   "wrong_M": 16
+  }
+ },
+ "office": {
+  "joint_joint-office": {
+   "n": 300,
+   "ok": 123,
+   "tight": 92,
+   "gross": 5,
+   "reject": 171,
+   "zone": 120,
+   "eligible": 238,
+   "M": 115,
+   "wrong_M": 8
+  },
+  "joint_local": {
+   "n": 300,
+   "ok": 123,
+   "tight": 94,
+   "gross": 5,
+   "reject": 171,
+   "zone": 120,
+   "eligible": 238,
+   "M": 117,
+   "wrong_M": 6
+  },
+  "target_joint-office": {
+   "n": 300,
+   "ok": 127,
+   "tight": 95,
+   "gross": 4,
+   "reject": 167,
+   "zone": 125,
+   "eligible": 238,
+   "M": 119,
+   "wrong_M": 8
+  },
+  "target_local": {
+   "n": 300,
+   "ok": 127,
+   "tight": 97,
+   "gross": 4,
+   "reject": 167,
+   "zone": 125,
+   "eligible": 238,
+   "M": 121,
+   "wrong_M": 6
+  },
+  "room_first_office-d": {
+   "n": 300,
+   "ok": 122,
+   "tight": 90,
+   "gross": 4,
+   "reject": 173,
+   "zone": 120,
+   "eligible": 238,
+   "M": 114,
+   "wrong_M": 8
+  },
+  "room_first_local": {
+   "n": 300,
+   "ok": 122,
+   "tight": 91,
+   "gross": 4,
+   "reject": 173,
+   "zone": 119,
+   "eligible": 238,
+   "M": 114,
+   "wrong_M": 8
+  },
+  "room_first_office": {
+   "n": 300,
+   "ok": 122,
+   "tight": 64,
+   "gross": 4,
+   "reject": 173,
+   "zone": 118,
+   "eligible": 238,
+   "M": 110,
+   "wrong_M": 12
+  },
+  "room_both_office-d": {
+   "n": 300,
+   "ok": 156,
+   "tight": 125,
+   "gross": 7,
+   "reject": 136,
+   "zone": 152,
+   "eligible": 238,
+   "M": 147,
+   "wrong_M": 9
+  },
+  "room_both_local": {
+   "n": 300,
+   "ok": 156,
+   "tight": 124,
+   "gross": 7,
+   "reject": 136,
+   "zone": 152,
+   "eligible": 238,
+   "M": 148,
+   "wrong_M": 8
+  },
+  "room_both_office": {
+   "n": 300,
+   "ok": 156,
+   "tight": 97,
+   "gross": 7,
+   "reject": 136,
+   "zone": 152,
+   "eligible": 238,
+   "M": 142,
+   "wrong_M": 14
+  }
+ },
+ "office2": {
+  "joint_joint-office": {
+   "n": 450,
+   "ok": 290,
+   "tight": 234,
+   "gross": 20,
+   "reject": 132,
+   "zone": 289,
+   "eligible": 444,
+   "M": 282,
+   "wrong_M": 23
+  },
+  "joint_local": {
+   "n": 450,
+   "ok": 290,
+   "tight": 236,
+   "gross": 20,
+   "reject": 132,
+   "zone": 288,
+   "eligible": 444,
+   "M": 288,
+   "wrong_M": 17
+  },
+  "target_joint-office": {
+   "n": 450,
+   "ok": 331,
+   "tight": 268,
+   "gross": 21,
+   "reject": 87,
+   "zone": 330,
+   "eligible": 444,
+   "M": 322,
+   "wrong_M": 28
+  },
+  "target_local": {
+   "n": 450,
+   "ok": 331,
+   "tight": 271,
+   "gross": 21,
+   "reject": 87,
+   "zone": 329,
+   "eligible": 444,
+   "M": 328,
+   "wrong_M": 22
+  },
+  "room_first_office-d": {
+   "n": 450,
+   "ok": 294,
+   "tight": 235,
+   "gross": 17,
+   "reject": 131,
+   "zone": 291,
+   "eligible": 444,
+   "M": 287,
+   "wrong_M": 23
+  },
+  "room_first_local": {
+   "n": 450,
+   "ok": 294,
+   "tight": 236,
+   "gross": 17,
+   "reject": 131,
+   "zone": 292,
+   "eligible": 444,
+   "M": 291,
+   "wrong_M": 18
+  },
+  "room_first_office": {
+   "n": 450,
+   "ok": 294,
+   "tight": 197,
+   "gross": 17,
+   "reject": 131,
+   "zone": 287,
+   "eligible": 444,
+   "M": 289,
+   "wrong_M": 19
+  },
+  "room_both_office-d": {
+   "n": 450,
+   "ok": 385,
+   "tight": 337,
+   "gross": 11,
+   "reject": 44,
+   "zone": 385,
+   "eligible": 444,
+   "M": 372,
+   "wrong_M": 20
+  },
+  "room_both_local": {
+   "n": 450,
+   "ok": 385,
+   "tight": 334,
+   "gross": 11,
+   "reject": 44,
+   "zone": 388,
+   "eligible": 444,
+   "M": 374,
+   "wrong_M": 18
+  },
+  "room_both_office": {
+   "n": 450,
+   "ok": 385,
+   "tight": 295,
+   "gross": 11,
+   "reject": 44,
+   "zone": 381,
+   "eligible": 444,
+   "M": 371,
+   "wrong_M": 22
+  }
+ },
+ "hold": {
+  "joint_joint-office": {
+   "n": 450,
+   "ok": 351,
+   "tight": 280,
+   "gross": 10,
+   "reject": 77,
+   "zone": 348,
+   "eligible": 446,
+   "M": 335,
+   "wrong_M": 30
+  },
+  "joint_local": {
+   "n": 450,
+   "ok": 352,
+   "tight": 288,
+   "gross": 10,
+   "reject": 77,
+   "zone": 348,
+   "eligible": 446,
+   "M": 337,
+   "wrong_M": 28
+  },
+  "target_joint-office": {
+   "n": 450,
+   "ok": 374,
+   "tight": 299,
+   "gross": 10,
+   "reject": 54,
+   "zone": 369,
+   "eligible": 446,
+   "M": 355,
+   "wrong_M": 33
+  },
+  "target_local": {
+   "n": 450,
+   "ok": 375,
+   "tight": 307,
+   "gross": 10,
+   "reject": 54,
+   "zone": 369,
+   "eligible": 446,
+   "M": 358,
+   "wrong_M": 30
+  },
+  "room_first_office-d": {
+   "n": 450,
+   "ok": 352,
+   "tight": 292,
+   "gross": 12,
+   "reject": 73,
+   "zone": 349,
+   "eligible": 446,
+   "M": 337,
+   "wrong_M": 35
+  },
+  "room_first_local": {
+   "n": 450,
+   "ok": 352,
+   "tight": 291,
+   "gross": 12,
+   "reject": 73,
+   "zone": 348,
+   "eligible": 446,
+   "M": 336,
+   "wrong_M": 36
+  },
+  "room_first_office": {
+   "n": 450,
+   "ok": 351,
+   "tight": 229,
+   "gross": 12,
+   "reject": 73,
+   "zone": 348,
+   "eligible": 446,
+   "M": 331,
+   "wrong_M": 41
+  },
+  "room_both_office-d": {
+   "n": 450,
+   "ok": 398,
+   "tight": 344,
+   "gross": 5,
+   "reject": 39,
+   "zone": 393,
+   "eligible": 446,
+   "M": 381,
+   "wrong_M": 25
+  },
+  "room_both_local": {
+   "n": 450,
+   "ok": 398,
+   "tight": 347,
+   "gross": 5,
+   "reject": 39,
+   "zone": 394,
+   "eligible": 446,
+   "M": 381,
+   "wrong_M": 25
+  },
+  "room_both_office": {
+   "n": 450,
+   "ok": 397,
+   "tight": 265,
+   "gross": 5,
+   "reject": 39,
+   "zone": 389,
+   "eligible": 446,
+   "M": 376,
+   "wrong_M": 30
+  }
+ }
+}

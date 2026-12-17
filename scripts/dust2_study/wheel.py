@@ -13,8 +13,10 @@ from mathutils.bvhtree import BVHTree
 import bpy
 import numpy as np
 
-HALF=.235
-SLOPE=27
+import json
+BODY=json.loads((Path(__file__).resolve().parents[1]/"room/robot_profiles.json").read_text())["profiles"]["wheel"]
+HALF=BODY["side"]/2+BODY["gap"]
+SLOPE=BODY["slope"]
 LIMIT=tan(radians(SLOPE))
 STEP=.65
 OFF=[(x,y) for x in (-HALF,0,HALF) for y in (-HALF,0,HALF)]
@@ -36,7 +38,7 @@ def support(x,y,z,world,visible):
     a,b,c=FIT@heights
     if hypot(a,b)>LIMIT:
         return None,"slope"
-    if max(abs(a*x0+b*y0+c-h) for (x0,y0),h in zip(OFF,heights))>.047:
+    if max(abs(a*x0+b*y0+c-h) for (x0,y0),h in zip(OFF,heights))>BODY["step"]:
         return None,"rough"
     floor=visible.ray_cast((x,y,hit.z+.18),rf.DOWN,.36)[0]
     if floor is None or abs(floor.z-hit.z)>.115:
@@ -53,7 +55,7 @@ def segment(a,b,trees):
     for x in (min(a[0],b[0])-HALF,max(a[0],b[0])+HALF):
         for y in (min(a[1],b[1])-HALF,max(a[1],b[1])+HALF):
             floors=[p[5]+p[3]*(x-p[0])+p[4]*(y-p[1]) for p in (a,b)]
-            corners.extend([(x,y,min(floors)+.075),(x,y,max(floors)+.70)])
+            corners.extend([(x,y,min(floors)+BODY["clearance"]),(x,y,max(floors)+BODY["height"])])
     body=BVHTree.FromPolygons(corners,rf.BOX_FACES)
     for reason,tree in trees:
         if tree.overlap(body):

@@ -6,12 +6,14 @@ import sys
 
 import cv2
 import numpy as np
+from robot_profiles import CAMERA, CELL, profile
 from room_data import bundle
 from scipy import ndimage as nd
 from scipy.spatial import cKDTree
 
-STEP = 0.05
-HALF = 0.426
+LEGACY = profile("room")
+STEP = CELL
+HALF = LEGACY["side"] / 2 + LEGACY["gap"]
 NAMES = ("проход", "нет опоры", "уклон", "ступень", "препятствие", "габарит")
 PALETTE = np.array(
     [
@@ -41,15 +43,15 @@ def centers(floor, known, obstacle, rad):
         np.abs(offsets @ plane - samples.reshape(9, -1)).max(0).reshape(floor.shape)
     )
     reason = np.zeros(floor.shape, "u1")
-    reason[residual > 0.025] = 3
-    reason[slope > np.tan(np.deg2rad(8))] = 2
+    reason[residual > LEGACY["step"]] = 3
+    reason[slope > np.tan(np.deg2rad(LEGACY["slope"]))] = 2
     reason[~nd.minimum_filter(known, 2 * k + 1, mode="constant", cval=0)] = 1
     reason[nd.maximum_filter(obstacle, 2 * k + 1)] = 5
     reason[obstacle] = 4
     return reason
 
 
-def compute(mode, site):
+def compute(mode, site, *, relative=False):
     p = bundle(mode, site)
     f = np.load(p / "frame.npz")
     mesh = np.load(p / "surface.npz")
@@ -59,12 +61,14 @@ def compute(mode, site):
     origin = np.floor(xyz[:, :2].min(0)) - 3
     shape = tuple(np.ceil((xyz[:, :2].max(0) + 3 - origin) / STEP).astype(int))
     cells = np.rint((v[:, :2] - origin) / STEP).astype(int)
-    ok = (cells >= 0).all(1) & (cells < shape).all(1) & (v[:, 2] < 0.65)
+    ok = (cells >= 0).all(1) & (cells < shape).all(1)
+    if not relative:
+        ok &= v[:, 2] < LEGACY["height"]
     a, b = cells[ok].T
     z = v[ok, 2]
     grid = np.indices(shape).transpose(1, 2, 0) * STEP + origin
     gap, j = cKDTree(xyz[:, :2]).query(grid)
-    nominal = xyz[j, 2] - 0.55
+    nominal = xyz[j, 2] - CAMERA
     # Выбираем самое близкое к ожидаемому уровню восходящее пересечение поверхности.
     dz = abs(z - nominal[a, b])
     valid = (normal[ok, 2] > 0.5) & (dz < 0.25)
@@ -75,19 +79,19 @@ def compute(mode, site):
         ~np.isfinite(measured), return_indices=True
     )
     level = nd.median_filter(measured[tuple(indices)], size=3)
-    known = (distance * STEP <= 0.1) & (gap < 3.0)
+    known = (distance * STEP <= LEGACY["fill"]) & (gap < LEGACY["reach"])
     # Отдельная маска ненаблюдаемого пола. Не заполняем его только по траектории камеры.
     rel = z - level[a, b]
-    obs = (rel > 0.045) & (rel < 0.65)
+    obs = (rel > LEGACY["clearance"]) & (rel < LEGACY["height"])
     obstacle = np.zeros(shape, bool)
     obstacle[a[obs], b[obs]] = True
     reason = centers(level, known, obstacle, HALF)
-    narrow = centers(level, known, obstacle, 0.25)
+    narrow = centers(level, known, obstacle, profile("room", "narrow")["side"] / 2)
     code = hashlib.sha256(
         origin.tobytes() + reason.tobytes() + level.tobytes()
     ).hexdigest()
     np.savez_compressed(
-        p / "auto.npz",
+        p / ("relative.npz" if relative else "auto.npz"),
         reason=reason,
         narrow=narrow,
         origin=origin,
