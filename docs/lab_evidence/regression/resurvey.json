@@ -1,0 +1,65 @@
+{
+ "one_stairs01": {
+  "answer": 0,
+  "ok": 0,
+  "gross": 0,
+  "n": 100,
+  "direction": 86,
+  "found": 84,
+  "available": 35
+ },
+ "four_stairs01": {
+  "answer": 63,
+  "ok": 60,
+  "gross": 0,
+  "n": 100,
+  "direction": 100,
+  "found": 100,
+  "available": 98
+ },
+ "full_stairs01": {
+  "answer": 63,
+  "ok": 61,
+  "gross": 0,
+  "n": 100,
+  "direction": 100,
+  "found": 100,
+  "available": 98
+ },
+ "one_stairs04": {
+  "answer": 53,
+  "ok": 53,
+  "gross": 0,
+  "n": 100,
+  "direction": 100,
+  "found": 100,
+  "available": 88
+ },
+ "four_stairs04": {
+  "answer": 80,
+  "ok": 79,
+  "gross": 0,
+  "n": 100,
+  "direction": 100,
+  "found": 100,
+  "available": 94
+ },
+ "full_stairs04": {
+  "answer": 82,
+  "ok": 81,
+  "gross": 0,
+  "n": 100,
+  "direction": 100,
+  "found": 100,
+  "available": 95
+ },
+ "alternating": {
+  "answer": 18,
+  "ok": 17,
+  "gross": 0,
+  "n": 112,
+  "direction": 112,
+  "found": 56,
+  "available": 29
+ }
+}

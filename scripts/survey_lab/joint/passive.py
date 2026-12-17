@@ -1,5 +1,7 @@
 """Общий банк локальных RGB-D опор и причинный выбор по входным RGB."""
 
+import itertools
+
 import cv2
 import numpy as np
 from localize import dictionary, propagate, verify, vlad
@@ -57,12 +59,31 @@ def information(x, K, T):
     return A.T @ A / 1.5**2
 
 
-class Observations:
-    def __init__(self, K, refs, templates, poses, components, base=None):
-        self.K, self.refs, self.templates = K, refs, templates
+class Geometry:
+    """Сравнение поз допустимо только внутри одной связной компоненты."""
+
+    def __init__(self, poses, components):
         self.P, self.components = poses, components
-        self.code = dictionary(refs[:base])
-        self.index = np.stack([vlad(r[3], self.code) for r in refs])
+
+    def close(self, a, b, dt=0.0):
+        i, j = a["j"], b["j"]
+        if self.components[i] != self.components[j]:
+            return False
+        D = np.linalg.inv(self.P[i] @ a["T"]) @ self.P[j] @ b["T"]
+        return np.linalg.norm(D[:3, 3]) <= 0.5 + dt and angle(D) <= 20 + 90 * dt
+
+
+class Observations(Geometry):
+    def __init__(
+        self, K, refs, templates, poses, components, base=None, *, encoder=None
+    ):
+        self.K, self.refs, self.templates = K, refs, templates
+        super().__init__(poses, components)
+        if encoder is None:
+            self.code = dictionary(refs[:base])
+            self.index = np.stack([vlad(r[3], self.code) for r in refs])
+        else:
+            self.code, self.index = encoder
         self.bytes = (
             self.index.nbytes
             + self.code.nbytes
@@ -71,6 +92,44 @@ class Observations:
                 for r, t in zip(refs, templates, strict=True)
             )
         )
+
+    def export(self, path, weights):
+        """Сохраняем рабочую карту без RGB, журналов запросов и поз оценщика."""
+        np.savez(
+            path,
+            K=self.K,
+            P=self.P,
+            components=self.components,
+            code=self.code,
+            index=self.index,
+            offsets=np.cumsum([0] + [len(r[3]) for r in self.refs]),
+            samples=np.cumsum([0] + [len(t[0]) for t in self.templates]),
+            d=np.vstack([r[3] for r in self.refs]).astype("e"),
+            x=np.vstack([r[4] for r in self.refs]),
+            xyz=np.vstack([t[0] for t in self.templates]),
+            gray=np.concatenate([t[1] for t in self.templates]),
+            weights=weights,
+        )
+
+    @classmethod
+    def load(cls, path):
+        with np.load(path) as a:
+            d, x = a["d"].astype("f"), a["x"]
+            xyz, gray = a["xyz"], a["gray"]
+            off, s = a["offsets"], a["samples"]
+            refs = [
+                (i, False, np.empty(0), d[l:r], x[l:r])
+                for i, (l, r) in enumerate(itertools.pairwise(off))
+            ]
+            templates = [(xyz[l:r], gray[l:r]) for l, r in itertools.pairwise(s)]
+            return cls(
+                a["K"],
+                refs,
+                templates,
+                a["P"],
+                a["components"],
+                encoder=(a["code"], a["index"]),
+            ), a["weights"]
 
     def search(self, gray, keys, limit=None):
         uv, desc = keys
@@ -89,13 +148,6 @@ class Observations:
                 h["F"] = F[np.triu_indices(6)].tolist()
                 candidates.append(h)
         return top, candidates
-
-    def close(self, a, b, dt=0.0):
-        i, j = a["j"], b["j"]
-        if self.components[i] != self.components[j]:
-            return False
-        D = np.linalg.inv(self.P[i] @ a["T"]) @ self.P[j] @ b["T"]
-        return np.linalg.norm(D[:3, 3]) <= 0.5 + dt and angle(D) <= 20 + 90 * dt
 
 
 def compact(h):
@@ -122,7 +174,10 @@ def rank(hs, weights):
     return sorted(hs, key=lambda h: -h["logit"])
 
 
-def select(bank, ordered, threshold=np.log(4)):
+DEFAULT_LOGIT = np.log(4)
+
+
+def select(bank, ordered, threshold=DEFAULT_LOGIT):
     if not ordered or ordered[0]["logit"] < threshold:
         return None, "weak"
     best = ordered[0]
@@ -191,3 +246,60 @@ class Passive:
         p, d = extract(image, "xfeat")
         _, hs = self.bank.search(gray, (p, d.astype("e").astype("f")))
         return self.decide(gray, p, rank(hs, self.weights), dt)
+
+
+class Guided:
+    """Привязка результата локализации к выбранной версии STUDIO Office."""
+
+    def __init__(self, path, profile="base"):
+        from catalog import paths
+        from profiles import read
+        from route import Planner
+
+        bank, weights = Observations.load(path)
+        self.model = Passive(bank, weights)
+        self.plan = Planner(profile, key="joint-office")
+        n = len(self.plan.poses)
+        np.testing.assert_array_equal(self.plan.poses, bank.P[:n])
+        self.plan.poses = bank.P
+        folder = read("joint-office", profile)[0]
+        automatic = np.load(folder / "automatic.npz")
+        self.plan.reasons = automatic["reason"]
+        self.surface = {
+            "floor": np.load(paths("joint-office")[0] / "auto.npz")["floor"],
+            "known": automatic["known"],
+        }
+
+    def step(self, image, dt, goal=None):
+        from decisions import projection
+        from route import CELL
+
+        h, trace = self.model.step(image, dt)
+        result = {
+            "pose": compact(h),
+            "reason": trace["reason"],
+            "place": None,
+            "support": "unknown",
+            "route": "not requested" if goal is None else "no localization",
+        }
+        if not h:
+            return result
+        support = projection(self.plan, h, surface=self.surface)
+        result["support"] = support
+        if support != "free":
+            if goal is not None:
+                result["route"] = "outside support"
+            return result
+        ij = self.plan.cell(self.plan.xy(h))
+        result["place"] = int(self.plan.g["labels"][ij])
+        if goal is not None:
+            status, path = self.plan.plan(h, goal)
+            result.update(route=status, goal=goal, ij=path)
+            if path:
+                assert self.plan.g["mask"][tuple(np.array(path).T)].all()
+                labels = self.plan.g["labels"][tuple(np.array(path).T)]
+                result.update(
+                    meters=(len(path) - 1) * CELL,
+                    top=labels[np.r_[True, np.diff(labels) != 0]].tolist(),
+                )
+        return result

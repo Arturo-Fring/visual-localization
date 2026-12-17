@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+18.12.2026 · [Joint с проверкой RGB и сопровождением](docs/REGRESSION.md#passive) · [Новый маршрут и две записи Rerun](scripts/regression/README.md#passive) — `bash scripts/regression/run.sh passive`.
+
 17.12.2026 · [Аудит регрессий от 096f1e0](docs/REGRESSION.md) · [История архитектур](docs/REGRESSION_HISTORY.md) · [Две записи Rerun](scripts/regression/README.md) — `bash scripts/regression/run.sh open`.
 
 17.12.2026 · [Survey Lab · общая карта и локальные опоры](docs/SURVEY_JOINT.md). [Запуск Rerun и STUDIO](scripts/survey_lab/joint/README.md) — `bash scripts/survey_lab/joint/run.sh open`.

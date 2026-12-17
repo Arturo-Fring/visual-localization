@@ -31,7 +31,7 @@ def scenario(name):
     return Surface(atlas("closure")), graph()
 
 
-def run(name, env, data, model="time", variant="full", **opts):
+def run(name, env, data, model="time", variant="full", *, source=None, **opts):
     surface, base = env
     seq, edges = data
     prob = np.load(ROOT / f"scores_{name}_both.npz")[model].mean(0)
@@ -49,6 +49,8 @@ def run(name, env, data, model="time", variant="full", **opts):
     ms = []
 
     def fetch(i):
+        if source is not None:
+            return source(i)
         return cv2.imread(str(image_file(name.removesuffix("_12"), i)), 0)
 
     for i, dt in enumerate(seq["dt"]):

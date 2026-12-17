@@ -33,7 +33,7 @@ def read(name):
 
 def stream(name):
     if name.startswith("stairs"):
-        s = Sensor(name, name != "stairs02")
+        s = Sensor(name, name in ("stairs01", "stairs04"))
         assert len(s.files) == 500
         return s
     if name.startswith("global"):
@@ -80,11 +80,11 @@ def build(site):
         groups = np.zeros(len(P), int)
     else:
         s = stream(site)
-        ids = np.array(s.survey() if site == "stairs02" else range(len(s.files)))
+        ids = np.array(s.survey())
         add = []
         P = np.tile(np.eye(4), (len(ids), 1, 1))
         groups = np.arange(len(ids))
-        if site == "stairs02":
+        if site.startswith("stairs"):
             from chain import estimate
             from rigid import image
             from sensors import reference
@@ -114,22 +114,22 @@ def build(site):
             templates.append(patch(rgb, z, s.K))
             hashes.append(fingerprint(rgb))
     obs = Observations(s.K, refs, templates, P, groups, len(ids))
-    info = dict(
-        ids=ids,
-        extra=add,
-        hashes=hashes,
-        components=groups,
-        P=P,
-        K=s.K,
-        bytes=obs.bytes,
-        seconds=time.perf_counter() - tick,
-    )
+    info = {
+        "ids": ids,
+        "extra": add,
+        "hashes": hashes,
+        "components": groups,
+        "P": P,
+        "K": s.K,
+        "bytes": obs.bytes,
+        "seconds": time.perf_counter() - tick,
+    }
     return obs, info
 
 
-def replay(site, names, training=False):
+def replay(site, names, training=False, prepared=None):
     cv2.setRNGSeed(42)
-    obs, meta = build(site)
+    obs, meta = build(site) if prepared is None else prepared
     save(site + "-bank", meta)
     print(site, len(obs.refs), meta["seconds"], flush=True)
     for name in names:
@@ -153,7 +153,7 @@ def replay(site, names, training=False):
             p, d, _ = features(q, i, "xfeat")
             start = time.perf_counter()
             top, hs = obs.search(gray, (p, d))
-            row = dict(i=i, sha=fingerprint(image), top=top, h=hs)
+            row = {"i": i, "sha": fingerprint(image), "top": top, "h": hs}
             if not training:
                 answers = {"pnp": compact(choose(hs))}
                 if name == "new":
@@ -180,18 +180,58 @@ def replay(site, names, training=False):
             if t % 150 == 0:
                 print(name, t, flush=True)
         save(
-            name,
-            dict(
-                rows=rows,
-                site=site,
-                dt=dt,
-                rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
-            ),
+            name if prepared is None else site + "-" + name,
+            {
+                "rows": rows,
+                "site": site,
+                "dt": dt,
+                "rss": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+            },
         )
 
 
+def deploy():
+    from passive import Guided
+
+    package = OUT / "passive.npz"
+    if sys.argv[1] == "pack":
+        obs, _ = build("office")
+        obs.export(package, json.loads(WEIGHTS.read_text())["all"])
+        return
+    start = time.perf_counter()
+    if sys.argv[1] == "route":
+        image = cv2.imread(sys.argv[2])
+        if image is None:
+            raise OSError(sys.argv[2])
+        model = Guided(package, sys.argv[4] if len(sys.argv) > 4 else "base")
+        result = model.step(image, 0.5, int(sys.argv[3]))
+        save("route", result)
+        print({k: v for k, v in result.items() if k != "ij"})
+        return
+    model = Guided(package)
+    loading = time.perf_counter() - start
+    q = stream("new")
+    rows = []
+    for i in q.queries():
+        image = q.rgb(i)
+        tick = time.perf_counter()
+        ans = model.step(image, 0.5, 170 if i == 11 else None)
+        rows.append(dict(**ans, ms=1000 * (time.perf_counter() - tick)))
+    save(
+        "live",
+        {
+            "rows": rows,
+            "loading": loading,
+            "bytes": package.stat().st_size,
+            "rss": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+        },
+    )
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "train":
+    if sys.argv[1] in ("pack", "route", "live"):
+        deploy()
+    elif sys.argv[1] == "train":
         replay("office", ["office", "office2"], True)
     else:
         replay(sys.argv[1], sys.argv[2:])

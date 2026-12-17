@@ -21,7 +21,7 @@ def check():
         def residual(e):
             return np.r_[e[:3, 3], Rotation.from_matrix(e[:3, :3]).as_rotvec()]
 
-        def test(delta):
+        def test(delta, D=D, E=E):
             a, b = delta.reshape(2, 6)
             return residual(
                 np.linalg.inv(pose(a[3:], a[:3]))
@@ -61,7 +61,12 @@ def compare(site):
         diff = align(Q[use], truth[use])[:, :3, 3] - truth[use, :3, 3]
         return np.percentile(np.linalg.norm(diff, axis=1) * 100, [50, 90])
 
-    out = dict(n=use.sum(), pgo=report(P), legacy=report(m["ba"]), tracks=len(x))
+    out = {
+        "n": use.sum(),
+        "pgo": report(P),
+        "legacy": report(m["ba"]),
+        "tracks": len(x),
+    }
     for key, depth, mask in [
         ("exact", True, np.ones(len(x), bool)),
         ("rgb", False, np.ones(len(x), bool)),
@@ -74,7 +79,11 @@ def compare(site):
         Q, _ = optimize(
             g.links, P, K, roots, sub, x[mask], exact=True, use_depth=depth, trace=trace
         )
-        out[key] = dict(n=mask.sum(), cm=report(Q), cost=[trace[0][2], trace[-1][2]])
+        out[key] = {
+            "n": mask.sum(),
+            "cm": report(Q),
+            "cost": [trace[0][2], trace[-1][2]],
+        }
     print(site, out, flush=True)
     return out
 
@@ -82,8 +91,10 @@ def compare(site):
 if __name__ == "__main__":
     write(
         "factors",
-        dict(
-            max_error=check(),
-            maps={s: compare(s) for s in ["chess", "1_room", "apartment_0", "office"]},
-        ),
+        {
+            "max_error": check(),
+            "maps": {
+                s: compare(s) for s in ["chess", "1_room", "apartment_0", "office"]
+            },
+        },
     )

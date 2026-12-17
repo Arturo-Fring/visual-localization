@@ -7,7 +7,7 @@ from collections import Counter
 import numpy as np
 from evaluate import truth
 from measure import actual, error
-from passive import evidence
+from passive import Geometry, evidence, select
 from places_eval import place
 from route import Planner
 from scipy.optimize import minimize
@@ -20,7 +20,7 @@ from transfer_score import world
 
 def targets(name, data, meta):
     ids = np.array([r["i"] for r in data["rows"]])
-    q = stream(name)
+    q = stream(name.split("-")[-1])
     if data["site"] == "office":
         from score import truth as all_poses
 
@@ -45,6 +45,15 @@ def targets(name, data, meta):
             )
 
         T, Q = poses(stream("global_ref")), poses(q)
+    elif "sessions" in meta:
+        sources = {s: stream(s) for s in set(meta["sessions"])}
+        T = np.stack(
+            [
+                truth(sources[s], [i])[0]
+                for s, i in zip(meta["sessions"], meta["ids"], strict=True)
+            ]
+        )
+        Q = truth(q, ids)
     else:
         T, Q = truth(stream("stairs02"), meta["ids"]), truth(q, ids)
     assert np.isfinite(Q).all() and np.isfinite(T).all()
@@ -66,7 +75,7 @@ def fit():
         m, s = x.mean(0), x.std(0)
         A = np.c_[np.ones(len(x)), (x - m) / s]
 
-        def fun(w):
+        def fun(w, A=A):
             z = A @ w
             loss = np.logaddexp(0, z).sum() - z @ y + 0.5 * w[1:] @ w[1:]
             return loss, A.T @ (expit(z) - y) + np.r_[0, w[1:]]
@@ -78,10 +87,6 @@ def fit():
     out.update(samples=len(y), positive=int(sum(y)))
     WEIGHTS.write_text(json.dumps(out, indent=2) + "\n")
     print(out)
-
-
-if __name__ == "__main__" and sys.argv[1] == "fit":
-    fit()
 
 
 def summarize(name):
@@ -107,18 +112,32 @@ def summarize(name):
         W = H @ P
     dist = np.linalg.norm(Q[:, None, :3, 3] - T[:, :3, 3], axis=2)
     near = (dist <= 2) & (Q[:, :3, 2] @ T[:, :3, 2].T >= 2**-0.5)
-    stats = dict(
-        n=len(rows),
-        duplicate=sum(r["sha"] in ref for r in data["rows"]),
-        unique=len({r["sha"] for r in rows}),
-        references=len(T),
-        components=len(set(meta["components"])),
-        bytes=meta["bytes"],
-        build_s=meta["seconds"],
-        direction=near.any(1).sum(),
-        found=sum(near[i, r["top"]].any() for i, r in enumerate(rows)),
-        rss_kib=data["rss"],
-    )
+    stats = {
+        "n": len(rows),
+        "duplicate": sum(r["sha"] in ref for r in data["rows"]),
+        "unique": len({r["sha"] for r in rows}),
+        "references": len(T),
+        "components": len(set(meta["components"])),
+        "bytes": meta["bytes"],
+        "build_s": meta["seconds"],
+        "direction": near.any(1).sum(),
+        "found": sum(near[i, r["top"]].any() for i, r in enumerate(rows)),
+        "rss_kib": data["rss"],
+    }
+    if "sessions" in meta:
+        # Время полного повторного запуска включает контроль без связей.
+        stats["elapsed_s"] = stats.pop("build_s")
+        from evaluate import align
+
+        components = np.asarray(meta["components"])
+        use = components == np.argmax(np.bincount(components))
+        base = P[use]
+        stats["bridges"] = meta.get("bridges", [])
+        stats["largest"] = int(use.sum())
+        stats["cm"] = np.percentile(
+            np.linalg.norm((align(base, T[use]) - T[use])[:, :3, 3], axis=1) * 100,
+            [50, 90],
+        )
     methods = {}
     ok = {}
     given = {}
@@ -152,11 +171,16 @@ def summarize(name):
             inside95=sum(v <= 12.592 for v in nees),
             nees=np.percentile(nees, [50, 90]),
         )
+    geometry = Geometry(P, meta["components"])
+    for r in rows:
+        ordered = sorted(r["h"], key=lambda h: -h["logit"])
+        for tag, odds in [("half", 1), ("strict", 9)]:
+            r["answers"][tag] = select(geometry, ordered, np.log(odds))[0]
     for key in rows[0]["answers"]:
         hs = [r["answers"][key] for r in rows]
         given[key] = valid = np.array([h is not None for h in hs])
 
-        def errors(cams):
+        def errors(cams, hs=hs):
             return np.array(
                 [
                     error(a @ cams[h["j"]] @ h["T"]) if h else [np.inf] * 2
@@ -172,18 +196,21 @@ def summarize(name):
         E = errors(W) if plan else local
         ok[key] = good = right(E)
         gross = valid & ((E[:, 0] > 2) | (E[:, 1] > 60))
-        result = dict(
-            local=right(local).sum(),
-            ok=good.sum(),
-            gross=gross.sum(),
-            reject=(~valid).sum(),
-            xy05=(E[:, 0] <= 0.5).sum(),
-            tight=((E[:, 0] <= 0.1) & (E[:, 1] <= 5)).sum(),
-            absent=(~np.array(oracle)).sum(),
-            rejected_available=(~valid & oracle).sum(),
-            wrong_available=(valid & ~right(local) & oracle).sum(),
-            gross_frames=np.flatnonzero(gross),
-        )
+        result = {
+            "local": right(local).sum(),
+            "ok": good.sum(),
+            "gross": gross.sum(),
+            "reject": (~valid).sum(),
+            "center05": (E[:, 0] <= 0.5).sum(),
+            "tight": ((E[:, 0] <= 0.1) & (E[:, 1] <= 5)).sum(),
+            "absent": (~np.array(oracle)).sum(),
+            "rejected_available": (~valid & oracle).sum(),
+            "wrong_available": (valid & ~right(local) & oracle).sum(),
+            "gross_frames": np.flatnonzero(gross),
+        }
+        if key == "original":
+            for field in ("absent", "rejected_available", "wrong_available"):
+                del result[field]
         if plan:
             pred = np.full(len(hs), -1)
             can = np.zeros(len(hs), bool)
@@ -194,7 +221,13 @@ def summarize(name):
                     pred[i] = place(plan, xy)
                     ij = plan.cell(xy)
                     can[i] = ij is not None and goal != 0 and plan.cc[ij] == goal
+            xy = np.array(
+                [(W[h["j"]] @ h["T"])[:2, 3] if h else [np.nan] * 2 for h in hs]
+            )
+            distance = np.linalg.norm(xy - Q[:, :2, 3], axis=1)
             result.update(
+                xy05=(distance <= 0.5).sum(),
+                xy2=(distance > 2).sum(),
                 eligible=(M >= 0).sum(),
                 M=((M >= 0) & (M == pred)).sum(),
                 wrong_M=((M >= 0) & (pred >= 0) & (M != pred)).sum(),
@@ -203,10 +236,10 @@ def summarize(name):
                 correct_start=(can & (M >= 0) & (M == pred)).sum(),
                 lost_global=(right(local) & ~good).sum(),
             )
-        if key == "fresh":
+        if key == "fresh" and site != "global_ref":
             starts = np.flatnonzero(~good & np.r_[True, good[:-1]])
             wait = [
-                np.flatnonzero(good[i:])[0] * data["dt"]
+                np.flatnonzero(good[i:])[0] * (0.5 if name == "studio" else data["dt"])
                 for i in starts
                 if good[i:].any()
             ]
@@ -217,6 +250,7 @@ def summarize(name):
     for left, right in [
         ("pnp", "fresh"),
         ("all", "graph"),
+        ("half", "graph"),
         ("graph", "fresh"),
         ("sparse", "all"),
         ("original", "pnp"),
@@ -226,14 +260,14 @@ def summarize(name):
             continue
         a, b = ok[left], ok[right]
         both = given[left] & given[right]
-        pairs[left + "_" + right] = dict(
-            gain=(b & ~a).sum(),
-            loss=(a & ~b).sum(),
-            fixed=(both & b & ~a).sum(),
-            spoiled=(both & a & ~b).sum(),
-            veto=(given[left] & ~given[right]).sum(),
-            interval=pair(a, b)[2:] if len(a) == 450 else None,
-        )
+        pairs[left + "_" + right] = {
+            "gain": (b & ~a).sum(),
+            "loss": (a & ~b).sum(),
+            "fixed": (both & b & ~a).sum(),
+            "spoiled": (both & a & ~b).sum(),
+            "veto": (given[left] & ~given[right]).sum(),
+            "interval": pair(a, b)[2:] if len(a) == 450 else None,
+        }
     stats.update(
         methods=methods,
         pairs=pairs,
@@ -248,5 +282,8 @@ def summarize(name):
     return stats
 
 
-if __name__ == "__main__" and sys.argv[1] == "score":
-    write("sequence", {s: summarize(s) for s in sys.argv[2:]})
+if __name__ == "__main__":
+    if sys.argv[1] == "fit":
+        fit()
+    elif sys.argv[1] == "score":
+        write("sequence", {s: summarize(s) for s in sys.argv[2:]})

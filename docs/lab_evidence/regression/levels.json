@@ -1,0 +1,34 @@
+{
+ "vertices": 9677,
+ "edges": 31958,
+ "rejected": {
+  "support": 343,
+  "rough": 788,
+  "guide": 240,
+  "visible_floor": 43,
+  "face": 179,
+  "slope": 53,
+  "physical": 277,
+  "step": 234,
+  "visual": 2705
+ },
+ "components": 97,
+ "xy_components": 95,
+ "false_pairs": 1427696,
+ "columns": 9549,
+ "multiple": 128,
+ "height_conflict": 128,
+ "separation_m": [
+  5.4482903480529785,
+  5.609850525856018,
+  5.755199193954468
+ ],
+ "connected": 0,
+ "detour_m": [],
+ "example": [
+  "100,-7,0",
+  "100,-7,1",
+  5.6288251876831055,
+  null
+ ]
+}
