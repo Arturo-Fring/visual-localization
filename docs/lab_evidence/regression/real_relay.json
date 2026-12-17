@@ -1,0 +1,68 @@
+{
+ "stairs_seq-01": {
+  "views": 167,
+  "n": 100,
+  "ok": 8,
+  "gross": 0,
+  "reject": 83,
+  "available": 21,
+  "best_ok": 19,
+  "best_gross": 5,
+  "best_reject": 61
+ },
+ "stairs_seq-04": {
+  "views": 167,
+  "n": 100,
+  "ok": 28,
+  "gross": 0,
+  "reject": 63,
+  "available": 94,
+  "best_ok": 88,
+  "best_gross": 0,
+  "best_reject": 3
+ },
+ "corridor_corridor1-2": {
+  "views": 210,
+  "n": 232,
+  "ok": 1,
+  "gross": 0,
+  "reject": 231,
+  "available": 40,
+  "best_ok": 35,
+  "best_gross": 9,
+  "best_reject": 177
+ },
+ "corridor_corridor1-4": {
+  "views": 210,
+  "n": 126,
+  "ok": 0,
+  "gross": 6,
+  "reject": 120,
+  "available": 0,
+  "best_ok": 0,
+  "best_gross": 24,
+  "best_reject": 102
+ },
+ "chess_seq-03": {
+  "views": 334,
+  "n": 200,
+  "ok": 38,
+  "gross": 0,
+  "reject": 155,
+  "available": 185,
+  "best_ok": 184,
+  "best_gross": 1,
+  "best_reject": 14
+ },
+ "chess_seq-05": {
+  "views": 334,
+  "n": 200,
+  "ok": 69,
+  "gross": 0,
+  "reject": 126,
+  "available": 200,
+  "best_ok": 200,
+  "best_gross": 0,
+  "best_reject": 0
+ }
+}

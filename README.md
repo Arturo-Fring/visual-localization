@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+18.12.2026 · [Relay на реальных записях](docs/FIELD_TRANSFER.md). На Chess 05 верны 69/200, максимум инлайеров 200/200. В коридоре без перекрытия 6 и 24 грубых ошибки. Требуется отдельная проверка отказов.
+
 18.12.2026 · [Relay Fresh на Wheel](docs/FIELD_TRANSFER.md) · [Пространственная запись Rerun и запуск с RGB](scripts/regression/README.md#field). На тех же 3 356 кадрах движения 3 269 верных поз, 2 863 точных адреса.
 
 18.12.2026 · [Полная Dust II и перенос на OpenLORIS](docs/FIELD_TRANSFER.md) · [Новый RGB, путь и Rerun](scripts/regression/README.md#field) — `bash scripts/regression/run.sh field`.

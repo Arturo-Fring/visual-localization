@@ -6,6 +6,10 @@ export J="$Z/joint" B="$E/joint" A=scripts/regression O=.lab/regression
 export PYTHONPATH="$A:$J:$PYTHONPATH"
 mkdir -p "$O" docs/lab_evidence/regression
 case "${1:-open}" in
+real-relay)
+  "$C" "$A/real_relay.py" cache cpu
+  "$C" "$A/real_relay.py" predict stairs corridor chess
+  "$C" "$A/real_relay.py" score ;;
 field) exec "$R/rerun" "$B/wheel/wheel-survey.rrd" ;;
 wheel-route) shift; exec "$C" "$J/wheel_relay.py" route "$@" ;;
 wheel-guide) shift; exec "$C" "$J/wheel_relay.py" guide "$@" ;;
