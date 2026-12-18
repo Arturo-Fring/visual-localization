@@ -10,6 +10,39 @@ if [[ "$action" =~ ^(show|record|verify)$ && "$key" != test && "$key" != repeat 
     exit 2
 fi
 case "$action" in
+    defense|defense-build|defense-check|guide|defense-trace)
+        if [[ "$action" == guide ]]; then
+            shift
+            exec "$C" "$X/defense.py" guide "$@"
+        fi
+        if [[ "$action" == defense-trace ]]; then
+            "$C" "$X/defense.py" trace replica office
+            exec "$C" "$X/defense.py" audit
+        fi
+        if [[ "$action" == defense-check ]]; then
+            "$C" "$X/defense.py" audit check
+            "$C" "$X/defense.py" test
+            for site in replica office; do "$R/rerun" rrd verify "$V/$site/defense.rrd"; done
+            exec "$R/python" "$X/defense_view.py" check
+        fi
+        key=${2:-office}
+        [[ "$key" == office || "$key" == replica ]] || exit 2
+        tab=${3:-live}
+        start=${4:-0}
+        count=${5:-80}
+        file="$V/$key/defense.rrd"
+        if [[ $# -ge 3 ]]; then
+            [[ "$tab" =~ ^(live|layers|survey|surface|points|edges|floor|places|match|track|route)$ ]] || exit 2
+            [[ "$start" =~ ^(0|[1-9][0-9]{0,3})$ && "$count" =~ ^[1-9][0-9]{0,3}$ ]] || exit 2
+            (( start < 1800 )) || exit 2
+            file="$V/$key/demo-$tab-$start.rrd"
+        else
+            count=0
+        fi
+        if [[ "$action" == defense-build || ! -s "$file" || $# -ge 5 ]]; then
+            "$R/python" "$X/defense_view.py" "$key" "$tab" "$start" "$count"
+        fi
+        if [[ "$action" == defense ]];then exec "$R/rerun" "$file";fi ;;
     flow|record-flow)
         case "$key" in test|repeat|blind) ;; *) echo 'Укажите test, repeat или blind' >&2;exit 2;; esac
         if [[ "$action" == record-flow || ! -s "$Y/flow-$key.rrd" ]];then
@@ -111,5 +144,5 @@ case "$action" in
         bash "$X/run.sh" check-flow ;;
     all)
         for stage in data map fit evaluate transfer demos evidence check;do bash "$X/run.sh" "$stage";done ;;
-    *) echo 'weights | guarded | check-guarded | flow | record-flow | blind | transport | matched | graph-effect | field | outage | check-flow | complete | show | live | data | map | fit | evaluate | transfer | demos | record | verify | evidence | check | all' >&2;exit 2 ;;
+    *) echo 'defense | defense-build | defense-trace | defense-check | guide | weights | guarded | check-guarded | flow | record-flow | blind | transport | matched | graph-effect | field | outage | check-flow | complete | show | live | data | map | fit | evaluate | transfer | demos | record | verify | evidence | check | all' >&2;exit 2 ;;
 esac

@@ -24,10 +24,19 @@ from visual import ROOT
 
 
 class Localizer:
-    def __init__(self, map_key="world", decoder=None, transport=True):
+    def __init__(
+        self,
+        map_key="world",
+        decoder=None,
+        transport=True,
+        *,
+        device="cuda",
+        cached=False,
+    ):
         if decoder is None:
             decoder = "closure" if map_key == "world" else "base"
-        self.model = model(save=False)
+        if not cached:
+            self.model = model(save=False, device=device)
         self.key = map_key
         if map_key == "world":
             self.mapper = Mapper()
@@ -50,17 +59,19 @@ class Localizer:
                     cKDTree(grid["origin"] + cells * 0.05),
                     lab[tuple(cells.T)],
                 )
-            r = Retrieval.__new__(Retrieval)
-            r.vec = torch.tensor(
-                np.load(ROOT / f"room_{map_key}_vec.npy"), device="cuda"
-            )
-            d = np.load(ROOT / f"room_{map_key}_desc.npy")
-            o = self.mapper.off
-            r.desc = torch.tensor(
-                np.stack([padded(d[l:j], 400) for l, j in itertools.pairwise(o)]),
-                device="cuda",
-            )
-            self.index = r
+            if not cached:
+                r = Retrieval.__new__(Retrieval)
+                r.vec = torch.as_tensor(
+                    np.load(ROOT / f"room_{map_key}_vec.npy"), device=device
+                )
+                d = np.load(ROOT / f"room_{map_key}_desc.npy", mmap_mode="r")
+                o = self.mapper.off
+                r.desc = torch.empty(
+                    (len(o) - 1, 400, 128), dtype=torch.float16, device=device
+                )
+                for i, (l, j) in enumerate(itertools.pairwise(o)):
+                    r.desc[i] = torch.from_numpy(padded(d[l:j], 400))
+                self.index = r
         else:
             raise ValueError(map_key)
         self.geo = Geometry(self.mapper.graph)

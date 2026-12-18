@@ -69,7 +69,7 @@ def mesh(p, out, original):
             )
 
 
-def mapping(key, name):
+def mapping(key, name, *, studio_paths=True):
     p, _out, mode, site = paths(key)
     folder, c, g = read(key, name)
     _, base, b = read(key, "base")
@@ -161,6 +161,8 @@ def mapping(key, name):
             place_b=j,
             margin_m=door[:, 0],
         )
+    if not studio_paths:
+        return rad
     for layer, config, plan in [("база", base, b), ("путь", c, g)]:
         if len(plan["path"]):
             trace = xy(plan["path"], 0.37)
@@ -184,12 +186,11 @@ def mapping(key, name):
     return rad
 
 
-def cameras(key, rad):
+def cameras(key, rad, *, survey_only=False):
     p, _out, mode, site = paths(key)
     f = dict(np.load(p / "frame.npz"))
     with np.load(p / "bank.npz") as data:
         b = {k: data[k] for k in ("xyz", "view", "track", "uv", "cams", "ids", "rot")}
-    _, poses, extra = reference(key, drive=False)
     c = f["xyz"]
     dots("сбор/реконструкция", c, WHITE, rad * 2, frame_id=f["ids"])
     fixed(
@@ -202,33 +203,43 @@ def cameras(key, rad):
         ),
         frame_id=f["ids"],
     )
-    fixed(
-        "досъёмка/Field",
-        rr.Arrows3D(
-            origins=extra[:, :3] + [0, 0, 0.14],
-            vectors=np.c_[
-                np.cos(extra[:, 3]), np.sin(extra[:, 3]), np.zeros(len(extra))
-            ]
-            * rad
-            * 24,
-            colors=PURPLE,
-            radii=rad,
-        ),
-        extra_id=np.arange(len(extra)),
-    )
-    if site == "court":
-        # Станции Atlas содержат панорамы и возвраты. Не рисуем перелёты между ними.
-        segments = poses[:, :3]
-        valid = np.linalg.norm(np.diff(segments, axis=0), axis=1) < 0.75
-        lines(
-            "сбор/обходы",
-            np.stack([segments[:-1][valid], segments[1:][valid]], 1),
-            BLUE,
-            rad,
-        )
+    if survey_only:
+        for i, passage in enumerate(np.array_split(c, 2)):
+            lines("сбор/обход_" + str(i + 1), [passage], BLUE, rad * 1.6)
     else:
-        for i, passage in enumerate(np.array_split(poses, 2)):
-            lines("сбор/проход_" + str(i + 1), [passage[:, :3]], BLUE, rad)
+        _, poses, extra = reference(key, drive=False)
+        fixed(
+            "досъёмка/Field",
+            rr.Arrows3D(
+                origins=extra[:, :3] + [0, 0, 0.14],
+                vectors=np.c_[
+                    np.cos(extra[:, 3]), np.sin(extra[:, 3]), np.zeros(len(extra))
+                ]
+                * rad
+                * 24,
+                colors=PURPLE,
+                radii=rad,
+            ),
+            extra_id=np.arange(len(extra)),
+        )
+        if site == "court":
+            # Станции Atlas содержат панорамы и возвраты. Не рисуем перелёты между ними.
+            segments = poses[:, :3]
+            valid = np.linalg.norm(np.diff(segments, axis=0), axis=1) < 0.75
+            lines(
+                "сбор/обходы",
+                np.stack([segments[:-1][valid], segments[1:][valid]], 1),
+                BLUE,
+                rad,
+            )
+        else:
+            for i, passage in enumerate(np.array_split(poses, 2)):
+                lines("сбор/проход_" + str(i + 1), [passage[:, :3]], BLUE, rad)
+    dots("граф/позы/камеры", c, WHITE, rad * 1.6, frame_id=f["ids"])
+    if survey_only:
+        m = np.load(p / "surface.npz")
+        dots("плотность/вершины_TSDF", m["v"], m["color"], 0.018)
+        return b
     if mode in ("stereo", "sensor"):
         src = survey(mode, site) / "metric"
         z = np.load(src / "measured.npz")["edges"]
@@ -259,7 +270,6 @@ def cameras(key, rad):
             BLUE,
             rad,
         )
-    dots("граф/позы/камеры", c, WHITE, rad * 1.6, frame_id=f["ids"])
     v, tr = b["view"], b["track"]
     inc = sparse.csr_matrix(
         (np.ones(len(tr)), (v, tr)), shape=(len(b["ids"]), tr.max() + 1)

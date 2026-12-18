@@ -23,7 +23,7 @@ from room_data import source
 from spatial import cameras, dots, lines, mapping, mesh
 
 
-def panel(pose, pred, truth, lead, error, i, other, ref_id):
+def panel(pose, pred, truth, lead, error, i, other, ref_id, *, count_label="ОПОРЫ"):
     im = Image.new("RGB", (1080, 152), BG)
     draw = ImageDraw.Draw(im)
 
@@ -44,7 +44,7 @@ def panel(pose, pred, truth, lead, error, i, other, ref_id):
         f"{error:.2f} м" if np.isfinite(error) else "—",
         RED if error > 0.5 else WHITE,
     )
-    field(673, "ОПОРЫ", str(lead["n"]) if lead else "0", WHITE)
+    field(673, count_label, str(lead["n"]) if lead else "0", WHITE)
     field(843, "КАДР / ОПОРА", f"{i} / {ref_id if ref_id is not None else '—'}", WHITE)
     draw.line((20, 91, 1060, 91), fill=(54, 72, 93), width=2)
     for x, color, label in [
