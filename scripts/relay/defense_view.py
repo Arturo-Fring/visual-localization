@@ -15,6 +15,7 @@ import rerun.blueprint as bp
 from catalog import BASE, paths
 from control import align
 from defense import Planner, records
+from defense_layers import Playback, physical
 from display import BG, BLUE, GOLD, MINT, PURPLE, RED, WHITE, legends, strip
 from profiles import read
 from roads import control
@@ -37,11 +38,14 @@ TABS = [
     "match",
     "track",
     "route",
+    "flow",
+    "address",
+    "review",
 ]
 REPORT = Path("docs/lab_evidence/relay/defense.json")
 
 
-def layout(xyz, key, tab, route, focus, clean):
+def layout(xyz, key, tab, route, focus, clean, detail, path_box):
     def world(label, layers, *, center=xyz, tilt=False, pair=False, hidden=""):
         mid = (center.max(0) + center.min(0)) / 2
         span = max(
@@ -66,8 +70,11 @@ def layout(xyz, key, tab, route, focus, clean):
             line_grid=False,
         )
 
-    def image(label, path):
-        return bp.Spatial2DView(origin="/" + path, name=label, background=BG)
+    def image(label, path, flow=False):
+        items = ["/" + path + ("/**" if flow else "")]
+        return bp.Spatial2DView(
+            origin="/" + path, contents=items, name=label, background=BG
+        )
 
     def band(label, content, legend):
         return bp.Vertical(
@@ -103,9 +110,9 @@ def layout(xyz, key, tab, route, focus, clean):
         return bp.TextDocumentView(origin="/" + path, name=label)
 
     name = "Office" if key == "office" else "Replica  /  квартира"
-    small = focus if tab == "match" else xyz
-    layers = "оригинал карта плотность сбор покрытие ориентиры граф допуск места области решение след план контроль"
-    hidden = "оригинал карта/верх плотность сбор покрытие ориентиры граф допуск места области решение/ветви решение/лучи решение/точки план контроль"
+    small = focus if tab in ("match", "flow", "address") else xyz
+    layers = "оригинал карта плотность сбор покрытие ориентиры граф допуск места области решение след план контроль сетка габарит привязка"
+    hidden = "оригинал карта/верх плотность сбор покрытие ориентиры граф допуск места области решение/ветви решение/лучи решение/точки план контроль сетка габарит привязка"
     views = [
         bp.Horizontal(
             bp.Vertical(
@@ -141,8 +148,9 @@ def layout(xyz, key, tab, route, focus, clean):
                 "Два обхода",
                 world(
                     "Восстановленные камеры  /  оси и покрытие",
-                    "оригинал/срез сбор покрытие",
+                    "карта/срез сбор покрытие",
                     tilt=True,
+                    hidden="покрытие/лучи",
                 ),
                 "камеры",
             ),
@@ -150,6 +158,7 @@ def layout(xyz, key, tab, route, focus, clean):
                 image("Левая камера", "левая"),
                 image("Правая камера", "правая"),
                 image("SGBM  /  до 7 м", "глубина"),
+                row_shares=[0.33, 0.33, 0.34],
             ),
             column_shares=[0.67, 0.33],
             name="03  Обследование",
@@ -165,7 +174,7 @@ def layout(xyz, key, tab, route, focus, clean):
             hide_r="граф/видимость/слабые",
         ),
         twin("07  Допуск", "допуск", "допуск", "опора"),
-        twin("08  Места", "области", "места граф/переходы", "места"),
+        twin("08  Места", "области", "места граф/переходы", "зоны"),
         bp.Horizontal(
             band(
                 "Наблюдения",
@@ -197,14 +206,14 @@ def layout(xyz, key, tab, route, focus, clean):
                 world(
                     f"Q0   /   M{route['places'][0]} → M{route['goal']}   /   {route['meters']:.2f} м",
                     "карта/срез план места/границы",
-                    center=xyz if key == "office" else focus,
+                    center=xyz if key == "office" else path_box,
                 ),
                 bp.Vertical(
                     world(
                         "Контроль  /  красным отмечены нарушения",
                         "оригинал/срез план контроль/план",
                         pair=True,
-                        center=focus,
+                        center=path_box,
                     ),
                     doc("Граф допустимых центров", "маршрут"),
                     row_shares=[0.69, 0.31],
@@ -213,18 +222,72 @@ def layout(xyz, key, tab, route, focus, clean):
             ),
             "план",
         ),
+        band(
+            "12  LK · Fresh",
+            bp.Horizontal(
+                world(
+                    "Проверка позы  /  лучи к точкам карты",
+                    "карта/срез решение/камера решение/ветви решение/лучи решение/точки след/выдача",
+                    center=small,
+                    tilt=True,
+                ),
+                bp.Vertical(
+                    image("Текущий RGB  /  перенос из прошлого кадра", "запрос", True),
+                    image("Опора  /  базис решения", "опора"),
+                    doc("Наблюдения на такте", "перенос"),
+                    row_shares=[0.43, 0.39, 0.18],
+                ),
+                column_shares=[0.62, 0.38],
+            ),
+            "поток",
+        ),
+        band(
+            "13  Адрес",
+            bp.Horizontal(
+                world(
+                    "Место и габарит  /  вид сверху",
+                    "оригинал/срез места/цвет места/границы привязка/ячейка привязка/корпус решение/камера",
+                    center=small,
+                    pair=True,
+                ),
+                world(
+                    f"От текущей клетки к M{route['goal']}  /  при наличии связи",
+                    "карта/срез места/границы привязка/ячейка привязка/маршрут привязка/цель",
+                    pair=True,
+                ),
+            ),
+            "адрес",
+        ),
+        band(
+            "14  Проверка",
+            bp.Horizontal(
+                world(
+                    "Корпус в точке минимального просвета Q0",
+                    "карта/срез допуск/доступно габарит план/Дейкстра",
+                    center=detail,
+                    pair=True,
+                ),
+                world(
+                    "Внешний допуск  /  рёбра между клетками",
+                    "оригинал/срез сетка план/Дейкстра контроль/план габарит",
+                    center=detail,
+                    pair=True,
+                ),
+            ),
+            "допуск",
+        ),
     ]
     return bp.Blueprint(
         bp.Tabs(*views, active_tab=TABS.index(tab)),
         bp.TimePanel(expanded=not clean, timeline="кадр", fps=8, play_state="Paused"),
         bp.SelectionPanel(expanded=False),
-        bp.BlueprintPanel(expanded=not clean),
+        bp.BlueprintPanel(expanded=not clean or tab == "layers"),
         auto_layout=False,
         auto_views=False,
     )
 
 
-def graphs(key, rad, b):
+def graphs(key, rad, b, survey_id):
     p, _, mode, site = paths(key)
     folder = survey(mode, site) / "metric"
     z = np.load(folder / "measured.npz")["edges"]
@@ -309,6 +372,16 @@ def graphs(key, rad, b):
         point=src["off"][offset] + ids,
     )
     rays = np.stack([b["cams"][k], pts], axis=1)
+    # Показываем пучок именно той стереопары, которая открыта справа.
+    sel = np.flatnonzero(b["ids"][k] == survey_id)[::4]
+    lines(
+        "покрытие/стереопара",
+        rays[sel],
+        MINT,
+        rad * 0.9,
+        frame=b["ids"][k[sel]],
+        point=src["off"][offset] + ids[sel],
+    )
     lines("покрытие/лучи", rays[::36], MINT, rad * 0.48, frame=b["ids"][k[::36]])
     dots("покрытие/наблюдения", b["cams"], BLUE, rad * 2, frame=b["ids"], count=count)
     print(
@@ -334,7 +407,8 @@ def photo(path, file, static=False):
     if im is None:
         raise OSError(file)
     rgb = cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
-    rr.log(path, rr.Image(rgb).compress(jpeg_quality=92), static=static)
+    image = rr.Image(rgb)
+    rr.log(path, image if static else image.compress(jpeg_quality=92), static=static)
     return rgb
 
 
@@ -492,9 +566,7 @@ def dynamic(row, i, q, truth, site, rad, src):
         + (
             "Камера базиса переноса"
             if h and winner is None
-            else "Опора выбранной ветви"
-            if h
-            else "Кандидат для проверки"
+            else "Опора выбранной ветви" if h else "Кандидат для проверки"
         ),
     )
     table = [status, "| № | Станция | Ветвь | n | U |", "|---|---|---|---:|---:|"]
@@ -506,6 +578,13 @@ def dynamic(row, i, q, truth, site, rad, src):
             f"| {'✓ ' if k == winner else ''}{k} | {place} | {label} | {a['n']} | {a['u']:.2f} |"
         )
     table.append("\nU ≥ 0 допускает выбор. Для новой ветви потока U не вычисляется.")
+    if not h:
+        reason = (
+            "Нет геометрических кандидатов"
+            if not order
+            else f"Лучшая U = {variants[order[0]]['u']:.2f}"
+        )
+        table.insert(1, reason + ". Нет подтверждённой выдачи Fresh.\n")
     text("таблица", "\n".join(table))
 
 
@@ -526,20 +605,61 @@ def record(key, tab, start, limit):
             planner.origin + 0.05 * np.array(route["cells"]),
             np.zeros(len(route["cells"])),
         ]
-    if tab == "match":
+    path_box = focus
+    if tab in ("match", "address", "flow"):
         pts = [q[start, :3]] + [
             a["p"] for a in rows[start]["variants"] if a["site"] == site
         ]
         focus = np.vstack([pts, q[start, :3] + [3, 3, 0], q[start, :3] - [3, 3, 0]])
+    grid = dict(np.load(p / "auto.npz"))
+    from route_review import clearance, samples
+
+    xy = samples(route["cells"])
+    minimum = planner.origin + 0.05 * xy[np.nanargmin(clearance(key, xy))]
+    detail = np.r_[minimum, 0.0] + np.array([[-1.85, -1.85, 0], [1.85, 1.85, 0]])
     stem = f"demo-{tab}-{start}" if limit else "defense"
-    rr.init(f"STUDIO_{key}_{stem}", strict=True)
+    rr.init(f"STUDIO_V2_{key}_{stem}", strict=True)
     tmp = out / (stem + ".tmp.rrd")
-    rr.save(tmp, default_blueprint=layout(xyz, key, tab, route, focus, bool(limit)))
+    rr.save(
+        tmp,
+        default_blueprint=layout(
+            xyz, key, tab, route, focus, bool(limit), detail, path_box
+        ),
+    )
     rr.log("зал", rr.ViewCoordinates.RIGHT_HAND_Z_UP, static=True)
     legends()
     strip(
+        "зоны",
+        [(WHITE, "граница места"), (GOLD, "контакт"), (BLUE, "смежность областей M")],
+    )
+    strip(
+        "поток",
+        [
+            (GOLD, "переносы LK и альтернативы"),
+            (MINT, "инлайеры Fresh на RGB · выдача и её лучи в 3D"),
+        ],
+    )
+    strip(
+        "адрес",
+        [
+            (GOLD, "квадрат 0,852 м"),
+            (MINT, "старт и путь"),
+            (PURPLE, "цель"),
+            (WHITE, "без линии — нет пути или старта"),
+        ],
+    )
+    strip(
+        "допуск",
+        [
+            (GOLD, "корпус"),
+            (WHITE, "округление до клеток"),
+            (MINT, "путь и допуск"),
+            (RED, "расхождение с контролем"),
+        ],
+    )
+    strip(
         "камеры",
-        [(BLUE, "обходы"), (GOLD, "оси камер"), (MINT, "лучи к видимым точкам")],
+        [(BLUE, "обходы"), (GOLD, "оси камер"), (MINT, "лучи опоры Q0")],
     )
     strip(
         "поверхность",
@@ -571,12 +691,6 @@ def record(key, tab, start, limit):
         "план",
         [(MINT, "путь от старта"), (GOLD, "цель"), (RED, "вне допуска симулятора")],
     )
-    rad = mapping(key, "base", studio_paths=False)
-    mesh(p, out, True)
-    mesh(p, out, False)
-    b = cameras(key, rad, survey_only=True)
-    graphs(key, rad, b)
-    planning(planner, route, stats, rad)
     src = dict(np.load(ROOT / "room_rooms.npz"))
     idx = int(src["ids"][rows[0]["h"]["station"]])
     photo("левая", source(site) / "rgb" / f"{idx:05}.png", True)
@@ -585,6 +699,14 @@ def record(key, tab, start, limit):
     im = cv2.applyColorMap(np.uint8(z.clip(0, 7) * 255 / 7), cv2.COLORMAP_TURBO)
     im[z <= 0] = BG[::-1]
     rr.log("глубина", rr.Image(im[:, :, ::-1].copy()), static=True)
+    mesh(p, out, True)
+    mesh(p, out, False)
+    rad = mapping(key, "base", studio_paths=False)
+    b = cameras(key, rad, survey_only=True)
+    graphs(key, rad, b, idx)
+    planning(planner, route, stats, rad)
+    physical(key, planner, grid, route, rad)
+    playback = Playback(planner, route, grid, rad)
     lines("контроль/проезд", [q[:, :3]], BLUE, rad * 2)
     pred = np.array([r["h"]["xyz"] if r["h"] else [np.nan] * 3 for r in rows])
     err = np.linalg.norm(pred[:, :2] - q[:, :2], axis=1)
@@ -601,6 +723,19 @@ def record(key, tab, start, limit):
         )
     for i in range(start, min(start + limit, len(rows)) if limit else len(rows)):
         dynamic(rows[i], i, q[i], truth[i], site, rad, src)
+        row = rows[i]
+        playback.address(row["h"])
+        count, used = playback.motion(row, i)
+        source_name = (row["h"] or {}).get("source")
+        desc = {
+            "transport": "Новая поза Fresh",
+            "alternative": "Смена ветви",
+            None: "Отказ",
+        }.get(source_name, "Регистрация")
+        text(
+            "перенос",
+            f"### Q{i}  ·  {desc}\n\nПар LK **{count}**  ·  в выдаче Fresh **{used}**",
+        )
         rr.log("зал/след", rr.Clear(recursive=True))
         ix = np.arange(max(0, i - 26), i)
         if len(ix):
@@ -621,17 +756,55 @@ def record(key, tab, start, limit):
     print(dest, dest.stat().st_size, flush=True)
 
 
-def verify(key):
+def check_layout(reader, tab):
+    """Проверяем записанный Blueprint, включая фон каждого вида зала."""
+    (blueprint,) = reader.blueprints()
+    queries = []
+    tabs = []
+    for chunk in reader.store(store=blueprint).stream():
+        data = chunk.to_record_batch()
+        if "ViewContents:query" in data.column_names:
+            query = data.column("ViewContents:query")[0].as_py()
+            if any("/зал/" in item for item in query):
+                queries.append(query)
+                assert any(
+                    item in query
+                    for item in (
+                        "+ /зал/карта/срез/**",
+                        "+ /зал/оригинал/срез/**",
+                        "+ /зал/карта/**",
+                    )
+                ), query
+        if "ContainerBlueprint:active_tab" in data.column_names:
+            tabs = data.column("ContainerBlueprint:contents")[0].as_py()
+            assert data.column("ContainerBlueprint:active_tab")[0].as_py() == [
+                tabs[TABS.index(tab)]
+            ]
+    assert len(tabs) == len(TABS) and len(queries) >= len(tabs)
+    assert any("+ /зал/привязка/**" in x and "+ /зал/сетка/**" in x for x in queries)
+
+
+def verify(key, tab="live", start=0, limit=0):
     from rerun.experimental import RrdReader
 
     _, out, _, site = paths(key)
     rows = list(records(key))
     gt = np.load(read(key, "base")[0] / "audit.npz")["gt"]
+    stats = json.loads(REPORT.read_text())[key]
+    frames = set(range(start, min(start + limit, len(rows)) if limit else len(rows)))
+    stem = f"demo-{tab}-{start}" if limit else "defense"
+    reader = RrdReader(str(out / (stem + ".rrd")))
+    check_layout(reader, tab)
     entities = set()
     times = {
         p: set()
         for p in (
             "/запрос",
+            "/перенос",
+            "/запрос/поток/Fresh/конец",
+            "/зал/привязка",
+            "/зал/привязка/ячейка",
+            "/зал/привязка/цель",
             "/пиксели",
             "/статус",
             "/опора",
@@ -644,14 +817,37 @@ def verify(key):
             "/зал/решение/лучи",
         )
     }
-    for chunk in RrdReader(str(out / "defense.rrd")).store().stream():
+    for chunk in reader.store().stream():
         path = str(chunk.entity_path)
         entities.add(path)
+        if path in {"/левая", "/правая", "/глубина"}:
+            batch = chunk.to_record_batch()
+            fmt = batch.column("Image:format")[0].as_py()[0]
+            assert (fmt["width"], fmt["height"]) == (480, 360)
+        if path.startswith("/зал/сетка/"):
+            size = len(chunk.to_record_batch().column("i")[0].as_py())
+            assert size == (
+                stats["links_ok"]
+                if path.endswith("допуск")
+                else stats["links"] - stats["links_ok"]
+            )
         if path not in times:
             continue
         batch = chunk.to_record_batch()
         ix = batch.column("кадр").to_numpy()
         times[path].update(ix)
+        if path == "/запрос/поток/Fresh/конец":
+            for i, uv in zip(
+                ix, batch.column("Points2D:positions").to_pylist(), strict=True
+            ):
+                np.testing.assert_allclose(
+                    sorted(uv), sorted(rows[i]["support"]["uv"]), atol=1e-4
+                )
+        if path == "/зал/привязка/ячейка":
+            for i, labels in zip(
+                ix, batch.column("Points3D:labels").to_pylist(), strict=True
+            ):
+                assert labels == ["M" + str(rows[i]["h"]["place"])]
         if path == "/зал/решение/камера":
             pos = np.array(batch.column("Arrows3D:origins").to_pylist())[:, 0]
             np.testing.assert_allclose(
@@ -662,7 +858,22 @@ def verify(key):
             np.testing.assert_allclose(pos, gt[ix, :3] + [0, 0, 0.24], atol=1e-5)
     for path, t in times.items():
         valid = set(range(1800))
-        if path.endswith("/камера"):
+        if path.endswith("/поток/Fresh/конец"):
+            valid = {
+                i
+                for i, r in enumerate(rows)
+                if r["h"] and r["h"]["source"] == "transport"
+            }
+        elif path.endswith("/привязка/ячейка"):
+            valid = {
+                i for i, r in enumerate(rows) if r["h"] and r["h"]["place"] is not None
+            }
+        elif path.endswith("/привязка/цель"):
+            if not limit:
+                assert len(t) == stats["planned"]
+            assert t <= frames
+            continue
+        elif path.endswith("/камера"):
             valid = {i for i, r in enumerate(rows) if r["h"]}
         elif path.endswith("/ветви"):
             valid = {
@@ -680,13 +891,20 @@ def verify(key):
                 for i, r in enumerate(rows)
                 if r["support"] and src[r["support"]["j"]] == int(key == "replica")
             }
-        assert t == valid, (path, len(t), len(valid))
+        assert t == valid & frames, (path, len(t), len(valid))
+    assert {"/левая", "/правая", "/глубина"} <= entities
     for k in [
-        "карта/срез",
+        "сетка/допуск",
+        "сетка/конфликт",
+        "габарит/корпус",
+        "сбор/обход_1",
+        "сбор/обход_2",
+        "карта/срез/атлас",
         "оригинал/срез",
         "плотность",
         "сбор/оси",
-        "покрытие",
+        "покрытие/стереопара",
+        "покрытие/лучи",
         "ориентиры",
         "граф/отбор/приняты",
         "граф/отбор/ошибка",
@@ -702,11 +920,13 @@ def verify(key):
     ]:
         assert any(p.startswith("/зал/" + k) for p in entities), k
     assert ("/зал/контроль/план/нарушения" in entities) == (key == "replica")
-    print(key, len(entities), "сущностей, проверены все 1800 кадров")
+    print(key, stem, len(entities), "сущностей, проверено кадров", len(frames))
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "check":
+    if sys.argv[1] == "clip":
+        verify(sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
+    elif sys.argv[1] == "check":
         for key in ["office", "replica"]:
             verify(key)
     else:

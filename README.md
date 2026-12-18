@@ -2,6 +2,16 @@
 
 ## Защита VII семестра
 
+**[Единое руководство к защите](docs/DEFENSE.md)** · [16 эпизодов и 14 вкладок Rerun](docs/DEFENSE.md#demo) · [редактор и разбор пути](docs/DEFENSE.md#studio) · [таблица для слайда](docs/DEFENSE.md#results).
+
+```bash
+bash scripts/studio/defense.sh list
+bash scripts/studio/defense.sh flow          # Office Q1552, LK и Fresh
+bash scripts/studio/defense.sh address       # Replica Q0–95, адрес и текущий путь
+bash scripts/studio/defense.sh review        # Replica Q0, контроль рёбер и корпуса
+bash scripts/studio/defense.sh desk replica  # тот же маршрут в редакторе
+```
+
 **ROOM (стерео) → Relay Fresh (одна RGB-камера) → STUDIO (место и маршрут).** Выбран один вариант для двух известных помещений. В Office на 1765 из 1800 кадров ошибка XY в пределах 0,5 м. На 1690 одновременно верны XY и место, а путь к M3 прошёл дискретную проверку. В Replica при 1795 верных XY ни один из 276 построенных путей к M8 не прошёл контроль. Реальные записи выявили проблемы с отказами и покрытием. Управление приводами в прототип не входит.
 
 [Метод, параметры и обоснование графов](docs/MAP_METHOD.md) · [Протокол и таблица результатов](docs/EXPERIMENT_PROTOCOL.md) · [Данные проверки](docs/lab_evidence/relay/defense.json) · [Разбор Dust II и реальных записей](docs/FIELD_TRANSFER.md).
@@ -51,11 +61,11 @@ bash "$A" relay defense-trace
 bash "$A" relay defense-build office
 bash "$A" relay defense-build replica
 # Пересобрать короткий фрагмент и снять его в отдельном Xvfb
-bash "$A" relay defense-build office match 1552 12
+bash "$A" relay defense-build office match 1552 16
 XVFB=.lab/studio/visual/usr/bin/Xvfb RENDER_WAIT=12 STUDIO_SIZE=1800x1100 bash scripts/studio/screenshot.sh office demo-match-1552
 ```
 
-Запуск без длины открывает сохранённый фрагмент, при отсутствии создаёт до 80 кадров. Для GIF добавьте к запуску снимка `CAPTURE_SECONDS=3` (нужна libXtst). Полные записи лежат в `.lab/studio/{office,replica}/defense.rrd`, короткие — рядом в `demo-*.rrd`. Снимки и GIF находятся в `.lab/studio`, готовая подборка на стенде — `defense-figures.zip`. [SHA-256](docs/lab_evidence/relay/defense.sha256) относятся к конкретным локальным файлам, новые контейнеры могут иметь другие хеши. Данные, модели помещений, RRD и снимки остаются вне Git. Подготовка окружений и данных описана в [ROOM](docs/ROOM.md), [STUDIO](docs/STUDIO.md) и [Relay](docs/RELAY.md#воспроизведение). Нужны стереокарты, профили с проверкой проездов, материалы просмотра, общий индекс rooms и кэш этапа `relay transfer`.
+Запуск без длины открывает сохранённый фрагмент, при отсутствии создаёт до 80 кадров. Для GIF добавьте к запуску снимка `CAPTURE_SECONDS=3` (нужна libXtst). Полные записи лежат в `.lab/studio/{office,replica}/defense.rrd`, короткие — рядом в `demo-*.rrd`. Снимки и GIF находятся в `.lab/studio`, готовая подборка на стенде — `defense-v2.zip`. [SHA-256](docs/lab_evidence/relay/defense.sha256) относятся к конкретным локальным файлам, новые контейнеры могут иметь другие хеши. Данные, модели помещений, RRD и снимки остаются вне Git. Подготовка окружений и данных описана в [ROOM](docs/ROOM.md), [STUDIO](docs/STUDIO.md) и [Relay](docs/RELAY.md#воспроизведение). Нужны стереокарты, профили с проверкой проездов, материалы просмотра, общий индекс rooms и кэш этапа `relay transfer`.
 
 ---
 

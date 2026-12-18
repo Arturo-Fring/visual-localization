@@ -32,15 +32,19 @@ case "$action" in
         count=${5:-80}
         file="$V/$key/defense.rrd"
         if [[ $# -ge 3 ]]; then
-            [[ "$tab" =~ ^(live|layers|survey|surface|points|edges|floor|places|match|track|route)$ ]] || exit 2
+            [[ "$tab" =~ ^(live|layers|survey|surface|points|edges|floor|places|match|track|route|flow|address|review)$ ]] || exit 2
             [[ "$start" =~ ^(0|[1-9][0-9]{0,3})$ && "$count" =~ ^[1-9][0-9]{0,3}$ ]] || exit 2
             (( start < 1800 )) || exit 2
             file="$V/$key/demo-$tab-$start.rrd"
         else
             count=0
         fi
-        if [[ "$action" == defense-build || ! -s "$file" || $# -ge 5 ]]; then
+        if [[ "$action" == defense-build || ! -s "$file" || $# -ge 5 ||
+              "$X/defense_view.py" -nt "$file" || "$X/defense_layers.py" -nt "$file" ||
+              "$V/$key/fresh.jsonl.gz" -nt "$file" || "$I/route_review.py" -nt "$file" ]]; then
             "$R/python" "$X/defense_view.py" "$key" "$tab" "$start" "$count"
+            # Разная длина при одинаковых вкладке и старте даёт одно имя RRD.
+            if (( count )); then printf '%s\n' "$count" >"$file.frames"; fi
         fi
         if [[ "$action" == defense ]];then exec "$R/rerun" "$file";fi ;;
     flow|record-flow)

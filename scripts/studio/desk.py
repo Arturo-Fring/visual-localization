@@ -47,6 +47,13 @@ def overlay(key, name, layer):
         for axis in (0, 1):
             i, j = np.where(np.diff(ids, axis=axis) != 0)
             img[i, j] = [255, 255, 255, 240]
+    elif layer == "control":
+        from route_review import clearance
+
+        cells = np.argwhere(g["mask"])
+        valid = clearance(key, cells) >= 0.45
+        img[tuple(cells[valid].T)] = [*PALETTE[0], 165]
+        img[tuple(cells[~valid].T)] = [*RED, 245]
     elif layer == "support":
         grid, _ = scene(key)
         img[:] = [82, 96, 119, 164]
@@ -111,12 +118,31 @@ def state(key, name):
     )
 
 
-def inspect(key, name, x, y):
+def review_path(key, name):
+    """Только чтение результата. Контроль не меняет ни маску, ни маршрут."""
+    from route_review import samples, clearance
+
+    path = profile(key, name)[1]["path"]
+    if not len(path):
+        return {"n": 0, "bad": []}
+    xy = samples(path)
+    ok = clearance(key, xy) >= 0.45
+    return {"n": len(ok), "bad": xy[~ok].tolist()}
+
+
+def inspect(key, name, x, y, review="0"):
     c, g, a, _ = profile(key, name)
     grid, _ = scene(key)
     i, j = int(x), int(y)
     if i < 0 or j < 0 or i >= g["mask"].shape[0] or j >= g["mask"].shape[1]:
         raise ValueError("Вне карты")
+    distance = None
+    if review == "1":
+        from route_review import clearance
+
+        d = clearance(key, [[i, j]])[0]
+        if np.isfinite(d):
+            distance = round(float(d), 4)
     mid = int(g["labels"][i, j])
     links = []
     for (u, v), portal in zip(g["edges"], g["portals"], strict=True):
@@ -131,6 +157,7 @@ def inspect(key, name, x, y):
     params = c["parameters"]
     floor = float(grid["floor"][i, j])
     return {
+        "reference_m": distance,
         "place": mid,
         "region": int(g["parents"][i, j]),
         "links": links,
@@ -226,6 +253,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(state(key, **q))
             if url.path == "/overlay":
                 return self.send(overlay(key, **q), "image/png")
+            if url.path == "/review":
+                return self.send(review_path(key, **q))
             if url.path == "/inspect":
                 return self.send(inspect(key, **q))
             if url.path == "/observe":
@@ -260,10 +289,26 @@ if __name__ == "__main__":
     parser.add_argument("key", choices=BUILDS, nargs="?", default="replica")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-open", action="store_true")
+    parser.add_argument("--q0", action="store_true", help="Открыть контроль маршрута защиты")
     args = parser.parse_args()
     cv2.setNumThreads(1)
+    suffix = ""
+    if args.q0:
+        if args.key not in ("office", "replica"):
+            parser.error("--q0 доступен только на стереокартах Office и Replica")
+        from profiles import build
+
+        evidence = Path("docs/lab_evidence/relay/route_review.json")
+        example = json.loads(evidence.read_text())[args.key]
+        name = build(args.key, ends=example["ends"])
+        config, g, _, _ = profile(args.key, name)
+        assert np.array_equal(g["mask"], profile(args.key, "base")[1]["mask"])
+        assert config["parameters"]["side"] == example["body_m"]
+        assert config["stats"]["length"] == example["meters"]
+        assert len(review_path(args.key, name)["bad"]) == len(example["control_bad"])
+        suffix = f"&name={name}&review=1"
     with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
-        url = f"http://127.0.0.1:{server.server_port}/?key={args.key}"
+        url = f"http://127.0.0.1:{server.server_port}/?key={args.key}{suffix}"
         print(url, flush=True)
         if not args.no_open:
             webbrowser.open(url)

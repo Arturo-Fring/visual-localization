@@ -25,6 +25,8 @@ const advice = {
 };
 let key = new URLSearchParams(location.search).get("key") || "replica",
   name = "base";
+let conflicts = [];
+if (new URLSearchParams(location.search).get("review") === "1") $("layer").value = "control";
 let state,
   bg,
   overlay,
@@ -151,6 +153,7 @@ function draw() {
   if ($("path").checked) {
     stroke(state.path, "#00342c", 5);
     stroke(state.path, "#53ffbc", 2.5);
+    for (const p of conflicts) dot(p, "#ff5364", 3);
     ends.forEach((p, i) =>
       dot(p, i ? "#ffc14d" : "#62ffcc", 12, i ? "B" : "A"),
     );
@@ -216,14 +219,25 @@ function draw() {
 async function layers() {
   const id = ++loading,
     layer = $("layer").value;
-  const [back, over] = await Promise.all([
+  const [back, over, review] = await Promise.all([
     image(url($("bg").value + ".jpg")),
     layer ? image(url("overlay", { name, layer })) : null,
+    layer === "control" ? api("review", { name }) : null,
   ]);
   if (id !== loading) return;
+  conflicts = review?.bad || [];
+  $("review").hidden = !review;
+  if (review) {
+    $("review").textContent = review.n
+      ? "Контроль сохранённого пути · вне допуска " + conflicts.length + " из " + review.n +
+        " проб" + (conflicts.length ? ". Первая [" + conflicts[0].join(", ") + "]" : "") +
+        ". Порог симулятора 0,45 м фиксирован для всех профилей."
+      : "Нет пути для проверки.";
+  }
   bg = back;
   overlay = over;
   const pairs = {
+    control: [["совпадение допуска", "#2dc99e"], ["вне контроля 45 см", "#ff5364"]],
     mask: [
       ["доступно", "#2dc99e"],
       ["правка +", "#49c1ff"],
@@ -262,6 +276,9 @@ async function layers() {
 }
 async function load(k, n, reset) {
   message("Загрузка…");
+  const enabled = ["replica", "office"].includes(k);
+  $("layer").querySelector('[value="control"]').disabled = !enabled;
+  if (!enabled && $("layer").value === "control") $("layer").value = "mask";
   key = k;
   name = n;
   const data = await api("state", { name });
@@ -273,7 +290,7 @@ async function load(k, n, reset) {
     name,
     (v) => ({ base: "База", small: "Сторона 60 см" })[v] || v,
   );
-  history.replaceState(null, "", url("", { name }));
+  history.replaceState(null, "", url("", { name, review: Number($("layer").value === "control") }));
   const c = state.config;
   ends = structuredClone(c.ends);
   patch = structuredClone(state.patch.polygons);
@@ -435,7 +452,8 @@ async function pick(q) {
   if (!q.every((n, i) => n >= 0 && n < state.shape[i])) return;
   hide();
   if (mode === "info") {
-    const v = await api("inspect", { name, x, y });
+    const review = $("layer").value === "control";
+    const v = await api("inspect", { name, x, y, review: Number(review) });
     marked = q;
     probe = v;
     detail(
@@ -444,6 +462,7 @@ async function pick(q) {
       (dirty ? "До пересчёта. " : "") +
         `[${x}, ${y}] · ` +
         v.reason +
+        (review ? " · просвет в симуляторе " + (v.reference_m ?? "вне сетки") + " м" : "") +
         (v.edit ? " · ручная правка" : "") +
         ". Высота " +
         (v.floor ?? "—") +

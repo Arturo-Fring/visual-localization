@@ -10,10 +10,10 @@ ff527de7349a39eebe0116fe181dda6cc6ea2a7a850e25f9b406173ff34224a7  .lab/room/maps
 742b109ca9d026c600e68f0537da26ba23af2240c3fd40b15d393146c7cf6af6  .lab/room/maps/stereo/apartment_0/surface.npz
 dc39022d4e0809f30290863425c66dc8e066f860444b1638bd27ebe98525be22  .lab/studio/office/profiles/base/map.npz
 d6dd9374a46c6a8d31979616a24761ad0f1c218993fc502a815515c40001df1a  .lab/studio/office/fresh.jsonl.gz
-d33ca942977e6a694c2a7c44cad7bdc326724f3140d4dbcd758aec5674af3f6e  .lab/studio/office/defense.rrd
+958417f541af5b92282d4d058b8fe2a204c65a2374fa1b1c1f5dd2346dfd79f3  .lab/studio/office/defense.rrd
 d5b1c7d609d9c18dfb4795db89d7787abd876e99da802348b5889610e6283adf  .lab/studio/replica/profiles/base/map.npz
 dc1703f853c33a2bb6c2fc19615494361fcb743dee63c71a237696a832873090  .lab/studio/replica/fresh.jsonl.gz
-a45f8a3555c1d3966d034a585af511cb306bb362c165017f4d5a82f7f2818e09  .lab/studio/replica/defense.rrd
+dd31aaeb20e7fd655148108cb3d3cafb6ec60c177ca24a10cd763176e48e7a01  .lab/studio/replica/defense.rrd
 35f4b3746a5eae02b6c75f6a3c9c4f22f3036f75f7abb3efba640ad3bb21ef66  .lab/relay/both_time_410.pt
 89eac8b7f9c6486b3930c1f9b8574f5657d4477eb1a4d1ac787d60a609fd4a62  .lab/relay/both_time_411.pt
 b9fde2f56e858a27af0ebfb42a7126101c3c9cdb47daebb6cc447f21181f3567  .lab/relay/both_time_412.pt
@@ -22,3 +22,8 @@ ac992801426a31d3c44d90e395569faac8ae5d27f61a22cd969d09ff8ce465fa  .lab/relay/roo
 7a7f2a55a8579cc792dd104d3a88040289fa078188f95f498b309218c17bc2cc  .lab/relay/room_rooms_desc.npy
 ef16206b9d88102009e81d01e7d7b13b412e6c94654703cb99688172dd7595c8  .lab/relay/matches/room-office.npz
 7c113afc6d67e84c0455b1bf7094a32574ee93a443d5dc3b3eabc13616aa7251  .lab/relay/matches/room-apartment_0.npz
+b0472ab3781398b20cdcb39c2c21bcc750c7d9369a6ddeef5d79bf80a4e1f268  .lab/relay/optical_room-office.npz
+0a17802c017718f14ba2e153b980d9a7d0cb22ab255b1d5d64114291fde9bdae  .lab/relay/optical_room-apartment_0.npz
+9de0cf382b503db8157e5074ac2d8401988d941c040c8f75d30c47bb17f9fd9e  .lab/studio/office/profiles/base/config.json
+a962c2e4e7999a3534feae5350bb8e01528f559c74778ebf8447d9ec838531b2  .lab/studio/replica/profiles/base/config.json
+aa5c3d1742e87b5ad7d2b9a60dbd223d4b75c2133db414cdbdc1752178580444  .lab/survey_lab/joint/wheel/wheel-survey.rrd
