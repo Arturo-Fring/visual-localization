@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+30.12.2026 · [Прямой эфир с D435 на роботе](docs/YOUBOT_QUICKSTART.md#camera) · [Сравнение JPEG и RGB, пробы глубины и ИК](docs/YOUBOT_CAMERA.md).
+
 30.12.2026 · Реальный KUKA youBot — [памятка для аудитории](docs/YOUBOT_QUICKSTART.md) · [Ethernet, SSH, инвентаризация и проверка ROS1](docs/YOUBOT_CONNECTION.md).
 
 30.12.2026 · [D435 после защиты](docs/D435_V2.md) · [Сравнение методов, Relay Fresh на двух комнатах и запуск Rerun](scripts/d435/README.md#d435-v2).
