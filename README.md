@@ -1,5 +1,7 @@
 # KUKA-UIRS — визуальная топологическая локализация
 
+30.12.2026 · [Первое обследование двух помещений на RealSense D435](docs/D435.md) · [Команды и локальные записи Rerun](scripts/d435/README.md).
+
 ## Защита VII семестра
 
 **[Единое руководство к защите](docs/DEFENSE.md)** · [16 эпизодов и 14 вкладок Rerun](docs/DEFENSE.md#demo) · [редактор и разбор пути](docs/DEFENSE.md#studio) · [таблица для слайда](docs/DEFENSE.md#results).
