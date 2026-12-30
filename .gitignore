@@ -7,3 +7,6 @@ __pycache__/
 
 # Local research runtime (weights, environments, logs, recordings).
 .lab/
+
+# Локальные снимки из image_view не публикуются.
+/frame*.jpg
