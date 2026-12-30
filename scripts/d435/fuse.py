@@ -81,12 +81,14 @@ def floor(keys, P):
     return basis(a[:3], -a[3]) @ coarse
 
 
-def fuse(p, keys, P, vox, person=False, tag="surface"):
+def fuse(p, keys, P, vox, person=False, tag="surface", filter_depth=None):
     api = o.pipelines.integration
     vol = api.ScalableTSDFVolume(vox, 3 * vox, api.TSDFVolumeColorType.RGB8)
     pin = o.camera.PinholeCameraIntrinsic(640, 480, D[0, 0], D[1, 1], D[0, 2], D[1, 2])
     for key, t in zip(keys, P):
         d, rgb = frame(*key, person)
+        if filter_depth is not None:
+            d = filter_depth(key, d)
         view = o.geometry.RGBDImage.create_from_color_and_depth(
             o.geometry.Image(rgb),
             o.geometry.Image(d),

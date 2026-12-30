@@ -35,7 +35,7 @@ COLUMNS = [
 IDX = {k: i for i, k in enumerate(COLUMNS)}
 
 
-def estimate(k, uv, xyz, ratio, view, rank, similarity, kind, stations):
+def estimate(k, uv, xyz, ratio, view, rank, similarity, kind, stations, *, min_up=0.85):
     if len(uv) < 6:
         return
     q = np.ascontiguousarray(uv, "f")
@@ -56,7 +56,7 @@ def estimate(k, uv, xyz, ratio, view, rank, similarity, kind, stations):
     r, t = cv2.solvePnPRefineLM(a[inside], q[inside], k, None, r, t)
     R = cv2.Rodrigues(r)[0]
     c = -R.T @ t.ravel()
-    if not np.isfinite(c).all() or -R[1, 2] < 0.85:
+    if not np.isfinite(c).all() or -R[1, 2] < min_up:
         return
     pc = a @ R.T + t.T
     pix = pc @ k.T

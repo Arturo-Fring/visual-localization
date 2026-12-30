@@ -10,7 +10,6 @@ from scipy.sparse.csgraph import connected_components, minimum_spanning_tree
 def solve(site):
     p = out / site
     keys = read(p / "keys.json")
-    N = len(keys)
     e = dict(np.load(p / "accepted.npz"))
     rows = list(csv.DictReader((p / "edges.csv").open()))
     pairs, T = e["pairs"], e["T"]
@@ -23,6 +22,14 @@ def solve(site):
                 T = np.concatenate([T, [a["T"]]])
                 kinds = np.append(kinds, "flow")
                 w = np.append(w, 0.55)
+
+    target = p / ("first.npz" if "--initial" in sys.argv else "graph.npz")
+    optimize(site, keys, pairs, T, kinds, w, target)
+
+
+def optimize(site, keys, pairs, T, kinds, w, target):
+    """Единый решатель пилота и контрольных вариантов."""
+    N = len(keys)
 
     def components(mask):
         cost = np.zeros((N, N))
@@ -88,7 +95,7 @@ def solve(site):
     m, r = residual(X)
     m0, r0 = residual(init)
     np.savez(
-        p / ("first.npz" if "--initial" in sys.argv else "graph.npz"),
+        target,
         pairs=pairs,
         T=T,
         kinds=kinds,
