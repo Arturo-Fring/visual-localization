@@ -1,0 +1,17 @@
+mask=5
+/dev/video0 Z16  640x480 interval 1/6
+/dev/video4 YUYV 640x480 interval 1/6
+elapsed=4.153 s
+/dev/video4 count=19 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+/dev/video0 count=21 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+mask=2
+/dev/video2 Y8I  640x480 interval 1/6
+elapsed=4.023 s
+/dev/video2 count=23 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+mask=7
+ioctl(fd, VIDIOC_S_FMT, &fmt): Input/output error
+/dev/video0 Z16  640x480 interval 1/6
+elapsed=0.000 s
+/dev/video2 count=0 bad=0 gaps=0 bytes_last=0 restore_errors=1
+/dev/video0 count=0 bad=0 gaps=0 bytes_last=0 restore_errors=0
+failed=1

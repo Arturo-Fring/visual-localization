@@ -1,0 +1,24 @@
+mask=5
+/dev/video0 Z16  640x480 interval 1/6
+/dev/video4 YUYV 640x480 interval 1/6
+elapsed=4.154 s
+/dev/video4 count=19 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+/dev/video0 count=20 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+mask=2
+/dev/video2 Y8I  640x480 interval 1/6
+elapsed=4.024 s
+/dev/video2 count=23 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+mask=6
+/dev/video2 Y8I  640x480 interval 1/6
+/dev/video4 YUYV 640x480 interval 1/6
+elapsed=4.154 s
+/dev/video4 count=19 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+/dev/video2 count=18 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+mask=7
+/dev/video0 Z16  640x480 interval 1/6
+/dev/video2 Y8I  640x480 interval 1/6
+/dev/video4 YUYV 640x480 interval 1/6
+elapsed=4.151 s
+/dev/video4 count=19 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+/dev/video2 count=17 bad=0 gaps=0 bytes_last=614400 restore_errors=0
+/dev/video0 count=17 bad=0 gaps=0 bytes_last=614400 restore_errors=0

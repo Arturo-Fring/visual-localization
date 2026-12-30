@@ -1,0 +1,33 @@
+{
+  "robot": {
+    "available_min_mib": 1290.92578125,
+    "cpu_all": 18.69851729818781,
+    "cpu_one": 0.8788693562835119,
+    "gui_cpu_one": {
+      "3557(flurry)": 27.051054215257494,
+      "645(Xorg)": 5.188415962223619
+    },
+    "rss_peak_mib": 11.5390625,
+    "rx_bytes": 156,
+    "rx_dropped": 0,
+    "rx_errors": 0,
+    "seconds": 25.248553885000547,
+    "tx_bytes": 128,
+    "tx_dropped": 0,
+    "tx_errors": 0
+  },
+  "host": {
+    "available_min_mib": 5698.07421875,
+    "cpu_all": 0.9794270268466465,
+    "cpu_one": 0.04709833268239919,
+    "gui_cpu_one": {},
+    "rss_peak_mib": 15.93359375,
+    "rx_bytes": 126,
+    "rx_dropped": 0,
+    "rx_errors": 0,
+    "seconds": 25.014172114000758,
+    "tx_bytes": 74,
+    "tx_dropped": 0,
+    "tx_errors": 0
+  }
+}
