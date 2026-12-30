@@ -1,0 +1,5 @@
+#!/bin/sh
+# При уходе с профиля служба не должна оставаться на чужом кабеле.
+if [ "$1" = enp4s0 ] && [ "$2" = down ] && [ "$CONNECTION_ID" = KUKA-youBot ]; then
+    /usr/bin/systemctl --no-block stop kuka-dhcp.service
+fi

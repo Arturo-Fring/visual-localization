@@ -1,0 +1,16 @@
+[Unit]
+Description=DHCP for the dedicated KUKA youBot cable
+After=NetworkManager.service sys-subsystem-net-devices-enp4s0.device
+BindsTo=sys-subsystem-net-devices-enp4s0.device
+
+[Service]
+Type=exec
+RuntimeDirectory=kuka-dhcp
+ExecStartPre=/bin/sh -ec 'test "$(/usr/bin/nmcli -g GENERAL.CONNECTION device show enp4s0)" = KUKA-youBot'
+ExecStartPre=/bin/sh -ec '/usr/sbin/ip -4 -o addr show dev enp4s0 | /usr/bin/grep -Fq " inet 192.168.77.1/24 "'
+ExecStartPre=/usr/sbin/dnsmasq --test --conf-file=/etc/kuka-dhcp.conf
+ExecStart=/usr/sbin/dnsmasq --keep-in-foreground --pid-file= --conf-file=/etc/kuka-dhcp.conf
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
