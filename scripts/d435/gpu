@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/../.."
+umask 077
+export C=${D435_SOURCE:-$HOME/workbench/camera-test}
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 HF_HUB_OFFLINE=1
+for d in .lab/envs/pi3-cuda/lib/python3.12/site-packages/nvidia/*/lib;do export LD_LIBRARY_PATH=$d:${LD_LIBRARY_PATH:-};done
+export PYTHONPATH=$PWD:$PWD/scripts/room:$PWD/scripts/dust2_motion:$PWD/scripts/dust2_anchor:$PWD/.lab/room/ort:$PWD/.lab/sources/XFeat
+exec .lab/envs/pi3-cuda/bin/python -u "scripts/d435/$@"

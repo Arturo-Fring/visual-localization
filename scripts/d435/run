@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/../.."
+umask 077
+export C=${D435_SOURCE:-$HOME/workbench/camera-test}
+export MPLCONFIGDIR=$PWD/.lab/d435/mpl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=3 RERUN_ANALYTICS_ENABLED=false
+export PYTHONPATH=$PWD/scripts/room:$PWD/.lab/envs/cpu-geometry/lib/python3.12/site-packages:$PWD/.lab/envs/rerun/lib/python3.12/site-packages:$PWD/.lab/envs/rerun/lib/python3.12/site-packages/rerun_sdk:$PWD/scripts:$PWD/scripts/studio:$PWD/scripts/dust2_topology:$PWD/.lab/dust2/topology/lib
+exec "$C/.venv/bin/python" -u "scripts/d435/$@"
